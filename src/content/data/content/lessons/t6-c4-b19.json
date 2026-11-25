@@ -1,0 +1,845 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c4-b19",
+  "kind": "lesson",
+  "chapterId": "chuong-4",
+  "number": 19,
+  "title": "Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+  "kicker": "Chương IV · Bài 19 · Kiến thức trọng tâm",
+  "chips": [
+   "Hình chữ nhật",
+   "Hình thoi",
+   "Hình bình hành",
+   "Hình thang cân"
+  ],
+  "source": "Chương 4/T6-C4-B19.tex",
+  "parts": [
+   {
+    "title": "Hình chữ nhật",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Đặc điểm hình chữ nhật",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c4-b19-h1"
+         },
+         {
+          "t": "subtitle",
+          "text": "Các yếu tố cơ bản"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Hai cặp cạnh đối bằng nhau và song song."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Bốn góc đều là góc vuông."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai đường chéo bằng nhau, cắt nhau tại trung điểm mỗi đường."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{gathered} AB=CD,\\quad AD=BC\\\\ AC=BD \\end{gathered}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Tính chất và cách vẽ",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tính chất đường chéo"
+         },
+         {
+          "t": "p",
+          "text": "Nếu hai đường chéo cắt nhau tại $O$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$OA=OB=OC=OD$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Hình chữ nhật $ABCD$ có $AC=10$ cm, hai đường chéo cắt nhau tại $O$."
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "BD=AC=10\\text{ (cm)}."
+         },
+         {
+          "t": "p",
+          "text": "Suy ra:"
+         },
+         {
+          "t": "math",
+          "tex": "OA=OC=10:2=5\\text{ (cm)}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách vẽ bằng thước và ê ke"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Vẽ đoạn thẳng $AB$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Dựng các đoạn $AD$, $BC$ vuông góc với $AB$, cùng phía và bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nối $C$ với $D$."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hình thoi",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Đặc điểm hình thoi",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c4-b19-h2"
+         },
+         {
+          "t": "subtitle",
+          "text": "Các yếu tố cơ bản"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Bốn cạnh bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các cạnh đối song song."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các góc đối bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai đường chéo vuông góc và cắt nhau tại trung điểm mỗi đường."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AB=BC=CD=DA$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Đường chéo và cách vẽ",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tính chất đường chéo"
+         },
+         {
+          "t": "p",
+          "text": "Với hình thoi $ABCD$, hai đường chéo cắt nhau tại $O$:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{gathered} AC\\perp BD\\\\ OA=OC,\\quad OB=OD \\end{gathered}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Cho hình thoi có $AC=12$ cm và $BD=16$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "OA=OC=12:2=6\\text{ (cm)}."
+         },
+         {
+          "t": "math",
+          "tex": "OB=OD=16:2=8\\text{ (cm)}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách vẽ bằng thước và compa"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Vẽ đoạn thẳng $AC$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Xác định trung điểm $O$ của $AC$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Dựng đường thẳng vuông góc với $AC$ tại $O$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Lấy $B,D$ trên đường thẳng đó sao cho $OB=OD$; nối các đỉnh."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hình bình hành",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Đặc điểm hình bình hành",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c4-b19-h3"
+         },
+         {
+          "t": "subtitle",
+          "text": "Các yếu tố cơ bản"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Các cạnh đối song song và bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các góc đối bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai đường chéo cắt nhau tại trung điểm mỗi đường."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{gathered} AB\\parallel CD,\\quad AD\\parallel BC\\\\ AB=CD,\\quad AD=BC \\end{gathered}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Tính chất và cách vẽ",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Đường chéo"
+         },
+         {
+          "t": "p",
+          "text": "Nếu hai đường chéo cắt nhau tại $O$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$OA=OC,\\quad OB=OD$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Chu vi"
+         },
+         {
+          "t": "p",
+          "text": "Với hai cạnh kề có độ dài $a,b$:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$P=2(a+b)$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Hình bình hành có hai cạnh kề dài $8$ cm và $5$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Chu vi:"
+         },
+         {
+          "t": "math",
+          "tex": "P=2(8+5)=26\\text{ (cm)}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách vẽ"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Vẽ hai cạnh kề $AB$, $AD$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Qua $B$ vẽ đường thẳng song song $AD$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Qua $D$ vẽ đường thẳng song song $AB$; giao điểm là $C$."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hình thang cân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Đặc điểm hình thang cân",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c4-b19-h4"
+         },
+         {
+          "t": "subtitle",
+          "text": "Các yếu tố cơ bản"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Hai đáy $AB$ và $CD$ song song."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai cạnh bên $AD$ và $BC$ bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai góc kề mỗi đáy bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai đường chéo bằng nhau."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{gathered} AB\\parallel CD,\\quad AD=BC\\\\ AC=BD \\end{gathered}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Cạnh bên và chu vi",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tính chất cạnh bên"
+         },
+         {
+          "t": "p",
+          "text": "Hai cạnh bên của hình thang cân có độ dài bằng nhau."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AD=BC$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Hình thang cân $ABCD$ có hai đáy dài $6$ cm và $12$ cm, một cạnh bên dài $5$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Cạnh bên còn lại dài $5$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Chu vi là:"
+         },
+         {
+          "t": "math",
+          "tex": "P=6+12+5+5=28\\text{ (cm)}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Gấp giấy tạo hình"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Gấp đôi tờ giấy theo một đường thẳng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Vẽ một nửa hình thang cân ở một bên nếp gấp."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Cắt theo nét vẽ rồi mở giấy."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai đáy song song; hai cạnh bên bằng nhau."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "So sánh bốn hình",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Tổng hợp",
+      "title": "Bảng tính chất cơ bản",
+      "children": [
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Tính chất"
+          },
+          {
+           "text": "Chữ nhật"
+          },
+          {
+           "text": "Thoi"
+          },
+          {
+           "text": "Bình hành"
+          },
+          {
+           "text": "Thang cân"
+          }
+         ],
+         [
+          {
+           "text": "Cạnh đối song song"
+          },
+          {
+           "text": "Hai cặp"
+          },
+          {
+           "text": "Hai cặp"
+          },
+          {
+           "text": "Hai cặp"
+          },
+          {
+           "text": "Một cặp đáy"
+          }
+         ],
+         [
+          {
+           "text": "Cạnh bằng nhau"
+          },
+          {
+           "text": "Đối"
+          },
+          {
+           "text": "Cả bốn"
+          },
+          {
+           "text": "Đối"
+          },
+          {
+           "text": "Hai cạnh bên"
+          }
+         ],
+         [
+          {
+           "text": "Góc"
+          },
+          {
+           "text": "Bốn góc vuông"
+          },
+          {
+           "text": "Góc đối bằng"
+          },
+          {
+           "text": "Góc đối bằng"
+          },
+          {
+           "text": "Kề đáy bằng"
+          }
+         ],
+         [
+          {
+           "text": "Đường chéo bằng"
+          },
+          {
+           "text": "Có"
+          },
+          {
+           "text": "Không luôn"
+          },
+          {
+           "text": "Không luôn"
+          },
+          {
+           "text": "Có"
+          }
+         ],
+         [
+          {
+           "text": "Đường chéo vuông góc"
+          },
+          {
+           "text": "Không luôn"
+          },
+          {
+           "text": "Có"
+          },
+          {
+           "text": "Không luôn"
+          },
+          {
+           "text": "Không luôn"
+          }
+         ],
+         [
+          {
+           "text": "Đường chéo cắt tại trung điểm"
+          },
+          {
+           "text": "Có"
+          },
+          {
+           "text": "Có"
+          },
+          {
+           "text": "Có"
+          },
+          {
+           "text": "Không luôn"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Không được kết luận hai đường chéo của hình thoi hoặc hình bình hành luôn bằng nhau."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Hình chữ nhật",
+        "children": [
+         {
+          "t": "p",
+          "text": "Bốn góc vuông; hai đường chéo bằng nhau và cắt nhau tại trung điểm."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AC=BD$"
+           }
+          ]
+         }
+        ],
+        "n": 1
+       },
+       {
+        "t": "tip",
+        "title": "Hình thoi",
+        "children": [
+         {
+          "t": "p",
+          "text": "Bốn cạnh bằng nhau; hai đường chéo vuông góc và cắt nhau tại trung điểm."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AC\\perp BD$"
+           }
+          ]
+         }
+        ],
+        "n": 2
+       },
+       {
+        "t": "tip",
+        "title": "Hình bình hành, thang cân",
+        "children": [
+         {
+          "t": "p",
+          "text": "Bình hành: hai cặp cạnh đối song song."
+         },
+         {
+          "t": "p",
+          "text": "Thang cân: hai đáy song song, hai cạnh bên bằng nhau."
+         }
+        ],
+        "n": 3
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Hình chữ nhật",
+        "text": "Hai đường chéo bằng nhau và cắt nhau tại trung điểm mỗi đường."
+       },
+       {
+        "label": "Hình thoi",
+        "text": "Hai đường chéo vuông góc và cắt nhau tại trung điểm mỗi đường."
+       },
+       {
+        "label": "Hình bình hành",
+        "text": "Hai cặp cạnh đối song song, bằng nhau; đường chéo cắt nhau tại trung điểm."
+       },
+       {
+        "label": "Hình thang cân",
+        "text": "Hai đáy song song, hai cạnh bên và hai đường chéo tương ứng bằng nhau."
+       },
+       {
+        "label": "Lưu ý",
+        "text": "Chỉ nhận biết tính chất qua quan sát, đo đạc và hình vẽ; không yêu cầu chứng minh."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "f8db02891adb56007a511f5739c0fdaf9b41cb19",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

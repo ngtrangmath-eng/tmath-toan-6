@@ -1,0 +1,343 @@
+{
+ "schema": 3,
+ "kind": "curriculum",
+ "updatedAt": "2026-11-02T21:46:08+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "subject": "toan",
+  "grade": 6,
+  "book": "Kết nối tri thức với cuộc sống",
+  "semesters": [
+   {
+    "id": "hk1",
+    "title": "Học kì I",
+    "chapterIds": [
+     "chuong-1",
+     "chuong-2",
+     "chuong-3",
+     "chuong-4",
+     "chuong-5"
+    ]
+   },
+   {
+    "id": "hk2",
+    "title": "Học kì II",
+    "chapterIds": []
+   }
+  ],
+  "chapters": [
+   {
+    "id": "chuong-1",
+    "number": 1,
+    "roman": "I",
+    "short": "Chương I",
+    "title": "Tập hợp các số tự nhiên",
+    "semesterId": "hk1",
+    "lessonIds": [
+     "t6-c1-b1",
+     "t6-c1-b2",
+     "t6-c1-b3",
+     "t6-c1-b4",
+     "t6-c1-b5",
+     "t6-c1-b6",
+     "t6-c1-b7",
+     "t6-c1-on-tap"
+    ]
+   },
+   {
+    "id": "chuong-2",
+    "number": 2,
+    "roman": "II",
+    "short": "Chương II",
+    "title": "Tính chia hết trong tập hợp các số tự nhiên",
+    "semesterId": "hk1",
+    "lessonIds": [
+     "t6-c2-b8",
+     "t6-c2-b9",
+     "t6-c2-b10",
+     "t6-c2-b11",
+     "t6-c2-b12",
+     "t6-c2-on-tap"
+    ]
+   },
+   {
+    "id": "chuong-3",
+    "number": 3,
+    "roman": "III",
+    "short": "Chương III",
+    "title": "Số nguyên",
+    "semesterId": "hk1",
+    "lessonIds": [
+     "t6-c3-b13",
+     "t6-c3-b14",
+     "t6-c3-b15",
+     "t6-c3-b16",
+     "t6-c3-b17",
+     "t6-c3-on-tap"
+    ]
+   },
+   {
+    "id": "chuong-4",
+    "number": 4,
+    "roman": "IV",
+    "short": "Chương IV",
+    "title": "Một số hình phẳng trong thực tiễn",
+    "semesterId": "hk1",
+    "lessonIds": [
+     "t6-c4-b18",
+     "t6-c4-b19",
+     "t6-c4-b20"
+    ]
+   },
+   {
+    "id": "chuong-5",
+    "number": 5,
+    "roman": "V",
+    "short": "Chương V",
+    "title": "Tính đối xứng của hình phẳng trong tự nhiên",
+    "semesterId": "hk1",
+    "lessonIds": [
+     "t6-c5-b21",
+     "t6-c5-b22",
+     "t6-c5-on-tap"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "id": "t6-c1-b1",
+    "chapterId": "chuong-1",
+    "number": 1,
+    "kind": "lesson",
+    "title": "Tập hợp",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c1-b2",
+    "chapterId": "chuong-1",
+    "number": 2,
+    "kind": "lesson",
+    "title": "Cách ghi số tự nhiên",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c1-b3",
+    "chapterId": "chuong-1",
+    "number": 3,
+    "kind": "lesson",
+    "title": "Thứ tự trong tập hợp các số tự nhiên",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c1-b4",
+    "chapterId": "chuong-1",
+    "number": 4,
+    "kind": "lesson",
+    "title": "Phép cộng và phép trừ số tự nhiên",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c1-b5",
+    "chapterId": "chuong-1",
+    "number": 5,
+    "kind": "lesson",
+    "title": "Phép nhân và phép chia số tự nhiên",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c1-b6",
+    "chapterId": "chuong-1",
+    "number": 6,
+    "kind": "lesson",
+    "title": "Lũy thừa với số mũ tự nhiên",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c1-b7",
+    "chapterId": "chuong-1",
+    "number": 7,
+    "kind": "lesson",
+    "title": "Thứ tự thực hiện các phép tính",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c1-on-tap",
+    "chapterId": "chuong-1",
+    "number": 7.5,
+    "kind": "review",
+    "title": "Ôn tập Chương I",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c2-b8",
+    "chapterId": "chuong-2",
+    "number": 8,
+    "kind": "lesson",
+    "title": "Quan hệ chia hết và tính chất",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c2-b9",
+    "chapterId": "chuong-2",
+    "number": 9,
+    "kind": "lesson",
+    "title": "Dấu hiệu chia hết cho 2, 5, 9 và 3",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c2-b10",
+    "chapterId": "chuong-2",
+    "number": 10,
+    "kind": "lesson",
+    "title": "Số nguyên tố và phân tích thừa số nguyên tố",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c2-b11",
+    "chapterId": "chuong-2",
+    "number": 11,
+    "kind": "lesson",
+    "title": "Ước chung. Ước chung lớn nhất",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c2-b12",
+    "chapterId": "chuong-2",
+    "number": 12,
+    "kind": "lesson",
+    "title": "Bội chung. Bội chung nhỏ nhất",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c2-on-tap",
+    "chapterId": "chuong-2",
+    "number": 12.5,
+    "kind": "review",
+    "title": "Ôn tập Chương II",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c3-b13",
+    "chapterId": "chuong-3",
+    "number": 13,
+    "kind": "lesson",
+    "title": "Tập hợp các số nguyên",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c3-b14",
+    "chapterId": "chuong-3",
+    "number": 14,
+    "kind": "lesson",
+    "title": "Phép cộng và phép trừ số nguyên",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c3-b15",
+    "chapterId": "chuong-3",
+    "number": 15,
+    "kind": "lesson",
+    "title": "Quy tắc dấu ngoặc",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c3-b16",
+    "chapterId": "chuong-3",
+    "number": 16,
+    "kind": "lesson",
+    "title": "Phép nhân số nguyên",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c3-b17",
+    "chapterId": "chuong-3",
+    "number": 17,
+    "kind": "lesson",
+    "title": "Phép chia hết. Ước và bội của một số nguyên",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c3-on-tap",
+    "chapterId": "chuong-3",
+    "number": 17.5,
+    "kind": "review",
+    "title": "Ôn tập Chương III",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c4-b18",
+    "chapterId": "chuong-4",
+    "number": 18,
+    "kind": "lesson",
+    "title": "Tam giác đều. Hình vuông. Hình lục giác đều",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c4-b19",
+    "chapterId": "chuong-4",
+    "number": 19,
+    "kind": "lesson",
+    "title": "Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c4-b20",
+    "chapterId": "chuong-4",
+    "number": 20,
+    "kind": "lesson",
+    "title": "Chu vi và diện tích một số tứ giác đã học",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c5-b21",
+    "chapterId": "chuong-5",
+    "number": 21,
+    "kind": "lesson",
+    "title": "Hình có trục đối xứng",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c5-b22",
+    "chapterId": "chuong-5",
+    "number": 22,
+    "kind": "lesson",
+    "title": "Hình có tâm đối xứng",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c5-on-tap",
+    "chapterId": "chuong-5",
+    "number": 22.5,
+    "kind": "review",
+    "title": "Ôn tập Chương V",
+    "status": "published",
+    "version": 1
+   }
+  ]
+ }
+}

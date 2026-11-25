@@ -1,0 +1,181 @@
+{
+ "schema": 3,
+ "kind": "manifest",
+ "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "contentVersion": 3,
+  "digest": "6c09c8973bf7137969090b02e3965b444f7a791d",
+  "builtAt": "2026-11-02T21:46:09+07:00",
+  "files": {
+   "content/assessments.json": {
+    "sha1": "eaf96169b2179b1d2228a7c30a0fb9ce2ef96a06",
+    "size": 2580
+   },
+   "content/assets/svg-gk1-a-h1.svg": {
+    "sha1": "dda7e3d97deecba5c07bb648d13e87fea7057740",
+    "size": 9210
+   },
+   "content/assets/svg-gk1-b-h1.svg": {
+    "sha1": "692c2730df6c81a33456461c722174ba3bf8479b",
+    "size": 9245
+   },
+   "content/assets/svg-gk1-b-h3.svg": {
+    "sha1": "a8c032014a4081298e373d310a7b3ac924ef445f",
+    "size": 23226
+   },
+   "content/assets/svg-t6-c1-b7-h1.svg": {
+    "sha1": "ccb4fa22586f52686e46195f503c770c0a0fbbba",
+    "size": 28708
+   },
+   "content/assets/svg-t6-c4-b20-h6.svg": {
+    "sha1": "514d23a89b864fa543685e68cf980f98ede7c810",
+    "size": 22143
+   },
+   "content/assets/svg-t6-c4-b20-h7.svg": {
+    "sha1": "3fd62ad8cf5c3b56629d4abf9d9d1372a3c92eba",
+    "size": 13507
+   },
+   "content/assets/svg-t6-c5-b21-h1.svg": {
+    "sha1": "028a0e3b7e92d99055125d0c197cf3a6ee8f02a9",
+    "size": 8537
+   },
+   "content/assets/svg-t6-c5-on-tap-h1.svg": {
+    "sha1": "622ef811b055f5ca8a453d244df52137379771b9",
+    "size": 11760
+   },
+   "content/assets.json": {
+    "sha1": "558cc98791d669d6fb41e60f17b6325aaf7ab1b3",
+    "size": 2487
+   },
+   "content/curriculum.json": {
+    "sha1": "3a6f14b6169e5f1fd6db41a6b78a2f498276e301",
+    "size": 7234
+   },
+   "content/figures.json": {
+    "sha1": "d5c4e2be9e60c5418fa784caa30682763d6cc214",
+    "size": 42395
+   },
+   "content/games.json": {
+    "sha1": "fc927bda25aeb9967007a007b9e21964c8ba86d3",
+    "size": 59752
+   },
+   "content/lessons/t6-c1-b1.json": {
+    "sha1": "3f100b42920cc6902f6d53ccab34cc81adc880dd",
+    "size": 15816
+   },
+   "content/lessons/t6-c1-b2.json": {
+    "sha1": "3d6a69c968162596a8d5d17be5b8b8b8b3387a24",
+    "size": 22488
+   },
+   "content/lessons/t6-c1-b3.json": {
+    "sha1": "f33e00db52d076b5d466424b75ee890d2cc59a91",
+    "size": 17633
+   },
+   "content/lessons/t6-c1-b4.json": {
+    "sha1": "cc27f7e7270e83cc4c08380021656a05091c6678",
+    "size": 17903
+   },
+   "content/lessons/t6-c1-b5.json": {
+    "sha1": "c80e16b69e738628a5810ec14c8854b0b38e728b",
+    "size": 19492
+   },
+   "content/lessons/t6-c1-b6.json": {
+    "sha1": "5bf8908b6281aa2d5212e38a86538af5020cb947",
+    "size": 17973
+   },
+   "content/lessons/t6-c1-b7.json": {
+    "sha1": "ea9993b417c8cc4ed342b54f01d9f02b592508c2",
+    "size": 18444
+   },
+   "content/lessons/t6-c1-on-tap.json": {
+    "sha1": "cad892084cb98611f5d584e379e482aa79604caf",
+    "size": 17040
+   },
+   "content/lessons/t6-c2-b10.json": {
+    "sha1": "d5e4a0755d21a463e0b29d9db0719e6a896dcb83",
+    "size": 18187
+   },
+   "content/lessons/t6-c2-b11.json": {
+    "sha1": "39091a4aad4414fb1a030827ce23a4fe3865326f",
+    "size": 23173
+   },
+   "content/lessons/t6-c2-b12.json": {
+    "sha1": "812a021d1f9e9f0b8cb2f6e513973c31bce669d3",
+    "size": 22467
+   },
+   "content/lessons/t6-c2-b8.json": {
+    "sha1": "d697cc6e8ab61763f34f2ef4721b40ed7537e40a",
+    "size": 20250
+   },
+   "content/lessons/t6-c2-b9.json": {
+    "sha1": "997611395c4a15680f841658545878032c00102a",
+    "size": 19002
+   },
+   "content/lessons/t6-c2-on-tap.json": {
+    "sha1": "29d0d32d39d78dbf8d041c51213b3781bb6ad67c",
+    "size": 20870
+   },
+   "content/lessons/t6-c3-b13.json": {
+    "sha1": "d7e9c4b0fbfb0ffa3d9a768397176205e14662c9",
+    "size": 16816
+   },
+   "content/lessons/t6-c3-b14.json": {
+    "sha1": "1875a3819fd46dafdfa96bdbb25fdc03a8b828f2",
+    "size": 19470
+   },
+   "content/lessons/t6-c3-b15.json": {
+    "sha1": "56795ecb4348222d992f0e04992e5562a7fc6402",
+    "size": 15595
+   },
+   "content/lessons/t6-c3-b16.json": {
+    "sha1": "ea40136b245545ec98c2d534ae9a029ad7486e67",
+    "size": 19193
+   },
+   "content/lessons/t6-c3-b17.json": {
+    "sha1": "f51e762b255a5fb12466ac0dc14e01c386cac0b3",
+    "size": 23603
+   },
+   "content/lessons/t6-c3-on-tap.json": {
+    "sha1": "c315862af9f4e70f54bbbdcf98f01180cae53ec7",
+    "size": 17363
+   },
+   "content/lessons/t6-c4-b18.json": {
+    "sha1": "1d6e3a4af14686256bb325db4c8b03691e10523e",
+    "size": 14325
+   },
+   "content/lessons/t6-c4-b19.json": {
+    "sha1": "dfb1970cbb0ca79c4dee55be2a63cca136ef3e3e",
+    "size": 18646
+   },
+   "content/lessons/t6-c4-b20.json": {
+    "sha1": "0eca59cc13f5c6cffcfc26bd97bf7437397e216a",
+    "size": 14376
+   },
+   "content/lessons/t6-c5-b21.json": {
+    "sha1": "03938385f3b74e88b67b2e326e9ac65ef89d1386",
+    "size": 15185
+   },
+   "content/lessons/t6-c5-b22.json": {
+    "sha1": "d8fd0e5741e8961b8e0176d02b2c737b40f6fbaa",
+    "size": 11670
+   },
+   "content/lessons/t6-c5-on-tap.json": {
+    "sha1": "6765398b9d34050a4797ee5af22ec769b828dbb7",
+    "size": 10122
+   },
+   "content/practice-sets.json": {
+    "sha1": "dc4d1e6d2805895464999cb032ed609b276182bc",
+    "size": 1820
+   },
+   "content/questions.json": {
+    "sha1": "31f75dabdada9ffaf7f24628bc0eaee2c96af6ca",
+    "size": 125997
+   },
+   "content/quick-quizzes.json": {
+    "sha1": "8dc5c1ebbcd21a4402425a6744621497730f135b",
+    "size": 4997
+   }
+  }
+ }
+}

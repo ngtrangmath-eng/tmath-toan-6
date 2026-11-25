@@ -1,0 +1,699 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c1-b1",
+  "kind": "lesson",
+  "chapterId": "chuong-1",
+  "number": 1,
+  "title": "Tập hợp",
+  "kicker": "Chương I · Tập hợp các số tự nhiên · Bài 1",
+  "chips": [
+   "Tập hợp và phần tử",
+   "Mô tả tập hợp",
+   "Biểu đồ Venn",
+   "Ghi nhớ"
+  ],
+  "source": "Chương 1/T6-C1-B1.tex",
+  "parts": [
+   {
+    "title": "Tập hợp và phần tử của tập hợp",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Tập hợp và phần tử",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Tập hợp gồm các đối tượng xác định."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Mỗi đối tượng trong tập hợp được gọi là một \\textbf{phần tử} của tập hợp."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tên tập hợp thường được viết bằng chữ cái in hoa: $A$, $B$, $C$, …"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tập hợp $A$ gồm các số tự nhiên nhỏ hơn $5$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A=\\{0;1;2;3;4\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Các số $0$, $1$, $2$, $3$, $4$ là những phần tử của tập hợp $A$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Kí hiệu",
+        "title": "Thuộc và không thuộc",
+        "children": [
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$\\in$",
+            "text": "Đọc là “thuộc”."
+           },
+           {
+            "sym": "$\\notin$",
+            "text": "Đọc là “không thuộc”."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Cho tập hợp $B=\\{2;4;6;8\\}$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4\\in B \\qquad 5\\notin B$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$4\\in B$: Số $4$ thuộc tập hợp $B$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$5\\notin B$: Số $5$ không thuộc tập hợp $B$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Lưu ý:} Dùng đúng kí hiệu $\\in$ hoặc $\\notin$ khi xét một phần tử có thuộc tập hợp hay không."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "card",
+      "kicker": "Minh hoạ",
+      "title": "Biểu đồ Venn",
+      "children": [
+       {
+        "t": "p",
+        "text": "Cho tập hợp $C=\\{2;4;6\\}$."
+       },
+       {
+        "t": "figure",
+        "id": "t6-c1-b1-h1"
+       },
+       {
+        "t": "list",
+        "items": [
+         [
+          {
+           "t": "p",
+           "text": "Các số $2$, $4$, $6$ nằm \\textbf{bên trong} đường cong nên thuộc tập hợp $C$."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Các số $1$, $3$ nằm \\textbf{bên ngoài} đường cong nên không thuộc tập hợp $C$."
+          }
+         ]
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$2\\in C,\\quad 4\\in C,\\quad 6\\in C,\\quad 1\\notin C,\\quad 3\\notin C$"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hai cách mô tả một tập hợp",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Cách 1",
+        "title": "Liệt kê các phần tử",
+        "children": [
+         {
+          "t": "p",
+          "text": "Viết các phần tử của tập hợp trong dấu ngoặc nhọn $\\{\\ \\}$, cách nhau bởi dấu chấm phẩy."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A=\\{0;1;2;3;4\\}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tập hợp $B$ gồm các số tự nhiên lẻ lớn hơn $1$ và nhỏ hơn $10$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$B=\\{3;5;7;9\\}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Mỗi phần tử chỉ được liệt kê \\textbf{một lần}; thứ tự liệt kê không quan trọng."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Cách 2",
+        "title": "Nêu tính chất đặc trưng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chỉ ra tính chất chung của các phần tử trong tập hợp."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tập hợp $A$ gồm các số tự nhiên nhỏ hơn $5$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A=\\{x\\in\\mathbb{N}\\mid x<5\\}$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$x\\in\\mathbb{N}$: $x$ là số tự nhiên."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$x<5$: $x$ nhỏ hơn $5$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Dấu $\\mid$ đọc là “sao cho”."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "p",
+          "text": "Hai cách viết:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} A&=\\{0;1;2;3;4\\}\\\\ A&=\\{x\\in\\mathbb{N}\\mid x<5\\} \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "đều mô tả cùng một tập hợp."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tập hợp các số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Kí hiệu",
+        "title": "Tập hợp số tự nhiên",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathbb{N}=\\{0;1;2;3;\\ldots\\}$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$\\mathbb{N}$ là tập hợp các số tự nhiên."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số $0$ thuộc tập hợp $\\mathbb{N}$."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Kí hiệu",
+        "title": "Số tự nhiên khác 0",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathbb{N}^*=\\{1;2;3;4;\\ldots\\}$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$\\mathbb{N}^*$ là tập hợp các số tự nhiên khác $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$0\\notin\\mathbb{N}^*$."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ví dụ vận dụng",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Ví dụ 1",
+        "title": "Liệt kê các phần tử",
+        "children": [
+         {
+          "t": "p",
+          "text": "Viết tập hợp $A$ gồm các số tự nhiên $x$ thỏa mãn $2<x\\le 7$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Các số tự nhiên lớn hơn $2$ và không vượt quá $7$ là $3$, $4$, $5$, $6$, $7$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A=\\{3;4;5;6;7\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Tập hợp $A$ có $5$ phần tử."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ 2",
+        "title": "Chữ cái trong một từ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Viết tập hợp $B$ gồm các chữ cái xuất hiện trong từ “TOÁN”."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Các chữ cái xuất hiện là T, O, Á, N."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$B=\\{\\text{T};\\text{O};\\text{Á};\\text{N}\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Tập hợp $B$ có $4$ phần tử."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Ví dụ 3",
+        "title": "Xét đúng hoặc sai",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $C=\\{0;2;4;6;8\\}$."
+         },
+         {
+          "t": "p",
+          "text": "Xét các khẳng định:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$2\\in C$: \\textbf{Đúng}."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$3\\in C$: \\textbf{Sai}."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$5\\notin C$: \\textbf{Đúng}."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$0\\notin C$: \\textbf{Sai}."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ 4",
+        "title": "Chuyển đổi cách viết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho tập hợp"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$D=\\{x\\in\\mathbb{N}^*\\mid x<6\\}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Vì $x$ là số tự nhiên khác $0$ và nhỏ hơn $6$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$D=\\{1;2;3;4;5\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Tập hợp $D$ có $5$ phần tử."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Kí hiệu tập hợp",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tên tập hợp viết bằng chữ cái in hoa."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A=\\{1;2;3\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Các phần tử được đặt trong dấu ngoặc nhọn."
+         }
+        ],
+        "n": 1
+       },
+       {
+        "t": "tip",
+        "title": "Quan hệ thuộc",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2\\in A$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$5\\notin A$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Dùng kí hiệu đúng với từng phần tử."
+         }
+        ],
+        "n": 2
+       },
+       {
+        "t": "tip",
+        "title": "Hai cách mô tả",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Liệt kê các phần tử."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chỉ ra tính chất đặc trưng."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Không viết lặp lại một phần tử."
+         }
+        ],
+        "n": 3
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Ghi nhớ",
+        "text": "Tập hợp được mô tả bằng cách liệt kê các phần tử hoặc chỉ ra tính chất đặc trưng của các phần tử."
+       },
+       {
+        "label": "Phân biệt",
+        "text": "$0\\in\\mathbb{N}$ nhưng $0\\notin\\mathbb{N}^*$."
+       },
+       {
+        "label": "Dễ nhầm",
+        "text": "Khi viết tập hợp bằng cách liệt kê, các phần tử được ngăn cách bởi dấu chấm phẩy và không viết lặp lại."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "5bf24c9239303d8bb405a366abf14ab66b2e5222",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

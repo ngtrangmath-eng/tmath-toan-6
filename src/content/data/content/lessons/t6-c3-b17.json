@@ -1,0 +1,1008 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c3-b17",
+  "kind": "lesson",
+  "chapterId": "chuong-3",
+  "number": 17,
+  "title": "Phép chia hết. Ước và bội của một số nguyên",
+  "kicker": "Toán 6 · Chương III · Bài 17",
+  "chips": [
+   "Phép chia hết",
+   "Quy tắc dấu",
+   "Ước và bội",
+   "Vận dụng"
+  ],
+  "source": "Chương 3/T6-C3-B17.tex",
+  "parts": [
+   {
+    "title": "Phép chia hết trong tập hợp số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Phép chia hết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho hai số nguyên $a,b$ với $b\\ne0$."
+         },
+         {
+          "t": "p",
+          "text": "Nếu có số nguyên $q$ sao cho $a=b\\cdot q$ thì ta nói \\textbf{$a$ chia hết cho $b$}."
+         },
+         {
+          "t": "p",
+          "text": "Khi đó:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a:b=q\\ \\Longleftrightarrow\\ a=b\\cdot q$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "(-24)=6\\cdot(-4)."
+         },
+         {
+          "t": "p",
+          "text": "Suy ra:"
+         },
+         {
+          "t": "math",
+          "tex": "(-24):6=-4."
+         },
+         {
+          "t": "p",
+          "text": "Vậy $-24$ chia hết cho $6$."
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Trường hợp đặc biệt"
+         },
+         {
+          "t": "p",
+          "text": "Với mọi số nguyên $b\\ne0$:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0:b=0$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Không được chia cho số $0$.}"
+           },
+           {
+            "t": "p",
+            "text": "Phép chia $a:b$ chỉ được thực hiện khi $b\\ne0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Chia hai số nguyên cùng dấu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn chia hai số nguyên cùng dấu, ta chia hai phần số tự nhiên của chúng."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} (+a):(+b)&=a:b\\\\ (-a):(-b)&=a:b \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với $a,b$ là các số tự nhiên khác $0$ và $a$ chia hết cho $b$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "math",
+          "tex": "(-36):(-6)=36:6=6."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "math",
+          "tex": "84:7=12."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Thương của hai số nguyên \\textbf{cùng dấu} trong phép chia hết là một số nguyên dương."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Quy tắc chia hai số nguyên khác dấu",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Chia hai số khác dấu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn chia hai số nguyên khác dấu, ta chia hai phần số tự nhiên của chúng rồi đặt dấu trừ trước kết quả."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} (-a):(+b)&=-(a:b)\\\\ (+a):(-b)&=-(a:b) \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với $a,b$ là các số tự nhiên khác $0$ và $a$ chia hết cho $b$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-48):8&=-6\\\\\n72:(-9)&=-8\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Thương của hai số nguyên \\textbf{khác dấu} trong phép chia hết là một số nguyên âm."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tổng hợp",
+        "title": "Dấu của thương",
+        "children": [
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Số bị chia"
+            },
+            {
+             "text": "Số chia"
+            },
+            {
+             "text": "Thương"
+            }
+           ],
+           [
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$+$"
+            }
+           ],
+           [
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$+$"
+            }
+           ],
+           [
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$-$"
+            }
+           ],
+           [
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$-$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n56:7&=8\\\\\n(-56):(-7)&=8\\\\\n(-56):7&=-8\\\\\n56:(-7)&=-8\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Cùng dấu: thương dương.}"
+           },
+           {
+            "t": "p",
+            "text": "\\textbf{Khác dấu: thương âm.}"
+           },
+           {
+            "t": "p",
+            "text": "Các quy tắc trên áp dụng cho phép chia hết với số chia khác $0$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Bước 1",
+        "text": "Xác định phép chia có thực hiện được và có chia hết hay không; số chia phải khác $0$."
+       },
+       {
+        "label": "Bước 2",
+        "text": "Xác định dấu của thương theo quy tắc cùng dấu hoặc khác dấu."
+       },
+       {
+        "label": "Bước 3",
+        "text": "Chia các phần số tự nhiên rồi ghi dấu thích hợp trước kết quả."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán về phép chia hết",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Tính giá trị biểu thức",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "math",
+          "tex": "A=60:(-5)+(-4)."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nA&=(-12)+(-4)\\\\\n&=-16.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "math",
+          "tex": "B=(-36):(-9)-7."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nB&=4-7\\\\\n&=-3.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Thực hiện phép chia trước, sau đó thực hiện phép cộng hoặc phép trừ."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tìm số nguyên chưa biết",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x$, biết:"
+         },
+         {
+          "t": "math",
+          "tex": "x:(-8)=6."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nx&=6\\cdot(-8)\\\\\nx&=-48.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x$, biết:"
+         },
+         {
+          "t": "math",
+          "tex": "(-56):x=7."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nx&=(-56):7\\\\\nx&=-8.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Muốn tìm số bị chia, lấy thương nhân với số chia."
+           },
+           {
+            "t": "p",
+            "text": "Muốn tìm số chia, lấy số bị chia chia cho thương khác $0$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ước và bội của một số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Ước của một số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $a,b\\in\\mathbb{Z}$, $b\\ne0$."
+         },
+         {
+          "t": "p",
+          "text": "Nếu $a$ chia hết cho $b$ thì $b$ được gọi là \\textbf{ước của $a$}."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b\\cdot q,\\quad q\\in\\mathbb{Z}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Khi đó $b$ là ước của $a$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Vì:"
+         },
+         {
+          "t": "math",
+          "tex": "(-18):3=-6"
+         },
+         {
+          "t": "p",
+          "text": "nên $3$ là ước của $-18$."
+         },
+         {
+          "t": "p",
+          "text": "Tương tự, $-3$ cũng là ước của $-18$ vì:"
+         },
+         {
+          "t": "math",
+          "tex": "(-18):(-3)=6."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu $b$ là ước của $a$ thì $-b$ cũng là ước của $a$."
+           },
+           {
+            "t": "p",
+            "text": "Các ước của một số nguyên khác $0$ xuất hiện theo từng cặp số đối nhau."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Bội của một số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $a,b\\in\\mathbb{Z}$, $b\\ne0$."
+         },
+         {
+          "t": "p",
+          "text": "Nếu $a$ chia hết cho $b$ thì $a$ được gọi là \\textbf{bội của $b$}."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b\\cdot q,\\quad q\\in\\mathbb{Z}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Khi đó $a$ là bội của $b$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Vì:"
+         },
+         {
+          "t": "math",
+          "tex": "(-24)=6\\cdot(-4)"
+         },
+         {
+          "t": "p",
+          "text": "nên $-24$ là bội của $6$."
+         },
+         {
+          "t": "p",
+          "text": "Đồng thời, $-24$ cũng là bội của $-4$."
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Nhận xét"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Mỗi số nguyên khác $0$ đều có vô số bội."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số $0$ là bội của mọi số nguyên khác $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các bội của $a$ và $-a$ là như nhau khi $a\\ne0$."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách tìm ước và bội của một số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Tìm tất cả các ước",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn tìm tất cả các ước của số nguyên khác $0$, ta:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Bước 1: Tìm các ước dương của phần số tự nhiên tương ứng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Bước 2: Lấy thêm các số đối của các ước dương đó."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tìm tất cả các ước của $-18$."
+         },
+         {
+          "t": "p",
+          "text": "Các ước dương là:"
+         },
+         {
+          "t": "math",
+          "tex": "1;\\ 2;\\ 3;\\ 6;\\ 9;\\ 18."
+         },
+         {
+          "t": "p",
+          "text": "Các ước âm tương ứng là:"
+         },
+         {
+          "t": "math",
+          "tex": "-1;\\ -2;\\ -3;\\ -6;\\ -9;\\ -18."
+         },
+         {
+          "t": "p",
+          "text": "Vậy các ước của $-18$ là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\pm1;\\ \\pm2;\\ \\pm3;\\ \\pm6;\\ \\pm9;\\ \\pm18$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Không quên các ước âm khi tìm ước trong tập hợp số nguyên."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Tìm các bội",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn tìm các bội của số nguyên $a$, ta nhân $a$ lần lượt với các số nguyên."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\cdot q,\\quad q\\in\\mathbb{Z}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Liệt kê một số bội của $-4$."
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-4)\\cdot(-3)&=12\\\\\n(-4)\\cdot(-2)&=8\\\\\n(-4)\\cdot(-1)&=4\\\\\n(-4)\\cdot0&=0\\\\\n(-4)\\cdot1&=-4\\\\\n(-4)\\cdot2&=-8\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Một số bội của $-4$ là:"
+         },
+         {
+          "t": "math",
+          "tex": "\\ldots;-12;-8;-4;0;4;8;12;\\ldots"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "p",
+          "text": "Tìm các bội của $-4$ lớn hơn $-10$ và nhỏ hơn $10$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\{-8;-4;0;4;8\\}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán vận dụng",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Tìm số nguyên thỏa điều kiện",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm tất cả số nguyên $x$ biết $12$ chia hết cho $x$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Vì $12$ chia hết cho $x$ nên $x$ là ước của $12$ và $x\\ne0$."
+         },
+         {
+          "t": "p",
+          "text": "Các ước dương của $12$ là:"
+         },
+         {
+          "t": "math",
+          "tex": "1;\\ 2;\\ 3;\\ 4;\\ 6;\\ 12."
+         },
+         {
+          "t": "p",
+          "text": "Suy ra:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x\\in\\{\\pm1;\\pm2;\\pm3;\\pm4;\\pm6;\\pm12\\}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Khi tìm số chia của một số nguyên, phải loại $0$ vì không thực hiện được phép chia cho $0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tìm số nguyên có điều kiện",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm số nguyên $x$ biết $x+1$ là ước của $4$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Các ước của $4$ là:"
+         },
+         {
+          "t": "math",
+          "tex": "-4;-2;-1;1;2;4."
+         },
+         {
+          "t": "p",
+          "text": "Vì $x+1$ là ước của $4$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "x+1\\in\\{-4;-2;-1;1;2;4\\}."
+         },
+         {
+          "t": "p",
+          "text": "Suy ra:"
+         },
+         {
+          "t": "math",
+          "tex": "x\\in\\{-5;-3;-2;0;1;3\\}."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Bước 1: Liệt kê các ước của số đã cho."
+           },
+           {
+            "t": "p",
+            "text": "Bước 2: Từ từng giá trị của $x+1$, tìm giá trị tương ứng của $x$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Phép chia hết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cùng dấu cho thương dương, khác dấu cho thương âm."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-36):(-9)=4$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Ước của số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Các ước của số nguyên khác $0$ gồm các ước dương và các số đối tương ứng."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\pm1;\\ \\pm2;\\ \\pm4$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các ước của số $4$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Chú ý quan trọng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Không được chia cho $0$; không bỏ sót ước âm."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0:a=0\\quad(a\\ne0)$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Phép chia hết",
+        "text": "Với $b\\ne0$, nếu $a=b\\cdot q$ và $q\\in\\mathbb{Z}$ thì $a:b=q$."
+       },
+       {
+        "label": "Ước và bội",
+        "text": "Nếu $a$ chia hết cho $b$ thì $a$ là bội của $b$, còn $b$ là ước của $a$."
+       },
+       {
+        "label": "Tránh nhầm",
+        "text": "Ước của số nguyên khác $0$ gồm cả số dương và số âm; số $0$ không là ước của bất kì số nguyên nào."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "6c6a01d9b57a160a943e183252bb2c6bf9a21c7b",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

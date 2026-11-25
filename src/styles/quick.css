@@ -1,0 +1,111 @@
+/* ===== Kiểm tra nhanh – Em đã hiểu bài chưa? ===== */
+.quick-section { display: grid; gap: 16px; }
+.quick-banner { padding: 18px 20px; border-radius: 22px; border: 1px solid #d6e0f7; background: radial-gradient(420px 200px at 100% 0%, rgba(251, 182, 206, 0.16), transparent 70%), linear-gradient(135deg, #f3f6ff, #f5f0ff); }
+.quick-title { font-size: clamp(1.1rem, 2.4vw, 1.35rem); letter-spacing: 0.01em; margin: 0 0 12px; background: linear-gradient(110deg, #e8336e, #d6246e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.quick-structure { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.quick-structure li { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 16px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.quick-structure .qs-n { font-weight: 800; color: var(--primary); }
+.quick-structure strong { color: var(--violet); }
+@media (max-width: 640px) { .quick-structure { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.quick-history h4 { margin-top: 0; }
+.quick-take h1 { font-size: clamp(1.4rem, 3.4vw, 1.9rem); }
+.quick-progress { position: sticky; top: 72px; z-index: 6; padding: 12px 16px; margin-bottom: 16px; border-radius: 18px; background: rgba(255, 255, 255, 0.95); border: 1px solid var(--line); box-shadow: var(--shadow); backdrop-filter: blur(8px); }
+.qp-row { display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.save-state { font-size: 0.85rem; color: var(--ink-faint); }
+.save-state.saved { color: var(--ok); }
+.save-state.error { color: var(--bad); font-weight: 700; }
+.qp-jump { display: flex; gap: 6px; margin-top: 8px; }
+.qp-jump a { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font-weight: 800; text-decoration: none; border: 1.5px solid var(--line); color: var(--ink-soft); background: #fff; }
+.qp-jump a.done { background: var(--primary-soft); color: var(--primary); border-color: #bfdbfe; }
+.quick-q { margin-bottom: 16px; scroll-margin-top: 170px; }
+.quick-q-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.quick-q-head h2 { margin: 0 6px 0 0; font-size: 1.15rem; }
+.quick-q-head .tag { display: inline-flex; align-items: center; gap: 4px; }
+.math-keys { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 8px; }
+.math-key { min-width: 40px; min-height: 40px; padding: 4px 10px; border-radius: 10px; border: 1.5px solid #f5cadb; background: #fff; font: inherit; font-weight: 700; color: var(--primary); cursor: pointer; transition: background 0.15s, transform 0.1s; }
+.math-key:hover { background: var(--primary-soft); }
+.math-key:active { transform: scale(0.96); }
+.math-key.wide { margin-left: auto; color: var(--violet); border-color: #ddd6fe; }
+.math-key.on { background: var(--violet-soft); }
+.math-input textarea { min-height: 150px; font-size: 1rem; line-height: 1.6; }
+.math-preview { margin-top: 8px; padding: 10px 12px; border-radius: 12px; background: #fffafc; border: 1px dashed #f5cadb; }
+.final-field input { max-width: 360px; }
+.quick-submit { position: sticky; bottom: 12px; z-index: 6; }
+.confirm-box h3 { margin-top: 0; }
+.quick-score { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 6px 0 8px; }
+.qs-card { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.qs-card strong { font-size: 1.6rem; color: var(--primary); line-height: 1.1; }
+.qs-card .qs-time { font-size: 1.05rem; }
+.qs-card.total { background: linear-gradient(135deg, #fff0f5, #f5f0ff); border-color: #f5cadb; }
+.qs-card .tag { align-self: flex-start; }
+@media (max-width: 760px) { .quick-score { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.essay-work { margin: 10px 0; padding: 12px 14px; border-radius: 14px; background: #fffafc; border: 1px solid var(--line); }
+.work-text { white-space: pre-wrap; margin-top: 6px; }
+.rubric { margin-top: 12px; }
+.rubric table { margin: 6px 0 10px; }
+.rubric select { min-height: 36px; }
+.teacher-feedback { padding: 10px 12px; border-radius: 12px; background: var(--amber-soft); }
+.quick-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.quick-list li { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; padding: 10px 14px; border-radius: 16px; background: #fff; border: 1px solid var(--line); }
+.quick-list li span span { display: block; }
+.quick-slot details { margin-top: 8px; }
+.quick-slot summary { cursor: pointer; font-weight: 700; color: var(--primary); }
+.ok-text { color: var(--ok); }
+.bad-text { color: var(--bad); }
+.rich-figure { margin: 10px 0; text-align: center; }
+.rich-figure img { max-width: min(100%, 520px); height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; }
+.rich-figure figcaption { font-size: 0.85rem; color: var(--ink-faint); margin-top: 4px; }
+.rubric-edit .option-row input[type='text']:first-child { flex: 1; }
+.qs-card .tag { white-space: normal; max-width: 100%; }
+
+/* =================== Bảng kí hiệu Toán kiểu MathType =================== */
+.math-answer { display: flex; flex-direction: column; gap: 6px; min-width: 0; max-width: 100%; }
+.math-answer > label, .ma-label { font-weight: 700; }
+.ma-toolbar { min-width: 0; contain: inline-size; border: 1.5px solid #f3c7d9; border-radius: 14px; background: linear-gradient(180deg, #fff 0%, #fff7fb 100%); overflow: hidden; }
+.ma-tabs { display: flex; gap: 2px; padding: 6px 6px 0; background: #fdeef5; border-bottom: 1.5px solid #f3c7d9; overflow-x: auto; scrollbar-width: thin; }
+.ma-tab { flex: 1 0 auto; padding: 7px 9px; border: 1.5px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0; background: transparent; font: inherit; font-size: 0.88rem; font-weight: 600; color: #7a5566; cursor: pointer; white-space: nowrap; position: relative; top: 1.5px; }
+.ma-tab:hover { color: var(--primary); }
+.ma-tab.on { background: #fff; border-color: #f3c7d9; color: var(--primary); }
+.ma-tab:focus-visible { outline: 3px solid var(--primary); outline-offset: -3px; }
+.ma-grid { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px; }
+.ma-key { min-width: 46px; min-height: 44px; padding: 4px 8px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; color: #3b2330; font-weight: 400; }
+.ma-key .katex { font-size: 1.08rem; line-height: 1; }
+.ma-key .katex .mord.amsrm { color: #c4799b; }
+.ma-key .katex .mfrac .mord.amsrm { font-size: 0.9em; }
+.ma-key:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.ma-new { margin-left: auto; color: var(--primary); font-weight: 700; font-size: 0.9rem; }
+.ma-new:disabled { opacity: 0.45; cursor: default; }
+.ma-box { border: 2px solid var(--primary); border-radius: 14px; background: #fff; padding: 10px 12px 12px; box-shadow: 0 8px 22px rgba(229, 25, 95, 0.12); }
+.ma-box-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 8px; }
+.ma-box-head strong { color: var(--primary); }
+.ma-field-host { min-height: 56px; display: flex; align-items: center; }
+.ma-field { display: block; width: 100%; min-height: 56px; padding: 8px 10px; font-size: 1.45rem; border: 1.5px dashed #f3c7d9; border-radius: 10px; background: #fffafc; --primary: #e8336e; --caret-color: #e8336e; --selection-background-color: #fde4ef; --placeholder-color: #e8336e; --placeholder-opacity: 0.55; --contains-highlight-background-color: #fff0f6; }
+.ma-field:focus-within { border-color: var(--primary); }
+.ma-field::part(virtual-keyboard-toggle), .ma-field::part(menu-toggle) { display: none; }
+.ma-msg { margin: 8px 0 0; color: #b42318; font-size: 0.95rem; }
+.ma-box .btn-row { margin-top: 10px; }
+.math-answer textarea { min-height: 150px; font-size: 1rem; line-height: 1.6; }
+.ma-preview .content { line-height: 1.9; overflow-x: auto; }
+.ma-formula { display: inline-block; padding: 0 3px; margin: 0 1px; border: 1px solid transparent; border-radius: 6px; background: transparent; font: inherit; color: inherit; cursor: pointer; vertical-align: baseline; }
+.ma-formula:hover { border-color: #f3c7d9; background: #fff0f6; }
+.ma-formula:focus-visible { outline: 2px solid var(--primary); outline-offset: 1px; }
+.ma-f { display: inline-block; padding: 0 2px; vertical-align: middle; }
+.ma-formula { vertical-align: middle; }
+.ma-readonly { padding: 10px 12px; border-radius: 12px; background: #fffafc; border: 1px solid #f5cadb; line-height: 1.9; overflow-x: auto; white-space: normal; }
+@media (max-width: 700px) { .ma-tabs { -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); } .ma-tabs::after { content: ''; flex: 0 0 24px; } }
+@supports not (contain: inline-size) { .ma-tabs { flex-wrap: wrap; } }
+@media (max-width: 560px) {
+  .ma-grid { gap: 5px; padding: 8px; }
+  .ma-key { min-width: 42px; min-height: 42px; padding: 3px 6px; }
+  .ma-new { margin-left: 0; }
+  .ma-field { font-size: 1.25rem; }
+}
+
+/* =================== Tự luận nhiều ý: khung làm bài ngay dưới mỗi ý =================== */
+.q-parts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+.q-parts-hint { margin: 0; }
+.q-part { border-left: 3px solid #f6c3d8; padding: 2px 0 4px 14px; min-width: 0; }
+.q-part-stem .blk-list { margin: 0 0 8px; }
+.q-part .math-answer > label, .q-part .ma-label { font-size: 0.95rem; color: var(--primary); }
+.q-part .math-answer textarea { min-height: 110px; }
+@media (max-width: 560px) { .q-part { padding-left: 10px; } }

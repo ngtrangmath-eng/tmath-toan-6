@@ -1,0 +1,104 @@
+{
+ "schema": 3,
+ "kind": "assets",
+ "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedBy": "tmath-admin",
+ "data": [
+  {
+   "id": "svg-gk1-a-h1",
+   "kind": "figure-svg",
+   "file": "svg-gk1-a-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "dda7e3d97deecba5c07bb648d13e87fea7057740",
+   "size": 9210,
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "driveId": null,
+   "uploadedAt": null,
+   "inUse": true
+  },
+  {
+   "id": "svg-gk1-b-h1",
+   "kind": "figure-svg",
+   "file": "svg-gk1-b-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "692c2730df6c81a33456461c722174ba3bf8479b",
+   "size": 9245,
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "driveId": null,
+   "uploadedAt": null,
+   "inUse": true
+  },
+  {
+   "id": "svg-gk1-b-h3",
+   "kind": "figure-svg",
+   "file": "svg-gk1-b-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "a8c032014a4081298e373d310a7b3ac924ef445f",
+   "size": 23226,
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "driveId": null,
+   "uploadedAt": null,
+   "inUse": true
+  },
+  {
+   "id": "svg-t6-c1-b7-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c1-b7-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "ccb4fa22586f52686e46195f503c770c0a0fbbba",
+   "size": 28708,
+   "source": "Chương 1/T6-C1-B7.tex",
+   "driveId": null,
+   "uploadedAt": null,
+   "inUse": true
+  },
+  {
+   "id": "svg-t6-c4-b20-h6",
+   "kind": "figure-svg",
+   "file": "svg-t6-c4-b20-h6.svg",
+   "mime": "image/svg+xml",
+   "sha1": "514d23a89b864fa543685e68cf980f98ede7c810",
+   "size": 22143,
+   "source": "Chương 4/T6-C4-B20.tex",
+   "driveId": null,
+   "uploadedAt": null,
+   "inUse": true
+  },
+  {
+   "id": "svg-t6-c4-b20-h7",
+   "kind": "figure-svg",
+   "file": "svg-t6-c4-b20-h7.svg",
+   "mime": "image/svg+xml",
+   "sha1": "3fd62ad8cf5c3b56629d4abf9d9d1372a3c92eba",
+   "size": 13507,
+   "source": "Chương 4/T6-C4-B20.tex",
+   "driveId": null,
+   "uploadedAt": null,
+   "inUse": true
+  },
+  {
+   "id": "svg-t6-c5-b21-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c5-b21-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "028a0e3b7e92d99055125d0c197cf3a6ee8f02a9",
+   "size": 8537,
+   "source": "Chương 5/T6-C5-B21.tex",
+   "driveId": null,
+   "uploadedAt": null,
+   "inUse": true
+  },
+  {
+   "id": "svg-t6-c5-on-tap-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c5-on-tap-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "622ef811b055f5ca8a453d244df52137379771b9",
+   "size": 11760,
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "driveId": null,
+   "uploadedAt": null,
+   "inUse": true
+  }
+ ]
+}

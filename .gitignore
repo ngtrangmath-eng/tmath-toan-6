@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-gas/
+dist-site/
+dist-xem-truoc/
+.sites-runtime/
+.env*
+*.log
+.DS_Store
+tests/e2e/screenshots*/
+.remote.json

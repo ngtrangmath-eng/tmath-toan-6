@@ -1,0 +1,811 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c3-b14",
+  "kind": "lesson",
+  "chapterId": "chuong-3",
+  "number": 14,
+  "title": "Phép cộng và phép trừ số nguyên",
+  "kicker": "Toán 6 · Chương III · Bài 14",
+  "chips": [
+   "Phép cộng số nguyên",
+   "Số đối",
+   "Tính chất phép cộng",
+   "Phép trừ số nguyên"
+  ],
+  "source": "Chương 3/T6-C3-B14.tex",
+  "parts": [
+   {
+    "title": "Phép cộng hai số nguyên cùng dấu",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Cộng hai số nguyên dương",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn cộng hai số nguyên dương, ta cộng chúng như cộng hai số tự nhiên."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(+a)+(+b)=a+b$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(+12)+(+8)&=20\\\\\n25+17&=42\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tổng của hai số nguyên dương là một \\textbf{số nguyên dương}."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Cộng hai số nguyên âm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn cộng hai số nguyên âm, ta cộng hai phần số tự nhiên của chúng rồi đặt dấu trừ trước kết quả."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-a)+(-b)=-(a+b)$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với $a,b$ là các số tự nhiên khác $0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-8)+(-5)&=-(8+5)\\\\\n&=-13\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Cộng hai số nguyên âm: \\textbf{cộng phần số tự nhiên, giữ dấu âm}."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Số đối và phép cộng hai số nguyên khác dấu",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Hai số đối nhau",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hai số nguyên được gọi là đối nhau nếu tổng của chúng bằng $0$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+(-a)=0$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Số đối của $5$ là $-5$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số đối của $-9$ là $9$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số đối của $0$ là $0$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c3-b14-h1"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-3$ và $3$ nằm hai phía của điểm $0$ và cách đều điểm $0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Cộng hai số nguyên khác dấu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn cộng hai số nguyên khác dấu, ta thực hiện:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Bước 1: Lấy phần số tự nhiên lớn trừ phần số tự nhiên nhỏ."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Bước 2: Đặt dấu của số có phần số tự nhiên lớn hơn trước kết quả."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-12)+7&=-(12-7)\\\\\n&=-5\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n18+(-6)&=18-6\\\\\n&=12\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai số nguyên đối nhau có tổng bằng $0$."
+           },
+           {
+            "t": "p",
+            "text": "Ví dụ: $(-15)+15=0$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính chất của phép cộng số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Các tính chất cơ bản",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tính chất giao hoán"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+b=b+a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Tính chất kết hợp"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(a+b)+c=a+(b+c)$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Cộng với số 0"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+0=0+a=a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Cộng với số đối"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+(-a)=0$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các tính chất đúng với mọi số nguyên $a,b,c$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Tính nhanh và hợp lí",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1: Ghép hai số đối"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nA&=(-25)+17+25\\\\\n&=(-25)+25+17\\\\\n&=0+17=17\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2: Nhóm các số cùng dấu"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nB&=(-18)+8+(-2)+12\\\\\n&=[(-18)+(-2)]+(8+12)\\\\\n&=(-20)+20\\\\\n&=0\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Khi tính tổng nhiều số nguyên, nên \\textbf{ghép các số đối nhau} hoặc \\textbf{nhóm các số cùng dấu} để tính thuận tiện."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phép trừ hai số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Trừ hai số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn trừ số nguyên $a$ cho số nguyên $b$, ta cộng $a$ với số đối của $b$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-b=a+(-b)$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n9-(-4)&=9+4\\\\\n&=13\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-5)-8&=(-5)+(-8)\\\\\n&=-13\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Trừ một số nguyên} chính là cộng với số đối của số nguyên đó."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Các trường hợp thường gặp",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Trừ số nguyên dương"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n7-12&=7+(-12)\\\\\n&=-5\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Trừ số nguyên âm"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-6)-(-10)&=(-6)+10\\\\\n&=4\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Trừ hai số nguyên âm"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-15)-(-7)&=(-15)+7\\\\\n&=-8\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Phép trừ trong tập hợp số nguyên luôn thực hiện được."
+           },
+           {
+            "t": "p",
+            "text": "Kết quả của phép trừ hai số nguyên vẫn là một số nguyên."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán vận dụng",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Tính giá trị biểu thức",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "math",
+          "tex": "A=15-(-8)+(-12)."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nA&=15+8+(-12)\\\\\n&=23+(-12)\\\\\n&=11.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "math",
+          "tex": "B=(-20)+35-(-5)."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nB&=(-20)+35+5\\\\\n&=15+5\\\\\n&=20.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Thực hiện phép trừ bằng cách cộng với số đối, sau đó tính từ trái sang phải."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tìm số nguyên chưa biết",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x$, biết:"
+         },
+         {
+          "t": "math",
+          "tex": "x+(-8)=5."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nx&=5-(-8)\\\\\nx&=5+8\\\\\nx&=13.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x$, biết:"
+         },
+         {
+          "t": "math",
+          "tex": "x-(-3)=-4."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nx&=(-4)+(-3)\\\\\nx&=-7.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Muốn tìm số hạng chưa biết, lấy tổng trừ số hạng đã biết."
+           },
+           {
+            "t": "p",
+            "text": "Muốn tìm số bị trừ, lấy hiệu cộng số trừ."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bài toán thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Bài toán nhiệt độ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Buổi sáng, nhiệt độ ở một địa phương là $-3^\\circ C$. Đến trưa, nhiệt độ tăng thêm $8^\\circ C$. Hỏi nhiệt độ lúc trưa là bao nhiêu?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Nhiệt độ lúc trưa là:"
+         },
+         {
+          "t": "math",
+          "tex": "(-3)+8=5\\ (^\\circ C)."
+         },
+         {
+          "t": "p",
+          "text": "Vậy nhiệt độ lúc trưa là $5^\\circ C$."
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Mở rộng tình huống"
+         },
+         {
+          "t": "p",
+          "text": "Nếu từ trưa đến tối, nhiệt độ giảm $9^\\circ C$ thì nhiệt độ lúc tối là:"
+         },
+         {
+          "t": "math",
+          "tex": "5-9=-4\\ (^\\circ C)."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Bài toán thu chi",
+        "children": [
+         {
+          "t": "p",
+          "text": "Bạn An đang có khoản nợ $120\\,000$ đồng. Sau đó, An trả được $75\\,000$ đồng. Hỏi An còn nợ bao nhiêu tiền?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Biểu diễn khoản nợ ban đầu bằng số nguyên $-120\\,000$."
+         },
+         {
+          "t": "p",
+          "text": "Số tiền còn thiếu được biểu diễn bởi:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&(-120\\,000)+75\\,000\\\\\n&=-45\\,000\\ (\\text{đồng}).\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Vậy An còn nợ $45\\,000$ đồng."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Có thể quy ước:"
+           },
+           {
+            "t": "list",
+            "items": [
+             [
+              {
+               "t": "p",
+               "text": "Tiền thu, tiền nhận: số dương."
+              }
+             ],
+             [
+              {
+               "t": "p",
+               "text": "Tiền chi, khoản nợ: số âm."
+              }
+             ]
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Phép cộng cùng dấu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cộng các phần số tự nhiên và giữ dấu chung."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-7)+(-4)=-11$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Phép cộng khác dấu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Lấy phần số tự nhiên lớn trừ phần nhỏ, đặt dấu của số có phần lớn hơn."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-9)+5=-4$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Phép trừ số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Đổi phép trừ thành phép cộng với số đối."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-b=a+(-b)$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Mẹo nhớ",
+        "text": "Cộng cùng dấu: cộng phần số tự nhiên, giữ dấu chung. Cộng khác dấu: lấy phần lớn trừ phần nhỏ, giữ dấu của số có phần lớn hơn."
+       },
+       {
+        "label": "Lưu ý",
+        "text": "Hai số đối nhau có tổng bằng $0$; khi trừ số nguyên âm, ta cộng với số đối dương của nó."
+       },
+       {
+        "label": "Tránh nhầm",
+        "text": "Không được kết luận $(-6)+(-4)=10$ hoặc $5-(-3)=2$. Kết quả đúng lần lượt là $-10$ và $8$."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "00bbd4aa7ea7a7422d71fe7fcf0a90b668daed32",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

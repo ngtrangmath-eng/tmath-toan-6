@@ -1,0 +1,801 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c1-b7",
+  "kind": "lesson",
+  "chapterId": "chuong-1",
+  "number": 7,
+  "title": "Thứ tự thực hiện các phép tính",
+  "kicker": "Chương I · Tập hợp các số tự nhiên · Bài 7",
+  "chips": [
+   "Không có ngoặc",
+   "Có dấu ngoặc",
+   "Biểu thức chứa chữ",
+   "Vận dụng"
+  ],
+  "source": "Chương 1/T6-C1-B7.tex",
+  "parts": [
+   {
+    "title": "Biểu thức không có dấu ngoặc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Các phép tính cùng mức",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu biểu thức chỉ có phép cộng và phép trừ hoặc chỉ có phép nhân và phép chia, ta thực hiện từ \\textbf{trái sang phải}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$45-15+8=30+8=38$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$48:6\\cdot3=8\\cdot3=24$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Phép nhân và phép chia có cùng mức ưu tiên; phép cộng và phép trừ cũng có cùng mức ưu tiên."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Nhiều phép tính khác mức",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi có nhiều phép tính, thực hiện theo thứ tự:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "\\textbf{Bước 1:} Lũy thừa."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "\\textbf{Bước 2:} Nhân và chia."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "\\textbf{Bước 3:} Cộng và trừ."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&50+3^2\\cdot4-12\\\\\n&=50+9\\cdot4-12\\\\\n&=50+36-12\\\\\n&=74.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Không thực hiện máy móc từ trái sang phải khi biểu thức có các phép tính khác mức ưu tiên."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sơ đồ thứ tự thực hiện phép tính",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Minh họa",
+      "title": "Quy trình thực hiện",
+      "children": [
+       {
+        "t": "figure",
+        "id": "t6-c1-b7-h1"
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Sơ đồ áp dụng khi tính biểu thức không có dấu ngoặc. Nếu có dấu ngoặc, phải ưu tiên tính trong ngoặc trước."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Biểu thức có dấu ngoặc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Thứ tự các dấu ngoặc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi biểu thức có dấu ngoặc, thực hiện theo thứ tự:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(\\ )\\ \\longrightarrow\\ [\\ ]\\ \\longrightarrow\\ \\{\\ \\}$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Tính trong ngoặc tròn trước."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tiếp theo là ngoặc vuông."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Cuối cùng là ngoặc nhọn."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Trong mỗi dấu ngoặc, vẫn phải tuân theo thứ tự lũy thừa, nhân chia, cộng trừ."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Ba loại dấu ngoặc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$200-\\{50+[36:(2+4)]\\}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&200-\\{50+[36:(2+4)]\\}\\\\\n&=200-\\{50+[36:6]\\}\\\\\n&=200-\\{50+6\\}\\\\\n&=200-56\\\\\n&=144.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tính từ dấu ngoặc trong cùng ra ngoài cùng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng tính giá trị biểu thức",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Biểu thức có lũy thừa",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$120-2^3\\cdot5+18:3$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&120-2^3\\cdot5+18:3\\\\\n&=120-8\\cdot5+18:3\\\\\n&=120-40+6\\\\\n&=80+6\\\\\n&=86.\n\\end{aligned}"
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Biểu thức có dấu ngoặc",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$180:[3\\cdot(12-7)]$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&180:[3\\cdot(12-7)]\\\\\n&=180:[3\\cdot5]\\\\\n&=180:15\\\\\n&=12.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tính trong ngoặc tròn trước, sau đó mới tính trong ngoặc vuông."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Biểu thức có chứa chữ",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Thay chữ bằng số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Để tính giá trị biểu thức có chứa chữ:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Thay chữ bằng giá trị đã cho."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Thực hiện phép tính đúng thứ tự."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Kết luận giá trị của biểu thức."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tính giá trị của $A=2x+5$ khi $x=7$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Thay $x=7$ vào biểu thức:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nA&=2\\cdot7+5\\\\\n&=14+5\\\\\n&=19.\n\\end{aligned}"
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Biểu thức có nhiều chữ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$B=a\\cdot b-c$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Tính $B$ khi $a=12$, $b=5$, $c=18$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Thay các giá trị đã cho:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nB&=12\\cdot5-18\\\\\n&=60-18\\\\\n&=42.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Phép nhân thực hiện trước phép trừ."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tìm số tự nhiên chưa biết",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Tìm số trong ngoặc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm số tự nhiên $x$, biết:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$5\\cdot(x+3)=60$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nx+3&=60:5\\\\\nx+3&=12\\\\\nx&=12-3\\\\\nx&=9.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Kiểm tra: $5\\cdot(9+3)=60$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tìm số trong biểu thức",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm số tự nhiên $x$, biết:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$120-3\\cdot x=75$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n3\\cdot x&=120-75\\\\\n3\\cdot x&=45\\\\\nx&=45:3\\\\\nx&=15.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Kiểm tra: $120-3\\cdot15=75$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phát hiện và sửa lỗi thường gặp",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Ví dụ",
+      "title": "Nhận xét một lời giải",
+      "children": [
+       {
+        "t": "p",
+        "text": "Một học sinh thực hiện:"
+       },
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n24+6\\cdot3&=30\\cdot3\\\\\n&=90.\n\\end{aligned}"
+       },
+       {
+        "t": "subtitle",
+        "text": "Nhận xét"
+       },
+       {
+        "t": "p",
+        "text": "Cách làm trên \\textbf{sai} vì đã thực hiện phép cộng trước phép nhân."
+       },
+       {
+        "t": "subtitle",
+        "text": "Cách giải đúng"
+       },
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n24+6\\cdot3&=24+18\\\\\n&=42.\n\\end{aligned}"
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Phải nhân $6$ với $3$ trước, sau đó mới cộng với $24$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vận dụng thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Ví dụ 1",
+        "title": "Tính tiền mua hàng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một cửa hàng bán vở giá $8\\,000$ đồng mỗi quyển và bút giá $5\\,000$ đồng mỗi chiếc."
+         },
+         {
+          "t": "p",
+          "text": "Bạn An mua $6$ quyển vở và $3$ chiếc bút."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Số tiền An phải trả là:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&6\\cdot8\\,000+3\\cdot5\\,000\\\\\n&=48\\,000+15\\,000\\\\\n&=63\\,000\\text{ (đồng)}.\n\\end{aligned}"
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ 2",
+        "title": "Quãng đường chuyển động",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một xe đi với vận tốc $45$ km/h trong $3$ giờ, sau đó đi thêm $25$ km."
+         },
+         {
+          "t": "p",
+          "text": "Tính tổng quãng đường xe đã đi."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Tổng quãng đường là:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&45\\cdot3+25\\\\\n&=135+25\\\\\n&=160\\text{ (km)}.\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $160$ km."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Không có ngoặc",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Lũy thừa trước."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nhân, chia tiếp theo."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Cộng, trừ sau cùng."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Cùng mức: từ trái sang phải."
+         }
+        ],
+        "n": 1
+       },
+       {
+        "t": "tip",
+        "title": "Có dấu ngoặc",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(\\ )\\to[\\ ]\\to\\{\\ \\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Tính từ ngoặc trong cùng ra ngoài cùng."
+         }
+        ],
+        "n": 2
+       },
+       {
+        "t": "tip",
+        "title": "Biểu thức chứa chữ",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Thay chữ bằng số."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tính theo đúng thứ tự."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Kiểm tra kết quả."
+            }
+           ]
+          ]
+         }
+        ],
+        "n": 3
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Không có ngoặc",
+        "text": "Thực hiện lũy thừa trước, rồi nhân chia, cuối cùng cộng trừ."
+       },
+       {
+        "label": "Có dấu ngoặc",
+        "text": "Thực hiện trong ngoặc tròn, ngoặc vuông rồi đến ngoặc nhọn, từ trong ra ngoài."
+       },
+       {
+        "label": "Lưu ý",
+        "text": "Các phép tính cùng mức ưu tiên được thực hiện từ trái sang phải."
+       },
+       {
+        "label": "Biểu thức chứa chữ",
+        "text": "Thay giá trị của chữ bằng số tự nhiên rồi tính đúng thứ tự."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "7f6e9e9930c4a8616093361972bd3a5ff37e890b",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

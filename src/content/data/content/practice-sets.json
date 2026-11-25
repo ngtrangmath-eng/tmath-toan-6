@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "kind": "practice-sets",
+ "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedBy": "tmath-admin",
+ "data": [
+  {
+   "id": "luyen-chuong-1",
+   "title": "Bài tập luyện tập – Chương I",
+   "chapterId": "chuong-1",
+   "questionIds": [
+    "t6-c1-on-tap-c1",
+    "t6-c1-on-tap-c2",
+    "t6-c1-on-tap-c3",
+    "t6-c1-on-tap-c4",
+    "t6-c1-on-tap-c5",
+    "t6-c1-on-tap-c6",
+    "t6-c1-on-tap-c7",
+    "t6-c1-on-tap-c8",
+    "t6-c1-on-tap-c9"
+   ]
+  },
+  {
+   "id": "luyen-chuong-2",
+   "title": "Bài tập luyện tập – Chương II",
+   "chapterId": "chuong-2",
+   "questionIds": [
+    "t6-c2-on-tap-c1",
+    "t6-c2-on-tap-c2",
+    "t6-c2-on-tap-c3",
+    "t6-c2-on-tap-c4",
+    "t6-c2-on-tap-c5",
+    "t6-c2-on-tap-c6",
+    "t6-c2-on-tap-c7",
+    "t6-c2-on-tap-c8",
+    "t6-c2-on-tap-c9",
+    "t6-c2-on-tap-c10",
+    "t6-c2-on-tap-c11",
+    "t6-c2-on-tap-c12",
+    "t6-c2-on-tap-c13"
+   ]
+  },
+  {
+   "id": "luyen-chuong-3",
+   "title": "Bài tập luyện tập – Chương III",
+   "chapterId": "chuong-3",
+   "questionIds": [
+    "t6-c3-on-tap-c1",
+    "t6-c3-on-tap-c2",
+    "t6-c3-on-tap-c3",
+    "t6-c3-on-tap-c4",
+    "t6-c3-on-tap-c5",
+    "t6-c3-on-tap-c6",
+    "t6-c3-on-tap-c7",
+    "t6-c3-on-tap-c8",
+    "t6-c3-on-tap-c9",
+    "t6-c3-on-tap-c10",
+    "t6-c3-on-tap-c11",
+    "t6-c3-on-tap-c12",
+    "t6-c3-on-tap-c13",
+    "t6-c3-on-tap-c14"
+   ]
+  },
+  {
+   "id": "luyen-chuong-5",
+   "title": "Bài tập luyện tập – Chương V",
+   "chapterId": "chuong-5",
+   "questionIds": [
+    "t6-c5-on-tap-c1",
+    "t6-c5-on-tap-c2",
+    "t6-c5-on-tap-c3",
+    "t6-c5-on-tap-c4",
+    "t6-c5-on-tap-c5",
+    "t6-c5-on-tap-c6",
+    "t6-c5-on-tap-c7",
+    "t6-c5-on-tap-c8",
+    "t6-c5-on-tap-c9",
+    "t6-c5-on-tap-c10",
+    "t6-c5-on-tap-c11",
+    "t6-c5-on-tap-c12"
+   ]
+  }
+ ]
+}

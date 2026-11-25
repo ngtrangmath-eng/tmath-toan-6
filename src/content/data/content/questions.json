@@ -1,0 +1,5720 @@
+{
+ "schema": 3,
+ "kind": "questions",
+ "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedBy": "tmath-admin",
+ "data": [
+  {
+   "id": "t6-c1-on-tap-c1",
+   "source": "Chương 1/T6-C1-ÔT.tex",
+   "position": 1,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D1N1-1",
+   "chapter": 1,
+   "lessonId": "t6-c1-b1",
+   "level": "nhan-biet",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho tập hợp $A=\\{0;2;4;6;8\\}$. Khẳng định nào sau đây đúng?"
+    }
+   ],
+   "options": [
+    "$4\\in A$",
+    "$5\\in A$",
+    "$8\\notin A$",
+    "$0\\notin A$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "d43d0e5836b8f23db942aa5a7d356659b30ad13d"
+  },
+  {
+   "id": "t6-c1-on-tap-c2",
+   "source": "Chương 1/T6-C1-ÔT.tex",
+   "position": 2,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D1N2-2",
+   "chapter": 1,
+   "lessonId": "t6-c1-b2",
+   "level": "nhan-biet",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số $19$ được viết bằng chữ số La Mã là"
+    }
+   ],
+   "options": [
+    "$\\mathrm{XVII}$",
+    "$\\mathrm{XVI}$",
+    "$\\mathrm{XXI}$",
+    "$\\mathrm{XIX}$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "f6ccb2e7d5a856f7582ac20a37d38f5b8310b6b5"
+  },
+  {
+   "id": "t6-c1-on-tap-c3",
+   "source": "Chương 1/T6-C1-ÔT.tex",
+   "position": 3,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D1H3-1",
+   "chapter": 1,
+   "lessonId": "t6-c1-b3",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Các số $3\\,405;\\ 3\\,450;\\ 3\\,054;\\ 3\\,504$ được sắp xếp theo thứ tự tăng dần là"
+    }
+   ],
+   "options": [
+    "$3\\,405;\\ 3\\,054;\\ 3\\,450;\\ 3\\,504$",
+    "$3\\,054;\\ 3\\,405;\\ 3\\,450;\\ 3\\,504$",
+    "$3\\,054;\\ 3\\,450;\\ 3\\,405;\\ 3\\,504$",
+    "$3\\,504;\\ 3\\,450;\\ 3\\,405;\\ 3\\,054$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "68244fe924a4d05025e0b140ecb449c75939928b"
+  },
+  {
+   "id": "t6-c1-on-tap-c4",
+   "source": "Chương 1/T6-C1-ÔT.tex",
+   "position": 4,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D1H5-2",
+   "chapter": 1,
+   "lessonId": "t6-c1-b5",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong phép chia $157$ cho $12$, số dư là"
+    }
+   ],
+   "options": [
+    "$13$",
+    "$12$",
+    "$1$",
+    "$0$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "f4d6717bd02e023561bd4f4a9778ec4a8bb20c6b"
+  },
+  {
+   "id": "t6-c1-on-tap-c5",
+   "source": "Chương 1/T6-C1-ÔT.tex",
+   "position": 5,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D1H6-2",
+   "chapter": 1,
+   "lessonId": "t6-c1-b6",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Kết quả của phép tính $2^3\\cdot2^4:2^5$ là"
+    }
+   ],
+   "options": [
+    "$2^7$",
+    "$2^{12}$",
+    "$2^3$",
+    "$2^2$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "1784c4f67dc04316ce069656414728ac630d4864"
+  },
+  {
+   "id": "t6-c1-on-tap-c6",
+   "source": "Chương 1/T6-C1-ÔT.tex",
+   "position": 6,
+   "part": "PHẦN II. Câu hỏi trả lời ngắn",
+   "tag": "6D1H4-1",
+   "chapter": 1,
+   "lessonId": "t6-c1-b4",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính nhanh giá trị biểu thức $A=125+278+75+122$."
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "e8374e7b0a4653a15ba390dc47e9cbcb8347ec7b"
+  },
+  {
+   "id": "t6-c1-on-tap-c7",
+   "source": "Chương 1/T6-C1-ÔT.tex",
+   "position": 7,
+   "part": "PHẦN II. Câu hỏi trả lời ngắn",
+   "tag": "6D1V7-1",
+   "chapter": 1,
+   "lessonId": "t6-c1-b7",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính giá trị biểu thức"
+    },
+    {
+     "t": "math",
+     "tex": "A=200-\\{48:[2\\cdot(7-3)]+3^2\\}."
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "f7b73d8744f3190a53e1b423524db4107991a5c4"
+  },
+  {
+   "id": "t6-c1-on-tap-c8",
+   "source": "Chương 1/T6-C1-ÔT.tex",
+   "position": 8,
+   "part": "PHẦN III. Câu hỏi tự luận",
+   "tag": "6D1V5-2",
+   "chapter": 1,
+   "lessonId": "t6-c1-b5",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong một chuyến tham quan, nhà trường tổ chức cho $137$ học sinh di chuyển bằng xe ô tô. Mỗi xe chở được tối đa $30$ học sinh."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Nếu xếp đủ $30$ học sinh trên mỗi xe, có bao nhiêu xe được xếp đủ và còn dư bao nhiêu học sinh?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Nhà trường cần thuê ít nhất bao nhiêu xe để chở hết số học sinh trên?"
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "c1e4a8e1fa58f2b624419d96db619a4cbdd46e4b"
+  },
+  {
+   "id": "t6-c1-on-tap-c9",
+   "source": "Chương 1/T6-C1-ÔT.tex",
+   "position": 9,
+   "part": "PHẦN III. Câu hỏi tự luận",
+   "tag": "6D1V7-1",
+   "chapter": 1,
+   "lessonId": "t6-c1-b7",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho biểu thức"
+    },
+    {
+     "t": "math",
+     "tex": "P=240-[3^2\\cdot4+2\\cdot(35-17)]."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính giá trị biểu thức $P$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm số tự nhiên $x$, biết"
+       },
+       {
+        "t": "math",
+        "tex": "5\\cdot(x+7)=120."
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "cf93b6a306819d07e9e6b179f23d52fb8851b798"
+  },
+  {
+   "id": "t6-c2-on-tap-c1",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 1,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D2N1-1",
+   "chapter": 2,
+   "lessonId": "t6-c2-b8",
+   "level": "nhan-biet",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho tập hợp $\\text{Ư}(18)$. Khẳng định nào sau đây đúng?"
+    }
+   ],
+   "options": [
+    "$6\\in\\text{Ư}(18)$",
+    "$4\\in\\text{Ư}(18)$",
+    "$5\\in\\text{Ư}(18)$",
+    "$7\\in\\text{Ư}(18)$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "397c38fd7ec3ce6905fb3c0b925469a5e0bbabc6"
+  },
+  {
+   "id": "t6-c2-on-tap-c2",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 2,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D2N2-1",
+   "chapter": 2,
+   "lessonId": "t6-c2-b9",
+   "level": "nhan-biet",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số nào sau đây chia hết cho cả $2$ và $5$?"
+    }
+   ],
+   "options": [
+    "$235$",
+    "$342$",
+    "$470$",
+    "$525$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "5548f056162c991d9069c14d8dd94c8812879144"
+  },
+  {
+   "id": "t6-c2-on-tap-c3",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 3,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D2H3-1",
+   "chapter": 2,
+   "lessonId": "t6-c2-b10",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các số $17$, $21$, $29$, $35$, số nào là hợp số?"
+    }
+   ],
+   "options": [
+    "$17$ và $29$",
+    "$21$ và $35$",
+    "$17$ và $35$",
+    "$21$ và $29$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "173672348188cde2211e9ea9697a9035dbdec56a"
+  },
+  {
+   "id": "t6-c2-on-tap-c4",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 4,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D2H4-2",
+   "chapter": 2,
+   "lessonId": "t6-c2-b11",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của $\\text{ƯCLN}(24,36)$ là"
+    }
+   ],
+   "options": [
+    "$6$",
+    "$24$",
+    "$72$",
+    "$12$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "812e556eae305fca2feeb67feeadcff2ba0218a1"
+  },
+  {
+   "id": "t6-c2-on-tap-c5",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 5,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D2H5-2",
+   "chapter": 2,
+   "lessonId": "t6-c2-b12",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của $\\mathrm{BCNN}(8,12)$ là"
+    }
+   ],
+   "options": [
+    "$4$",
+    "$12$",
+    "$24$",
+    "$96$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "8d0d12853ede193e607f11cbcda699d11d34cc43"
+  },
+  {
+   "id": "t6-c2-on-tap-c6",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 6,
+   "part": "PHẦN II. Câu trắc nghiệm đúng sai",
+   "tag": "6D2H2-2",
+   "chapter": 2,
+   "lessonId": "t6-c2-b9",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "true-false",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho số tự nhiên $A=3\\,420$. Xét tính đúng sai của các phát biểu sau."
+    }
+   ],
+   "options": [
+    "Số $A$ chia hết cho $2$",
+    "Số $A$ chia hết cho $5$",
+    "Số $A$ chia hết cho $9$",
+    "Số $A$ chia hết cho $3$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "e167c587d7ba62cde2e08c786d10699fff65077a"
+  },
+  {
+   "id": "t6-c2-on-tap-c7",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 7,
+   "part": "PHẦN II. Câu trắc nghiệm đúng sai",
+   "tag": "6D2H4-1",
+   "chapter": 2,
+   "lessonId": "t6-c2-b11",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "true-false",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hai số tự nhiên $18$ và $30$. Xét tính đúng sai của các phát biểu sau."
+    }
+   ],
+   "options": [
+    "$3$ là ước chung của $18$ và $30$",
+    "$\\text{ƯCLN}(18,30)=3$",
+    "$\\text{ƯC}(18,30)=\\{1;2;3;6\\}$",
+    "Hai số $18$ và $30$ nguyên tố cùng nhau"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "c78c9988be37dccb3dfd528bb3ab92242cabfad1"
+  },
+  {
+   "id": "t6-c2-on-tap-c8",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 8,
+   "part": "PHẦN III. Câu hỏi trả lời ngắn",
+   "tag": "6D2V2-2",
+   "chapter": 2,
+   "lessonId": "t6-c2-b9",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tìm chữ số $x$ để số $\\overline{45x}$ chia hết cho cả $2$ và $9$."
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "91a4eef84ae1b66f005417376d8d3e58d0cbc51b"
+  },
+  {
+   "id": "t6-c2-on-tap-c9",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 9,
+   "part": "PHẦN III. Câu hỏi trả lời ngắn",
+   "tag": "6D2V5-2",
+   "chapter": 2,
+   "lessonId": "t6-c2-b12",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tìm số tự nhiên nhỏ nhất lớn hơn $100$ và chia hết cho cả $12$ và $18$."
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "49ea039310d55312bcc6937a20490d1ae5f1a607"
+  },
+  {
+   "id": "t6-c2-on-tap-c10",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 10,
+   "part": "PHẦN IV. Câu hỏi tự luận",
+   "tag": "6D2H3-2",
+   "chapter": 2,
+   "lessonId": "t6-c2-b10",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Phân tích các số sau ra thừa số nguyên tố rồi viết kết quả dưới dạng tích các lũy thừa:"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$84$;"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$180$;"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$225$."
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "1f2af950548b13ea6db547e2efb50cf79bd8c21d"
+  },
+  {
+   "id": "t6-c2-on-tap-c11",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 11,
+   "part": "PHẦN IV. Câu hỏi tự luận",
+   "tag": "6D2V4-2",
+   "chapter": 2,
+   "lessonId": "t6-c2-b11",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Để chuẩn bị hoa tặng thầy cô giáo nhân ngày Nhà giáo Việt Nam $20/11$, học sinh khối $6$ có $84$ bông hoa hồng và $60$ bông hoa cẩm chướng. Các bông hoa được chia đều thành nhiều bó nhất sao cho mỗi bó có số hoa hồng bằng nhau và số hoa cẩm chướng bằng nhau, không thừa bông nào."
+    },
+    {
+     "t": "p",
+     "text": "Hỏi có thể chia được nhiều nhất bao nhiêu bó hoa? Khi đó mỗi bó có bao nhiêu bông hoa mỗi loại?"
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "8dae632355dcfe7b91bdd69f86d1484ca769b51d"
+  },
+  {
+   "id": "t6-c2-on-tap-c12",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 12,
+   "part": "PHẦN IV. Câu hỏi tự luận",
+   "tag": "6D2V5-2",
+   "chapter": 2,
+   "lessonId": "t6-c2-b12",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Hai chiếc đèn trang trí cùng phát sáng lúc $19$ giờ. Đèn thứ nhất cứ $12$ giây phát sáng một lần, đèn thứ hai cứ $18$ giây phát sáng một lần. Hỏi sau ít nhất bao nhiêu giây thì hai đèn lại cùng phát sáng? Khi đó là $19$ giờ bao nhiêu phút, bao nhiêu giây?"
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "d4e77b87934eaeceb098a7889a5747415f49c63a"
+  },
+  {
+   "id": "t6-c2-on-tap-c13",
+   "source": "Chương 2/T6-C2-ÔT.tex",
+   "position": 13,
+   "part": "PHẦN IV. Câu hỏi tự luận",
+   "tag": "6D2V5-3",
+   "chapter": 2,
+   "lessonId": "t6-c2-b12",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hai phân số $\\dfrac{5}{12}$ và $\\dfrac{7}{18}$."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tìm BCNN của $12$ và $18$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Quy đồng mẫu hai phân số đã cho, sử dụng mẫu chung là BCNN của hai mẫu số."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính $\\dfrac{5}{12}+\\dfrac{7}{18}$ và $\\dfrac{5}{12}-\\dfrac{1}{18}$."
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "1f251464f1d6d48dc38e3388d2f1defa7eb8af53"
+  },
+  {
+   "id": "t6-c3-on-tap-c1",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 1,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D3N1-1",
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "level": "nhan-biet",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số nào sau đây thuộc tập hợp $\\mathbb{Z}$ nhưng không thuộc tập hợp $\\mathbb{N}$?"
+    }
+   ],
+   "options": [
+    "$0$",
+    "$-7$",
+    "$5$",
+    "$12$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "0ad25b31c2675ee6656ac5058acc3376f7f5b01d"
+  },
+  {
+   "id": "t6-c3-on-tap-c2",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 2,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D3H2-2",
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Kết quả của phép tính $(-14)+9$ là"
+    }
+   ],
+   "options": [
+    "$-23$",
+    "$23$",
+    "$5$",
+    "$-5$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "c864388acc3f17af36049b50ea54c7c4e55075a9"
+  },
+  {
+   "id": "t6-c3-on-tap-c3",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 3,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D3H3-1",
+   "chapter": 3,
+   "lessonId": "t6-c3-b15",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của biểu thức $18-(7-4)$ bằng"
+    }
+   ],
+   "options": [
+    "$15$",
+    "$7$",
+    "$11$",
+    "$29$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "3e27b4bffd7cc21fbaf389cff9678ddcbeebb2b2"
+  },
+  {
+   "id": "t6-c3-on-tap-c4",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 4,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D3H4-2",
+   "chapter": 3,
+   "lessonId": "t6-c3-b16",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của tích $(-3)\\cdot(-5)\\cdot(-2)$ là"
+    }
+   ],
+   "options": [
+    "$30$",
+    "$10$",
+    "$-30$",
+    "$-10$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "7a094e3a375241511a76ddb5c1cd7432977a7a9b"
+  },
+  {
+   "id": "t6-c3-on-tap-c5",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 5,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6D3H5-2",
+   "chapter": 3,
+   "lessonId": "t6-c3-b17",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số nào sau đây là ước của $-12$?"
+    }
+   ],
+   "options": [
+    "$5$",
+    "$-5$",
+    "$7$",
+    "$-4$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "cf1dc217f768555815362ae55779a403d42a790e"
+  },
+  {
+   "id": "t6-c3-on-tap-c6",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 6,
+   "part": "PHẦN II. Câu trắc nghiệm đúng sai",
+   "tag": "6D3H1-2",
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "true-false",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho tập hợp số nguyên $\\mathbb{Z}$ và các số nguyên $-4;-2;0;3$. Xét tính đúng sai của các phát biểu sau."
+    }
+   ],
+   "options": [
+    "Số $0$ thuộc tập hợp $\\mathbb{Z}$",
+    "Ta có $-4<-2$",
+    "Ta có $-3>-2$",
+    "Có đúng $3$ số nguyên $x$ thỏa mãn $-2\\le x<2$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "5cb98eaa25146356bca83b8c6d122cf66b78fe54"
+  },
+  {
+   "id": "t6-c3-on-tap-c7",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 7,
+   "part": "PHẦN II. Câu trắc nghiệm đúng sai",
+   "tag": "6D3V5-1",
+   "chapter": 3,
+   "lessonId": "t6-c3-b17",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "true-false",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho đẳng thức $24=(-6)\\cdot(-4)$. Xét tính đúng sai của các phát biểu sau."
+    }
+   ],
+   "options": [
+    "Số $24$ chia hết cho $-6$",
+    "Số $-4$ là ước của $24$",
+    "Kết quả của phép chia $24:(-6)$ là $-4$",
+    "Không có số nguyên $x$ thỏa mãn $24:(x-2)=-6$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "a6f331106f18097d871b9dc2ba0e375e299825d7"
+  },
+  {
+   "id": "t6-c3-on-tap-c8",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 8,
+   "part": "PHẦN III. Câu hỏi trả lời ngắn",
+   "tag": "6D3V3-2",
+   "chapter": 3,
+   "lessonId": "t6-c3-b15",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính giá trị biểu thức"
+    },
+    {
+     "t": "math",
+     "tex": "A=75-(28+25)+28."
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "b5161d82bb9bc33806ae9f902c2374e32f0365bf"
+  },
+  {
+   "id": "t6-c3-on-tap-c9",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 9,
+   "part": "PHẦN III. Câu hỏi trả lời ngắn",
+   "tag": "6D3H5-1",
+   "chapter": 3,
+   "lessonId": "t6-c3-b17",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tìm số nguyên $x$ biết $x:(-8)=-6$."
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "533276f89af5b596bcf9c06b3b701b97cd23a799"
+  },
+  {
+   "id": "t6-c3-on-tap-c10",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 10,
+   "part": "PHẦN IV. Câu hỏi tự luận",
+   "tag": "6D3H1-2",
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho các số nguyên:"
+    },
+    {
+     "t": "math",
+     "tex": "-5;\\ 3;\\ 0;\\ -2;\\ 7;\\ -8."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Sắp xếp các số nguyên trên theo thứ tự tăng dần."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm tất cả các số nguyên $x$ thỏa mãn $-4<x\\le3$."
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "9acb4c60e6cb8470a8be143610abaa3c26b53415"
+  },
+  {
+   "id": "t6-c3-on-tap-c11",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 11,
+   "part": "PHẦN IV. Câu hỏi tự luận",
+   "tag": "6D3V2-4",
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Vào buổi sáng, nhiệt độ tại một vùng núi là $-5^\\circ C$. Đến trưa, nhiệt độ tăng thêm $9^\\circ C$. Từ trưa đến tối, nhiệt độ lại giảm $12^\\circ C$. Hỏi nhiệt độ vào buổi tối là bao nhiêu độ C?"
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "136eb5910fc3d9df4c4a9cb87b8a6269f2387d6d"
+  },
+  {
+   "id": "t6-c3-on-tap-c12",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 12,
+   "part": "PHẦN IV. Câu hỏi tự luận",
+   "tag": "6D3V3-2",
+   "chapter": 3,
+   "lessonId": "t6-c3-b15",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Thực hiện các yêu cầu sau:"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính hợp lí:"
+       },
+       {
+        "t": "math",
+        "tex": "A=125-(47+25)+47."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm số nguyên $x$, biết:"
+       },
+       {
+        "t": "math",
+        "tex": "x-(18-35)=-6."
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "e33cd18a8beacc75f5794571440ec7f8f055f962"
+  },
+  {
+   "id": "t6-c3-on-tap-c13",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 13,
+   "part": "PHẦN IV. Câu hỏi tự luận",
+   "tag": "6D3V4-3",
+   "chapter": 3,
+   "lessonId": "t6-c3-b16",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "P=(-25)\\cdot17+(-25)\\cdot(-7)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính giá trị của $P$ bằng cách áp dụng tính chất phân phối của phép nhân đối với phép cộng."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính giá trị của biểu thức $Q=a(b-c)$ khi $a=-12$, $b=15$, $c=5$."
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "0360ed31f3366d481582c94ae5b7de4e1ef42f89"
+  },
+  {
+   "id": "t6-c3-on-tap-c14",
+   "source": "Chương 3/T6-C3-ÔT.tex",
+   "position": 14,
+   "part": "PHẦN IV. Câu hỏi tự luận",
+   "tag": "6D3V5-2",
+   "chapter": 3,
+   "lessonId": "t6-c3-b17",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tìm tất cả các số nguyên $x$ thỏa mãn đồng thời hai điều kiện:"
+    },
+    {
+     "t": "math",
+     "tex": "-3\\le x\\le5"
+    },
+    {
+     "t": "p",
+     "text": "và $x+1$ là ước của $-12$."
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "ccbd596c331962f531d9290f4d4e02666c4c5925"
+  },
+  {
+   "id": "t6-c5-on-tap-c1",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 1,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6H2N1-1",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "level": "nhan-biet",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các hình sau, hình nào có trục đối xứng?"
+    }
+   ],
+   "options": [
+    "Hình bình hành không phải hình chữ nhật hay hình thoi",
+    "Hình thang cân",
+    "Tam giác có ba cạnh không bằng nhau",
+    "Hình thang không cân"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "5f30e28e275343a4cb2d779e78fd8f7427d3bab5"
+  },
+  {
+   "id": "t6-c5-on-tap-c2",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 2,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6H2N1-2",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "level": "nhan-biet",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một hình vuông có bao nhiêu trục đối xứng?"
+    }
+   ],
+   "options": [
+    "$3$",
+    "$6$",
+    "$2$",
+    "$4$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "d843ec911f4b4c344a094432333ad9fc400b7c16"
+  },
+  {
+   "id": "t6-c5-on-tap-c3",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 3,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6H2N2-1",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "level": "nhan-biet",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các hình sau, hình nào có tâm đối xứng?"
+    }
+   ],
+   "options": [
+    "Hình bình hành",
+    "Tam giác đều",
+    "Hình thang cân không phải hình chữ nhật",
+    "Tam giác có ba cạnh không bằng nhau"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "a338884f3382485529734939536c7de512d8b398"
+  },
+  {
+   "id": "t6-c5-on-tap-c4",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 4,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6H2H2-2",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hình thoi $ABCD$, hai đường chéo $AC$ và $BD$ cắt nhau tại $O$. Điểm nào sau đây là tâm đối xứng của hình thoi?"
+    }
+   ],
+   "options": [
+    "Đỉnh $A$",
+    "Trung điểm của cạnh $AB$",
+    "Điểm $O$",
+    "Trung điểm của cạnh $AD$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "ecc79c13c56ec2765d36f12797d2b5913b20b976"
+  },
+  {
+   "id": "t6-c5-on-tap-c5",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 5,
+   "part": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn",
+   "tag": "6H2H1-2",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho bốn hình: hình chữ nhật, hình thang cân, hình bình hành thông thường và lục giác đều. Có bao nhiêu hình có trục đối xứng?"
+    }
+   ],
+   "options": [
+    "$1$",
+    "$3$",
+    "$4$",
+    "$2$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "78b15af594ec1ad17ed6a267ece4b8ed9590b450"
+  },
+  {
+   "id": "t6-c5-on-tap-c6",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 6,
+   "part": "PHẦN II. Câu hỏi trả lời ngắn",
+   "tag": "6H2H1-1",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Họa tiết dưới đây được tạo bởi bốn hình tròn nhỏ bằng nhau, đặt ở bốn hướng quanh một điểm. Hỏi họa tiết có bao nhiêu trục đối xứng?"
+    },
+    {
+     "t": "figure",
+     "id": "t6-c5-on-tap-h4"
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "570180de60971c71f34e6a683557f71a97618443"
+  },
+  {
+   "id": "t6-c5-on-tap-c7",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 7,
+   "part": "PHẦN II. Câu hỏi trả lời ngắn",
+   "tag": "6H2H2-1",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho họa tiết gồm bốn hình tròn nhỏ bằng nhau như hình dưới đây. Quy ước ghi $1$ nếu điểm $O$ là tâm đối xứng của họa tiết, ghi $0$ nếu điểm $O$ không phải là tâm đối xứng. Hãy ghi số thích hợp."
+    },
+    {
+     "t": "figure",
+     "id": "t6-c5-on-tap-h5"
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "c17a66c87c833356f69774425c7de1cb0ddcab35"
+  },
+  {
+   "id": "t6-c5-on-tap-c8",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 8,
+   "part": "PHẦN III. Câu hỏi tự luận",
+   "tag": "6H2H1-1",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho họa tiết được ghép từ ba hình vuông nhỏ bằng nhau như hình vẽ."
+    },
+    {
+     "t": "figure",
+     "id": "t6-c5-on-tap-h6"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Họa tiết trên có trục đối xứng không?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Nếu có, hãy cho biết số trục đối xứng và vẽ trục đối xứng của họa tiết."
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "c266e4ecafefee5eb175bba31010601088701c9c"
+  },
+  {
+   "id": "t6-c5-on-tap-c9",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 9,
+   "part": "PHẦN III. Câu hỏi tự luận",
+   "tag": "6H2V1-2",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong một hoạt động thiết kế họa tiết trang trí, học sinh chuẩn bị sáu tấm bìa có dạng:"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tam giác đều."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Hình chữ nhật không phải hình vuông."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Hình thoi không phải hình vuông."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Hình vuông."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Lục giác đều."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Hình thang cân."
+       }
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Hãy cho biết số trục đối xứng của mỗi tấm bìa."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Nếu chỉ chọn những tấm bìa có ít nhất $3$ trục đối xứng thì những tấm bìa nào được chọn?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Vẽ các trục đối xứng của tấm bìa hình vuông."
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "c7a4a675fb275fab95bb1afc1049b75172ce5bf5"
+  },
+  {
+   "id": "t6-c5-on-tap-c10",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 10,
+   "part": "PHẦN III. Câu hỏi tự luận",
+   "tag": "6H2V2-1",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một họa tiết trang trí được tạo bởi hai hình tròn bằng nhau có tâm lần lượt là $A$ và $B$. Điểm $O$ là trung điểm của đoạn thẳng $AB$ như hình vẽ."
+    },
+    {
+     "t": "figure",
+     "id": "t6-c5-on-tap-h9"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Họa tiết trên có tâm đối xứng không? Nếu có, hãy chỉ ra tâm đối xứng."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Nếu thêm một hình tròn thứ ba có cùng kích thước, tâm là $O$, thì họa tiết mới có còn tâm đối xứng không? Hãy giải thích bằng cách hình dung quay họa tiết nửa vòng."
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "34fc083440bd6a71ea336ade2405e8e8ae230f29"
+  },
+  {
+   "id": "t6-c5-on-tap-c11",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 11,
+   "part": "PHẦN III. Câu hỏi tự luận",
+   "tag": "6H2H2-2",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "level": "thong-hieu",
+   "difficulty": "co-ban",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hình chữ nhật $ABCD$ và hình thang cân $MNPQ$."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Vẽ hai đường chéo của hình chữ nhật $ABCD$, gọi giao điểm của chúng là $O$. Hỏi điểm $O$ có phải tâm đối xứng của hình chữ nhật không?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Hình thang cân $MNPQ$ có tâm đối xứng không?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Trong hai hình trên, hình nào có cả trục đối xứng và tâm đối xứng?"
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "3221c7e758f7445d56a1e300451b1d8a6713ed24"
+  },
+  {
+   "id": "t6-c5-on-tap-c12",
+   "source": "Chương 5/T6-C5-ÔT.tex",
+   "position": 12,
+   "part": "PHẦN III. Câu hỏi tự luận",
+   "tag": "6H2V2-2",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "level": "van-dung",
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Để thiết kế biểu tượng cho một câu lạc bộ, các bạn học sinh muốn chọn một hình vừa có trục đối xứng vừa có tâm đối xứng."
+    },
+    {
+     "t": "p",
+     "text": "Các hình được đề xuất gồm: hình vuông, hình chữ nhật không phải hình vuông, hình thoi không phải hình vuông, hình thang cân, hình bình hành thông thường, lục giác đều và tam giác đều."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Hãy chọn tất cả các hình thỏa mãn đồng thời hai yêu cầu: có trục đối xứng và có tâm đối xứng."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Với mỗi hình được chọn, hãy cho biết số trục đối xứng và vị trí tâm đối xứng."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Nếu câu lạc bộ yêu cầu biểu tượng phải có ít nhất $4$ trục đối xứng và có tâm đối xứng thì những hình nào phù hợp?"
+       }
+      ]
+     ]
+    }
+   ],
+   "gameEligible": false,
+   "hints": [],
+   "version": 1,
+   "status": "published",
+   "texHash": "2f178b0d8b4979dfb3841aa025a5163f51647ae6"
+  },
+  {
+   "id": "kttx-1-a-c1",
+   "source": "KTTX/KTTX TOÁN 6 LẦN 1.-Atex.tex",
+   "position": 1,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Thực hiện phép tính (4 điểm)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính hợp lí:"
+       },
+       {
+        "t": "math",
+        "tex": "125+368+75+132."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Thực hiện phép tính:"
+       },
+       {
+        "t": "math",
+        "tex": "180-\\left[72:2^3+3\\cdot(15-9)\\right]."
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 4,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "2f63c72390c4f033a9a0c0c3c140f7907991823c"
+  },
+  {
+   "id": "kttx-1-a-c2",
+   "source": "KTTX/KTTX TOÁN 6 LẦN 1.-Atex.tex",
+   "position": 2,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tìm $x\\in\\mathbb{N}$ biết (4 điểm)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$x+48=125$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$156-4\\cdot x=84$."
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 4,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "7de3791cce0932390ad4b2a1461588ccdf4410d3"
+  },
+  {
+   "id": "kttx-1-a-c3",
+   "source": "KTTX/KTTX TOÁN 6 LẦN 1.-Atex.tex",
+   "position": 3,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Nhân dịp Ngày Nhà giáo Việt Nam $20/11$, học sinh lớp $6A$ chuẩn bị $96$ bông hoa hồng và $72$ bông hoa cẩm chướng để kết thành các bó hoa tặng thầy cô giáo. Các bông hoa được chia đều vào các bó sao cho mỗi bó có số hoa hồng như nhau, số hoa cẩm chướng như nhau và không thừa bông nào."
+    },
+    {
+     "t": "p",
+     "text": "Hỏi có thể kết được nhiều nhất bao nhiêu bó hoa? Khi đó, mỗi bó có bao nhiêu bông hoa mỗi loại? (2 điểm)"
+    }
+   ],
+   "points": 2,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "35dabdcb1dd4dc5535a274b52312043b33fe2a7e"
+  },
+  {
+   "id": "kttx-1-b-c1",
+   "source": "KTTX/KTTX-TOÁN 6 LẦN 1.B.tex",
+   "position": 1,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Thực hiện phép tính (4 điểm)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính hợp lí:"
+       },
+       {
+        "t": "math",
+        "tex": "148+275+52+125."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Thực hiện phép tính:"
+       },
+       {
+        "t": "math",
+        "tex": "250-\\left[96:2^4+4\\cdot(18-9)\\right]."
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 4,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "c3db25e07336432a25e42a3487089b23a2185c7f"
+  },
+  {
+   "id": "kttx-1-b-c2",
+   "source": "KTTX/KTTX-TOÁN 6 LẦN 1.B.tex",
+   "position": 2,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tìm $x\\in\\mathbb{N}$ biết (4 điểm)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$x+56=143$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$185-5\\cdot x=110$."
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 4,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "21d6d2e6d3c3de3592fd1c5840192cd792b3989b"
+  },
+  {
+   "id": "kttx-1-b-c3",
+   "source": "KTTX/KTTX-TOÁN 6 LẦN 1.B.tex",
+   "position": 3,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong một hoạt động ngoại khóa, học sinh khối $6$ của một trường THCS được xếp thành các hàng, mỗi hàng $12$ học sinh hoặc mỗi hàng $18$ học sinh thì đều vừa đủ, không thừa học sinh nào. Biết số học sinh tham gia lớn hơn $100$ và nhỏ hơn $130$."
+    },
+    {
+     "t": "p",
+     "text": "Hỏi có bao nhiêu học sinh tham gia hoạt động ngoại khóa? (2 điểm)"
+    }
+   ],
+   "points": 2,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "3af9482dfb90afb68690302bab2f1c0848d29d5b"
+  },
+  {
+   "id": "kttx-2-a-c1",
+   "source": "KTTX/T6-KTTX LẦN 2.A.tex",
+   "position": 1,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính chu vi và diện tích hình chữ nhật sau. (5 điểm)"
+    },
+    {
+     "t": "figure",
+     "id": "kttx-2-a-h1"
+    }
+   ],
+   "points": 5,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "c080099532599e889e6da18eaa84c5b6b7ac8484"
+  },
+  {
+   "id": "kttx-2-a-c2",
+   "source": "KTTX/T6-KTTX LẦN 2.A.tex",
+   "position": 2,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho một khu vườn hình chữ nhật có chiều dài $35$ m, chiều rộng $15$ m. (5 điểm)"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính diện tích khu vườn. (2 điểm)"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Người ta dự định làm hàng rào xung quanh khu vườn, nhưng chừa lại một cổng ra vào rộng $2$ m. Biết mỗi mét hàng rào có giá $80\\,000$ đồng và chi phí lắp đặt toàn bộ hàng rào là $600\\,000$ đồng. Tính tổng số tiền cần để hoàn thành hàng rào khu vườn. (3 điểm)"
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 5,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "9019563ea39c45146505b4953430a60cacfa072a"
+  },
+  {
+   "id": "kttx-2-b-c1",
+   "source": "KTTX/T6-KTTX LẦN 2.B.tex",
+   "position": 1,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính chu vi và diện tích hình chữ nhật sau. (5 điểm)"
+    },
+    {
+     "t": "figure",
+     "id": "kttx-2-b-h1"
+    }
+   ],
+   "points": 5,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "285762787a1e632a4e2cd91bc138abceb927e4af"
+  },
+  {
+   "id": "kttx-2-b-c2",
+   "source": "KTTX/T6-KTTX LẦN 2.B.tex",
+   "position": 2,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một sân trường hình chữ nhật có chiều dài $35$ m, chiều rộng $15$ m. Nhà trường dự định lát gạch toàn bộ sân trường. (5 điểm)"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính diện tích sân trường. (2 điểm)"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Người ta sử dụng loại gạch hình vuông có cạnh $50$ cm để lát sân. Biết các viên gạch được lát khít nhau, không có khe hở và không bị cắt bỏ. Hỏi cần bao nhiêu viên gạch để lát kín toàn bộ sân trường? (3 điểm)"
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 5,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "1986a2752ccc9a2fb55deed5c711e53fb9675edf"
+  },
+  {
+   "id": "gk1-a-c1",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 1,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho tập hợp $A=\\{1;3;5;7;9\\}$. Khẳng định nào sau đây là đúng?"
+    }
+   ],
+   "options": [
+    "$4\\in A$",
+    "$7\\in A$",
+    "$2\\in A$",
+    "$9\\notin A$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "29b372b0c9c5a3dd6352e2541043c3f2d6dc4f81"
+  },
+  {
+   "id": "gk1-a-c2",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 2,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của lũy thừa $3^3$ bằng"
+    }
+   ],
+   "options": [
+    "$9$",
+    "$6$",
+    "$18$",
+    "$27$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "967c2ab4a8d352308704a2ba00d5a746288d78f0"
+  },
+  {
+   "id": "gk1-a-c3",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 3,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các số sau, số nào là số nguyên tố?"
+    }
+   ],
+   "options": [
+    "$13$",
+    "$15$",
+    "$21$",
+    "$27$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "80cb6035f163e45b613a10601f64ded5fd3548fd"
+  },
+  {
+   "id": "gk1-a-c4",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 4,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các số sau, số nào chia hết cho cả $2$ và $5$?"
+    }
+   ],
+   "options": [
+    "$245$",
+    "$326$",
+    "$370$",
+    "$415$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "b39d76ebac9f347ce5ecc3f6273e0fe05e1d4932"
+  },
+  {
+   "id": "gk1-a-c5",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 5,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số nào sau đây là ước của $42$?"
+    }
+   ],
+   "options": [
+    "$5$",
+    "$8$",
+    "$9$",
+    "$7$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "485a6bff16f1735f6fb93605a8a0b58fb9486d8f"
+  },
+  {
+   "id": "gk1-a-c6",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 6,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các số sau, số nào là bội của $9$?"
+    }
+   ],
+   "options": [
+    "$25$",
+    "$36$",
+    "$43$",
+    "$52$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "10126161e9045d89a00a5f29baf98ef63ccb4459"
+  },
+  {
+   "id": "gk1-a-c7",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 7,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Quan sát các hình sau. Hình nào là hình thoi?"
+    },
+    {
+     "t": "figure",
+     "id": "gk1-a-h1"
+    }
+   ],
+   "options": [
+    "Hình A",
+    "Hình B",
+    "Hình C",
+    "Hình D"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "844aa1072ad52c9590dd7866d86bf8a8e542aee0"
+  },
+  {
+   "id": "gk1-a-c8",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 8,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hình chữ nhật $ABCD$ có kích thước như hình vẽ. Chu vi của hình chữ nhật $ABCD$ là"
+    },
+    {
+     "t": "figure",
+     "id": "gk1-a-h2"
+    }
+   ],
+   "options": [
+    "$13$ cm",
+    "$26$ cm",
+    "$40$ cm",
+    "$26$ cm$^2$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "de6e22b3e63706b8d52b51089a5ab8795bee931e"
+  },
+  {
+   "id": "gk1-a-c9",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 9,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Thực hiện phép tính (2,25 điểm)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$156-72:9$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$36\\cdot47+36\\cdot53$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$240:\\left[80-2\\cdot(15-5)^2:5\\right]$."
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 2.25,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "97266655c6dfabf26bc7bf7fc220b0bc3b89f102"
+  },
+  {
+   "id": "gk1-a-c10",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 10,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Thực hiện các yêu cầu sau (1,25 điểm)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tìm số tự nhiên $x$, biết: $4x+19=91$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm $\\text{ƯCLN}(48;72)$."
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 1.25,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "cef88f268188e2d7dfb63149714257f01fd384c7"
+  },
+  {
+   "id": "gk1-a-c11",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 11,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Nhân dịp Ngày Nhà giáo Việt Nam $20/11$, Liên đội một trường THCS chuẩn bị $84$ bông hoa hồng và $60$ bông hoa cẩm chướng để kết thành các bó hoa giống nhau. Các bông hoa được chia đều vào các bó sao cho mỗi bó có số hoa hồng như nhau, số hoa cẩm chướng như nhau và không thừa bông nào."
+    },
+    {
+     "t": "p",
+     "text": "Hỏi có thể kết được nhiều nhất bao nhiêu bó hoa? Khi đó, mỗi bó có bao nhiêu bông hoa mỗi loại? (1,0 điểm)"
+    }
+   ],
+   "points": 1,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "9cef626ff147e6e7def2cce758f26f8b966d44cd"
+  },
+  {
+   "id": "gk1-a-c12",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 12,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Để chuẩn bị cho năm học mới, bạn Mai mang $250\\,000$ đồng đến nhà sách. Mai mua $12$ quyển vở với giá $11\\,000$ đồng mỗi quyển, $4$ chiếc bút bi với giá $6\\,000$ đồng mỗi chiếc và một hộp bút màu có giá $58\\,000$ đồng."
+    },
+    {
+     "t": "p",
+     "text": "Hỏi Mai có đủ tiền mua tất cả các đồ dùng học tập trên không? Nếu đủ thì Mai còn lại bao nhiêu tiền? (1,5 điểm)"
+    }
+   ],
+   "points": 1.5,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "b40fe33917a4ec5db64817b634746635a93f8cc7"
+  },
+  {
+   "id": "gk1-a-c13",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "position": 13,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một sân trường hình chữ nhật có chiều dài $24$ m và chiều rộng $15$ m. Nhà trường dự định lát gạch toàn bộ sân trường bằng các viên gạch hình vuông có cạnh $50$ cm."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính chu vi và diện tích sân trường."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Biết các viên gạch được lát khít nhau, không có khe hở và không bị cắt bỏ. Hỏi cần bao nhiêu viên gạch để lát kín toàn bộ sân trường?"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "(2,0 điểm)"
+    }
+   ],
+   "points": 2,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "c8253327daa25973c16061f2c7441d39beeb40ea"
+  },
+  {
+   "id": "gk1-b-c1",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 1,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho tập hợp $B=\\{2;4;6;8;10\\}$. Khẳng định nào sau đây là đúng?"
+    }
+   ],
+   "options": [
+    "$3\\in B$",
+    "$5\\in B$",
+    "$8\\in B$",
+    "$10\\notin B$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "d949aa9f44c07ed3e60570a5791efccd614a3735"
+  },
+  {
+   "id": "gk1-b-c2",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 2,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của lũy thừa $4^3$ bằng"
+    }
+   ],
+   "options": [
+    "$12$",
+    "$16$",
+    "$48$",
+    "$64$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "f22ed7379397cf9ce3e274a7bf0146b870d9475b"
+  },
+  {
+   "id": "gk1-b-c3",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 3,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các số sau, số nào là số nguyên tố?"
+    }
+   ],
+   "options": [
+    "$19$",
+    "$21$",
+    "$25$",
+    "$27$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "0cecc0d209a69ccf37fa5c33473445f9d3b479bc"
+  },
+  {
+   "id": "gk1-b-c4",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 4,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các số sau, số nào chia hết cho cả $2$ và $5$?"
+    }
+   ],
+   "options": [
+    "$425$",
+    "$540$",
+    "$632$",
+    "$715$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "e9015c5e06f77cebec62460ef23dc09f282c2757"
+  },
+  {
+   "id": "gk1-b-c5",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 5,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số nào sau đây là ước của $54$?"
+    }
+   ],
+   "options": [
+    "$5$",
+    "$8$",
+    "$9$",
+    "$12$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "9145b409d5e25ba53a428ffc80814884326c79d9"
+  },
+  {
+   "id": "gk1-b-c6",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 6,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các số sau, số nào là bội của $8$?"
+    }
+   ],
+   "options": [
+    "$26$",
+    "$35$",
+    "$42$",
+    "$48$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "039699b28dcef42f3823a2f0f144b37ff7e110ef"
+  },
+  {
+   "id": "gk1-b-c7",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 7,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Quan sát các hình sau. Hình nào là hình lục giác đều?"
+    },
+    {
+     "t": "figure",
+     "id": "gk1-b-h1"
+    }
+   ],
+   "options": [
+    "Hình A",
+    "Hình B",
+    "Hình C",
+    "Hình D"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "992c2b52366cc997e8223a74272ecaa29448fe31"
+  },
+  {
+   "id": "gk1-b-c8",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 8,
+   "part": "Trắc nghiệm",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hình vuông $MNPQ$ có kích thước như hình vẽ. Diện tích hình vuông $MNPQ$ là"
+    },
+    {
+     "t": "figure",
+     "id": "gk1-b-h2"
+    }
+   ],
+   "options": [
+    "$14$ cm$^2$",
+    "$28$ cm",
+    "$49$ cm",
+    "$49$ cm$^2$"
+   ],
+   "gameEligible": true,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "0b9a037bf92ef0c6106e3e06a15cfbecfd1c92f3"
+  },
+  {
+   "id": "gk1-b-c9",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 9,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Thực hiện phép tính (2,25 điểm)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$185-96:12$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$45\\cdot38+45\\cdot62$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$360:\\left[90-3\\cdot(18-8)^2:5\\right]$."
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 2.25,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "36eb53d80f9918554bb62bb2096b11672414775c"
+  },
+  {
+   "id": "gk1-b-c10",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 10,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Thực hiện các yêu cầu sau (1,25 điểm)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tìm số tự nhiên $x$, biết: $5x+23=108$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm $\\text{BCNN}(24;36)$."
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 1.25,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "e960a7070ac4c840b6da740834e1ca2b95cdb2a9"
+  },
+  {
+   "id": "gk1-b-c11",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 11,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Học sinh khối $6$ của một trường THCS tham gia hoạt động ngoại khóa. Khi xếp thành các hàng, mỗi hàng $12$ học sinh hoặc mỗi hàng $18$ học sinh thì đều vừa đủ, không thừa học sinh nào. Biết số học sinh tham gia lớn hơn $100$ và nhỏ hơn $130$."
+    },
+    {
+     "t": "p",
+     "text": "Hỏi có bao nhiêu học sinh tham gia hoạt động ngoại khóa? (1,0 điểm)"
+    }
+   ],
+   "points": 1,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "6e399ce3d39733759fea1b49cdfe5f709d6c7f47"
+  },
+  {
+   "id": "gk1-b-c12",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 12,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Nhân dịp Ngày Nhà giáo Việt Nam $20/11$, bạn An mang $300\\,000$ đồng đến nhà sách để mua đồ dùng chuẩn bị làm thiệp tặng thầy cô. An mua $8$ tờ giấy màu với giá $12\\,000$ đồng mỗi tờ, $5$ cây bút trang trí với giá $9\\,000$ đồng mỗi cây và một hộp màu có giá $75\\,000$ đồng."
+    },
+    {
+     "t": "p",
+     "text": "Hỏi An có đủ tiền mua tất cả các đồ dùng trên không? Nếu đủ thì An được trả lại bao nhiêu tiền? (1,5 điểm)"
+    }
+   ],
+   "points": 1.5,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "c14883982d265e084c3884bf831abf022250501e"
+  },
+  {
+   "id": "gk1-b-c13",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "position": 13,
+   "part": "Tự luận",
+   "tag": null,
+   "chapter": null,
+   "lessonId": null,
+   "level": null,
+   "difficulty": null,
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một khu vườn hình chữ nhật có chiều dài $30$ m và chiều rộng $18$ m. Người ta dự định làm một lối đi rộng đều $2$ m sát phía trong xung quanh khu vườn. Phần đất còn lại ở giữa dùng để trồng cây."
+    },
+    {
+     "t": "figure",
+     "id": "gk1-b-h3"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính chu vi và diện tích của khu vườn."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính diện tích phần đất còn lại để trồng cây."
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "(2,0 điểm)"
+    }
+   ],
+   "points": 2,
+   "gameEligible": false,
+   "hints": [],
+   "status": "published",
+   "version": 1,
+   "texHash": "f06f615a9541c3e37b9cc01ce395cc1935eba03b"
+  },
+  {
+   "id": "kn-t6-c1-b1-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b1",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho tập hợp $A=\\{x\\in\\mathbb N\\mid x<4\\}$. Khẳng định nào sau đây đúng?"
+    }
+   ],
+   "options": [
+    "$4\\in A$",
+    "$0\\notin A$",
+    "$3\\in A$",
+    "$A=\\{1;2;3\\}$"
+   ],
+   "hints": [
+    "Liệt kê các số tự nhiên nhỏ hơn 4, nhớ rằng 0 cũng là số tự nhiên."
+   ],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c1-b1-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b1",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Gọi $B$ là tập hợp các số tự nhiên lớn hơn $5$ và không vượt quá $10$."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Viết tập hợp $B$ bằng hai cách: liệt kê các phần tử và chỉ ra tính chất đặc trưng cho các phần tử."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Điền kí hiệu $\\in$ hoặc $\\notin$ thích hợp: $5\\ \\square\\ B$; $10\\ \\square\\ B$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [
+    "“Không vượt quá 10” nghĩa là nhỏ hơn hoặc bằng 10."
+   ],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Tập hợp $B$ (liệt kê phần tử)"
+  },
+  {
+   "id": "kn-t6-c1-b1-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b1",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Gọi $C$ là tập hợp các số tự nhiên có hai chữ số mà tổng hai chữ số bằng $5$."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Viết tập hợp $C$ bằng cách liệt kê các phần tử."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tập hợp $C$ có bao nhiêu phần tử?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết tập hợp $D$ gồm các phần tử của $C$ là số chẵn."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [
+    "Xét lần lượt chữ số hàng chục từ 1 đến 5."
+   ],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số phần tử của tập hợp $C$"
+  },
+  {
+   "id": "kn-t6-c1-b2-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b2",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong số $8\\,532\\,079$, chữ số $5$ có giá trị là"
+    }
+   ],
+   "options": [
+    "$5$",
+    "$500$",
+    "$500\\,000$",
+    "$50\\,000$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c1-b2-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b2",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Viết số tự nhiên gồm $5$ triệu, $3$ trăm nghìn, $4$ nghìn và $6$ chục."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết số đó thành tổng giá trị các chữ số của nó."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số cần viết ở câu a"
+  },
+  {
+   "id": "kn-t6-c1-b2-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b2",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Đọc các số La Mã: $\\mathrm{XIV}$; $\\mathrm{XXVI}$; $\\mathrm{XXIX}$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết các số $12$; $24$; $30$ bằng số La Mã."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết số tự nhiên nhỏ nhất và số tự nhiên lớn nhất có bốn chữ số khác nhau."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số nhỏ nhất có bốn chữ số khác nhau"
+  },
+  {
+   "id": "kn-t6-c1-b3-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b3",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tập hợp các số tự nhiên $x$ thỏa mãn $7\\le x<10$ là"
+    }
+   ],
+   "options": [
+    "$\\{7;8;9;10\\}$",
+    "$\\{8;9\\}$",
+    "$\\{7;8;9\\}$",
+    "$\\{8;9;10\\}$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c1-b3-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b3",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Viết tập hợp $A=\\{x\\in\\mathbb N\\mid 12<x\\le 16\\}$ bằng cách liệt kê các phần tử."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết ba số tự nhiên liên tiếp tăng dần, trong đó số ở giữa là $a$ ($a\\in\\mathbb N^*$)."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Tập hợp $A$ (liệt kê phần tử)"
+  },
+  {
+   "id": "kn-t6-c1-b3-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b3",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Chiều cao của năm bạn trong nhóm học tập là: An $148$ cm; Bình $152$ cm; Chi $145$ cm; Dũng $150$ cm; Mai $147$ cm."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Sắp xếp các số đo chiều cao trên theo thứ tự tăng dần."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Bạn nào cao nhất? Bạn nào thấp nhất?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết tập hợp $M$ các số đo chiều cao (theo cm) lớn hơn $147$ và nhỏ hơn $152$ trong các số đo trên."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Tập hợp $M$"
+  },
+  {
+   "id": "kn-t6-c1-b4-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b4",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Khi tính $25+37+75=(25+75)+37$, ta đã sử dụng tính chất nào của phép cộng?"
+    }
+   ],
+   "options": [
+    "Chỉ tính chất giao hoán",
+    "Chỉ tính chất kết hợp",
+    "Tính chất giao hoán và tính chất kết hợp",
+    "Tính chất phân phối của phép nhân đối với phép cộng"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c1-b4-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b4",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số tự nhiên $x$ thỏa mãn $x-245=155$ là"
+    }
+   ],
+   "options": [
+    "$90$",
+    "$300$",
+    "$400$",
+    "$390$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c1-b4-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b4",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính nhanh:"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$135+360+65+40$;"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$463+318+137+82$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [
+    "Nhóm các số hạng có tổng tròn trăm."
+   ],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Kết quả câu a"
+  },
+  {
+   "id": "kn-t6-c1-b4-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b4",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một cửa hàng buổi sáng bán được $1\\,250\\,000$ đồng. Buổi chiều bán được nhiều hơn buổi sáng $380\\,000$ đồng. Buổi tối bán được ít hơn buổi chiều $520\\,000$ đồng."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Buổi chiều cửa hàng bán được bao nhiêu tiền?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Buổi tối cửa hàng bán được bao nhiêu tiền?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Cả ngày cửa hàng bán được bao nhiêu tiền?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số tiền cả ngày (đồng)"
+  },
+  {
+   "id": "kn-t6-c1-b5-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b5",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính nhanh $25\\cdot37\\cdot4$ được kết quả là"
+    }
+   ],
+   "options": [
+    "$3\\,700$",
+    "$370$",
+    "$37\\,000$",
+    "$925$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c1-b5-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b5",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính nhanh $36\\cdot47+36\\cdot53$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm số tự nhiên $x$, biết $12\\cdot x=144$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Kết quả câu a"
+  },
+  {
+   "id": "kn-t6-c1-b5-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b5",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Thư viện cần đóng $1\\,250$ quyển sách vào các thùng. Mỗi thùng chứa được nhiều nhất $48$ quyển."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Nếu xếp đầy từng thùng thì được bao nhiêu thùng đầy và còn dư bao nhiêu quyển?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Cần ít nhất bao nhiêu thùng để đóng hết số sách?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết phép chia ở câu a dưới dạng $a=b\\cdot q+r$ và nêu điều kiện của số dư $r$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số thùng ít nhất cần dùng"
+  },
+  {
+   "id": "kn-t6-c1-b6-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b6",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Viết gọn tích $5\\cdot5\\cdot5\\cdot5$ dưới dạng lũy thừa được"
+    }
+   ],
+   "options": [
+    "$4^5$",
+    "$5^4$",
+    "$5\\cdot4$",
+    "$5^5$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c1-b6-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b6",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính $2^5$; $3^4$; $10^3$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết kết quả dưới dạng một lũy thừa: $7^3\\cdot7^5$; $\\ a^9:a^4$ ($a\\neq0$)."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Giá trị của $3^4$"
+  },
+  {
+   "id": "kn-t6-c1-b6-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b6",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "So sánh $2^3$ và $3^2$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm số tự nhiên $n$, biết $2^n=64$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Một tế bào cứ sau mỗi giờ lại phân chia thành $2$ tế bào. Hỏi sau $5$ giờ, từ $1$ tế bào ban đầu có bao nhiêu tế bào? Viết kết quả dưới dạng lũy thừa rồi tính."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số tế bào sau 5 giờ"
+  },
+  {
+   "id": "kn-t6-c1-b7-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b7",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của biểu thức $20-2\\cdot3^2$ là"
+    }
+   ],
+   "options": [
+    "$162$",
+    "$2$",
+    "$196$",
+    "$14$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c1-b7-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b7",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Với biểu thức có các dấu ngoặc, thứ tự thực hiện các phép tính là"
+    }
+   ],
+   "options": [
+    "$(\\ )\\to[\\ ]\\to\\{\\ \\}$",
+    "$\\{\\ \\}\\to[\\ ]\\to(\\ )$",
+    "$[\\ ]\\to(\\ )\\to\\{\\ \\}$",
+    "$(\\ )\\to\\{\\ \\}\\to[\\ ]$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c1-b7-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b7",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính:"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$5\\cdot2^3-18:3^2$;"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$80-[130-(12-4)^2]$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Kết quả câu b"
+  },
+  {
+   "id": "kn-t6-c1-b7-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 1,
+   "lessonId": "t6-c1-b7",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tìm số tự nhiên $x$, biết $3\\cdot x+15=60$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm số tự nhiên $x$, biết $2\\cdot(x-5)=4^2$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Bạn Minh mua $3$ quyển vở, mỗi quyển giá $12\\,000$ đồng và $2$ chiếc bút, mỗi chiếc giá $8\\,000$ đồng. Minh đưa cho cô bán hàng $100\\,000$ đồng. Viết biểu thức tính số tiền Minh được trả lại rồi tính."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số tiền Minh được trả lại (đồng)"
+  },
+  {
+   "id": "kn-t6-c2-b8-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b8",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tổng nào sau đây chia hết cho $7$?"
+    }
+   ],
+   "options": [
+    "$14+21$",
+    "$14+20$",
+    "$21+15$",
+    "$35+12$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c2-b8-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b8",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Viết tập hợp $\\text{Ư}(12)$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết tập hợp các bội của $6$ nhỏ hơn $40$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Tập hợp $\\text{Ư}(12)$"
+  },
+  {
+   "id": "kn-t6-c2-b8-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b8",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Không tính tổng, giải thích vì sao $36+48+60$ chia hết cho $12$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm $x\\in\\{15;18;21;24\\}$ để $45+x$ chia hết cho $9$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Lớp có $24$ học sinh được chia đều thành các nhóm, mỗi nhóm có nhiều hơn $2$ và ít hơn $10$ bạn. Mỗi nhóm có thể có bao nhiêu bạn?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Các số bạn mỗi nhóm có thể có (câu c)"
+  },
+  {
+   "id": "kn-t6-c2-b9-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b9",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số nào sau đây chia hết cho $9$?"
+    }
+   ],
+   "options": [
+    "$1\\,234$",
+    "$2\\,025$",
+    "$3\\,012$",
+    "$4\\,105$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c2-b9-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b9",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho các số $1\\,230$; $2\\,345$; $4\\,512$; $6\\,075$."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Số nào chia hết cho $2$? Số nào chia hết cho $5$?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Số nào chia hết cho cả $3$ và $5$? Giải thích."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Các số chia hết cho cả 3 và 5"
+  },
+  {
+   "id": "kn-t6-c2-b9-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b9",
+   "difficulty": "nang-cao",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tìm tất cả các chữ số thích hợp thay cho dấu $*$ để số $\\overline{37*}$ chia hết cho $3$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm số tự nhiên lớn nhất có ba chữ số khác nhau chia hết cho cả $2$, $5$ và $9$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số cần tìm ở câu b"
+  },
+  {
+   "id": "kn-t6-c2-b10-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b10",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Kết quả phân tích số $60$ ra thừa số nguyên tố là"
+    }
+   ],
+   "options": [
+    "$60=2\\cdot30$",
+    "$60=2^2\\cdot3\\cdot5$",
+    "$60=4\\cdot15$",
+    "$60=2\\cdot3\\cdot10$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c2-b10-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b10",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Trong các số $2$; $9$; $11$; $15$; $23$; $27$, số nào là số nguyên tố?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Phân tích số $120$ ra thừa số nguyên tố."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Các số nguyên tố trong câu a"
+  },
+  {
+   "id": "kn-t6-c2-b10-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b10",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Phân tích số $84$ ra thừa số nguyên tố."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết tập hợp các ước nguyên tố của $84$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Bác Ba muốn trồng $84$ cây giống thành các hàng, mỗi hàng có số cây như nhau và số hàng là một số nguyên tố. Bác có thể trồng thành mấy hàng? Khi đó mỗi hàng có bao nhiêu cây?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Tập hợp các ước nguyên tố của $84$"
+  },
+  {
+   "id": "kn-t6-c2-b11-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b11",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Hai số nào sau đây là hai số nguyên tố cùng nhau?"
+    }
+   ],
+   "options": [
+    "$12$ và $18$",
+    "$9$ và $16$",
+    "$15$ và $25$",
+    "$14$ và $21$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c2-b11-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b11",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Viết các tập hợp $\\text{Ư}(18)$, $\\text{Ư}(24)$ rồi tìm $\\text{ƯC}(18,24)$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm $\\text{ƯCLN}(18,24)$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "$\\text{ƯC}(18,24)$"
+  },
+  {
+   "id": "kn-t6-c2-b11-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b11",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Lớp 6A có $24$ bạn nam và $18$ bạn nữ. Cô giáo muốn chia cả lớp thành các nhóm sao cho số bạn nam ở các nhóm bằng nhau và số bạn nữ ở các nhóm cũng bằng nhau."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Có thể chia được nhiều nhất bao nhiêu nhóm?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Khi đó mỗi nhóm có bao nhiêu bạn nam, bao nhiêu bạn nữ?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số nhóm nhiều nhất"
+  },
+  {
+   "id": "kn-t6-c2-b12-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b12",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tập hợp các bội chung của $4$ và $6$ nhỏ hơn $30$ là"
+    }
+   ],
+   "options": [
+    "$\\{0;12;24\\}$",
+    "$\\{12;24\\}$",
+    "$\\{0;6;12;18;24\\}$",
+    "$\\{24\\}$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c2-b12-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b12",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tìm $\\text{BCNN}(12,30)$ bằng cách phân tích các số ra thừa số nguyên tố."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết tập hợp các bội chung của $12$ và $30$ nhỏ hơn $200$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "$\\text{BCNN}(12,30)$"
+  },
+  {
+   "id": "kn-t6-c2-b12-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 2,
+   "lessonId": "t6-c2-b12",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Học sinh khối 6 của một trường khi xếp hàng $10$, hàng $12$ hay hàng $15$ đều vừa đủ, không thừa ai. Biết số học sinh khối 6 trong khoảng từ $150$ đến $200$. Tính số học sinh khối 6 của trường."
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số học sinh khối 6"
+  },
+  {
+   "id": "kn-t6-c4-b18-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b18",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tam giác đều là tam giác có"
+    }
+   ],
+   "options": [
+    "ba cạnh bằng nhau và ba góc bằng nhau",
+    "ba cạnh bằng nhau nhưng ba góc khác nhau",
+    "chỉ hai cạnh bằng nhau",
+    "ba góc vuông"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c4-b18-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b18",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Hình lục giác đều có bao nhiêu đường chéo chính?"
+    }
+   ],
+   "options": [
+    "$2$",
+    "$3$",
+    "$6$",
+    "$9$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c4-b18-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b18",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hình vuông $ABCD$ có cạnh $6$ cm."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Nêu các đặc điểm về cạnh, góc và đường chéo của hình vuông $ABCD$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính chu vi hình vuông $ABCD$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Chu vi hình vuông (cm)"
+  },
+  {
+   "id": "kn-t6-c4-b18-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b18",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Hình lục giác đều $ABCDEF$ được ghép từ $6$ tam giác đều chung đỉnh $O$ (tâm của lục giác). Mỗi tam giác đều có cạnh $4$ cm. Đường chéo chính $AD$ đi qua tâm $O$."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính độ dài mỗi cạnh của hình lục giác đều."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính chu vi hình lục giác đều."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính độ dài đường chéo chính $AD$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Kể tên các tam giác đều có đỉnh $O$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Độ dài đường chéo chính $AD$ (cm)"
+  },
+  {
+   "id": "kn-t6-c4-b19-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b19",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các hình sau, hình nào luôn có hai đường chéo bằng nhau?"
+    }
+   ],
+   "options": [
+    "Hình bình hành",
+    "Hình thoi",
+    "Hình chữ nhật",
+    "Hình thang bất kì"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c4-b19-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b19",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Khẳng định nào sau đây đúng với mọi hình thoi?"
+    }
+   ],
+   "options": [
+    "Bốn góc bằng nhau",
+    "Hai đường chéo vuông góc với nhau",
+    "Hai đường chéo bằng nhau",
+    "Chỉ có hai cạnh bằng nhau"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c4-b19-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b19",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hình chữ nhật $ABCD$ có $AB=8$ cm, $BC=5$ cm."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính độ dài các cạnh $CD$ và $AD$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Nêu đặc điểm về góc và đường chéo của hình chữ nhật."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Độ dài $CD$ (cm)"
+  },
+  {
+   "id": "kn-t6-c4-b19-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b19",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hình bình hành $MNPQ$ có $MN=7$ cm, $NP=4$ cm. Hai đường chéo $MP$ và $NQ$ cắt nhau tại $O$, biết $MP=10$ cm."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính độ dài các cạnh $PQ$ và $MQ$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính độ dài $OM$ và $OP$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính chu vi hình bình hành $MNPQ$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Chu vi hình bình hành $MNPQ$ (cm)"
+  },
+  {
+   "id": "kn-t6-c4-b20-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b20",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Diện tích hình chữ nhật có chiều dài $12$ cm, chiều rộng $5$ cm là"
+    }
+   ],
+   "options": [
+    "$34\\ \\text{cm}^2$",
+    "$60\\ \\text{cm}^2$",
+    "$17\\ \\text{cm}^2$",
+    "$60\\ \\text{cm}$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c4-b20-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b20",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Hình thoi có độ dài hai đường chéo là $6$ cm và $8$ cm. Diện tích hình thoi là"
+    }
+   ],
+   "options": [
+    "$48\\ \\text{cm}^2$",
+    "$24\\ \\text{cm}^2$",
+    "$14\\ \\text{cm}^2$",
+    "$28\\ \\text{cm}^2$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c4-b20-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b20",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một hình bình hành có độ dài một cạnh là $10$ cm và chiều cao tương ứng với cạnh đó là $6$ cm; cạnh còn lại dài $7$ cm."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính diện tích hình bình hành."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính chu vi hình bình hành."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Diện tích hình bình hành ($\\text{cm}^2$)"
+  },
+  {
+   "id": "kn-t6-c4-b20-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 4,
+   "lessonId": "t6-c4-b20",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một mảnh vườn hình chữ nhật có chiều dài $25$ m, chiều rộng $16$ m."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính diện tích mảnh vườn."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Người ta rào xung quanh vườn, chừa một lối vào rộng $3$ m không rào. Tính chiều dài hàng rào."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Trong vườn có một bồn hoa hình thoi với hai đường chéo dài $4$ m và $6$ m. Tính diện tích phần đất còn lại để trồng rau."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Diện tích phần trồng rau ($\\text{m}^2$)"
+  },
+  {
+   "id": "kn-t6-c3-b13-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số nào sau đây là \\textbf{số nguyên âm}?"
+    }
+   ],
+   "options": [
+    "$0$",
+    "$5$",
+    "$-7$",
+    "$12$"
+   ],
+   "hints": [
+    "Số nguyên âm có dấu “−” đứng trước."
+   ],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b13-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Khẳng định nào sau đây \\textbf{đúng}?"
+    }
+   ],
+   "options": [
+    "$-5>-2$",
+    "$-3<-8$",
+    "$-4<1$",
+    "$0<-1$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b13-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho các số nguyên: $3;\\ -5;\\ 0;\\ -1;\\ 7;\\ -9$."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Sắp xếp các số trên theo thứ tự tăng dần."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Trong các số trên, số nào là số nguyên âm lớn nhất?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số nguyên âm lớn nhất"
+  },
+  {
+   "id": "kn-t6-c3-b13-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Nhiệt độ lúc $6$ giờ sáng tại bốn điểm đo $A, B, C, D$ lần lượt là $4^\\circ\\mathrm{C};\\ -6^\\circ\\mathrm{C};\\ 0^\\circ\\mathrm{C};\\ -2^\\circ\\mathrm{C}$."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Điểm đo nào lạnh nhất?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Sắp xếp các nhiệt độ trên theo thứ tự tăng dần."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Trên trục số, điểm biểu diễn nhiệt độ tại $B$ nằm bên nào điểm $0$ và cách điểm $0$ bao nhiêu đơn vị?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Có bao nhiêu số nguyên $x$ thỏa mãn: nhiệt độ tại $B$ $<x<$ nhiệt độ tại $D$?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Số các số nguyên $x$ ở câu d"
+  },
+  {
+   "id": "kn-t6-c3-b14-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Kết quả của phép tính $(-12)+(-8)$ là"
+    }
+   ],
+   "options": [
+    "$20$",
+    "$-20$",
+    "$-4$",
+    "$4$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b14-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số đối của $-15$ là"
+    }
+   ],
+   "options": [
+    "$-15$",
+    "$0$",
+    "$15$",
+    "$-51$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b14-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính:"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$(-25)+18$;"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$14-(-9)$;"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$(-7)-12$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Kết quả câu b"
+  },
+  {
+   "id": "kn-t6-c3-b14-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một tàu ngầm đang ở độ cao $-45$ m so với mực nước biển (tức là $45$ m dưới mực nước biển)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tàu nổi lên $18$ m. Tính độ cao mới của tàu."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Sau đó tàu lặn xuống thêm $30$ m. Tính độ cao của tàu lúc này."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "So với vị trí ban đầu, lúc này tàu cao hơn hay thấp hơn bao nhiêu mét?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Tàu thấp hơn vị trí ban đầu bao nhiêu mét"
+  },
+  {
+   "id": "kn-t6-c3-b15-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b15",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bỏ dấu ngoặc trong biểu thức $15-(a-b+7)$ ta được"
+    }
+   ],
+   "options": [
+    "$15-a+b-7$",
+    "$15-a-b+7$",
+    "$15+a-b-7$",
+    "$15-a+b+7$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b15-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b15",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của biểu thức $(-28)+(28-37)$ là"
+    }
+   ],
+   "options": [
+    "$37$",
+    "$-93$",
+    "$-37$",
+    "$19$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b15-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b15",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính hợp lí:"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$(135-49)-135$;"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$(-56)-(44-100)$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Kết quả câu b"
+  },
+  {
+   "id": "kn-t6-c3-b15-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b15",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tìm số nguyên $x$, biết $25-(x+10)=-7$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính $A=(372-195)-(372+5)$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Cho $a=-12$. Tính $B=(a+30)-(a-20)$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Giá trị của $x$ ở câu a"
+  },
+  {
+   "id": "kn-t6-c3-b16-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b16",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tích $(-6)\\cdot7$ bằng"
+    }
+   ],
+   "options": [
+    "$42$",
+    "$1$",
+    "$-13$",
+    "$-42$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b16-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b16",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của tích $(-2)\\cdot(-3)\\cdot(-5)\\cdot4$ là"
+    }
+   ],
+   "options": [
+    "$120$",
+    "$-120$",
+    "$-30$",
+    "$30$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b16-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b16",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tính (hợp lí nếu có thể):"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$(-15)\\cdot(-4)$;"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$(-25)\\cdot8\\cdot(-4)$;"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$13\\cdot(-7)+13\\cdot(-3)$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Kết quả câu c"
+  },
+  {
+   "id": "kn-t6-c3-b16-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b16",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một cửa hàng ghi kết quả bán hàng như sau: mỗi chiếc áo bán ra lãi $25$ nghìn đồng (ghi là $+25$), mỗi chiếc quần bán ra lỗ $10$ nghìn đồng (ghi là $-10$)."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Ngày thứ nhất cửa hàng bán $8$ chiếc quần. Viết phép nhân số nguyên biểu thị kết quả bán quần và tính kết quả đó."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Ngày thứ nhất cửa hàng còn bán được $12$ chiếc áo. Tính kết quả bán hàng cả ngày."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Ngày thứ hai cửa hàng bán $5$ chiếc áo và $15$ chiếc quần. Ngày thứ hai cửa hàng lãi hay lỗ, bao nhiêu nghìn đồng?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Kết quả ngày thứ hai (nghìn đồng, lỗ ghi số âm)"
+  },
+  {
+   "id": "kn-t6-c3-b17-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b17",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Kết quả của phép chia $(-72):9$ là"
+    }
+   ],
+   "options": [
+    "$-8$",
+    "$8$",
+    "$-63$",
+    "$-81$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b17-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b17",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tập hợp tất cả các ước của $-6$ là"
+    }
+   ],
+   "options": [
+    "$\\{1;2;3;6\\}$",
+    "$\\{-1;-2;-3;-6\\}$",
+    "$\\{-6;-3;-2;-1;1;2;3;6\\}$",
+    "$\\{0;1;2;3;6\\}$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c3-b17-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b17",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tìm số nguyên $x$, biết $x\\cdot(-4)=36$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Viết tất cả các bội của $-5$ lớn hơn $-20$ và nhỏ hơn $15$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Giá trị của $x$ ở câu a"
+  },
+  {
+   "id": "kn-t6-c3-b17-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 3,
+   "lessonId": "t6-c3-b17",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tìm tất cả các ước của $8$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm các số nguyên $x$ là bội của $3$ và $-10<x<10$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tìm các số nguyên $n$ sao cho $n+2$ là ước của $5$."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Tập hợp các giá trị của $n$ ở câu c (viết dạng $\\{\\ldots\\}$)"
+  },
+  {
+   "id": "kn-t6-c5-b21-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Hình nào sau đây \\textbf{không có} trục đối xứng?"
+    }
+   ],
+   "options": [
+    "Hình vuông",
+    "Hình bình hành (không phải hình chữ nhật, hình thoi)",
+    "Tam giác đều",
+    "Hình thang cân"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c5-b21-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Lục giác đều có bao nhiêu trục đối xứng?"
+    }
+   ],
+   "options": [
+    "$3$",
+    "$4$",
+    "$6$",
+    "$12$"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c5-b21-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho các hình: hình chữ nhật (không phải hình vuông), tam giác đều, hình thoi (không phải hình vuông), hình tròn."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Hình nào có đúng $2$ trục đối xứng?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Hình nào có vô số trục đối xứng?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính tổng số trục đối xứng của hình chữ nhật và tam giác đều."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Tổng số trục đối xứng ở câu c"
+  },
+  {
+   "id": "kn-t6-c5-b21-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hình chữ nhật $ABCD$ có $AB=8$ cm, $BC=5$ cm."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Hình chữ nhật $ABCD$ có bao nhiêu trục đối xứng? Mô tả các trục đối xứng đó."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Đường thẳng $AC$ có phải là trục đối xứng của hình chữ nhật $ABCD$ không? Vì sao?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Gấp hình chữ nhật theo trục đối xứng đi qua trung điểm của $AB$ và $CD$, ta được hai hình chữ nhật nhỏ chồng khít nhau. Tính chu vi mỗi hình chữ nhật nhỏ."
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Chu vi mỗi hình chữ nhật nhỏ (cm)"
+  },
+  {
+   "id": "kn-t6-c5-b22-c1",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Hình nào sau đây \\textbf{không có} tâm đối xứng?"
+    }
+   ],
+   "options": [
+    "Hình vuông",
+    "Hình tròn",
+    "Hình thang cân",
+    "Lục giác đều"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c5-b22-c2",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tâm đối xứng của hình thoi $ABCD$ là"
+    }
+   ],
+   "options": [
+    "đỉnh $A$",
+    "trung điểm của cạnh $AB$",
+    "giao điểm của hai đường chéo",
+    "hình thoi không có tâm đối xứng"
+   ],
+   "hints": [],
+   "version": 1,
+   "status": "draft",
+   "gameEligible": true
+  },
+  {
+   "id": "kn-t6-c5-b22-c3",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "difficulty": "co-ban",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Đoạn thẳng $AB$ dài $12$ cm có tâm đối xứng là điểm $O$. Điểm $O$ là điểm nào của đoạn thẳng $AB$? Tính độ dài $OA$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Trong các hình: tam giác đều, hình chữ nhật, hình thang cân, hình nào vừa có trục đối xứng vừa có tâm đối xứng?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 3,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Độ dài $OA$ (cm)"
+  },
+  {
+   "id": "kn-t6-c5-b22-c4",
+   "source": null,
+   "origin": "tro-ly",
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "difficulty": "van-dung",
+   "level": null,
+   "part": null,
+   "tag": "kiem-tra-nhanh",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho hình bình hành $ABCD$ (không phải hình chữ nhật, hình thoi) có hai đường chéo $AC=10$ cm, $BD=16$ cm cắt nhau tại $O$."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Điểm $O$ có phải là tâm đối xứng của hình bình hành $ABCD$ không? Vì sao?"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Tính độ dài $OA$ và $OB$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Hình bình hành $ABCD$ có trục đối xứng không?"
+       }
+      ]
+     ]
+    }
+   ],
+   "hints": [],
+   "points": 5,
+   "version": 1,
+   "status": "draft",
+   "gameEligible": false,
+   "finalLabel": "Độ dài $OB$ (cm)"
+  }
+ ]
+}

@@ -1,0 +1,838 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c2-b9",
+  "kind": "lesson",
+  "chapterId": "chuong-2",
+  "number": 9,
+  "title": "Dấu hiệu chia hết cho 2, 5, 9 và 3",
+  "kicker": "Chương II · Bài 9 · Kiến thức cần nhớ",
+  "chips": [
+   "Chia hết cho 2 và 5",
+   "Chia hết cho 9 và 3",
+   "Kết hợp dấu hiệu",
+   "Vận dụng"
+  ],
+  "source": "Chương 2/T6-C2-B9.tex",
+  "parts": [
+   {
+    "title": "Dấu hiệu chia hết cho 2 và cho 5",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Dấu hiệu chia hết cho 2",
+        "children": [
+         {
+          "t": "p",
+          "text": "Các số có chữ số tận cùng là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0;\\ 2;\\ 4;\\ 6;\\ 8$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "thì chia hết cho $2$ và chỉ những số đó mới chia hết cho $2$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$124\\vdots2;\\quad 370\\vdots2$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì chữ số tận cùng của $124$ là $4$, của $370$ là $0$."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các số có chữ số tận cùng là $1$, $3$, $5$, $7$, $9$ không chia hết cho $2$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Dấu hiệu chia hết cho 5",
+        "children": [
+         {
+          "t": "p",
+          "text": "Các số có chữ số tận cùng là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0\\text{ hoặc }5$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "thì chia hết cho $5$ và chỉ những số đó mới chia hết cho $5$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$235\\vdots5;\\quad 480\\vdots5$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì chữ số tận cùng của $235$ là $5$, của $480$ là $0$."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Một số không có chữ số tận cùng là $0$ hoặc $5$ thì không chia hết cho $5$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Kết hợp dấu hiệu chia hết cho 2 và 5",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Nhận xét",
+      "title": "Chia hết đồng thời cho 2 và 5",
+      "children": [
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Chia hết cho cả 2 và 5",
+          "children": [
+           {
+            "t": "p",
+            "text": "Chữ số tận cùng là:"
+           },
+           {
+            "t": "math",
+            "tex": "\\boxed{0}"
+           },
+           {
+            "t": "p",
+            "text": "Ví dụ: $120$, $350$, $480$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Chia hết cho 2, không chia hết cho 5",
+          "children": [
+           {
+            "t": "p",
+            "text": "Chữ số tận cùng là:"
+           },
+           {
+            "t": "math",
+            "tex": "\\boxed{2;\\ 4;\\ 6;\\ 8}"
+           },
+           {
+            "t": "p",
+            "text": "Ví dụ: $142$, $236$, $418$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ"
+       },
+       {
+        "t": "p",
+        "text": "Trong các số $125;\\ 230;\\ 346;\\ 500;\\ 672$, các số chia hết cho cả $2$ và $5$ là:"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$230;\\quad500$"
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một số chia hết cho cả $2$ và $5$ khi và chỉ khi chữ số tận cùng là $0$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Dấu hiệu chia hết cho 9 và cho 3",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Dấu hiệu chia hết cho 9",
+        "children": [
+         {
+          "t": "p",
+          "text": "Các số có tổng các chữ số chia hết cho $9$ thì chia hết cho $9$ và chỉ những số đó mới chia hết cho $9$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Xét số $4\\,536$."
+         },
+         {
+          "t": "p",
+          "text": "Tổng các chữ số là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4+5+3+6=18$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì $18\\vdots9$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4\\,536\\vdots9$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Để xét tính chia hết cho $9$, chỉ cần tính tổng các chữ số của số đã cho."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Dấu hiệu chia hết cho 3",
+        "children": [
+         {
+          "t": "p",
+          "text": "Các số có tổng các chữ số chia hết cho $3$ thì chia hết cho $3$ và chỉ những số đó mới chia hết cho $3$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Xét số $2\\,457$."
+         },
+         {
+          "t": "p",
+          "text": "Tổng các chữ số là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2+4+5+7=18$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì $18\\vdots3$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2\\,457\\vdots3$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Để xét tính chia hết cho $3$, chỉ cần kiểm tra tổng các chữ số có chia hết cho $3$ hay không."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phân biệt dấu hiệu chia hết cho 9 và 3",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Nhận xét",
+      "title": "Mối quan hệ giữa 9 và 3",
+      "children": [
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$a\\vdots9\\ \\Rightarrow\\ a\\vdots3$"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Chiều ngược lại không phải lúc nào cũng đúng."
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ"
+       },
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Số 729",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tổng chữ số:"
+           },
+           {
+            "t": "math",
+            "tex": "7+2+9=18."
+           },
+           {
+            "t": "p",
+            "text": "Vì $18\\vdots9$ nên $729$ chia hết cho cả $9$ và $3$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Số 123",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tổng chữ số:"
+           },
+           {
+            "t": "math",
+            "tex": "1+2+3=6."
+           },
+           {
+            "t": "p",
+            "text": "Vì $6\\vdots3$ nhưng $6$ không chia hết cho $9$ nên $123$ chia hết cho $3$ nhưng không chia hết cho $9$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Mọi số chia hết cho $9$ đều chia hết cho $3$; một số chia hết cho $3$ có thể không chia hết cho $9$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bảng tổng hợp bốn dấu hiệu",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Tổng hợp",
+      "title": "Nhận biết nhanh tính chia hết",
+      "children": [
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Số chia"
+          },
+          {
+           "text": "Dấu hiệu nhận biết"
+          },
+          {
+           "text": "Ví dụ"
+          }
+         ],
+         [
+          {
+           "text": "$2$"
+          },
+          {
+           "text": "Tận cùng $0;2;4;6;8$"
+          },
+          {
+           "text": "$146$"
+          }
+         ],
+         [
+          {
+           "text": "$5$"
+          },
+          {
+           "text": "Tận cùng $0$ hoặc $5$"
+          },
+          {
+           "text": "$275$"
+          }
+         ],
+         [
+          {
+           "text": "$9$"
+          },
+          {
+           "text": "Tổng chữ số chia hết cho $9$"
+          },
+          {
+           "text": "$729$"
+          }
+         ],
+         [
+          {
+           "text": "$3$"
+          },
+          {
+           "text": "Tổng chữ số chia hết cho $3$"
+          },
+          {
+           "text": "$123$"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Dấu hiệu chia hết cho $2$ và $5$ phụ thuộc vào chữ số tận cùng; dấu hiệu chia hết cho $9$ và $3$ phụ thuộc vào tổng các chữ số."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán vận dụng",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Chọn số thỏa mãn",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho các số:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$135;\\ 246;\\ 720;\\ 905;\\ 1\\,008$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Tìm các số chia hết cho cả $2$ và $5$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Số chia hết cho cả $2$ và $5$ phải có chữ số tận cùng là $0$."
+         },
+         {
+          "t": "p",
+          "text": "Vậy số cần tìm là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$720$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Điền chữ số thích hợp",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm chữ số $x$ để số $\\overline{45x}$ chia hết cho $9$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Tổng các chữ số là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4+5+x=9+x$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì $x$ là chữ số nên $0\\le x\\le9$."
+         },
+         {
+          "t": "p",
+          "text": "Để $9+x$ chia hết cho $9$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x=0\\text{ hoặc }x=9$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 3",
+        "title": "Chia hết cho nhiều số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm chữ số $x$ để số $\\overline{36x}$ chia hết cho cả $2$, $3$ và $5$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Vì $\\overline{36x}$ chia hết cho cả $2$ và $5$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x=0$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Khi đó tổng các chữ số là:"
+         },
+         {
+          "t": "math",
+          "tex": "3+6+0=9."
+         },
+         {
+          "t": "p",
+          "text": "Vì $9\\vdots3$ nên $x=0$ thỏa mãn."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 4",
+        "title": "Chia hết cho 3, không cho 9",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm các chữ số $x$ để số $\\overline{24x}$ chia hết cho $3$ nhưng không chia hết cho $9$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Tổng các chữ số là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2+4+x=6+x$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Để $6+x$ chia hết cho $3$ thì:"
+         },
+         {
+          "t": "math",
+          "tex": "x\\in\\{0;3;6;9\\}."
+         },
+         {
+          "t": "p",
+          "text": "Loại $x=3$ vì $6+3=9$ chia hết cho $9$."
+         },
+         {
+          "t": "p",
+          "text": "Vậy:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x\\in\\{0;6;9\\}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Chia hết cho 2",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0;\\ 2;\\ 4;\\ 6;\\ 8$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Xét chữ số tận cùng."
+         }
+        ],
+        "n": 2
+       },
+       {
+        "t": "tip",
+        "title": "Chia hết cho 5",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0\\text{ hoặc }5$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Xét chữ số tận cùng."
+         }
+        ],
+        "n": 5
+       },
+       {
+        "t": "tip",
+        "title": "Chia hết cho 9 và 3",
+        "children": [
+         {
+          "t": "p",
+          "text": "Xét tổng các chữ số."
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Tổng chia hết cho $9$: số chia hết cho $9$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tổng chia hết cho $3$: số chia hết cho $3$."
+            }
+           ]
+          ]
+         }
+        ],
+        "n": 9
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Chia hết cho 2 và 5",
+        "text": "Số có chữ số tận cùng là $0$ chia hết cho cả $2$ và $5$."
+       },
+       {
+        "label": "Chia hết cho 9 và 3",
+        "text": "Số chia hết cho $9$ luôn chia hết cho $3$, nhưng chiều ngược lại không luôn đúng."
+       },
+       {
+        "label": "Điền chữ số",
+        "text": "Khi tìm chữ số chưa biết, luôn kiểm tra điều kiện chữ số thuộc từ $0$ đến $9$."
+       },
+       {
+        "label": "Kết hợp dấu hiệu",
+        "text": "Một số chia hết cho nhiều số khi thỏa mãn đồng thời từng dấu hiệu tương ứng."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "1d438e81acb3f4e0a9bd375900f51efbc5dc80cf",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

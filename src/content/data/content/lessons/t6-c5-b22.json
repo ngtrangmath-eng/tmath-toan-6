@@ -1,0 +1,459 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c5-b22",
+  "kind": "lesson",
+  "chapterId": "chuong-5",
+  "number": 22,
+  "title": "Hình có tâm đối xứng",
+  "kicker": "Toán 6 · Chương V · Bài 22",
+  "chips": [
+   "Khái niệm",
+   "Nhận biết tâm đối xứng",
+   "Các hình phẳng",
+   "Ghi nhớ nhanh"
+  ],
+  "source": "Chương 5/T6-C5-B22.tex",
+  "parts": [
+   {
+    "title": "Khái niệm tâm đối xứng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Hình có tâm đối xứng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một hình được gọi là \\textbf{hình có tâm đối xứng} nếu khi quay hình đó nửa vòng quanh một điểm $O$, ta được hình chồng khít với chính nó."
+         },
+         {
+          "t": "p",
+          "text": "Điểm $O$ được gọi là \\textbf{tâm đối xứng} của hình."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Quay nửa vòng quanh }O \\Rightarrow\\text{ chồng khít}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h1"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hình bình hành $ABCD$ có tâm đối xứng là điểm $O$, giao điểm của hai đường chéo."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Cách nhận biết tâm đối xứng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Để nhận biết một hình có tâm đối xứng hay không, ta thực hiện:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Bước 1: Quan sát hình và dự đoán một điểm $O$ có thể là tâm đối xứng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Bước 2: Tưởng tượng quay hình nửa vòng quanh điểm $O$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Bước 3: Kiểm tra hình sau khi quay có chồng khít với hình ban đầu hay không."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Hình chữ nhật có tâm đối xứng tại giao điểm hai đường chéo."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hình tròn có tâm đối xứng chính là tâm của hình tròn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tam giác đều không có tâm đối xứng."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Một điểm chỉ là tâm đối xứng khi \\textbf{toàn bộ hình} chồng khít với chính nó sau khi quay nửa vòng quanh điểm ấy."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tâm đối xứng của đoạn thẳng và hình tròn",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Đoạn thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "\\textbf{Trung điểm} của một đoạn thẳng là tâm đối xứng của đoạn thẳng đó."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h2"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$OA=OB$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu $O$ là trung điểm của đoạn thẳng $AB$ thì $O$ là tâm đối xứng của đoạn thẳng $AB$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình tròn",
+        "children": [
+         {
+          "t": "p",
+          "text": "\\textbf{Tâm hình tròn} chính là tâm đối xứng của hình tròn đó."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h3"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$O\\text{ là tâm đối xứng}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hình tròn có một tâm đối xứng là điểm chính giữa hình tròn."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tâm đối xứng của một số tứ giác",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình bình hành",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h4"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Giao điểm của hai đường chéo là \\textbf{tâm đối xứng} của hình bình hành."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình chữ nhật",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h5"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Giao điểm của hai đường chéo là \\textbf{tâm đối xứng} của hình chữ nhật."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình thoi",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h6"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Giao điểm của hai đường chéo là \\textbf{tâm đối xứng} của hình thoi."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình vuông",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h7"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Giao điểm của hai đường chéo là \\textbf{tâm đối xứng} của hình vuông."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Lục giác đều và các hình không có tâm đối xứng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Lục giác đều",
+        "children": [
+         {
+          "t": "p",
+          "text": "Lục giác đều có tâm đối xứng tại giao điểm của các đường chéo chính."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h8"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ba đường chéo nối các cặp đỉnh đối diện của lục giác đều cùng đi qua tâm đối xứng $O$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Hình không có tâm",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tam giác đều"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h9"
+         },
+         {
+          "t": "subtitle",
+          "text": "Hình thang cân"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b22-h10"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Tam giác đều và hình thang cân} không có tâm đối xứng vì không chồng khít với chính nó khi quay nửa vòng quanh một điểm."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Các hình có tâm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Đoạn thẳng, hình tròn, hình bình hành, hình chữ nhật, hình thoi, hình vuông và lục giác đều."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Các hình không có tâm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tam giác đều và hình thang cân không có tâm đối xứng."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Cách nhận biết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tưởng tượng quay hình nửa vòng quanh điểm đang xét. Hình chồng khít thì điểm đó là tâm đối xứng."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Vị trí tâm",
+        "text": "Đoạn thẳng: trung điểm; hình tròn: tâm hình tròn; các hình bình hành, chữ nhật, thoi, vuông: giao điểm hai đường chéo; lục giác đều: giao điểm các đường chéo chính."
+       },
+       {
+        "label": "Phân biệt",
+        "text": "Hình bình hành thông thường có tâm đối xứng nhưng không có trục đối xứng. Hình chữ nhật, hình thoi, hình vuông và hình tròn có cả tâm và trục đối xứng."
+       },
+       {
+        "label": "Trong thực tế",
+        "text": "Một số chữ in hoa như H, N, O, X (tùy kiểu chữ) và họa tiết cân đối có thể có tâm đối xứng. Cần quan sát hình cụ thể để kết luận."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "5aca8a061ca2510a29b781a19a3fbf7fd5d12536",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

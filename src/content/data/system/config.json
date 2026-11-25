@@ -1,0 +1,47 @@
+{
+ "schema": 3,
+ "kind": "config",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "app": "TMath",
+  "textFormat": "latex",
+  "render": {
+   "math": {
+    "engine": "mathjax",
+    "version": "3.2.2",
+    "inline": [
+     [
+      "$",
+      "$"
+     ],
+     [
+      "\\(",
+      "\\)"
+     ]
+    ],
+    "display": [
+     [
+      "$$",
+      "$$"
+     ],
+     [
+      "\\[",
+      "\\]"
+     ]
+    ]
+   },
+   "figures": {
+    "engine": "tikzjax",
+    "package": "@drgrice1/tikzjax",
+    "version": "1.0.0-beta24"
+   }
+  },
+  "assets": {
+   "folder": "content/assets",
+   "imageUrl": "https://lh3.googleusercontent.com/d/{driveId}"
+  },
+  "timezone": "Asia/Ho_Chi_Minh",
+  "schoolYear": "2026-2027"
+ }
+}

@@ -1,0 +1,360 @@
+{
+ "schema": 3,
+ "kind": "quick-quizzes",
+ "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedBy": "tmath-admin",
+ "data": [
+  {
+   "lessonId": "t6-c1-b1",
+   "questionIds": [
+    "t6-c1-on-tap-c1",
+    "kn-t6-c1-b1-c2",
+    "kn-t6-c1-b1-c3",
+    "kn-t6-c1-b1-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c1-b2",
+   "questionIds": [
+    "t6-c1-on-tap-c2",
+    "kn-t6-c1-b2-c2",
+    "kn-t6-c1-b2-c3",
+    "kn-t6-c1-b2-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c1-b3",
+   "questionIds": [
+    "t6-c1-on-tap-c3",
+    "kn-t6-c1-b3-c2",
+    "kn-t6-c1-b3-c3",
+    "kn-t6-c1-b3-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c1-b4",
+   "questionIds": [
+    "kn-t6-c1-b4-c1",
+    "kn-t6-c1-b4-c2",
+    "kn-t6-c1-b4-c3",
+    "kn-t6-c1-b4-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c1-b5",
+   "questionIds": [
+    "t6-c1-on-tap-c4",
+    "kn-t6-c1-b5-c2",
+    "kn-t6-c1-b5-c3",
+    "kn-t6-c1-b5-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c1-b6",
+   "questionIds": [
+    "t6-c1-on-tap-c5",
+    "kn-t6-c1-b6-c2",
+    "kn-t6-c1-b6-c3",
+    "kn-t6-c1-b6-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c1-b7",
+   "questionIds": [
+    "kn-t6-c1-b7-c1",
+    "kn-t6-c1-b7-c2",
+    "kn-t6-c1-b7-c3",
+    "kn-t6-c1-b7-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c2-b8",
+   "questionIds": [
+    "t6-c2-on-tap-c1",
+    "kn-t6-c2-b8-c2",
+    "kn-t6-c2-b8-c3",
+    "kn-t6-c2-b8-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c2-b9",
+   "questionIds": [
+    "t6-c2-on-tap-c2",
+    "kn-t6-c2-b9-c2",
+    "kn-t6-c2-b9-c3",
+    "kn-t6-c2-b9-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c2-b10",
+   "questionIds": [
+    "t6-c2-on-tap-c3",
+    "kn-t6-c2-b10-c2",
+    "kn-t6-c2-b10-c3",
+    "kn-t6-c2-b10-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c2-b11",
+   "questionIds": [
+    "t6-c2-on-tap-c4",
+    "kn-t6-c2-b11-c2",
+    "kn-t6-c2-b11-c3",
+    "kn-t6-c2-b11-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c2-b12",
+   "questionIds": [
+    "t6-c2-on-tap-c5",
+    "kn-t6-c2-b12-c2",
+    "kn-t6-c2-b12-c3",
+    "kn-t6-c2-b12-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c4-b18",
+   "questionIds": [
+    "kn-t6-c4-b18-c1",
+    "kn-t6-c4-b18-c2",
+    "kn-t6-c4-b18-c3",
+    "kn-t6-c4-b18-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c4-b19",
+   "questionIds": [
+    "kn-t6-c4-b19-c1",
+    "kn-t6-c4-b19-c2",
+    "kn-t6-c4-b19-c3",
+    "kn-t6-c4-b19-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c4-b20",
+   "questionIds": [
+    "kn-t6-c4-b20-c1",
+    "kn-t6-c4-b20-c2",
+    "kn-t6-c4-b20-c3",
+    "kn-t6-c4-b20-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c3-b13",
+   "questionIds": [
+    "kn-t6-c3-b13-c1",
+    "kn-t6-c3-b13-c2",
+    "kn-t6-c3-b13-c3",
+    "kn-t6-c3-b13-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c3-b14",
+   "questionIds": [
+    "kn-t6-c3-b14-c1",
+    "kn-t6-c3-b14-c2",
+    "kn-t6-c3-b14-c3",
+    "kn-t6-c3-b14-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c3-b15",
+   "questionIds": [
+    "kn-t6-c3-b15-c1",
+    "kn-t6-c3-b15-c2",
+    "kn-t6-c3-b15-c3",
+    "kn-t6-c3-b15-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c3-b16",
+   "questionIds": [
+    "kn-t6-c3-b16-c1",
+    "kn-t6-c3-b16-c2",
+    "kn-t6-c3-b16-c3",
+    "kn-t6-c3-b16-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c3-b17",
+   "questionIds": [
+    "kn-t6-c3-b17-c1",
+    "kn-t6-c3-b17-c2",
+    "kn-t6-c3-b17-c3",
+    "kn-t6-c3-b17-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c5-b21",
+   "questionIds": [
+    "kn-t6-c5-b21-c1",
+    "kn-t6-c5-b21-c2",
+    "kn-t6-c5-b21-c3",
+    "kn-t6-c5-b21-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  },
+  {
+   "lessonId": "t6-c5-b22",
+   "questionIds": [
+    "kn-t6-c5-b22-c1",
+    "kn-t6-c5-b22-c2",
+    "kn-t6-c5-b22-c3",
+    "kn-t6-c5-b22-c4"
+   ],
+   "points": [
+    1,
+    1,
+    3,
+    5
+   ],
+   "status": "draft"
+  }
+ ]
+}

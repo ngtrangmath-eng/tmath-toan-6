@@ -1,0 +1,44 @@
+{
+  "name": "tmath-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "TMath – Website tự học Toán 6",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "e2e": "node tests/e2e/run-e2e.mjs && node tests/e2e/run-e2e-game.mjs && node tests/e2e/run-e2e-trial.mjs && node tests/e2e/run-e2e-accounts.mjs && node tests/e2e/run-e2e-robot.mjs && node tests/e2e/run-e2e-quick.mjs && node tests/e2e/run-e2e-games.mjs && node tests/e2e/run-e2e-video.mjs && node tests/e2e/run-e2e-math.mjs && node tests/e2e/run-e2e-detective.mjs && node tests/e2e/run-e2e-hk1.mjs && node tests/e2e/run-e2e-google.mjs",
+    "preview-file": "tsc -p tsconfig.json && vite build --mode xem-truoc && node scripts/postbuild-preview.mjs",
+    "gas-shared": "node scripts/build-gas-shared.mjs",
+    "export-seed": "node scripts/export-seed.mjs",
+    "data": "node scripts/sync-data.mjs",
+    "dev:gas": "vite --mode gas-dev",
+    "build:gas": "tsc -p tsconfig.json && vite build --mode gas --outDir dist-gas && node scripts/check-gas-bundle.mjs",
+    "pages": "node scripts/build-pages.mjs",
+    "site": "node scripts/build-gas-site.mjs"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.1.0",
+    "@fontsource/pangolin": "^5.3.0",
+    "katex": "^0.16.11",
+    "mathlive": "0.110.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "@types/node": "^22.10.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.0.3",
+    "vitest": "^2.1.8"
+  }
+}

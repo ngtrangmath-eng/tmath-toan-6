@@ -1,0 +1,765 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c3-on-tap",
+  "kind": "review",
+  "chapterId": "chuong-3",
+  "number": 17.5,
+  "title": "Ôn tập Chương III",
+  "kicker": "Toán 6 · Chương III · Kiến thức cần nhớ",
+  "chips": [
+   "Tập hợp số nguyên",
+   "Cộng và trừ",
+   "Quy tắc dấu ngoặc",
+   "Nhân và chia",
+   "Bài tập luyện tập"
+  ],
+  "source": "Chương 3/T6-C3-ÔT.tex",
+  "parts": [
+   {
+    "title": "Tập hợp các số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Tập hợp số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tập hợp các số nguyên được kí hiệu là $\\mathbb{Z}$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathbb{Z}=\\{\\ldots;-2;-1;0;1;2;\\ldots\\}$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Số nguyên âm: $-1;-2;-3;\\ldots$"
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số nguyên dương: $1;2;3;\\ldots$"
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số $0$ không âm, không dương."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Mọi số tự nhiên đều là số nguyên."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathbb{N}\\subset\\mathbb{Z}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "-8\\in\\mathbb{Z};\\quad\n-8\\notin\\mathbb{N};\\quad\n0\\in\\mathbb{Z}."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Trục số và so sánh",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trên trục số nằm ngang, số ở bên trái nhỏ hơn số ở bên phải."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c3-on-tap-h1"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Mọi số nguyên âm nhỏ hơn $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Mọi số nguyên dương lớn hơn $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Mọi số nguyên âm nhỏ hơn mọi số nguyên dương."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Trong hai số nguyên âm, số nằm bên trái trên trục số là số nhỏ hơn."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ: $-7<-3<0<2<5$."
+           },
+           {
+            "t": "p",
+            "text": "Điểm $A$ biểu diễn $-3$; điểm $B$ biểu diễn $2$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phép cộng và phép trừ số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Phép cộng số nguyên",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Cộng hai số cùng dấu"
+         },
+         {
+          "t": "p",
+          "text": "Cộng hai phần số tự nhiên rồi giữ dấu chung."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-a)+(-b)=-(a+b)$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với $a,b$ là các số tự nhiên khác $0$."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ví dụ:"
+         },
+         {
+          "t": "math",
+          "tex": "(-12)+(-7)=-19."
+         },
+         {
+          "t": "subtitle",
+          "text": "Cộng hai số khác dấu"
+         },
+         {
+          "t": "p",
+          "text": "Lấy phần số tự nhiên lớn trừ phần nhỏ, đặt dấu của số có phần số tự nhiên lớn hơn."
+         },
+         {
+          "t": "p",
+          "text": "Ví dụ:"
+         },
+         {
+          "t": "math",
+          "tex": "(-15)+9=-6."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai số đối nhau có tổng bằng $0$."
+           },
+           {
+            "t": "p",
+            "text": "$a+(-a)=0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Phép trừ và tính chất",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Phép trừ số nguyên"
+         },
+         {
+          "t": "p",
+          "text": "Muốn trừ số nguyên $b$ cho số nguyên $a$, ta cộng $a$ với số đối của $b$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-b=a+(-b)$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ví dụ:"
+         },
+         {
+          "t": "math",
+          "tex": "8-(-5)=8+5=13."
+         },
+         {
+          "t": "subtitle",
+          "text": "Tính chất phép cộng"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Giao hoán",
+            "text": "$a+b=b+a$"
+           },
+           {
+            "sym": "Kết hợp",
+            "text": "$(a+b)+c=a+(b+c)$"
+           },
+           {
+            "sym": "Cộng với 0",
+            "text": "$a+0=a$"
+           },
+           {
+            "sym": "Số đối",
+            "text": "$a+(-a)=0$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Khi tính tổng nhiều số, nên ghép các số đối nhau hoặc các số có tổng tròn chục, tròn trăm."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Quy tắc dấu ngoặc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Dấu cộng trước ngoặc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi bỏ dấu ngoặc có dấu cộng đứng trước, ta \\textbf{giữ nguyên dấu} tất cả các số hạng trong ngoặc."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+(b-c)=a+b-c$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n15+(8-3)&=15+8-3\\\\\n&=20.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đặt dấu ngoặc có dấu cộng đứng trước cũng giữ nguyên dấu các số hạng được nhóm."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Dấu trừ trước ngoặc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi bỏ dấu ngoặc có dấu trừ đứng trước, ta \\textbf{đổi dấu tất cả} các số hạng trong ngoặc."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-(b-c)=a-b+c$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n20-(8-5)&=20-8+5\\\\\n&=17.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đặt dấu ngoặc có dấu trừ đứng trước cũng phải đổi dấu tất cả các số hạng được nhóm."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phép nhân số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Dấu của tích",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với hai thừa số khác $0$:"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Thừa số 1"
+            },
+            {
+             "text": "Thừa số 2"
+            },
+            {
+             "text": "Tích"
+            }
+           ],
+           [
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$+$"
+            }
+           ],
+           [
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$+$"
+            }
+           ],
+           [
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$-$"
+            }
+           ],
+           [
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$-$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-6)\\cdot(-4)&=24\\\\\n(-7)\\cdot5&=-35\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tích có số chẵn thừa số âm thì dương; số lẻ thừa số âm thì âm, nếu mọi thừa số khác $0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Phép nhân số nguyên",
+        "children": [
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Giao hoán",
+            "text": "$ab=ba$"
+           },
+           {
+            "sym": "Kết hợp",
+            "text": "$(ab)c=a(bc)$"
+           },
+           {
+            "sym": "Nhân với 1",
+            "text": "$a\\cdot1=a$"
+           },
+           {
+            "sym": "Nhân với 0",
+            "text": "$a\\cdot0=0$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Tính chất phân phối"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} a(b+c)&=ab+ac\\\\ a(b-c)&=ab-ac \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&(-8)\\cdot17+(-8)\\cdot3\\\\\n&=(-8)(17+3)\\\\\n&=(-8)\\cdot20=-160.\n\\end{aligned}"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phép chia hết, ước và bội",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Phép chia hết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $a=bq$ với $a,b,q\\in\\mathbb{Z}$ và $b\\ne0$ thì $a$ chia hết cho $b$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a:b=q\\Longleftrightarrow a=bq$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Quy tắc dấu"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Chia hai số cùng dấu: thương dương."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chia hai số khác dấu: thương âm."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Không được chia cho $0$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-48):(-6)&=8\\\\\n56:(-7)&=-8\n\\end{aligned}"
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Ước và bội số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $a$ chia hết cho $b$ ($b\\ne0$) thì:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$b$ là \\textbf{ước} của $a$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$a$ là \\textbf{bội} của $b$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Các ước của $6$ là:"
+         },
+         {
+          "t": "math",
+          "tex": "\\pm1;\\ \\pm2;\\ \\pm3;\\ \\pm6."
+         },
+         {
+          "t": "p",
+          "text": "Một số bội của $-3$ là:"
+         },
+         {
+          "t": "math",
+          "tex": "-9;-6;-3;0;3;6;9."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ước của số nguyên khác $0$ gồm cả ước dương và ước âm."
+           },
+           {
+            "t": "p",
+            "text": "Số $0$ là bội của mọi số nguyên khác $0$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Cộng và trừ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cộng cùng dấu giữ dấu chung. Trừ một số là cộng với số đối."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-b=a+(-b)$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Nhân và chia",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cùng dấu cho kết quả dương, khác dấu cho kết quả âm khi các số khác $0$."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-6)(-5)=30$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Tránh nhầm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trước ngoặc có dấu trừ phải đổi dấu mọi số hạng trong ngoặc."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$8-(3-5)=10$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "abbcc0492408b7769ebbf7187dcb06b6134f0fc6",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

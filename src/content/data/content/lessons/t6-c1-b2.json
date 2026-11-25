@@ -1,0 +1,1046 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c1-b2",
+  "kind": "lesson",
+  "chapterId": "chuong-1",
+  "number": 2,
+  "title": "Cách ghi số tự nhiên",
+  "kicker": "Chương I · Tập hợp các số tự nhiên · Bài 2",
+  "chips": [
+   "Hệ thập phân",
+   "Cấu tạo số",
+   "Số La Mã",
+   "Ghi nhớ"
+  ],
+  "source": "Chương 1/T6-C1-B2.tex",
+  "parts": [
+   {
+    "title": "Hệ thập phân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Kiến thức",
+        "title": "Mười chữ số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trong hệ thập phân, ta dùng \\textbf{mười chữ số} để ghi các số tự nhiên."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0;\\ 1;\\ 2;\\ 3;\\ 4;\\ 5;\\ 6;\\ 7;\\ 8;\\ 9$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Một số tự nhiên có thể gồm một hoặc nhiều chữ số."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chữ số đầu tiên của số tự nhiên có nhiều chữ số phải khác $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Mỗi chữ số có giá trị phụ thuộc vào vị trí của nó trong số."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Phân biệt:} Có $10$ chữ số nhưng có vô số số tự nhiên."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Giá trị theo hàng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trong hệ thập phân, cứ \\textbf{10 đơn vị} ở một hàng thì bằng $1$ đơn vị ở hàng liền trước."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 10\\text{ đơn vị}&=1\\text{ chục}\\\\ 10\\text{ chục}&=1\\text{ trăm}\\\\ 10\\text{ trăm}&=1\\text{ nghìn} \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Trong số $3\\,535$:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Chữ số $3$ bên trái có giá trị $3\\,000$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chữ số $3$ ở hàng chục có giá trị $30$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Cùng một chữ số nhưng ở những hàng khác nhau có thể mang giá trị khác nhau."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách đọc và viết số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Quy tắc",
+      "title": "Các hàng và các lớp",
+      "children": [
+       {
+        "t": "p",
+        "text": "Khi đọc số tự nhiên có nhiều chữ số, ta chia số thành từng lớp, mỗi lớp gồm ba hàng, kể từ phải sang trái."
+       },
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Lớp triệu",
+           "span": 3
+          },
+          {
+           "text": "Lớp nghìn",
+           "span": 3
+          },
+          {
+           "text": "Lớp đơn vị"
+          }
+         ],
+         [
+          {
+           "text": "Trăm triệu"
+          },
+          {
+           "text": "Chục triệu"
+          },
+          {
+           "text": "Triệu"
+          },
+          {
+           "text": "Trăm nghìn"
+          },
+          {
+           "text": "Chục nghìn"
+          },
+          {
+           "text": "Nghìn"
+          },
+          {
+           "text": "Trăm, chục, đơn vị"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ"
+       },
+       {
+        "t": "p",
+        "text": "Cho số $235\\,418\\,607$."
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$235\\ \\mid\\ 418\\ \\mid\\ 607$"
+         }
+        ]
+       },
+       {
+        "t": "list",
+        "items": [
+         [
+          {
+           "t": "p",
+           "text": "Lớp triệu: $235$."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Lớp nghìn: $418$."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Lớp đơn vị: $607$."
+          }
+         ]
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Đọc là: \\textbf{Hai trăm ba mươi lăm triệu bốn trăm mười tám nghìn sáu trăm linh bảy.}"
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Đọc số từ trái sang phải, lần lượt theo từng lớp."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Viết số theo cấu tạo thập phân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Công thức",
+        "title": "Số có hai chữ số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với $a\\ne0$ và $a,b$ là các chữ số:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\overline{ab}=a\\cdot10+b$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$47=4\\cdot10+7$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Chữ số hàng chục là $4$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chữ số hàng đơn vị là $7$."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Công thức",
+        "title": "Số có ba chữ số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với $a\\ne0$ và $a,b,c$ là các chữ số:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\overline{abc}=a\\cdot100+b\\cdot10+c$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$325=3\\cdot100+2\\cdot10+5$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$3$ trăm."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$2$ chục."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$5$ đơn vị."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "card",
+      "kicker": "Mở rộng",
+      "title": "Cấu tạo số có nhiều chữ số",
+      "children": [
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$\\overline{abcd} =a\\cdot1000+b\\cdot100+c\\cdot10+d$"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Với $a\\ne0$ và $a,b,c,d$ là các chữ số."
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$4\\,205=4\\cdot1000+2\\cdot100+0\\cdot10+5$"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Ngược lại:"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$6\\cdot1000+3\\cdot100+8=6\\,308$"
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi một hàng không có đơn vị nào, ta viết chữ số $0$ ở hàng đó."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Số La Mã",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Kí hiệu",
+        "title": "Ba chữ số La Mã",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trong phạm vi từ $1$ đến $30$, ta sử dụng ba kí tự:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathrm{I}=1\\qquad \\mathrm{V}=5\\qquad \\mathrm{X}=10$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Một số cách viết"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Số tự nhiên"
+            },
+            {
+             "text": "Chữ số La Mã"
+            },
+            {
+             "text": "Giá trị"
+            }
+           ],
+           [
+            {
+             "text": "$2$"
+            },
+            {
+             "text": "$\\mathrm{II}$"
+            },
+            {
+             "text": "$1+1$"
+            }
+           ],
+           [
+            {
+             "text": "$3$"
+            },
+            {
+             "text": "$\\mathrm{III}$"
+            },
+            {
+             "text": "$1+1+1$"
+            }
+           ],
+           [
+            {
+             "text": "$6$"
+            },
+            {
+             "text": "$\\mathrm{VI}$"
+            },
+            {
+             "text": "$5+1$"
+            }
+           ],
+           [
+            {
+             "text": "$11$"
+            },
+            {
+             "text": "$\\mathrm{XI}$"
+            },
+            {
+             "text": "$10+1$"
+            }
+           ],
+           [
+            {
+             "text": "$15$"
+            },
+            {
+             "text": "$\\mathrm{XV}$"
+            },
+            {
+             "text": "$10+5$"
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Cách đọc số La Mã",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Chữ $\\mathrm{I}$ đứng sau $\\mathrm{V}$ hoặc $\\mathrm{X}$ thì cộng thêm $1$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chữ $\\mathrm{I}$ đứng ngay trước $\\mathrm{V}$ hoặc $\\mathrm{X}$ thì trừ đi $1$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Trong phạm vi bài học, các chữ $\\mathrm{I}$, $\\mathrm{X}$ có thể được viết lặp lại theo cách ghi hợp lệ."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} \\mathrm{IV}&=4\\\\ \\mathrm{IX}&=9\\\\ \\mathrm{XIV}&=14\\\\ \\mathrm{XIX}&=19\\\\ \\mathrm{XXIX}&=29 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Không phải cứ ghép các kí tự $\\mathrm{I}$, $\\mathrm{V}$, $\\mathrm{X}$ tùy ý là được một cách viết số La Mã hợp lệ."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bảng số La Mã từ 1 đến 30",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Bảng nhớ",
+      "title": "Đối chiếu hai cách ghi số",
+      "children": [
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Số"
+          },
+          {
+           "text": "La Mã"
+          },
+          {
+           "text": "Số"
+          },
+          {
+           "text": "La Mã"
+          },
+          {
+           "text": "Số"
+          },
+          {
+           "text": "La Mã"
+          }
+         ],
+         [
+          {
+           "text": "$1$"
+          },
+          {
+           "text": "$\\mathrm{I}$"
+          },
+          {
+           "text": "$11$"
+          },
+          {
+           "text": "$\\mathrm{XI}$"
+          },
+          {
+           "text": "$21$"
+          },
+          {
+           "text": "$\\mathrm{XXI}$"
+          }
+         ],
+         [
+          {
+           "text": "$2$"
+          },
+          {
+           "text": "$\\mathrm{II}$"
+          },
+          {
+           "text": "$12$"
+          },
+          {
+           "text": "$\\mathrm{XII}$"
+          },
+          {
+           "text": "$22$"
+          },
+          {
+           "text": "$\\mathrm{XXII}$"
+          }
+         ],
+         [
+          {
+           "text": "$3$"
+          },
+          {
+           "text": "$\\mathrm{III}$"
+          },
+          {
+           "text": "$13$"
+          },
+          {
+           "text": "$\\mathrm{XIII}$"
+          },
+          {
+           "text": "$23$"
+          },
+          {
+           "text": "$\\mathrm{XXIII}$"
+          }
+         ],
+         [
+          {
+           "text": "$4$"
+          },
+          {
+           "text": "$\\mathrm{IV}$"
+          },
+          {
+           "text": "$14$"
+          },
+          {
+           "text": "$\\mathrm{XIV}$"
+          },
+          {
+           "text": "$24$"
+          },
+          {
+           "text": "$\\mathrm{XXIV}$"
+          }
+         ],
+         [
+          {
+           "text": "$5$"
+          },
+          {
+           "text": "$\\mathrm{V}$"
+          },
+          {
+           "text": "$15$"
+          },
+          {
+           "text": "$\\mathrm{XV}$"
+          },
+          {
+           "text": "$25$"
+          },
+          {
+           "text": "$\\mathrm{XXV}$"
+          }
+         ],
+         [
+          {
+           "text": "$6$"
+          },
+          {
+           "text": "$\\mathrm{VI}$"
+          },
+          {
+           "text": "$16$"
+          },
+          {
+           "text": "$\\mathrm{XVI}$"
+          },
+          {
+           "text": "$26$"
+          },
+          {
+           "text": "$\\mathrm{XXVI}$"
+          }
+         ],
+         [
+          {
+           "text": "$7$"
+          },
+          {
+           "text": "$\\mathrm{VII}$"
+          },
+          {
+           "text": "$17$"
+          },
+          {
+           "text": "$\\mathrm{XVII}$"
+          },
+          {
+           "text": "$27$"
+          },
+          {
+           "text": "$\\mathrm{XXVII}$"
+          }
+         ],
+         [
+          {
+           "text": "$8$"
+          },
+          {
+           "text": "$\\mathrm{VIII}$"
+          },
+          {
+           "text": "$18$"
+          },
+          {
+           "text": "$\\mathrm{XVIII}$"
+          },
+          {
+           "text": "$28$"
+          },
+          {
+           "text": "$\\mathrm{XXVIII}$"
+          }
+         ],
+         [
+          {
+           "text": "$9$"
+          },
+          {
+           "text": "$\\mathrm{IX}$"
+          },
+          {
+           "text": "$19$"
+          },
+          {
+           "text": "$\\mathrm{XIX}$"
+          },
+          {
+           "text": "$29$"
+          },
+          {
+           "text": "$\\mathrm{XXIX}$"
+          }
+         ],
+         [
+          {
+           "text": "$10$"
+          },
+          {
+           "text": "$\\mathrm{X}$"
+          },
+          {
+           "text": "$20$"
+          },
+          {
+           "text": "$\\mathrm{XX}$"
+          },
+          {
+           "text": "$30$"
+          },
+          {
+           "text": "$\\mathrm{XXX}$"
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ví dụ vận dụng",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Ví dụ 1",
+        "title": "Tìm số lớn nhất, nhỏ nhất",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm số lớn nhất và nhỏ nhất có $4$ chữ số."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} \\text{Lớn nhất: }&9999\\\\ \\text{Nhỏ nhất: }&1000 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số nhỏ nhất có nhiều chữ số bắt đầu bằng $1$, các chữ số còn lại bằng $0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ 2",
+        "title": "Đổi số La Mã",
+        "children": [
+         {
+          "t": "p",
+          "text": "Đổi các số $\\mathrm{XVIII}$, $\\mathrm{XXIV}$ sang hệ thập phân."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} \\mathrm{XVIII}&=10+5+3=18\\\\ \\mathrm{XXIV}&=20+4=24 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ngược lại:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$27=\\mathrm{XXVII}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Hệ thập phân",
+        "children": [
+         {
+          "t": "p",
+          "text": "Có $10$ chữ số từ $0$ đến $9$."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$10\\text{ đơn vị}=1\\text{ chục}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Giá trị chữ số phụ thuộc vào hàng."
+         }
+        ],
+        "n": 10
+       },
+       {
+        "t": "tip",
+        "title": "Cấu tạo số",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\overline{ab}=10a+b$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\overline{abc}=100a+10b+c$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Chữ số đầu tiên phải khác $0$."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Số La Mã",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathrm{I}=1,\\ \\mathrm{V}=5,\\ \\mathrm{X}=10$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathrm{IV}=4,\\ \\mathrm{IX}=9$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ghi nhớ các số từ $1$ đến $30$."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Hệ thập phân",
+        "text": "Dùng mười chữ số để ghi số tự nhiên; giá trị mỗi chữ số phụ thuộc vào vị trí của nó."
+       },
+       {
+        "label": "Đọc số",
+        "text": "Tách số thành từng lớp ba chữ số, kể từ phải sang trái, rồi đọc lần lượt từ trái sang phải."
+       },
+       {
+        "label": "Số La Mã",
+        "text": "Trong phạm vi từ $1$ đến $30$, sử dụng các kí tự $\\mathrm{I}$, $\\mathrm{V}$, $\\mathrm{X}$ và ghi đúng quy tắc."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "ce8049f1a2c9367bdefec48dc1fdc020da3f82d0",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

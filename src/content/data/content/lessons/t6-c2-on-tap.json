@@ -1,0 +1,917 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c2-on-tap",
+  "kind": "review",
+  "chapterId": "chuong-2",
+  "number": 12.5,
+  "title": "Ôn tập Chương II",
+  "kicker": "Toán 6 · Kết nối tri thức · Ôn tập Chương II",
+  "chips": [
+   "Chia hết",
+   "Số nguyên tố",
+   "ƯCLN",
+   "BCNN",
+   "Bài tập luyện tập"
+  ],
+  "source": "Chương 2/T6-C2-ÔT.tex",
+  "parts": [
+   {
+    "title": "Quan hệ chia hết, ước và bội",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Quan hệ chia hết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với $a,b\\in\\mathbb N$, $b\\ne0$, nếu tồn tại $k\\in\\mathbb N$ sao cho:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b\\cdot k$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "thì $a$ chia hết cho $b$, kí hiệu:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\vdots b$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Khi đó:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$a$ là bội của $b$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$b$ là ước của $a$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Vì $24=6\\cdot4$ nên $24\\vdots6$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Tìm ước và bội",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tìm ước"
+         },
+         {
+          "t": "p",
+          "text": "Chia $a>0$ lần lượt cho các số từ $1$ đến $a$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Ư}(12)=\\{1;2;3;4;6;12\\}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Tìm bội"
+         },
+         {
+          "t": "p",
+          "text": "Nhân $a>0$ lần lượt với $0$, $1$, $2$, ..."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathrm{B}(5)=\\{0;5;10;15;\\ldots\\}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $0$ là bội của mọi số tự nhiên khác $0$, nhưng không là ước của số nào."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính chất chia hết của tổng và hiệu",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Tính chất",
+      "title": "Xét tính chia hết",
+      "children": [
+       {
+        "t": "p",
+        "text": "Cho $a,b,m\\in\\mathbb N$, $m\\ne0$."
+       },
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Cùng chia hết",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu $a\\vdots m$ và $b\\vdots m$ thì:"
+           },
+           {
+            "t": "math",
+            "tex": "(a+b)\\vdots m."
+           },
+           {
+            "t": "p",
+            "text": "Nếu $a\\ge b$ thì:"
+           },
+           {
+            "t": "math",
+            "tex": "(a-b)\\vdots m."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Đúng một số không chia hết",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu $a\\vdots m$ nhưng $b$ không chia hết cho $m$ thì tổng $a+b$ không chia hết cho $m$."
+           },
+           {
+            "t": "p",
+            "text": "Tương tự với hiệu $a-b$ khi $a\\ge b$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ"
+       },
+       {
+        "t": "p",
+        "text": "Vì $48\\vdots6$, $36\\vdots6$ và $12\\vdots6$ nên:"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$(48+36-12)\\vdots6$"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dấu hiệu chia hết",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dấu hiệu",
+        "title": "Chia hết cho 2 và 5",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Chia hết cho 2"
+         },
+         {
+          "t": "p",
+          "text": "Chữ số tận cùng là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0;\\ 2;\\ 4;\\ 6;\\ 8$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Chia hết cho 5"
+         },
+         {
+          "t": "p",
+          "text": "Chữ số tận cùng là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0\\text{ hoặc }5$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số chia hết cho cả $2$ và $5$ có chữ số tận cùng là $0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dấu hiệu",
+        "title": "Chia hết cho 9 và 3",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Chia hết cho $9$ khi tổng các chữ số chia hết cho $9$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chia hết cho $3$ khi tổng các chữ số chia hết cho $3$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Xét số $234$:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2+3+4=9$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì $9\\vdots9$ và $9\\vdots3$ nên $234$ chia hết cho cả $9$ và $3$."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số chia hết cho $9$ luôn chia hết cho $3$, nhưng chiều ngược lại không luôn đúng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Số nguyên tố và phân tích thừa số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Số nguyên tố, hợp số",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Số nguyên tố: số tự nhiên lớn hơn $1$ có đúng hai ước."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hợp số: số tự nhiên lớn hơn $1$ có nhiều hơn hai ước."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Ư}(7)=\\{1;7\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Suy ra $7$ là số nguyên tố."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Ư}(9)=\\{1;3;9\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Suy ra $9$ là hợp số."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $0$ và $1$ không thuộc hai loại trên. Số $2$ là số nguyên tố chẵn duy nhất."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Phân tích thừa số nguyên tố",
+        "children": [
+         {
+          "t": "p",
+          "text": "Viết số tự nhiên lớn hơn $1$ dưới dạng tích các thừa số nguyên tố."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$60=2^2\\cdot3\\cdot5$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Có thể dùng sơ đồ cây:"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c2-on-tap-h1"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Kết quả cuối cùng chỉ gồm các thừa số nguyên tố."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ước chung và ước chung lớn nhất",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Ước chung và ƯCLN",
+        "children": [
+         {
+          "t": "p",
+          "text": "Ước chung là ước của tất cả các số đã cho."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n\\text{Ư}(12)&=\\{1;2;3;4;6;12\\},\\\\\n\\text{Ư}(18)&=\\{1;2;3;6;9;18\\}.\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Suy ra:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{ƯC}(12,18)=\\{1;2;3;6\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ước chung lớn nhất là số lớn nhất trong tập hợp ước chung."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{ƯCLN}(12,18)=6$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Cách tìm ƯCLN",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Phân tích các số ra thừa số nguyên tố."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chọn các thừa số nguyên tố chung."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Lấy số mũ nhỏ nhất rồi lập tích."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n36&=2^2\\cdot3^2,\\\\\n60&=2^2\\cdot3\\cdot5.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{ƯCLN}(36,60)=2^2\\cdot3=12$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các ước chung của hai số chính là các ước của ƯCLN của chúng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bội chung và bội chung nhỏ nhất",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Bội chung và BCNN",
+        "children": [
+         {
+          "t": "p",
+          "text": "Bội chung là bội của tất cả các số đã cho."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n\\mathrm{B}(4)&=\\{0;4;8;12;16;24;\\ldots\\},\\\\\n\\mathrm{B}(6)&=\\{0;6;12;18;24;\\ldots\\}.\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Do đó:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathrm{BC}(4,6)=\\{0;12;24;36;\\ldots\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "BCNN là bội chung nhỏ nhất khác $0$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathrm{BCNN}(4,6)=12$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Cách tìm BCNN",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Phân tích các số ra thừa số nguyên tố."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chọn thừa số nguyên tố chung và riêng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Lấy số mũ lớn nhất rồi lập tích."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n12&=2^2\\cdot3,\\\\\n18&=2\\cdot3^2.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathrm{BCNN}(12,18)=2^2\\cdot3^2=36$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các bội chung của hai số tự nhiên dương chính là các bội của BCNN của chúng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ứng dụng ƯCLN và BCNN",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Ứng dụng",
+        "title": "Rút gọn phân số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm ƯCLN của tử và mẫu, sau đó chia cả tử và mẫu cho ƯCLN."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Rút gọn $\\dfrac{36}{60}$."
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "\\text{ƯCLN}(36,60)=12."
+         },
+         {
+          "t": "p",
+          "text": "Suy ra:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{36}{60}=\\dfrac{36:12}{60:12}=\\dfrac35$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Phân số tối giản có tử và mẫu nguyên tố cùng nhau."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ứng dụng",
+        "title": "Quy đồng mẫu phân số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chọn mẫu chung là BCNN của các mẫu, tìm thừa số phụ rồi nhân cả tử và mẫu."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Quy đồng $\\dfrac{5}{12}$ và $\\dfrac{7}{18}$."
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "\\mathrm{BCNN}(12,18)=36."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{5}{12}=\\dfrac{15}{36}; \\quad\\dfrac{7}{18}=\\dfrac{14}{36}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Khi đó:"
+         },
+         {
+          "t": "math",
+          "tex": "\\dfrac{5}{12}+\\dfrac{7}{18}=\\dfrac{29}{36}."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Tìm ƯCLN",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chọn thừa số nguyên tố chung, lấy số mũ nhỏ nhất."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{ƯCLN}(12,18)=6$"
+           }
+          ]
+         }
+        ],
+        "n": 1
+       },
+       {
+        "t": "tip",
+        "title": "Tìm BCNN",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chọn thừa số nguyên tố chung và riêng, lấy số mũ lớn nhất."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathrm{BCNN}(12,18)=36$"
+           }
+          ]
+         }
+        ],
+        "n": 2
+       },
+       {
+        "t": "tip",
+        "title": "Nhận dạng bài toán",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Chia đều nhiều phần nhất: ƯCLN."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tìm số lượng ít nhất cùng chia hết: BCNN."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "ƯCLN đặc biệt",
+        "text": "Nếu $a\\vdots b$, $b>0$ thì $\\text{ƯCLN}(a,b)=b$; nếu $a>0$ thì $\\text{ƯCLN}(a,1)=1$."
+       },
+       {
+        "label": "BCNN đặc biệt",
+        "text": "Nếu $a\\vdots b$, $b>0$ thì $\\mathrm{BCNN}(a,b)=a$; nếu $a>0$ thì $\\mathrm{BCNN}(a,1)=a$."
+       },
+       {
+        "label": "Nguyên tố cùng nhau",
+        "text": "Nếu ƯCLN của hai số bằng $1$ thì BCNN của chúng bằng tích hai số đó."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "66881396171b3d2d2d4cacc72c623162852cc51c",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

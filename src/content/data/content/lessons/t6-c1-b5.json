@@ -1,0 +1,889 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c1-b5",
+  "kind": "lesson",
+  "chapterId": "chuong-1",
+  "number": 5,
+  "title": "Phép nhân và phép chia số tự nhiên",
+  "kicker": "Chương I · Tập hợp các số tự nhiên · Bài 5",
+  "chips": [
+   "Phép nhân",
+   "Tính chất",
+   "Phép chia",
+   "Vận dụng"
+  ],
+  "source": "Chương 1/T6-C1-B5.tex",
+  "parts": [
+   {
+    "title": "Phép nhân số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Các thành phần phép nhân",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\cdot b=c$"
+           }
+          ]
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$a$",
+            "text": "Thừa số thứ nhất."
+           },
+           {
+            "sym": "$b$",
+            "text": "Thừa số thứ hai."
+           },
+           {
+            "sym": "$c$",
+            "text": "Tích của hai thừa số."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$25\\cdot 12=300$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$25$ và $12$ là các thừa số."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$300$ là tích."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Giao hoán và kết hợp",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tính chất giao hoán"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\cdot b=b\\cdot a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Tính chất kết hợp"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(a\\cdot b)\\cdot c=a\\cdot(b\\cdot c)$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Nhân với $1$ và $0$"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} a\\cdot1&=1\\cdot a=a\\\\ a\\cdot0&=0\\cdot a=0 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Có thể đổi chỗ hoặc nhóm các thừa số để tính thuận tiện."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính chất phân phối của phép nhân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Quy tắc",
+      "title": "Phân phối đối với phép cộng",
+      "children": [
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$a(b+c)=ab+ac$"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Ngược lại:"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$ab+ac=a(b+c)$"
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ 1: Nhân một số với một tổng"
+       },
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n25\\cdot(40+4)\n&=25\\cdot40+25\\cdot4\\\\\n&=1000+100\\\\\n&=1100.\n\\end{aligned}"
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ 2: Đặt thừa số chung"
+       },
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n37\\cdot15+37\\cdot85\n&=37\\cdot(15+85)\\\\\n&=37\\cdot100\\\\\n&=3700.\n\\end{aligned}"
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi hai tích có thừa số chung, có thể đưa thừa số chung ra ngoài dấu ngoặc để tính nhanh."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các phương pháp tính nhanh",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Nhóm các thừa số",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tính nhanh:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4\\cdot25\\cdot7\\cdot10$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&4\\cdot25\\cdot7\\cdot10\\\\\n&=(4\\cdot25)\\cdot(7\\cdot10)\\\\\n&=100\\cdot70\\\\\n&=7000.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ưu tiên nhóm các thừa số để tạo tích tròn chục, tròn trăm."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Đặt thừa số chung",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tính nhanh:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$28\\cdot46+28\\cdot54$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&28\\cdot46+28\\cdot54\\\\\n&=28\\cdot(46+54)\\\\\n&=28\\cdot100\\\\\n&=2800.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Quan sát thừa số chung trước khi thực hiện từng phép nhân."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phép chia số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Phép chia hết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu số tự nhiên $a$ chia hết cho số tự nhiên $b$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a:b=q$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Hay:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b\\cdot q$"
+           }
+          ]
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$a$",
+            "text": "Số bị chia."
+           },
+           {
+            "sym": "$b$",
+            "text": "Số chia."
+           },
+           {
+            "sym": "$q$",
+            "text": "Thương."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$48:6=8$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì $48=6\\cdot8$ nên phép chia này là phép chia hết."
+         }
+        ],
+        "cond": "$b\\ne0$"
+       },
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Phép chia có dư",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho hai số tự nhiên $a$, $b$ với $b\\ne0$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b\\cdot q+r$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Trong đó:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$a$: Số bị chia."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$b$: Số chia."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$q$: Thương."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$r$: Số dư."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0<r<b$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$29=5\\cdot5+4$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vậy $29$ chia cho $5$ được thương $5$, dư $4$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phân biệt hai loại phép chia",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "So sánh",
+      "title": "Chia hết và chia có dư",
+      "children": [
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Phép chia hết",
+          "children": [
+           {
+            "t": "math",
+            "tex": "\\begin{aligned}\n36:6&=6\\\\\n36&=6\\cdot6\n\\end{aligned}"
+           },
+           {
+            "t": "p",
+            "text": "Số dư bằng $0$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Phép chia có dư",
+          "children": [
+           {
+            "t": "math",
+            "tex": "\\begin{aligned}\n38:6&=6\\text{ dư }2\\\\\n38&=6\\cdot6+2\n\\end{aligned}"
+           },
+           {
+            "t": "p",
+            "text": "Số dư bằng $2$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trong mọi phép chia số tự nhiên có số chia khác $0$, số dư luôn nhỏ hơn số chia. Số dư bằng $0$ thì phép chia hết."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tìm thành phần chưa biết",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Tìm thừa số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\cdot x=b\\quad(a\\ne0)$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Thì:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x=b:a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n12\\cdot x&=144\\\\\nx&=144:12\\\\\nx&=12.\n\\end{aligned}"
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Tìm số bị chia, số chia",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tìm số bị chia"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x:b=q\\Rightarrow x=bq$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Tìm số chia"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a:x=q\\Rightarrow x=a:q$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các phép chia trên là chia hết; số chia và thương khác $0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nx:8&=15\\\\\nx&=8\\cdot15=120.\n\\end{aligned}"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vận dụng vào thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Ví dụ 1",
+        "title": "Tính tiền mua hàng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một cửa hàng bán mỗi quyển vở với giá $8\\,000$ đồng. Lan mua $15$ quyển vở."
+         },
+         {
+          "t": "p",
+          "text": "Hỏi Lan phải trả bao nhiêu tiền?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Số tiền Lan phải trả là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$8\\,000\\cdot15=120\\,000$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $120\\,000$ đồng."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ 2",
+        "title": "Số xe ít nhất cần dùng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một đoàn có $125$ học sinh đi tham quan. Mỗi xe chở được tối đa $30$ học sinh."
+         },
+         {
+          "t": "p",
+          "text": "Hỏi cần ít nhất bao nhiêu xe?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$125=30\\cdot4+5$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Bốn xe chở được $120$ học sinh, còn $5$ học sinh cần thêm một xe."
+         },
+         {
+          "t": "p",
+          "text": "Số xe ít nhất là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4+1=5\\text{ (xe)}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $5$ xe."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Tính chất phép nhân",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$ab=ba$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a(b+c)=ab+ac$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Nhóm thừa số, đặt thừa số chung."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Phép chia",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=bq+r$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Với $b\\ne0$ và:"
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0\\le r<b$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "$r=0$: chia hết."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Lưu ý quan trọng",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Không chia cho $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số dư nhỏ hơn số chia."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Khi còn dư người hoặc đồ vật, có thể cần thêm xe, hộp, nhóm."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Phép nhân",
+        "text": "Có tính chất giao hoán, kết hợp và phân phối đối với phép cộng."
+       },
+       {
+        "label": "Phép chia hết",
+        "text": "Nếu $a=bq$ với $b\\ne0$ thì phép chia $a:b$ có thương $q$ và số dư $0$."
+       },
+       {
+        "label": "Phép chia có dư",
+        "text": "Luôn có $a=bq+r$, trong đó $b\\ne0$ và $0<r<b$."
+       },
+       {
+        "label": "Bài toán thực tế",
+        "text": "Xác định đúng số lượng, số dư và kiểm tra có cần thêm một đơn vị chứa hay phương tiện hay không."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "5926cb0340db24d90bfb8a710e0ad82cc533dc55",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

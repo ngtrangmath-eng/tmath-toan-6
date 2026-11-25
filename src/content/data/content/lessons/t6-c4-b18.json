@@ -1,0 +1,679 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c4-b18",
+  "kind": "lesson",
+  "chapterId": "chuong-4",
+  "number": 18,
+  "title": "Tam giác đều. Hình vuông. Hình lục giác đều",
+  "kicker": "Chương IV · Bài 18 · Kiến thức trọng tâm",
+  "chips": [
+   "Tam giác đều",
+   "Hình vuông",
+   "Lục giác đều",
+   "Nhận dạng",
+   "Ghi nhớ"
+  ],
+  "source": "Chương 4/T6-C4-B18.tex",
+  "parts": [
+   {
+    "title": "Hình tam giác đều",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Hình tam giác đều",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tam giác đều là tam giác có \\textbf{ba cạnh bằng nhau} và \\textbf{ba góc bằng nhau}."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c4-b18-h1"
+         },
+         {
+          "t": "subtitle",
+          "text": "Các yếu tố cơ bản"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Ba cạnh: $AB=BC=CA$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Ba góc tại $A$, $B$, $C$ bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Ba đỉnh: $A$, $B$, $C$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AB=BC=CA=a$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Chu vi và cách vẽ",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Chu vi tam giác đều"
+         },
+         {
+          "t": "p",
+          "text": "Nếu mỗi cạnh dài $a$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$P=3a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tam giác đều có cạnh $5$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Chu vi là:"
+         },
+         {
+          "t": "math",
+          "tex": "P=3\\cdot5=15\\text{ (cm)}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Các bước vẽ bằng thước và compa"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Vẽ đoạn thẳng $AB$ có độ dài cho trước."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Vẽ cung tròn tâm $A$, bán kính $AB$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Vẽ cung tròn tâm $B$, bán kính $BA$, cắt cung trước tại $C$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nối $CA$, $CB$ được tam giác đều $ABC$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu biết một cạnh thì biết độ dài cả ba cạnh của tam giác đều."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hình vuông",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Các yếu tố của hình vuông",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hình vuông có \\textbf{bốn cạnh bằng nhau} và \\textbf{bốn góc vuông}."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c4-b18-h2"
+         },
+         {
+          "t": "subtitle",
+          "text": "Tính chất"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$AB=BC=CD=DA$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Bốn góc đều là góc vuông."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai đường chéo $AC=BD$."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Công thức",
+        "title": "Chu vi và diện tích",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với hình vuông có cạnh $a$:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$P=4a$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$S=a\\cdot a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Một hình vuông có cạnh $6$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Chu vi:"
+         },
+         {
+          "t": "math",
+          "tex": "P=4\\cdot6=24\\text{ (cm)}."
+         },
+         {
+          "t": "p",
+          "text": "Diện tích:"
+         },
+         {
+          "t": "math",
+          "tex": "S=6\\cdot6=36\\text{ (cm}^2\\text{)}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách vẽ bằng ê ke"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Vẽ cạnh $AB$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Dựng hai cạnh vuông góc tại $A$, $B$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Lấy $AD=BC=AB$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nối $C$ với $D$."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hình lục giác đều",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Hình lục giác đều",
+        "children": [
+         {
+          "t": "p",
+          "text": "Lục giác đều có \\textbf{sáu cạnh bằng nhau} và \\textbf{sáu góc bằng nhau}."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c4-b18-h3"
+         },
+         {
+          "t": "subtitle",
+          "text": "Các yếu tố"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Sáu đỉnh: $A$, $B$, $C$, $D$, $E$, $F$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Sáu cạnh bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Sáu góc bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Ba đường chéo chính: $AD$, $BE$, $CF$."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Đường chéo và chu vi",
+        "children": [
+         {
+          "t": "p",
+          "text": "Ba đường chéo chính bằng nhau và cùng đi qua điểm $O$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AD=BE=CF=2a$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Trong đó $a$ là độ dài một cạnh."
+         },
+         {
+          "t": "subtitle",
+          "text": "Chu vi"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$P=6a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Một lục giác đều có cạnh $4$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Chu vi là:"
+         },
+         {
+          "t": "math",
+          "tex": "P=6\\cdot4=24\\text{ (cm)}."
+         },
+         {
+          "t": "p",
+          "text": "Độ dài mỗi đường chéo chính:"
+         },
+         {
+          "t": "math",
+          "tex": "2\\cdot4=8\\text{ (cm)}."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Lục giác đều ghép được từ sáu tam giác đều bằng nhau."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "So sánh ba hình",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Tổng hợp",
+      "title": "Bảng ghi nhớ đặc điểm",
+      "children": [
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Đặc điểm"
+          },
+          {
+           "text": "Tam giác đều"
+          },
+          {
+           "text": "Hình vuông"
+          },
+          {
+           "text": "Lục giác đều"
+          }
+         ],
+         [
+          {
+           "text": "Số cạnh"
+          },
+          {
+           "text": "$3$"
+          },
+          {
+           "text": "$4$"
+          },
+          {
+           "text": "$6$"
+          }
+         ],
+         [
+          {
+           "text": "Số đỉnh"
+          },
+          {
+           "text": "$3$"
+          },
+          {
+           "text": "$4$"
+          },
+          {
+           "text": "$6$"
+          }
+         ],
+         [
+          {
+           "text": "Các cạnh"
+          },
+          {
+           "text": "Bằng nhau"
+          },
+          {
+           "text": "Bằng nhau"
+          },
+          {
+           "text": "Bằng nhau"
+          }
+         ],
+         [
+          {
+           "text": "Các góc"
+          },
+          {
+           "text": "Bằng nhau"
+          },
+          {
+           "text": "Vuông"
+          },
+          {
+           "text": "Bằng nhau"
+          }
+         ],
+         [
+          {
+           "text": "Chu vi"
+          },
+          {
+           "text": "$3a$"
+          },
+          {
+           "text": "$4a$"
+          },
+          {
+           "text": "$6a$"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Nhận dạng nhanh"
+       },
+       {
+        "t": "list",
+        "items": [
+         [
+          {
+           "t": "p",
+           "text": "Tam giác đều: ba cạnh bằng nhau."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Hình vuông: bốn cạnh bằng nhau và bốn góc vuông."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Lục giác đều: sáu cạnh bằng nhau và sáu góc bằng nhau."
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Tam giác đều",
+        "children": [
+         {
+          "t": "p",
+          "text": "Ba cạnh và ba góc bằng nhau."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$P=3a$"
+           }
+          ]
+         }
+        ],
+        "n": 3
+       },
+       {
+        "t": "tip",
+        "title": "Hình vuông",
+        "children": [
+         {
+          "t": "p",
+          "text": "Bốn cạnh bằng nhau, bốn góc vuông."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$P=4a,\\quad S=a^2$"
+           }
+          ]
+         }
+        ],
+        "n": 4
+       },
+       {
+        "t": "tip",
+        "title": "Lục giác đều",
+        "children": [
+         {
+          "t": "p",
+          "text": "Sáu cạnh và sáu góc bằng nhau."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$P=6a$"
+           }
+          ]
+         }
+        ],
+        "n": 6
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Tam giác đều",
+        "text": "Ba cạnh bằng nhau; có thể dựng bằng thước và compa."
+       },
+       {
+        "label": "Hình vuông",
+        "text": "Hai đường chéo bằng nhau; tính diện tích bằng cạnh nhân cạnh."
+       },
+       {
+        "label": "Lục giác đều",
+        "text": "Ba đường chéo chính bằng nhau, mỗi đường chéo dài gấp đôi cạnh."
+       },
+       {
+        "label": "Lưu ý",
+        "text": "Nhận biết các hình qua quan sát, vẽ và đo đạc; không cần chứng minh tính chất hình học."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "3695021aa09bc83e7668e4a0d840340a88931c07",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

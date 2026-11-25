@@ -1,0 +1,805 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c1-b6",
+  "kind": "lesson",
+  "chapterId": "chuong-1",
+  "number": 6,
+  "title": "Lũy thừa với số mũ tự nhiên",
+  "kicker": "Chương I · Tập hợp các số tự nhiên · Bài 6",
+  "chips": [
+   "Lũy thừa",
+   "Nhân cùng cơ số",
+   "Chia cùng cơ số",
+   "Vận dụng"
+  ],
+  "source": "Chương 1/T6-C1-B6.tex",
+  "parts": [
+   {
+    "title": "Khái niệm lũy thừa",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Lũy thừa bậc n",
+        "children": [
+         {
+          "t": "p",
+          "text": "Lũy thừa bậc $n$ của số tự nhiên $a$ là tích của $n$ thừa số bằng nhau, mỗi thừa số bằng $a$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^n=\\underbrace{a\\cdot a\\cdot\\ldots\\cdot a}_{n\\text{ thừa số}}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Với $n$ là số tự nhiên khác $0$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Các thành phần"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$a$",
+            "text": "Cơ số."
+           },
+           {
+            "sym": "$n$",
+            "text": "Số mũ."
+           },
+           {
+            "sym": "$a^n$",
+            "text": "Lũy thừa bậc $n$ của $a$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Cơ số cho biết số được nhân lặp lại; số mũ cho biết số lượng thừa số bằng nhau."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Đọc và viết lũy thừa",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2^4=2\\cdot2\\cdot2\\cdot2=16$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách đọc"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$2^4$: Hai lũy thừa bậc bốn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$5^2$: Năm bình phương."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$3^3$: Ba lập phương."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Các trường hợp đặc biệt"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^2=a\\cdot a$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^3=a\\cdot a\\cdot a$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Quy ước: $a^1=a$ với mọi số tự nhiên $a$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách viết và tính giá trị lũy thừa",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Từ tích sang lũy thừa",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Viết các tích sau dưới dạng lũy thừa."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 3\\cdot3\\cdot3\\cdot3&=3^4\\\\ 5\\cdot5\\cdot5&=5^3\\\\ 10\\cdot10\\cdot10&=10^3 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ngược lại"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4^3=4\\cdot4\\cdot4$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Chỉ viết được tích dưới dạng một lũy thừa theo cách này khi các thừa số bằng nhau."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tính giá trị lũy thừa",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 2^5&=2\\cdot2\\cdot2\\cdot2\\cdot2=32\\\\ 3^3&=3\\cdot3\\cdot3=27\\\\ 5^3&=5\\cdot5\\cdot5=125\\\\ 10^4&=10\\,000 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Phân biệt"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2^3=8\\qquad 2\\cdot3=6$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Lũy thừa không phải phép nhân cơ số với số mũ."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Lũy thừa của 10",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Quy tắc",
+      "title": "Viết số theo lũy thừa của 10",
+      "children": [
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$\\begin{aligned} 10^1&=10\\\\ 10^2&=100\\\\ 10^3&=1\\,000\\\\ 10^4&=10\\,000\\\\ 10^5&=100\\,000 \\end{aligned}$"
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ: Viết số theo cấu tạo thập phân"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$3\\,425=3\\cdot10^3+4\\cdot10^2+2\\cdot10+5$"
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với số mũ tự nhiên dương $n$, lũy thừa $10^n$ được viết bằng chữ số $1$ theo sau là $n$ chữ số $0$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nhân hai lũy thừa cùng cơ số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Quy tắc",
+      "title": "Giữ cơ số, cộng số mũ",
+      "children": [
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$a^m\\cdot a^n=a^{m+n}$"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Với $m,n$ là các số tự nhiên."
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ minh họa"
+       },
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Ví dụ 1",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 2^3\\cdot2^4 &=2^{3+4}\\\\ &=2^7 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Ví dụ 2",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 5^2\\cdot5^3 &=5^{2+3}\\\\ &=5^5 \\end{aligned}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Giải thích quy tắc"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$2^2\\cdot2^3 =(2\\cdot2)(2\\cdot2\\cdot2)=2^5$"
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi nhân các lũy thừa cùng cơ số, \\textbf{giữ nguyên cơ số và cộng các số mũ}."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Chia hai lũy thừa cùng cơ số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Quy tắc",
+      "title": "Giữ cơ số, trừ số mũ",
+      "children": [
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$a^m:a^n=a^{m-n}$"
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ minh họa"
+       },
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Ví dụ 1",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 3^6:3^2 &=3^{6-2}\\\\ &=3^4 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Ví dụ 2",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 5^7:5^4 &=5^{7-4}\\\\ &=5^3 \\end{aligned}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Trường hợp số mũ bằng nhau"
+       },
+       {
+        "t": "p",
+        "text": "Với $a\\ne0$:"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$a^m:a^m=a^0=1$"
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi chia các lũy thừa cùng cơ số khác $0$, \\textbf{giữ nguyên cơ số và trừ các số mũ}."
+         }
+        ]
+       }
+      ],
+      "cond": "$a\\ne0,\\ m\\ge n$"
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán vận dụng",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Đưa về cùng cơ số",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Viết kết quả dưới dạng một lũy thừa:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$8\\cdot2^4$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Vì $8=2^3$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n8\\cdot2^4\n&=2^3\\cdot2^4\\\\\n&=2^{3+4}\\\\\n&=2^7.\n\\end{aligned}"
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Nhân, chia liên tiếp",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Viết kết quả dưới dạng một lũy thừa:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$3^5\\cdot3^2:3^4$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n3^5\\cdot3^2:3^4\n&=3^{5+2}:3^4\\\\\n&=3^{7-4}\\\\\n&=3^3.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các phép nhân và chia cùng mức ưu tiên được thực hiện lần lượt từ trái sang phải."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 3",
+        "title": "Tìm số mũ chưa biết",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tìm số tự nhiên $x$, biết:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2^x=32$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Vì $32=2^5$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "2^x=2^5."
+         },
+         {
+          "t": "p",
+          "text": "Suy ra:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x=5$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 4",
+        "title": "So sánh hai lũy thừa",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "So sánh $2^5$ và $5^2$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2^5=32\\qquad5^2=25$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì $32>25$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2^5>5^2$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với hai lũy thừa có cơ số và số mũ khác nhau, có thể tính giá trị rồi so sánh."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Định nghĩa",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^n=\\underbrace{a\\cdots a}_{n\\text{ thừa số}}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^1=a$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Cơ số $a$, số mũ $n$."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Nhân cùng cơ số",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^m\\cdot a^n=a^{m+n}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Giữ nguyên cơ số, cộng các số mũ."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Chia cùng cơ số",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^m:a^n=a^{m-n}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Điều kiện: $a\\ne0$, $m\\ge n$."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Cơ số và số mũ",
+        "text": "Trong $a^n$, cơ số là $a$, số mũ là $n$; không nhầm $a^n$ với $a\\cdot n$."
+       },
+       {
+        "label": "Nhân lũy thừa",
+        "text": "Cùng cơ số thì cộng số mũ, không nhân các số mũ."
+       },
+       {
+        "label": "Chia lũy thừa",
+        "text": "Cùng cơ số khác $0$ thì trừ số mũ; số mũ của số bị chia không nhỏ hơn số mũ của số chia."
+       },
+       {
+        "label": "Quy ước",
+        "text": "Với mọi $a\\ne0$, ta có $a^0=1$."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "8909808858e3692744ddc7732824d51f1389ce4a",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

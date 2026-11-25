@@ -1,0 +1,1091 @@
+{
+ "schema": 3,
+ "kind": "games",
+ "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "keywords": [
+   {
+    "id": "bach-dang",
+    "keyword": "Bạch Đằng",
+    "category": "dia-danh",
+    "difficulty": "de",
+    "hint1": "Một dòng sông ở vùng Đông Bắc nước ta, đổ ra vịnh Bắc Bộ; nơi quân dân ta từng cắm cọc gỗ nhọn dưới lòng sông để đánh giặc.",
+    "hint2": "Ba lần đánh thắng quân xâm lược phương Bắc diễn ra tại đây: năm 938 (Ngô Quyền), năm 981 (Lê Hoàn) và năm 1288 (Trần Hưng Đạo).",
+    "explanation": "Sông Bạch Đằng chảy qua vùng giáp ranh giữa Quảng Ninh và Hải Phòng, đổ ra biển ở cửa Nam Triệu. Đây là nơi diễn ra ba trận thủy chiến lừng lẫy: Ngô Quyền đánh tan quân Nam Hán năm 938, Lê Hoàn phá quân Tống năm 981 và Trần Hưng Đạo đại phá quân Nguyên năm 1288. Cả ba trận đều dùng thế trận cọc gỗ nhọn cắm ngầm dưới lòng sông, kết hợp lợi dụng thủy triều lên xuống. Chiến thắng năm 938 đã giành lại nền độc lập hoàn toàn cho dân tộc.",
+    "keyFacts": [
+     "Ba trận thủy chiến lớn diễn ra vào các năm 938, 981 và 1288.",
+     "Quân ta cắm cọc gỗ nhọn dưới lòng sông và lợi dụng thủy triều.",
+     "Chiến thắng năm 938 của Ngô Quyền giành lại độc lập hoàn toàn cho dân tộc."
+    ],
+    "quiz": {
+     "question": "Chiến thắng Bạch Đằng năm 938 có ý nghĩa lịch sử nào?",
+     "options": [
+      "Chấm dứt thời kì Bắc thuộc, mở ra thời kì độc lập lâu dài cho dân tộc",
+      "Đánh tan cuộc xâm lược lần thứ ba của quân Nguyên",
+      "Buộc thực dân Pháp phải kí Hiệp định Giơ-ne-vơ",
+      "Đánh dấu việc dời đô từ Hoa Lư ra Thăng Long"
+     ],
+     "answer": 0,
+     "explanation": "Năm 938, Ngô Quyền đánh tan quân Nam Hán trên sông Bạch Đằng, giành lại độc lập hoàn toàn, kết thúc thời kì Bắc thuộc."
+    },
+    "image": null,
+    "sources": [
+     "https://baophapluat.vn/duong-bach-dang-ba-lan-mau-do-nhuom-dong-song-phan-1-post143759.html",
+     "https://en.wikipedia.org/wiki/Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "dien-bien-phu",
+    "keyword": "Điện Biên Phủ",
+    "category": "dia-danh",
+    "difficulty": "de",
+    "hint1": "Một thung lũng lòng chảo rộng lớn ở vùng núi Tây Bắc, nơi thực dân Pháp từng xây dựng tập đoàn cứ điểm mạnh nhất ở Đông Dương.",
+    "hint2": "Chiến dịch tại đây mở màn bằng trận đánh cứ điểm Him Lam vào mùa xuân năm 1954 và kết thúc thắng lợi vào tháng 5 cùng năm.",
+    "explanation": "Điện Biên Phủ thuộc tỉnh Điện Biên, nơi thực dân Pháp xây dựng tập đoàn cứ điểm gồm 49 cứ điểm, chia thành ba phân khu. Chiến dịch Điện Biên Phủ diễn ra từ ngày 13/3 đến ngày 7/5/1954. Quân ta tiêu diệt và bắt sống hơn 16.000 quân địch, bắt sống tướng De Castries cùng toàn bộ Bộ chỉ huy tập đoàn cứ điểm. Chiến thắng này đập tan kế hoạch Nava, góp phần quyết định buộc Pháp phải kí Hiệp định Giơ-ne-vơ, lập lại hòa bình ở Đông Dương.",
+    "keyFacts": [
+     "Tập đoàn cứ điểm gồm 49 cứ điểm, chia thành ba phân khu.",
+     "Chiến dịch diễn ra từ ngày 13/3 đến ngày 7/5/1954.",
+     "Thắng lợi góp phần quyết định buộc Pháp kí Hiệp định Giơ-ne-vơ."
+    ],
+    "quiz": {
+     "question": "Ý nghĩa quan trọng nhất của chiến thắng Điện Biên Phủ năm 1954 là gì?",
+     "options": [
+      "Mở đầu cuộc kháng chiến chống Mĩ, cứu nước",
+      "Đập tan kế hoạch Nava, góp phần quyết định buộc Pháp kí Hiệp định Giơ-ne-vơ",
+      "Giải phóng hoàn toàn miền Nam, thống nhất đất nước",
+      "Khai sinh nước Việt Nam Dân chủ Cộng hòa"
+     ],
+     "answer": 1,
+     "explanation": "Chiến thắng Điện Biên Phủ đập tan kế hoạch Nava và tạo cơ sở quyết định để Hiệp định Giơ-ne-vơ được kí kết, lập lại hòa bình ở Đông Dương."
+    },
+    "image": null,
+    "sources": [
+     "https://chinhphu.vn/giai-doan-1945-1954-khang-chien-va-kien-quoc/vii-chien-dich-dien-bien-phu-toan-thang-hiep-dinh-gionevo-duoc-ky-ket-10001574",
+     "https://baolaocai.vn/70-nam-chien-thang-dien-bien-phu-56-ngay-dem-chan-dong-dia-cau-post381188.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "pac-bo",
+    "keyword": "Pác Bó",
+    "category": "dia-danh",
+    "difficulty": "trung-binh",
+    "hint1": "Một vùng núi đá vôi sát biên giới Việt – Trung ở tỉnh Cao Bằng, có dòng suối mang tên Lê-nin và ngọn núi mang tên Các Mác.",
+    "hint2": "Đầu năm 1941, sau khoảng 30 năm hoạt động ở nước ngoài, Nguyễn Ái Quốc trở về nước và chọn nơi này để ở, làm việc và trực tiếp lãnh đạo cách mạng.",
+    "explanation": "Pác Bó thuộc tỉnh Cao Bằng, gần cột mốc 108 trên biên giới Việt – Trung. Ngày 28/1/1941, Nguyễn Ái Quốc về nước sau khoảng 30 năm bôn ba tìm đường cứu nước và chọn Pác Bó làm nơi ở, làm việc. Tháng 5/1941, tại lán Khuổi Nặm, Hội nghị Trung ương 8 của Đảng do Người chủ trì đã đặt nhiệm vụ giải phóng dân tộc lên hàng đầu và quyết định thành lập Mặt trận Việt Minh. Ngày nay, Pác Bó là Khu di tích lịch sử quốc gia đặc biệt.",
+    "keyFacts": [
+     "Ngày 28/1/1941, Nguyễn Ái Quốc về nước, đến Pác Bó.",
+     "Tháng 5/1941, Hội nghị Trung ương 8 họp tại lán Khuổi Nặm.",
+     "Hội nghị đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, thành lập Mặt trận Việt Minh."
+    ],
+    "quiz": {
+     "question": "Vì sao Pác Bó là địa danh quan trọng trong lịch sử cách mạng Việt Nam?",
+     "options": [
+      "Nơi diễn ra trận đánh cuối cùng của cuộc kháng chiến chống Pháp",
+      "Nơi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập",
+      "Nơi Nguyễn Ái Quốc về nước trực tiếp lãnh đạo cách mạng và Hội nghị Trung ương 8 họp năm 1941",
+      "Nơi kí kết Hiệp định Pa-ri về Việt Nam"
+     ],
+     "answer": 2,
+     "explanation": "Năm 1941, Nguyễn Ái Quốc về nước tại Pác Bó; Hội nghị Trung ương 8 họp tại đây đã đặt nhiệm vụ giải phóng dân tộc lên hàng đầu."
+    },
+    "image": null,
+    "sources": [
+     "https://nhandan.vn/ocop/nam-1941-bac-ho-ve-nuoc-lanh-dao-cach-mang-post942158.html",
+     "https://baophapluat.vn/chu-tich-nuoc-phat-huy-gia-tri-cua-khu-di-tich-lich-su-quoc-gia-dac-biet-pac-bo-post515235.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "tan-trao",
+    "keyword": "Tân Trào",
+    "category": "dia-danh",
+    "difficulty": "kho",
+    "hint1": "Một làng nhỏ ở vùng núi tỉnh Tuyên Quang, có ngôi đình và cây đa cổ thụ gắn với những ngày chuẩn bị Tổng khởi nghĩa; từng được chọn làm Thủ đô Khu giải phóng.",
+    "hint2": "Giữa tháng 8/1945, nơi đây diễn ra Hội nghị toàn quốc của Đảng và Quốc dân Đại hội; Giải phóng quân làm lễ xuất quân dưới gốc đa, tiến về Thái Nguyên.",
+    "explanation": "Tân Trào thuộc tỉnh Tuyên Quang, được chọn làm Thủ đô Khu giải phóng khi khu này được thành lập (tháng 6/1945). Từ ngày 13 đến 15/8/1945, Hội nghị toàn quốc của Đảng họp tại đây, quyết định phát động Tổng khởi nghĩa trong cả nước. Ngày 16/8/1945, Quốc dân Đại hội họp tại đình Tân Trào, tán thành chủ trương Tổng khởi nghĩa và bầu ra Ủy ban Dân tộc giải phóng Việt Nam do Hồ Chí Minh làm Chủ tịch. Chiều cùng ngày, Giải phóng quân làm lễ xuất quân dưới gốc đa Tân Trào.",
+    "keyFacts": [
+     "Được chọn làm Thủ đô Khu giải phóng (tháng 6/1945).",
+     "Ngày 16/8/1945, Quốc dân Đại hội họp tại đình Tân Trào.",
+     "Giải phóng quân làm lễ xuất quân dưới gốc đa Tân Trào."
+    ],
+    "quiz": {
+     "question": "Quốc dân Đại hội họp ở Tân Trào tháng 8/1945 đã có quyết định quan trọng nào?",
+     "options": [
+      "Tán thành chủ trương Tổng khởi nghĩa và bầu ra Ủy ban Dân tộc giải phóng Việt Nam",
+      "Kí Hiệp định Sơ bộ với thực dân Pháp",
+      "Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân",
+      "Thông qua bản Hiến pháp đầu tiên của nước ta"
+     ],
+     "answer": 0,
+     "explanation": "Quốc dân Đại hội Tân Trào (16/8/1945) tán thành chủ trương Tổng khởi nghĩa, thông qua 10 chính sách của Việt Minh và bầu Ủy ban Dân tộc giải phóng Việt Nam."
+    },
+    "image": null,
+    "sources": [
+     "https://nhandan.vn/tro-lai-tan-trao-post768717.html",
+     "https://danchuphapluat.vn/cach-mang-thang-81945-moc-son-choi-loi-trong-lich-su-dan-toc-5893.html",
+     "https://thuonghieucongluan.com.vn/ha-noi-da-hoi-sinh-manh-me-trong-cach-mang-thang-tam-a232163.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "dinh-doc-lap",
+    "keyword": "Dinh Độc Lập",
+    "category": "dia-danh",
+    "difficulty": "de",
+    "hint1": "Một công trình kiến trúc lớn ở trung tâm TP Hồ Chí Minh, phía trước có bãi cỏ rộng; ngày nay còn được gọi là Hội trường Thống Nhất.",
+    "hint2": "Trưa 30/4/1975, xe tăng Quân giải phóng húc đổ cổng chính của nơi này và cờ cách mạng tung bay trên nóc lúc 11 giờ 30 phút.",
+    "explanation": "Dinh Độc Lập nằm ở trung tâm TP Hồ Chí Minh, được xây dựng từ năm 1962 đến năm 1966 theo thiết kế của kiến trúc sư Ngô Viết Thụ, thay cho Dinh Norodom cũ thời Pháp thuộc. Đây từng là nơi làm việc của Tổng thống chính quyền Sài Gòn. Trưa 30/4/1975, xe tăng Quân giải phóng tiến vào Dinh, lá cờ cách mạng tung bay trên nóc Dinh lúc 11 giờ 30 phút, đánh dấu Chiến dịch Hồ Chí Minh toàn thắng. Năm 2009, nơi đây được xếp hạng Di tích quốc gia đặc biệt.",
+    "keyFacts": [
+     "Xây dựng từ năm 1962 đến 1966, do kiến trúc sư Ngô Viết Thụ thiết kế.",
+     "11 giờ 30 phút ngày 30/4/1975, cờ cách mạng tung bay trên nóc Dinh.",
+     "Được xếp hạng Di tích quốc gia đặc biệt năm 2009."
+    ],
+    "quiz": {
+     "question": "Sự kiện xe tăng Quân giải phóng tiến vào Dinh Độc Lập trưa 30/4/1975 có ý nghĩa gì?",
+     "options": [
+      "Mở đầu cuộc Tổng tiến công và nổi dậy mùa Xuân 1975",
+      "Buộc Mĩ phải kí Hiệp định Pa-ri",
+      "Kết thúc cuộc kháng chiến chống thực dân Pháp",
+      "Đánh dấu Chiến dịch Hồ Chí Minh toàn thắng, Sài Gòn được giải phóng"
+     ],
+     "answer": 3,
+     "explanation": "Việc quân giải phóng tiến vào Dinh Độc Lập và cắm cờ trên nóc Dinh là dấu mốc Chiến dịch Hồ Chí Minh toàn thắng."
+    },
+    "image": null,
+    "sources": [
+     "https://baolaocai.vn/dinh-doc-lap-bieu-tuong-lich-su-vinh-cuu-cua-tphcm-va-cua-dan-toc-post383424.html",
+     "https://vi.wikipedia.org/wiki/Dinh_Norodom",
+     "https://www.sggp.org.vn/ngay-30-4-1975-giai-phong-sai-gon-chien-dich-ho-chi-minh-toan-thang-post283287.html"
+    ],
+    "accept": [
+     "Hội trường Thống Nhất",
+     "Dinh Thống Nhất"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "dia-dao-cu-chi",
+    "keyword": "Địa đạo Củ Chi",
+    "category": "dia-danh",
+    "difficulty": "de",
+    "hint1": "Một hệ thống đường hầm dài khoảng 250 km nằm dưới lòng đất ở vùng ngoại thành phía tây bắc TP Hồ Chí Minh, có nơi ăn, ngủ, hội họp, trạm phẫu thuật và bếp Hoàng Cầm.",
+    "hint2": "Những đoạn đầu tiên được đào từ năm 1948, hệ thống được mở rộng mạnh trong kháng chiến chống Mĩ; năm 2015 được xếp hạng Di tích quốc gia đặc biệt.",
+    "explanation": "Địa đạo Củ Chi nằm cách trung tâm TP Hồ Chí Minh khoảng 70 km về phía tây bắc. Những đoạn địa đạo đầu tiên được đào từ năm 1948 để cất giấu tài liệu, vũ khí và cán bộ; trong kháng chiến chống Mĩ, hệ thống được mở rộng lên khoảng 250 km. Dưới lòng đất có nơi ăn, ngủ, hội họp, trạm phẫu thuật, giếng nước, bếp Hoàng Cầm và công sự chiến đấu. Địa đạo là biểu tượng cho ý chí kiên cường và sự sáng tạo của quân dân Củ Chi.",
+    "keyFacts": [
+     "Tổng chiều dài hệ thống khoảng 250 km.",
+     "Những đoạn địa đạo đầu tiên được đào từ năm 1948.",
+     "Được xếp hạng Di tích quốc gia đặc biệt năm 2015."
+    ],
+    "quiz": {
+     "question": "Địa đạo Củ Chi thể hiện điều gì trong cuộc kháng chiến của nhân dân ta?",
+     "options": [
+      "Sức mạnh vượt trội của lực lượng không quân",
+      "Ý chí kiên cường và sự sáng tạo của quân dân trong chiến tranh nhân dân",
+      "Sự tham chiến trực tiếp của quân đội nước ngoài",
+      "Việc xây dựng một kinh đô mới cho đất nước"
+     ],
+     "answer": 1,
+     "explanation": "Quân dân Củ Chi tự đào hệ thống đường hầm dài khoảng 250 km để trú ẩn và chiến đấu, thể hiện ý chí bám đất, bám làng và sự sáng tạo."
+    },
+    "image": null,
+    "sources": [
+     "https://baophapluat.vn/ky-tich-cu-chi-post329504.html",
+     "https://hoatieu.vn/phap-luat/quyet-dinh-2367-qd-ttg-ve-xep-hang-di-tich-quoc-gia-dac-biet-104041"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "hoang-thanh-thang-long",
+    "keyword": "Hoàng thành Thăng Long",
+    "category": "dia-danh",
+    "difficulty": "trung-binh",
+    "hint1": "Khu di tích ở trung tâm Hà Nội, từng là nơi đặt cung điện và triều đình của nhiều vương triều; có Đoan Môn, Cửa Bắc, Kỳ đài (Cột cờ) và bậc rồng đá điện Kính Thiên.",
+    "hint2": "Năm 2010, khu trung tâm của di tích này được UNESCO ghi danh là Di sản văn hóa thế giới, đúng năm kỉ niệm 1000 năm Lý Thái Tổ dời đô từ Hoa Lư.",
+    "explanation": "Năm 1010, Lý Thái Tổ ban Chiếu dời đô, chuyển kinh đô từ Hoa Lư ra Đại La và đổi tên là Thăng Long. Từ đó, Hoàng thành Thăng Long là trung tâm quyền lực của nhiều triều đại như Lý, Trần, Lê, Mạc, Nguyễn. Khu di tích có Đoan Môn, nền điện Kính Thiên, Kỳ đài và khu khảo cổ học 18 Hoàng Diệu với nhiều lớp dấu tích qua các thời kì. Năm 2010, Khu trung tâm Hoàng thành Thăng Long – Hà Nội được UNESCO ghi danh là Di sản văn hóa thế giới.",
+    "keyFacts": [
+     "Năm 1010, Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long.",
+     "Là trung tâm quyền lực của nhiều triều đại Việt Nam.",
+     "Được UNESCO ghi danh là Di sản văn hóa thế giới năm 2010."
+    ],
+    "quiz": {
+     "question": "Vì sao Hoàng thành Thăng Long được UNESCO ghi danh là Di sản văn hóa thế giới?",
+     "options": [
+      "Là nơi diễn ra chiến dịch Điện Biên Phủ",
+      "Là công trình kiến trúc hiện đại nhất châu Á",
+      "Là trung tâm quyền lực qua nhiều triều đại, lưu giữ nhiều tầng dấu tích lịch sử và văn hóa",
+      "Là nơi kí kết Hiệp định Pa-ri về Việt Nam"
+     ],
+     "answer": 2,
+     "explanation": "Hoàng thành Thăng Long gắn với các sự kiện lịch sử trọng đại qua hơn 1000 năm và lưu giữ dấu tích của nhiều thời kì, nhiều nền văn hóa giao thoa."
+    },
+    "image": null,
+    "sources": [
+     "https://special.nhandan.vn/hoang-thanh-Thang-Long/index.html",
+     "https://scov.gov.vn/ban-sac-van-hoa/khu-di-tich-hoang-thanh-thang-long-ha-noi.html"
+    ],
+    "accept": [
+     "Hoàng thành Thăng Long – Hà Nội"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "ben-nha-rong",
+    "keyword": "Bến Nhà Rồng",
+    "category": "dia-danh",
+    "difficulty": "trung-binh",
+    "hint1": "Một công trình kiến trúc cổ bên bờ sông Sài Gòn, do người Pháp xây dựng khoảng năm 1863 làm trụ sở hãng vận tải biển; trên nóc có biểu tượng lưỡng long chầu nguyệt.",
+    "hint2": "Nơi người thanh niên Nguyễn Tất Thành rời Tổ quốc trên con tàu Amiral Latouche-Tréville để ra đi tìm đường cứu nước.",
+    "explanation": "Bến Nhà Rồng nằm bên sông Sài Gòn, do thực dân Pháp xây dựng khoảng năm 1862–1863 làm trụ sở của hãng vận tải Messageries Impériales. Tên gọi Nhà Rồng bắt nguồn từ hình trang trí lưỡng long chầu nguyệt trên nóc. Ngày 5/6/1911, từ bến cảng này, người thanh niên Nguyễn Tất Thành lên tàu Amiral Latouche-Tréville ra đi tìm đường cứu nước. Ngày nay, nơi đây là Bảo tàng Hồ Chí Minh – Chi nhánh TP Hồ Chí Minh, lưu giữ nhiều hiện vật về cuộc đời và sự nghiệp của Người.",
+    "keyFacts": [
+     "Do Pháp xây dựng khoảng năm 1862–1863, bên sông Sài Gòn.",
+     "Ngày 5/6/1911, Nguyễn Tất Thành ra đi tìm đường cứu nước từ đây.",
+     "Nay là Bảo tàng Hồ Chí Minh – Chi nhánh TP Hồ Chí Minh."
+    ],
+    "quiz": {
+     "question": "Vì sao Bến Nhà Rồng trở thành một địa chỉ đỏ trong lịch sử dân tộc?",
+     "options": [
+      "Là nơi Nguyễn Tất Thành ra đi tìm đường cứu nước năm 1911",
+      "Là nơi thành lập Đảng Cộng sản Việt Nam",
+      "Là nơi diễn ra trận thủy chiến năm 938",
+      "Là nơi đọc Tuyên ngôn Độc lập năm 1945"
+     ],
+     "answer": 0,
+     "explanation": "Ngày 5/6/1911, Nguyễn Tất Thành lên tàu tại Bến Nhà Rồng, bắt đầu hành trình tìm đường cứu nước."
+    },
+    "image": null,
+    "sources": [
+     "https://znews.vn/tu-noi-nay-bac-da-ra-di-post1647034.html",
+     "https://znews.vn/nguon-goc-ten-goi-ben-nha-rong-post1595414.html",
+     "https://en.wikipedia.org/wiki/Dragon_House_(Ho_Chi_Minh_City)"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "quang-truong-ba-dinh",
+    "keyword": "Quảng trường Ba Đình",
+    "category": "dia-danh",
+    "difficulty": "de",
+    "hint1": "Một khoảng không gian rộng lớn ở trung tâm Hà Nội, nơi đặt Lăng Chủ tịch Hồ Chí Minh; xung quanh có Phủ Chủ tịch và Nhà Quốc hội.",
+    "hint2": "Tên gọi nơi này lấy theo một cuộc khởi nghĩa chống Pháp (1886–1887) ở Thanh Hóa; chiều mùng 2 tháng 9 năm 1945, Tuyên ngôn Độc lập được đọc tại đây.",
+    "explanation": "Quảng trường Ba Đình nằm ở trung tâm Thủ đô Hà Nội. Trước năm 1945, nơi đây được gọi là Quảng trường Tròn (Rond Point Puginier); sau Cách mạng tháng Tám, nơi này mang tên Ba Đình theo cuộc khởi nghĩa Ba Đình chống Pháp ở Thanh Hóa. Ngày 2/9/1945, tại đây, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa. Ngày nay, đây là nơi đặt Lăng Chủ tịch Hồ Chí Minh và diễn ra nhiều sự kiện trọng đại của đất nước.",
+    "keyFacts": [
+     "Tên gọi lấy theo khởi nghĩa Ba Đình (1886–1887) ở Thanh Hóa.",
+     "Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại đây.",
+     "Là nơi đặt Lăng Chủ tịch Hồ Chí Minh."
+    ],
+    "quiz": {
+     "question": "Quảng trường Ba Đình gắn với sự kiện trọng đại nào của dân tộc?",
+     "options": [
+      "Lễ xuất quân của Đội Việt Nam Tuyên truyền Giải phóng quân",
+      "Lễ kí Hiệp định Giơ-ne-vơ về Đông Dương",
+      "Hội nghị thành lập Đảng Cộng sản Việt Nam",
+      "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa"
+     ],
+     "answer": 3,
+     "explanation": "Ngày 2/9/1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa."
+    },
+    "image": null,
+    "sources": [
+     "https://baovanhoa.vn/van-hoa/quang-truong-ba-dinh-noi-ghi-dau-tich-lich-su-165482.html",
+     "https://baophapluat.vn/ngay-mung-2-thang-9-lich-su-tren-quang-truong-ba-dinh-post410615.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "den-hung",
+    "keyword": "Đền Hùng",
+    "category": "dia-danh",
+    "difficulty": "de",
+    "hint1": "Quần thể di tích trên núi Nghĩa Lĩnh, tỉnh Phú Thọ, thờ các vị vua có công dựng nước Văn Lang.",
+    "hint2": "Hằng năm, lễ Giỗ Tổ được tổ chức tại đây vào ngày 10 tháng 3 âm lịch; năm 2012, tín ngưỡng thờ cúng gắn với nơi này được UNESCO ghi danh.",
+    "explanation": "Đền Hùng là quần thể di tích trên núi Nghĩa Lĩnh, tỉnh Phú Thọ, nơi thờ các vua Hùng có công dựng nước Văn Lang. Ngày 10 tháng 3 âm lịch hằng năm là Giỗ Tổ Hùng Vương. Năm 1954, tại Đền Giếng, Chủ tịch Hồ Chí Minh căn dặn: “Các vua Hùng đã có công dựng nước, Bác cháu ta phải cùng nhau giữ lấy nước”. Năm 2012, Tín ngưỡng thờ cúng Hùng Vương ở Phú Thọ được UNESCO ghi danh là Di sản văn hóa phi vật thể đại diện của nhân loại.",
+    "keyFacts": [
+     "Nằm trên núi Nghĩa Lĩnh, tỉnh Phú Thọ.",
+     "Giỗ Tổ Hùng Vương vào ngày 10 tháng 3 âm lịch hằng năm.",
+     "Năm 2012, UNESCO ghi danh Tín ngưỡng thờ cúng Hùng Vương ở Phú Thọ."
+    ],
+    "quiz": {
+     "question": "Việc thờ cúng các vua Hùng tại Đền Hùng thể hiện truyền thống tốt đẹp nào của dân tộc?",
+     "options": [
+      "Uống nước nhớ nguồn, hướng về cội nguồn dân tộc",
+      "Tinh thần thượng võ trong thi đấu thể thao",
+      "Truyền thống buôn bán đường biển",
+      "Tập quán canh tác trên ruộng bậc thang"
+     ],
+     "answer": 0,
+     "explanation": "Giỗ Tổ Hùng Vương thể hiện lòng biết ơn các vua Hùng có công dựng nước – đạo lí “uống nước nhớ nguồn”."
+    },
+    "image": null,
+    "sources": [
+     "https://baohatinh.vn/gio-to-hung-vuong-di-san-cua-nhan-loai-post210401.html",
+     "https://www.sggp.org.vn/nho-mai-loi-nguoi-dan-post759802.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "ngay-5-6-1911",
+    "keyword": "5/6/1911",
+    "category": "moc-thoi-gian",
+    "difficulty": "trung-binh",
+    "hint1": "Ngày người thanh niên yêu nước Nguyễn Tất Thành rời Tổ quốc, bắt đầu hành trình ra đi tìm đường cứu nước.",
+    "hint2": "Sự kiện diễn ra tại Bến Nhà Rồng bên sông Sài Gòn; Người lên con tàu Pháp mang tên Amiral Latouche-Tréville.",
+    "explanation": "Ngày 5/6/1911, từ Bến Nhà Rồng bên sông Sài Gòn, người thanh niên Nguyễn Tất Thành lên tàu Amiral Latouche-Tréville của Pháp, bắt đầu hành trình ra đi tìm đường cứu nước. Đây là bước khởi đầu cho quá trình Người đi qua nhiều nước, học hỏi và tìm hiểu để tìm ra con đường giải phóng dân tộc. Sau khoảng 30 năm hoạt động ở nước ngoài, đầu năm 1941 Người trở về Tổ quốc trực tiếp lãnh đạo cách mạng. Nơi Người ra đi nay là Bảo tàng Hồ Chí Minh – Chi nhánh TP Hồ Chí Minh.",
+    "keyFacts": [
+     "Nguyễn Tất Thành ra đi từ Bến Nhà Rồng, Sài Gòn.",
+     "Người lên tàu Amiral Latouche-Tréville của Pháp.",
+     "Khoảng 30 năm sau, đầu năm 1941, Người trở về nước lãnh đạo cách mạng."
+    ],
+    "quiz": {
+     "question": "Sự kiện ngày 5/6/1911 có ý nghĩa gì đối với lịch sử Việt Nam?",
+     "options": [
+      "Đánh dấu sự ra đời của Đảng Cộng sản Việt Nam",
+      "Mở đầu hành trình tìm đường cứu nước của Nguyễn Tất Thành",
+      "Kết thúc cuộc kháng chiến chống thực dân Pháp",
+      "Khai sinh nước Việt Nam Dân chủ Cộng hòa"
+     ],
+     "answer": 1,
+     "explanation": "Ngày 5/6/1911, Nguyễn Tất Thành rời Bến Nhà Rồng, bắt đầu hành trình đi qua nhiều nước để tìm con đường cứu nước."
+    },
+    "image": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Dragon_House_(Ho_Chi_Minh_City)",
+     "https://znews.vn/nguon-goc-ten-goi-ben-nha-rong-post1595414.html",
+     "https://znews.vn/tu-noi-nay-bac-da-ra-di-post1647034.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "ngay-3-2-1930",
+    "keyword": "3/2/1930",
+    "category": "moc-thoi-gian",
+    "difficulty": "trung-binh",
+    "hint1": "Ngày kỉ niệm sự ra đời của chính đảng lãnh đạo cách mạng Việt Nam, kết quả của hội nghị hợp nhất các tổ chức cộng sản.",
+    "hint2": "Hội nghị diễn ra trên bán đảo Cửu Long (Hương Cảng, Trung Quốc) do Nguyễn Ái Quốc chủ trì, thông qua Chính cương vắn tắt và Sách lược vắn tắt.",
+    "explanation": "Đầu năm 1930, Nguyễn Ái Quốc chủ trì Hội nghị hợp nhất các tổ chức cộng sản tại bán đảo Cửu Long (Hương Cảng, Trung Quốc). Hội nghị hợp nhất Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng thành Đảng Cộng sản Việt Nam, thông qua Chính cương vắn tắt và Sách lược vắn tắt. Ngày 24/2/1930, Đông Dương Cộng sản Liên đoàn gia nhập Đảng. Đại hội III của Đảng (tháng 9/1960) quyết định lấy ngày 3/2 hằng năm làm ngày kỉ niệm thành lập Đảng.",
+    "keyFacts": [
+     "Hội nghị họp tại bán đảo Cửu Long (Hương Cảng, Trung Quốc).",
+     "Các tổ chức cộng sản hợp nhất thành Đảng Cộng sản Việt Nam.",
+     "Đại hội III (1960) chọn ngày 3/2 làm ngày kỉ niệm thành lập Đảng."
+    ],
+    "quiz": {
+     "question": "Ý nghĩa của sự kiện được kỉ niệm vào ngày 3/2/1930 là gì?",
+     "options": [
+      "Nước Việt Nam Dân chủ Cộng hòa ra đời",
+      "Mặt trận Việt Minh được thành lập",
+      "Quân đội nhân dân Việt Nam ra đời",
+      "Các tổ chức cộng sản được hợp nhất thành một đảng duy nhất là Đảng Cộng sản Việt Nam"
+     ],
+     "answer": 3,
+     "explanation": "Hội nghị đầu năm 1930 do Nguyễn Ái Quốc chủ trì đã hợp nhất các tổ chức cộng sản thành Đảng Cộng sản Việt Nam."
+    },
+    "image": null,
+    "sources": [
+     "https://baophapluat.vn/dang-ta-duoc-thanh-lap-nhu-the-nao-post465795.html",
+     "https://nhandan.vn/hanh-trinh-tim-ve-noi-khai-sinh-dang-cong-san-viet-nam-post857299.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "ngay-22-12-1944",
+    "keyword": "22/12/1944",
+    "category": "moc-thoi-gian",
+    "difficulty": "trung-binh",
+    "hint1": "Ngày ra đời của đội quân chủ lực đầu tiên – tiền thân của Quân đội nhân dân Việt Nam.",
+    "hint2": "Đội gồm 34 chiến sĩ, thành lập tại một khu rừng thuộc châu Nguyên Bình, tỉnh Cao Bằng; ngay sau đó thắng hai trận Phai Khắt và Nà Ngần.",
+    "explanation": "Ngày 22/12/1944, theo chỉ thị của lãnh tụ Hồ Chí Minh, Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập tại một khu rừng thuộc châu Nguyên Bình, tỉnh Cao Bằng. Đội gồm 34 chiến sĩ, do đồng chí Võ Nguyên Giáp trực tiếp chỉ huy. Ngay sau khi ra đời, Đội đã giành thắng lợi ở hai trận Phai Khắt và Nà Ngần. Đây là tiền thân của Quân đội nhân dân Việt Nam. Từ năm 1989, ngày 22/12 hằng năm còn là Ngày hội Quốc phòng toàn dân.",
+    "keyFacts": [
+     "Thành lập tại châu Nguyên Bình, tỉnh Cao Bằng, gồm 34 chiến sĩ.",
+     "Hai trận thắng đầu tiên: Phai Khắt và Nà Ngần.",
+     "Từ năm 1989, ngày 22/12 còn là Ngày hội Quốc phòng toàn dân."
+    ],
+    "quiz": {
+     "question": "Ngày 22/12/1944 được kỉ niệm là ngày thành lập của lực lượng nào?",
+     "options": [
+      "Quân đội nhân dân Việt Nam",
+      "Công an nhân dân Việt Nam",
+      "Mặt trận Việt Minh",
+      "Đoàn Thanh niên Cộng sản Hồ Chí Minh"
+     ],
+     "answer": 0,
+     "explanation": "Đội Việt Nam Tuyên truyền Giải phóng quân thành lập ngày 22/12/1944 là tiền thân của Quân đội nhân dân Việt Nam."
+    },
+    "image": null,
+    "sources": [
+     "https://hatinh.gov.vn/vi/bai-viet/lich-su-va-y-nghia-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam-2212",
+     "https://baodautu.vn/lich-su-y-nghia-cua-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam-ngay-hoi-quoc-phong-toan-dan-2212-d92812.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "ngay-19-8-1945",
+    "keyword": "19/8/1945",
+    "category": "moc-thoi-gian",
+    "difficulty": "trung-binh",
+    "hint1": "Ngày nhân dân Thủ đô Hà Nội khởi nghĩa giành chính quyền thắng lợi trong cuộc Tổng khởi nghĩa mùa thu năm ấy.",
+    "hint2": "Một cuộc mít tinh lớn do Mặt trận Việt Minh tổ chức tại quảng trường Nhà hát Lớn đã chuyển thành biểu tình vũ trang, chiếm Phủ Khâm sai và các công sở.",
+    "explanation": "Ngày 19/8/1945, dưới sự lãnh đạo của Xứ ủy Bắc Kỳ và Thành ủy Hà Nội, hàng vạn người dự cuộc mít tinh do Mặt trận Việt Minh tổ chức tại quảng trường Nhà hát Lớn. Cuộc mít tinh nhanh chóng chuyển thành biểu tình vũ trang, chiếm Phủ Khâm sai, Sở Cảnh sát, Sở Bưu điện và nhiều công sở khác. Khởi nghĩa ở Hà Nội thắng lợi đã cổ vũ mạnh mẽ các địa phương trong cả nước; tiếp đó, khởi nghĩa giành thắng lợi ở Huế (23/8) và Sài Gòn (25/8).",
+    "keyFacts": [
+     "Mít tinh tại quảng trường Nhà hát Lớn chuyển thành biểu tình vũ trang.",
+     "Quần chúng chiếm Phủ Khâm sai và nhiều công sở của chính quyền tay sai.",
+     "Thắng lợi ở Hà Nội cổ vũ khởi nghĩa ở Huế (23/8) và Sài Gòn (25/8)."
+    ],
+    "quiz": {
+     "question": "Thắng lợi của cuộc khởi nghĩa ở Hà Nội ngày 19/8/1945 có ý nghĩa gì?",
+     "options": [
+      "Kết thúc cuộc kháng chiến chống thực dân Pháp",
+      "Mở đầu cuộc kháng chiến chống Mĩ, cứu nước",
+      "Cổ vũ mạnh mẽ phong trào khởi nghĩa giành chính quyền trong cả nước",
+      "Buộc Mĩ phải rút quân khỏi Việt Nam"
+     ],
+     "answer": 2,
+     "explanation": "Hà Nội là trung tâm đầu não của chính quyền thuộc địa; khởi nghĩa thắng lợi ở đây đã cổ vũ các địa phương khác nhanh chóng giành chính quyền."
+    },
+    "image": null,
+    "sources": [
+     "https://nhandan.vn/ocop/ngay-1981945-cach-mang-thang-tam-thanh-cong-tai-thu-do-ha-noi-post900562.html",
+     "https://danchuphapluat.vn/cach-mang-thang-81945-moc-son-choi-loi-trong-lich-su-dan-toc-5893.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "ngay-2-9-1945",
+    "keyword": "2/9/1945",
+    "category": "moc-thoi-gian",
+    "difficulty": "de",
+    "hint1": "Ngày Quốc khánh của nước Việt Nam, khi bản Tuyên ngôn Độc lập được công bố trước quốc dân đồng bào.",
+    "hint2": "Tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc bản Tuyên ngôn, khai sinh một nhà nước mới.",
+    "explanation": "Chiều ngày 2/9/1945, tại Quảng trường Ba Đình (Hà Nội), trước đông đảo đồng bào, Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa. Sự kiện này khẳng định trước thế giới quyền độc lập, tự do của dân tộc Việt Nam, đánh dấu thắng lợi của Cách mạng tháng Tám đã chấm dứt hơn 80 năm ách thống trị của thực dân và chế độ quân chủ. Từ đó, ngày 2/9 trở thành Ngày Quốc khánh của nước ta.",
+    "keyFacts": [
+     "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình.",
+     "Sự kiện khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+     "Ngày 2/9 là Ngày Quốc khánh của Việt Nam."
+    ],
+    "quiz": {
+     "question": "Bản Tuyên ngôn Độc lập được đọc ngày 2/9/1945 có ý nghĩa gì?",
+     "options": [
+      "Mở đầu cuộc Tổng khởi nghĩa giành chính quyền",
+      "Khai sinh nước Việt Nam Dân chủ Cộng hòa, khẳng định quyền độc lập của dân tộc",
+      "Kết thúc cuộc kháng chiến chống Mĩ, cứu nước",
+      "Thành lập Mặt trận Việt Minh"
+     ],
+     "answer": 1,
+     "explanation": "Tuyên ngôn Độc lập tuyên bố với thế giới sự ra đời của nước Việt Nam Dân chủ Cộng hòa và quyền độc lập, tự do của dân tộc Việt Nam."
+    },
+    "image": null,
+    "sources": [
+     "https://baophapluat.vn/ngay-mung-2-thang-9-lich-su-tren-quang-truong-ba-dinh-post410615.html",
+     "https://baovanhoa.vn/van-hoa/quang-truong-ba-dinh-noi-ghi-dau-tich-lich-su-165482.html",
+     "https://danchuphapluat.vn/cach-mang-thang-81945-moc-son-choi-loi-trong-lich-su-dan-toc-5893.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "ngay-7-5-1954",
+    "keyword": "7/5/1954",
+    "category": "moc-thoi-gian",
+    "difficulty": "trung-binh",
+    "hint1": "Ngày quân ta giành thắng lợi hoàn toàn trong trận quyết chiến chiến lược ở vùng lòng chảo Tây Bắc, kết thúc chiến dịch kéo dài gần hai tháng.",
+    "hint2": "Chiều hôm ấy, lá cờ “Quyết chiến Quyết thắng” tung bay trên nóc hầm chỉ huy của tướng De Castries; toàn bộ Bộ chỉ huy tập đoàn cứ điểm bị bắt sống.",
+    "explanation": "Ngày 7/5/1954, quân ta giành thắng lợi hoàn toàn trong chiến dịch Điện Biên Phủ, sau gần hai tháng chiến đấu kể từ ngày 13/3/1954. Lúc 17 giờ 30 phút, lá cờ “Quyết chiến Quyết thắng” tung bay trên nóc hầm chỉ huy của địch; tướng De Castries cùng toàn bộ Bộ chỉ huy tập đoàn cứ điểm bị bắt sống. Ta tiêu diệt và bắt sống hơn 16.000 quân địch. Chiến thắng này đập tan kế hoạch Nava, góp phần quyết định buộc Pháp kí Hiệp định Giơ-ne-vơ, lập lại hòa bình ở Đông Dương.",
+    "keyFacts": [
+     "17 giờ 30 phút, cờ ta tung bay trên nóc hầm chỉ huy của địch.",
+     "Tướng De Castries và toàn bộ Bộ chỉ huy tập đoàn cứ điểm bị bắt sống.",
+     "Chiến thắng góp phần quyết định buộc Pháp kí Hiệp định Giơ-ne-vơ."
+    ],
+    "quiz": {
+     "question": "Chiến thắng ngày 7/5/1954 có ý nghĩa gì đối với cuộc kháng chiến chống Pháp?",
+     "options": [
+      "Mở đầu cuộc kháng chiến toàn quốc chống Pháp",
+      "Buộc Mĩ phải kí Hiệp định Pa-ri",
+      "Giải phóng hoàn toàn miền Nam",
+      "Đập tan kế hoạch Nava, góp phần quyết định buộc Pháp kí Hiệp định Giơ-ne-vơ"
+     ],
+     "answer": 3,
+     "explanation": "Thắng lợi Điện Biên Phủ ngày 7/5/1954 là đòn quyết định, tạo cơ sở để Hiệp định Giơ-ne-vơ được kí kết, lập lại hòa bình ở Đông Dương."
+    },
+    "image": null,
+    "sources": [
+     "https://baolaocai.vn/70-nam-chien-thang-dien-bien-phu-56-ngay-dem-chan-dong-dia-cau-post381188.html",
+     "https://chinhphu.vn/giai-doan-1945-1954-khang-chien-va-kien-quoc/vii-chien-dich-dien-bien-phu-toan-thang-hiep-dinh-gionevo-duoc-ky-ket-10001574"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "ngay-27-1-1973",
+    "keyword": "27/1/1973",
+    "category": "moc-thoi-gian",
+    "difficulty": "kho",
+    "hint1": "Ngày kí kết một văn kiện quốc tế quan trọng, buộc Mĩ phải cam kết chấm dứt chiến tranh và rút quân khỏi Việt Nam.",
+    "hint2": "Văn kiện được kí tại Trung tâm Hội nghị quốc tế Kléber ở thủ đô nước Pháp, sau cuộc đàm phán bắt đầu từ năm 1968.",
+    "explanation": "Ngày 27/1/1973, Hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam (Hiệp định Pa-ri) được kí kết tại Pa-ri (Pháp), sau gần 5 năm đàm phán kể từ tháng 5/1968. Theo Hiệp định, các bên cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam; Mĩ phải rút hết quân trong vòng 60 ngày. Hiệp định là thắng lợi của sự kết hợp đấu tranh quân sự, chính trị và ngoại giao, tạo thời cơ để tiến tới giải phóng hoàn toàn miền Nam.",
+    "keyFacts": [
+     "Hiệp định được kí kết tại Pa-ri (Pháp).",
+     "Quân Mĩ và quân đồng minh phải rút hết trong vòng 60 ngày.",
+     "Các bên cam kết tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ Việt Nam."
+    ],
+    "quiz": {
+     "question": "Hiệp định Pa-ri được kí ngày 27/1/1973 có ý nghĩa gì?",
+     "options": [
+      "Buộc Mĩ rút hết quân, tạo thời cơ để tiến tới giải phóng hoàn toàn miền Nam",
+      "Chính thức thống nhất hai miền Nam – Bắc",
+      "Chấm dứt cuộc kháng chiến chống thực dân Pháp",
+      "Khai sinh nước Việt Nam Dân chủ Cộng hòa"
+     ],
+     "answer": 0,
+     "explanation": "Với Hiệp định Pa-ri, Mĩ phải rút quân và tôn trọng các quyền dân tộc cơ bản của Việt Nam, tạo điều kiện cho thắng lợi năm 1975."
+    },
+    "image": null,
+    "sources": [
+     "https://baoquocte.vn/hiep-dinh-paris-ve-viet-nam-nhung-dieu-khoan-ky-ket-va-thuc-hien-212764.html",
+     "https://www.sggp.org.vn/ky-niem-50-nam-ky-hiep-dinh-paris-bai-1-cuc-dien-danh-dam-voi-nhung-diem-nhan-quan-trong-post676646.html",
+     "https://en.wikipedia.org/wiki/Paris_Peace_Accords"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "ngay-30-4-1975",
+    "keyword": "30/4/1975",
+    "category": "moc-thoi-gian",
+    "difficulty": "de",
+    "hint1": "Ngày miền Nam được giải phóng, đất nước ta đi tới thống nhất sau nhiều năm kháng chiến.",
+    "hint2": "Trưa hôm ấy, xe tăng Quân giải phóng tiến vào Dinh Độc Lập; cờ cách mạng tung bay trên nóc Dinh lúc 11 giờ 30 phút.",
+    "explanation": "Ngày 30/4/1975, Chiến dịch Hồ Chí Minh toàn thắng. Lúc 10 giờ 45 phút, quân giải phóng tiến vào Dinh Độc Lập, buộc chính quyền Sài Gòn tuyên bố đầu hàng không điều kiện; đến 11 giờ 30 phút, cờ cách mạng tung bay trên nóc Dinh. Thắng lợi này kết thúc cuộc kháng chiến chống Mĩ, cứu nước, giải phóng hoàn toàn miền Nam, thống nhất đất nước. Hằng năm, ngày 30/4 được kỉ niệm là Ngày Giải phóng miền Nam, thống nhất đất nước.",
+    "keyFacts": [
+     "10 giờ 45 phút, quân giải phóng tiến vào Dinh Độc Lập.",
+     "11 giờ 30 phút, cờ cách mạng tung bay trên nóc Dinh Độc Lập.",
+     "Kết thúc kháng chiến chống Mĩ, giải phóng miền Nam, thống nhất đất nước."
+    ],
+    "quiz": {
+     "question": "Thắng lợi ngày 30/4/1975 có ý nghĩa lịch sử nào?",
+     "options": [
+      "Buộc thực dân Pháp kí Hiệp định Giơ-ne-vơ",
+      "Mở đầu cuộc Tổng khởi nghĩa giành chính quyền",
+      "Kết thúc cuộc kháng chiến chống Mĩ, giải phóng hoàn toàn miền Nam, thống nhất đất nước",
+      "Buộc Mĩ ngồi vào bàn đàm phán ở Pa-ri"
+     ],
+     "answer": 2,
+     "explanation": "Với thắng lợi của Chiến dịch Hồ Chí Minh ngày 30/4/1975, cuộc kháng chiến chống Mĩ kết thúc và đất nước được thống nhất."
+    },
+    "image": null,
+    "sources": [
+     "https://hatinh.gov.vn/vi/bai-viet/chien-dich-ho-chi-minh-dinh-cao-thang-loi-cua-cach-mang-viet-nam",
+     "https://www.sggp.org.vn/ngay-30-4-1975-giai-phong-sai-gon-chien-dich-ho-chi-minh-toan-thang-post283287.html"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "cach-mang-thang-tam",
+    "keyword": "Cách mạng tháng Tám",
+    "category": "su-kien",
+    "difficulty": "trung-binh",
+    "hint1": "Cuộc Tổng khởi nghĩa giành chính quyền trong cả nước vào mùa thu năm 1945, thành công chỉ trong khoảng 15 ngày.",
+    "hint2": "Mở đầu bằng Quân lệnh số 1 của Ủy ban Khởi nghĩa toàn quốc; nhân dân giành chính quyền ở Hà Nội ngày 19/8, Huế ngày 23/8 và Sài Gòn ngày 25/8.",
+    "explanation": "Cách mạng tháng Tám năm 1945 là cuộc Tổng khởi nghĩa giành chính quyền trong cả nước. Hội nghị toàn quốc của Đảng (13–15/8/1945) và Quốc dân Đại hội ở Tân Trào (16/8/1945) quyết định phát động Tổng khởi nghĩa. Từ ngày 14 đến 28/8/1945, nhân dân cả nước nổi dậy giành chính quyền, tiêu biểu là Hà Nội (19/8), Huế (23/8) và Sài Gòn (25/8). Ngày 30/8, vua Bảo Đại thoái vị. Cách mạng thắng lợi đã chấm dứt ách thống trị của thực dân và chế độ quân chủ, lập nên nước Việt Nam Dân chủ Cộng hòa.",
+    "keyFacts": [
+     "Tổng khởi nghĩa giành thắng lợi trong cả nước từ ngày 14 đến 28/8/1945.",
+     "Ngày 30/8/1945, vua Bảo Đại thoái vị.",
+     "Cách mạng thắng lợi dẫn tới sự ra đời của nước Việt Nam Dân chủ Cộng hòa."
+    ],
+    "quiz": {
+     "question": "Ý nghĩa lịch sử của Cách mạng tháng Tám năm 1945 là gì?",
+     "options": [
+      "Kết thúc cuộc kháng chiến chống Mĩ, thống nhất đất nước",
+      "Chấm dứt ách thống trị của thực dân và chế độ quân chủ, lập nên nước Việt Nam Dân chủ Cộng hòa",
+      "Buộc Pháp kí Hiệp định Giơ-ne-vơ",
+      "Đánh đuổi quân Nguyên ra khỏi bờ cõi"
+     ],
+     "answer": 1,
+     "explanation": "Cách mạng tháng Tám giành chính quyền về tay nhân dân, xóa bỏ ách thống trị thực dân và chế độ quân chủ, mở đường cho sự ra đời của nước Việt Nam Dân chủ Cộng hòa."
+    },
+    "image": null,
+    "sources": [
+     "https://danchuphapluat.vn/cach-mang-thang-81945-moc-son-choi-loi-trong-lich-su-dan-toc-5893.html",
+     "https://nhandan.vn/ocop/ngay-1981945-cach-mang-thang-tam-thanh-cong-tai-thu-do-ha-noi-post900562.html",
+     "https://thuonghieucongluan.com.vn/ha-noi-da-hoi-sinh-manh-me-trong-cach-mang-thang-tam-a232163.html"
+    ],
+    "accept": [
+     "Cách mạng tháng 8",
+     "Cách mạng tháng Tám năm 1945"
+    ],
+    "status": "published"
+   },
+   {
+    "id": "chien-dich-ho-chi-minh",
+    "keyword": "Chiến dịch Hồ Chí Minh",
+    "category": "su-kien",
+    "difficulty": "trung-binh",
+    "hint1": "Cuộc tiến công cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975, nhằm giải phóng Sài Gòn – Gia Định.",
+    "hint2": "Bắt đầu lúc 17 giờ ngày 26/4/1975, quân ta tiến công vào Sài Gòn từ năm hướng; tên gọi được Bộ Chính trị phê chuẩn ngày 14/4/1975, mang tên vị lãnh tụ kính yêu.",
+    "explanation": "Chiến dịch Hồ Chí Minh là chiến dịch cuối cùng trong cuộc Tổng tiến công và nổi dậy mùa Xuân 1975, sau các chiến dịch Tây Nguyên và Huế – Đà Nẵng. Ngày 14/4/1975, Bộ Chính trị phê chuẩn đặt tên chiến dịch giải phóng Sài Gòn – Gia Định là Chiến dịch Hồ Chí Minh. Chiến dịch bắt đầu lúc 17 giờ ngày 26/4/1975, quân ta tiến công từ năm hướng. Trưa 30/4/1975, chiến dịch toàn thắng, kết thúc cuộc kháng chiến chống Mĩ, cứu nước, thống nhất đất nước.",
+    "keyFacts": [
+     "Diễn ra từ ngày 26/4 đến ngày 30/4/1975.",
+     "Là chiến dịch cuối cùng của cuộc Tổng tiến công và nổi dậy mùa Xuân 1975.",
+     "Toàn thắng trưa 30/4/1975, kết thúc cuộc kháng chiến chống Mĩ."
+    ],
+    "quiz": {
+     "question": "Chiến dịch Hồ Chí Minh có vị trí như thế nào trong cuộc kháng chiến chống Mĩ, cứu nước?",
+     "options": [
+      "Là chiến dịch mở màn cuộc Tổng tiến công và nổi dậy mùa Xuân 1975",
+      "Là chiến dịch buộc Mĩ phải kí Hiệp định Pa-ri",
+      "Là chiến dịch giải phóng Tây Nguyên",
+      "Là trận quyết chiến chiến lược cuối cùng, kết thúc chiến tranh và thống nhất đất nước"
+     ],
+     "answer": 3,
+     "explanation": "Chiến dịch Hồ Chí Minh là trận quyết chiến chiến lược cuối cùng; thắng lợi ngày 30/4/1975 đã kết thúc kháng chiến chống Mĩ và thống nhất đất nước."
+    },
+    "image": null,
+    "sources": [
+     "https://hatinh.gov.vn/vi/bai-viet/chien-dich-ho-chi-minh-dinh-cao-thang-loi-cua-cach-mang-viet-nam",
+     "https://www.sggp.org.vn/ngay-30-4-1975-giai-phong-sai-gon-chien-dich-ho-chi-minh-toan-thang-post283287.html"
+    ],
+    "status": "published"
+   }
+  ],
+  "sets": [],
+  "pairs": [
+   {
+    "id": "p-b1-nsao",
+    "lessonId": "t6-c1-b1",
+    "left": "$\\mathbb N^*$",
+    "right": "Tập hợp các số tự nhiên khác $0$",
+    "explanation": "$\\mathbb N^*=\\{1;2;3;\\dots\\}$.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b1-n",
+    "lessonId": "t6-c1-b1",
+    "left": "$\\mathbb N$",
+    "right": "Tập hợp các số tự nhiên",
+    "explanation": "$\\mathbb N=\\{0;1;2;3;\\dots\\}$.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b6-luythua",
+    "lessonId": "t6-c1-b6",
+    "left": "$a^n$ ($n\\in\\mathbb N^*$)",
+    "right": "Tích của $n$ thừa số bằng nhau, mỗi thừa số bằng $a$",
+    "explanation": "Đó là định nghĩa lũy thừa bậc $n$ của $a$.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b6-nhan",
+    "lessonId": "t6-c1-b6",
+    "left": "$a^m\\cdot a^n$",
+    "right": "$a^{m+n}$",
+    "explanation": "Nhân hai lũy thừa cùng cơ số: giữ nguyên cơ số, cộng các số mũ.",
+    "level": "van-dung",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b6-chia",
+    "lessonId": "t6-c1-b6",
+    "left": "$a^m:a^n$ ($a\\ne0$, $m\\ge n$)",
+    "right": "$a^{m-n}$",
+    "explanation": "Chia hai lũy thừa cùng cơ số: giữ nguyên cơ số, trừ các số mũ.",
+    "level": "van-dung",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b6-mu0",
+    "lessonId": "t6-c1-b6",
+    "left": "$a^0$ ($a\\ne0$)",
+    "right": "$1$",
+    "explanation": "Quy ước $a^0=1$ với $a\\ne0$.",
+    "level": "van-dung",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b10-nt",
+    "lessonId": "t6-c2-b10",
+    "left": "Số nguyên tố",
+    "right": "Số tự nhiên lớn hơn $1$, chỉ có hai ước là $1$ và chính nó",
+    "explanation": "Ví dụ: $2;3;5;7;11$.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b10-hs",
+    "lessonId": "t6-c2-b10",
+    "left": "Hợp số",
+    "right": "Số tự nhiên lớn hơn $1$, có nhiều hơn hai ước",
+    "explanation": "Ví dụ: $4;6;8;9$.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b9-2",
+    "lessonId": "t6-c2-b9",
+    "left": "Số chia hết cho $2$",
+    "right": "Có chữ số tận cùng là $0;2;4;6;8$",
+    "explanation": "Dấu hiệu chia hết cho $2$.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b9-5",
+    "lessonId": "t6-c2-b9",
+    "left": "Số chia hết cho $5$",
+    "right": "Có chữ số tận cùng là $0$ hoặc $5$",
+    "explanation": "Dấu hiệu chia hết cho $5$.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b9-9",
+    "lessonId": "t6-c2-b9",
+    "left": "Số chia hết cho $9$",
+    "right": "Có tổng các chữ số chia hết cho $9$",
+    "explanation": "Dấu hiệu chia hết cho $9$.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b9-3",
+    "lessonId": "t6-c2-b9",
+    "left": "Số chia hết cho $3$",
+    "right": "Có tổng các chữ số chia hết cho $3$",
+    "explanation": "Dấu hiệu chia hết cho $3$.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b11-ucln",
+    "lessonId": "t6-c2-b11",
+    "left": "$\\text{ƯCLN}(a,b)$",
+    "right": "Số lớn nhất trong tập hợp các ước chung của $a$ và $b$",
+    "explanation": "Định nghĩa ước chung lớn nhất.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b11-ntcn",
+    "lessonId": "t6-c2-b11",
+    "left": "Hai số nguyên tố cùng nhau",
+    "right": "Hai số có $\\text{ƯCLN}$ bằng $1$",
+    "explanation": "Ví dụ: $8$ và $9$.",
+    "level": "van-dung",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b12-bcnn",
+    "lessonId": "t6-c2-b12",
+    "left": "$\\text{BCNN}(a,b)$",
+    "right": "Số nhỏ nhất khác $0$ trong tập hợp các bội chung của $a$ và $b$",
+    "explanation": "Định nghĩa bội chung nhỏ nhất.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b18-tgd",
+    "lessonId": "t6-c4-b18",
+    "left": "Tam giác đều",
+    "right": "Ba cạnh bằng nhau, ba góc bằng nhau",
+    "explanation": "Tính chất của tam giác đều.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b18-hv",
+    "lessonId": "t6-c4-b18",
+    "left": "Hình vuông",
+    "right": "Bốn cạnh bằng nhau, bốn góc vuông, hai đường chéo bằng nhau",
+    "explanation": "Tính chất của hình vuông.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b18-lgd",
+    "lessonId": "t6-c4-b18",
+    "left": "Lục giác đều",
+    "right": "Sáu cạnh bằng nhau, sáu góc bằng nhau, ba đường chéo chính bằng nhau",
+    "explanation": "Tính chất của lục giác đều.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b19-hcn",
+    "lessonId": "t6-c4-b19",
+    "left": "Hình chữ nhật",
+    "right": "Bốn góc vuông, hai đường chéo bằng nhau",
+    "explanation": "Tính chất của hình chữ nhật.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b19-ht",
+    "lessonId": "t6-c4-b19",
+    "left": "Hình thoi",
+    "right": "Bốn cạnh bằng nhau, hai đường chéo vuông góc",
+    "explanation": "Tính chất của hình thoi.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b19-hbh",
+    "lessonId": "t6-c4-b19",
+    "left": "Hình bình hành",
+    "right": "Các cạnh đối bằng nhau, hai đường chéo cắt nhau tại trung điểm mỗi đường",
+    "explanation": "Tính chất của hình bình hành.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b19-htc",
+    "lessonId": "t6-c4-b19",
+    "left": "Hình thang cân",
+    "right": "Hai đáy song song, hai cạnh bên bằng nhau, hai đường chéo bằng nhau",
+    "explanation": "Tính chất của hình thang cân.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b20-shbh",
+    "lessonId": "t6-c4-b20",
+    "left": "Diện tích hình bình hành",
+    "right": "$S=a\\cdot h$",
+    "explanation": "$a$ là cạnh đáy, $h$ là chiều cao tương ứng.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b20-sht",
+    "lessonId": "t6-c4-b20",
+    "left": "Diện tích hình thoi",
+    "right": "$S=\\dfrac{1}{2}\\cdot d_1\\cdot d_2$",
+    "explanation": "$d_1,d_2$ là độ dài hai đường chéo.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b20-shthang",
+    "lessonId": "t6-c4-b20",
+    "left": "Diện tích hình thang",
+    "right": "$S=\\dfrac{(a+b)\\cdot h}{2}$",
+    "explanation": "$a,b$ là hai đáy, $h$ là chiều cao.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "p-b20-cvhcn",
+    "lessonId": "t6-c4-b20",
+    "left": "Chu vi hình chữ nhật",
+    "right": "$C=2\\cdot(a+b)$",
+    "explanation": "$a,b$ là chiều dài, chiều rộng.",
+    "level": "co-ban",
+    "status": "draft",
+    "origin": "tro-ly"
+   }
+  ],
+  "cipherWords": [
+   {
+    "id": "w-b1",
+    "lessonId": "t6-c1-b1",
+    "word": "TẬP HỢP",
+    "meaning": "Bài 1 – Tập hợp.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b2",
+    "lessonId": "t6-c1-b2",
+    "word": "LA MÃ",
+    "meaning": "Bài 2 – Cách ghi số tự nhiên: số La Mã.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b3",
+    "lessonId": "t6-c1-b3",
+    "word": "THỨ TỰ",
+    "meaning": "Bài 3 – Thứ tự trong tập hợp các số tự nhiên.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b4",
+    "lessonId": "t6-c1-b4",
+    "word": "PHÉP CỘNG",
+    "meaning": "Bài 4 – Phép cộng và phép trừ số tự nhiên.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b5",
+    "lessonId": "t6-c1-b5",
+    "word": "PHÉP CHIA",
+    "meaning": "Bài 5 – Phép nhân và phép chia số tự nhiên.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b6",
+    "lessonId": "t6-c1-b6",
+    "word": "LŨY THỪA",
+    "meaning": "Bài 6 – Lũy thừa với số mũ tự nhiên.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b7",
+    "lessonId": "t6-c1-b7",
+    "word": "THỨ TỰ",
+    "meaning": "Bài 7 – Thứ tự thực hiện các phép tính.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b8",
+    "lessonId": "t6-c2-b8",
+    "word": "CHIA HẾT",
+    "meaning": "Bài 8 – Quan hệ chia hết và tính chất.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b9",
+    "lessonId": "t6-c2-b9",
+    "word": "DẤU HIỆU",
+    "meaning": "Bài 9 – Dấu hiệu chia hết cho 2, 5, 9, 3.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b10",
+    "lessonId": "t6-c2-b10",
+    "word": "NGUYÊN TỐ",
+    "meaning": "Bài 10 – Số nguyên tố.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b11",
+    "lessonId": "t6-c2-b11",
+    "word": "ƯỚC CHUNG",
+    "meaning": "Bài 11 – Ước chung. Ước chung lớn nhất.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b12",
+    "lessonId": "t6-c2-b12",
+    "word": "BỘI CHUNG",
+    "meaning": "Bài 12 – Bội chung. Bội chung nhỏ nhất.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b18",
+    "lessonId": "t6-c4-b18",
+    "word": "LỤC GIÁC",
+    "meaning": "Bài 18 – Hình lục giác đều.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b19",
+    "lessonId": "t6-c4-b19",
+    "word": "HÌNH THOI",
+    "meaning": "Bài 19 – Hình thoi.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b20",
+    "lessonId": "t6-c4-b20",
+    "word": "DIỆN TÍCH",
+    "meaning": "Bài 20 – Chu vi và diện tích.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b13",
+    "lessonId": "t6-c3-b13",
+    "word": "SỐ NGUYÊN",
+    "meaning": "Bài 13 – Tập hợp các số nguyên.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b14",
+    "lessonId": "t6-c3-b14",
+    "word": "PHÉP TRỪ",
+    "meaning": "Bài 14 – Phép cộng và phép trừ số nguyên.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b15",
+    "lessonId": "t6-c3-b15",
+    "word": "DẤU NGOẶC",
+    "meaning": "Bài 15 – Quy tắc dấu ngoặc.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b16",
+    "lessonId": "t6-c3-b16",
+    "word": "PHÉP NHÂN",
+    "meaning": "Bài 16 – Phép nhân số nguyên.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b17",
+    "lessonId": "t6-c3-b17",
+    "word": "ƯỚC VÀ BỘI",
+    "meaning": "Bài 17 – Phép chia hết. Ước và bội của một số nguyên.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b21",
+    "lessonId": "t6-c5-b21",
+    "word": "TRỤC ĐỐI XỨNG",
+    "meaning": "Bài 21 – Hình có trục đối xứng.",
+    "status": "published",
+    "origin": "tro-ly"
+   },
+   {
+    "id": "w-b22",
+    "lessonId": "t6-c5-b22",
+    "word": "TÂM ĐỐI XỨNG",
+    "meaning": "Bài 22 – Hình có tâm đối xứng.",
+    "status": "published",
+    "origin": "tro-ly"
+   }
+  ],
+  "lessonGames": {},
+  "disabledGenerators": []
+ }
+}

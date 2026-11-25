@@ -1,0 +1,797 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c3-b16",
+  "kind": "lesson",
+  "chapterId": "chuong-3",
+  "number": 16,
+  "title": "Phép nhân số nguyên",
+  "kicker": "Toán 6 · Chương III · Bài 16",
+  "chips": [
+   "Quy tắc nhân",
+   "Dấu của tích",
+   "Tính chất",
+   "Tính hợp lí"
+  ],
+  "source": "Chương 3/T6-C3-B16.tex",
+  "parts": [
+   {
+    "title": "Phép nhân hai số nguyên khác dấu",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Nhân hai số khác dấu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn nhân hai số nguyên khác dấu, ta nhân hai phần số tự nhiên của chúng rồi đặt dấu trừ trước kết quả."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} (+a)\\cdot(-b)&=-(a\\cdot b)\\\\ (-a)\\cdot(+b)&=-(a\\cdot b) \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với $a,b$ là các số tự nhiên khác $0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-7)\\cdot 6&=-(7\\cdot 6)=-42\\\\\n8\\cdot(-5)&=-(8\\cdot 5)=-40\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Hai số nguyên khác dấu, khác $0$} có tích là một số nguyên âm."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Vận dụng quy tắc nhân",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "math",
+          "tex": "A=(-12)\\cdot 8."
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "A=-(12\\cdot 8)=-96."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2: Bài toán thực tế"
+         },
+         {
+          "t": "p",
+          "text": "Một cửa hàng bị lỗ $35\\,000$ đồng mỗi ngày. Hỏi sau $6$ ngày, số tiền lỗ được biểu diễn bằng số nguyên nào?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Quy ước số tiền lỗ mang dấu âm."
+         },
+         {
+          "t": "p",
+          "text": "Số tiền lỗ sau $6$ ngày được biểu diễn bởi:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n6\\cdot(-35\\,000)\n&=-210\\,000\\\\\n&\\quad(\\text{đồng}).\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Vậy cửa hàng bị lỗ $210\\,000$ đồng."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phép nhân hai số nguyên cùng dấu",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Nhân hai số cùng dấu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn nhân hai số nguyên cùng dấu, khác $0$, ta nhân hai phần số tự nhiên của chúng."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} (+a)\\cdot(+b)&=a\\cdot b\\\\ (-a)\\cdot(-b)&=a\\cdot b \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với $a,b$ là các số tự nhiên khác $0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-9)\\cdot(-4)&=9\\cdot4=36\\\\\n(-15)\\cdot(-3)&=15\\cdot3=45\\\\\n7\\cdot12&=84\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Hai số nguyên cùng dấu, khác $0$} có tích là một số nguyên dương."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tổng hợp",
+        "title": "Quy tắc dấu của tích",
+        "children": [
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Thừa số 1"
+            },
+            {
+             "text": "Thừa số 2"
+            },
+            {
+             "text": "Tích"
+            }
+           ],
+           [
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$+$"
+            }
+           ],
+           [
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$+$"
+            }
+           ],
+           [
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$-$"
+            }
+           ],
+           [
+            {
+             "text": "$-$"
+            },
+            {
+             "text": "$+$"
+            },
+            {
+             "text": "$-$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Nhân với số 0"
+         },
+         {
+          "t": "p",
+          "text": "Với mọi số nguyên $a$, ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\cdot0=0\\cdot a=0$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-125)\\cdot0&=0\\\\\n0\\cdot58&=0\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Cùng dấu: tích dương.}"
+           },
+           {
+            "t": "p",
+            "text": "\\textbf{Khác dấu: tích âm.}"
+           },
+           {
+            "t": "p",
+            "text": "Có một thừa số bằng $0$ thì tích bằng $0$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Mẹo nhớ",
+        "text": "“Cùng dấu được dương, khác dấu được âm”. Trước khi nhân, cần xác định dấu của tích."
+       },
+       {
+        "label": "Lưu ý",
+        "text": "Quy tắc cùng dấu và khác dấu áp dụng cho hai thừa số khác $0$; nếu có thừa số bằng $0$ thì tích bằng $0$."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Dấu của tích nhiều số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Xác định dấu của tích",
+        "children": [
+         {
+          "t": "p",
+          "text": "Xét một tích gồm nhiều thừa số nguyên khác $0$."
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Có \\textbf{số chẵn thừa số âm}: tích mang dấu dương."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Có \\textbf{số lẻ thừa số âm}: tích mang dấu âm."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "math",
+          "tex": "(-2)\\cdot(-3)\\cdot5=30."
+         },
+         {
+          "t": "p",
+          "text": "Có $2$ thừa số âm nên tích dương."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "math",
+          "tex": "(-2)\\cdot(-3)\\cdot(-4)=-24."
+         },
+         {
+          "t": "p",
+          "text": "Có $3$ thừa số âm nên tích âm."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đếm số thừa số âm để xác định dấu của tích trước khi tính."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Nhận xét",
+        "title": "So sánh tích với số 0",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Trường hợp 1"
+         },
+         {
+          "t": "p",
+          "text": "Tích chứa ít nhất một thừa số bằng $0$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-8)\\cdot0\\cdot15=0$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Trường hợp 2"
+         },
+         {
+          "t": "p",
+          "text": "Tích có số chẵn thừa số âm và không có thừa số bằng $0$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-3)\\cdot7\\cdot(-5)>0$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Trường hợp 3"
+         },
+         {
+          "t": "p",
+          "text": "Tích có số lẻ thừa số âm và không có thừa số bằng $0$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-2)\\cdot(-4)\\cdot(-6)<0$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Có thể xác định dấu của tích mà không cần tính giá trị cụ thể."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính chất của phép nhân số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Các tính chất cơ bản",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với mọi số nguyên $a,b,c$, ta có:"
+         },
+         {
+          "t": "subtitle",
+          "text": "Tính chất giao hoán"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\cdot b=b\\cdot a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Tính chất kết hợp"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(a\\cdot b)\\cdot c=a\\cdot(b\\cdot c)$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Nhân với số 1"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\cdot1=1\\cdot a=a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Tính chất phân phối"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} a(b+c)&=ab+ac\\\\ a(b-c)&=ab-ac \\end{aligned}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Tính nhanh, tính hợp lí",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1: Giao hoán, kết hợp"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nA&=(-25)\\cdot4\\cdot(-2)\\\\\n&=[(-25)\\cdot4]\\cdot(-2)\\\\\n&=(-100)\\cdot(-2)\\\\\n&=200.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2: Phân phối"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nB&=(-12)\\cdot17+(-12)\\cdot(-7)\\\\\n&=(-12)\\cdot[17+(-7)]\\\\\n&=(-12)\\cdot10\\\\\n&=-120.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 3: Phân phối đối với phép trừ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nC&=36\\cdot(-13)-26\\cdot(-13)\\\\\n&=(36-26)\\cdot(-13)\\\\\n&=10\\cdot(-13)\\\\\n&=-130.\n\\end{aligned}"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán vận dụng",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Tính giá trị biểu thức",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho biểu thức:"
+         },
+         {
+          "t": "math",
+          "tex": "P=a(b+c)."
+         },
+         {
+          "t": "p",
+          "text": "Tính $P$ khi:"
+         },
+         {
+          "t": "math",
+          "tex": "a=-3,\\quad b=8,\\quad c=-5."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Thay các giá trị đã cho vào biểu thức:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nP&=(-3)[8+(-5)]\\\\\n&=(-3)\\cdot3\\\\\n&=-9.\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Vậy $P=-9$."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Khi thay số nguyên âm vào biểu thức, cần đặt số đó trong dấu ngoặc để tránh nhầm dấu."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Bài toán thực tế",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nhiệt độ tại một địa phương giảm đều $2^\\circ C$ mỗi giờ trong $5$ giờ liên tiếp. Hỏi sau $5$ giờ, nhiệt độ đã thay đổi bao nhiêu độ C?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Mỗi giờ nhiệt độ giảm $2^\\circ C$, nên độ thay đổi được biểu diễn bằng số $-2$."
+         },
+         {
+          "t": "p",
+          "text": "Sau $5$ giờ, độ thay đổi nhiệt độ là:"
+         },
+         {
+          "t": "math",
+          "tex": "5\\cdot(-2)=-10\\ (^\\circ C)."
+         },
+         {
+          "t": "p",
+          "text": "Vậy nhiệt độ đã giảm $10^\\circ C$."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Trong thực tế, số nguyên âm có thể biểu diễn mức giảm, khoản lỗ hoặc sự thay đổi theo chiều âm."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Tích mang dấu dương",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hai thừa số cùng dấu, khác $0$, có tích dương."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-a)(-b)=ab$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với $a,b>0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Tích mang dấu âm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hai thừa số khác dấu có tích âm."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-a)b=-(ab)$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với $a,b>0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Lỗi thường gặp",
+        "children": [
+         {
+          "t": "p",
+          "text": "Không được kết luận tích hai số nguyên âm là số nguyên âm."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-6)\\cdot(-4)=24$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Bước 1",
+        "text": "Xác định dấu của tích dựa vào dấu các thừa số; kiểm tra có thừa số bằng $0$ hay không."
+       },
+       {
+        "label": "Bước 2",
+        "text": "Thực hiện phép nhân các phần số tự nhiên để tìm giá trị của tích."
+       },
+       {
+        "label": "Bước 3",
+        "text": "Vận dụng tính chất giao hoán, kết hợp, phân phối để tính nhanh và hợp lí khi có thể."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "0f2da95b15995cbfe8f14a9e8147b49896f1edc9",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

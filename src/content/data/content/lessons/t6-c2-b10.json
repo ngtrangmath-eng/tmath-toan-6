@@ -1,0 +1,796 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c2-b10",
+  "kind": "lesson",
+  "chapterId": "chuong-2",
+  "number": 10,
+  "title": "Số nguyên tố và phân tích thừa số nguyên tố",
+  "kicker": "Chương II · Bài 10 · Kiến thức cần nhớ",
+  "chips": [
+   "Số nguyên tố",
+   "Hợp số",
+   "Phân tích thừa số",
+   "Vận dụng"
+  ],
+  "source": "Chương 2/T6-C2-B10.tex",
+  "parts": [
+   {
+    "title": "Số nguyên tố và hợp số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Số nguyên tố",
+        "children": [
+         {
+          "t": "p",
+          "text": "Số nguyên tố là số tự nhiên \\textbf{lớn hơn 1}, chỉ có đúng hai ước là $1$ và chính nó."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Ư}(7)=\\{1;7\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì số $7$ có đúng hai ước là $1$ và $7$ nên $7$ là số nguyên tố."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ khác"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Ư}(13)=\\{1;13\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vậy $13$ là số nguyên tố."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $2$ là số nguyên tố chẵn duy nhất."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Hợp số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hợp số là số tự nhiên \\textbf{lớn hơn 1}, có nhiều hơn hai ước."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Ư}(12)=\\{1;2;3;4;6;12\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì số $12$ có nhiều hơn hai ước nên $12$ là hợp số."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ khác"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Ư}(9)=\\{1;3;9\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vậy $9$ là hợp số."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $0$ và số $1$ không là số nguyên tố, cũng không là hợp số."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các số nguyên tố nhỏ hơn 100",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Ghi nhớ",
+      "title": "Bảng số nguyên tố thường gặp",
+      "children": [
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$\\begin{aligned} &2;\\ 3;\\ 5;\\ 7;\\ 11;\\ 13;\\ 17;\\ 19;\\\\ &23;\\ 29;\\ 31;\\ 37;\\ 41;\\ 43;\\ 47;\\\\ &53;\\ 59;\\ 61;\\ 67;\\ 71;\\ 73;\\ 79;\\\\ &83;\\ 89;\\ 97. \\end{aligned}$"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Có tất cả $25$ số nguyên tố nhỏ hơn $100$."
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Mọi số nguyên tố lớn hơn $2$ đều là số lẻ. Tuy nhiên, không phải số lẻ nào cũng là số nguyên tố."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nhận biết số nguyên tố và hợp số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Nhận biết số nguyên tố",
+        "children": [
+         {
+          "t": "p",
+          "text": "Để kiểm tra số tự nhiên $a>1$ có là số nguyên tố không:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Tìm các ước của $a$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nếu có đúng hai ước là $1$ và $a$ thì $a$ là số nguyên tố."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nếu có nhiều hơn hai ước thì $a$ là hợp số."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Xét số $17$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Ư}(17)=\\{1;17\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì $17$ có đúng hai ước nên $17$ là số nguyên tố."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Nhận biết hợp số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn chứng tỏ số tự nhiên $a>1$ là hợp số, chỉ cần tìm được một ước khác $1$ và chính số đó."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$91=7\\cdot13$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Các ước của $91$ là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Ư}(91)=\\{1;7;13;91\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì $91$ có nhiều hơn hai ước nên $91$ là hợp số."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phân tích ra thừa số nguyên tố",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Phân tích thừa số nguyên tố",
+        "children": [
+         {
+          "t": "p",
+          "text": "Phân tích một số tự nhiên lớn hơn $1$ ra thừa số nguyên tố là viết số đó thành tích các thừa số nguyên tố."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$60=2\\cdot2\\cdot3\\cdot5$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Viết gọn:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$60=2^2\\cdot3\\cdot5$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Mỗi thừa số trong kết quả cuối cùng phải là một số nguyên tố."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Các bước phân tích",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Chia số đã cho cho số nguyên tố nhỏ nhất mà nó chia hết."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tiếp tục chia thương nhận được cho các số nguyên tố."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Dừng khi thương bằng $1$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Viết kết quả thành tích các thừa số nguyên tố."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$84=2\\cdot2\\cdot3\\cdot7$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Viết gọn:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$84=2^2\\cdot3\\cdot7$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hai cách phân tích thường dùng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Cách 1",
+        "title": "Sơ đồ cây",
+        "children": [
+         {
+          "t": "p",
+          "text": "Phân tích số $60$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c2-b10-h1"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$60=2^2\\cdot3\\cdot5$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Cách 2",
+        "title": "Sơ đồ cột",
+        "children": [
+         {
+          "t": "p",
+          "text": "Phân tích số $84$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c2-b10-h2"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$84=2^2\\cdot3\\cdot7$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán vận dụng",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Chọn số nguyên tố",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trong các số $11;\\ 15;\\ 17;\\ 21;\\ 29$, tìm các số nguyên tố."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n\\text{Ư}(11)&=\\{1;11\\},\\\\\n\\text{Ư}(17)&=\\{1;17\\},\\\\\n\\text{Ư}(29)&=\\{1;29\\}.\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Các số $15$ và $21$ là hợp số vì:"
+         },
+         {
+          "t": "math",
+          "tex": "15=3\\cdot5,\\quad21=3\\cdot7."
+         },
+         {
+          "t": "p",
+          "text": "Vậy các số nguyên tố là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$11;\\ 17;\\ 29$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Nhận biết hợp số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Xét số:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$3\\cdot5\\cdot7+11$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "là số nguyên tố hay hợp số."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "3\\cdot5\\cdot7+11=105+11=116."
+         },
+         {
+          "t": "p",
+          "text": "Vì:"
+         },
+         {
+          "t": "math",
+          "tex": "116=2\\cdot58"
+         },
+         {
+          "t": "p",
+          "text": "nên $116$ có ước là $2$, khác $1$ và $116$."
+         },
+         {
+          "t": "p",
+          "text": "Vậy $116$ là hợp số."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 3",
+        "title": "Phân tích ra thừa số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Phân tích $1\\,800$ ra thừa số nguyên tố."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n1\\,800\n&=18\\cdot100\\\\\n&=(2\\cdot3^2)\\cdot(2^2\\cdot5^2)\\\\\n&=2^3\\cdot3^2\\cdot5^2.\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Vậy:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$1\\,800=2^3\\cdot3^2\\cdot5^2$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 4",
+        "title": "Phát hiện và sửa sai",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một học sinh viết:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$72=2^2\\cdot3^2$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Hãy kiểm tra kết quả."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "math",
+          "tex": "2^2\\cdot3^2=4\\cdot9=36."
+         },
+         {
+          "t": "p",
+          "text": "Do đó kết quả đã cho sai."
+         },
+         {
+          "t": "p",
+          "text": "Phân tích đúng:"
+         },
+         {
+          "t": "math",
+          "tex": "72=2\\cdot2\\cdot2\\cdot3\\cdot3."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$72=2^3\\cdot3^2$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Số nguyên tố",
+        "children": [
+         {
+          "t": "p",
+          "text": "Số tự nhiên lớn hơn $1$ có đúng hai ước:"
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$1\\text{ và chính nó}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Hợp số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Số tự nhiên lớn hơn $1$ có nhiều hơn hai ước."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $0$ và $1$ không là số nguyên tố, cũng không là hợp số."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Phân tích thừa số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Viết dưới dạng tích các số nguyên tố:"
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$60=2^2\\cdot3\\cdot5$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Số nguyên tố",
+        "text": "Số nguyên tố có đúng hai ước là $1$ và chính nó; số $2$ là số nguyên tố chẵn duy nhất."
+       },
+       {
+        "label": "Hợp số",
+        "text": "Một số lớn hơn $1$ có ước khác $1$ và chính nó thì là hợp số."
+       },
+       {
+        "label": "Phân tích",
+        "text": "Có thể phân tích bằng sơ đồ cây hoặc sơ đồ cột; viết kết quả dưới dạng tích các lũy thừa của số nguyên tố."
+       },
+       {
+        "label": "Kiểm tra",
+        "text": "Nhân lại các thừa số nguyên tố để kiểm tra kết quả."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "d8bc44b54865ee67de91352f4897da5de886d69e",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

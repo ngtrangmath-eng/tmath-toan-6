@@ -1,0 +1,795 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c1-b3",
+  "kind": "lesson",
+  "chapterId": "chuong-1",
+  "number": 3,
+  "title": "Thứ tự trong tập hợp các số tự nhiên",
+  "kicker": "Chương I · Tập hợp các số tự nhiên · Bài 3",
+  "chips": [
+   "Tia số",
+   "So sánh",
+   "Số liên tiếp",
+   "Vận dụng"
+  ],
+  "source": "Chương 1/T6-C1-B3.tex",
+  "parts": [
+   {
+    "title": "Thứ tự các số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Kí hiệu",
+        "title": "So sánh hai số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho hai số tự nhiên $a$ và $b$."
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$a<b$",
+            "text": "$a$ nhỏ hơn $b$."
+           },
+           {
+            "sym": "$a>b$",
+            "text": "$a$ lớn hơn $b$."
+           },
+           {
+            "sym": "$a\\le b$",
+            "text": "$a$ nhỏ hơn hoặc bằng $b$."
+           },
+           {
+            "sym": "$a\\ge b$",
+            "text": "$a$ lớn hơn hoặc bằng $b$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$3<7;\\quad 9>5;\\quad 4\\le4;\\quad 8\\ge6$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai số tự nhiên khác nhau luôn có một số nhỏ hơn số kia."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Thứ tự các số",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tính chất bắc cầu"
+         },
+         {
+          "t": "p",
+          "text": "Nếu $a<b$ và $b<c$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a<c$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Vì $2<5$ và $5<8$ nên $2<8$."
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Số nhỏ nhất, lớn nhất"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Số $0$ là số tự nhiên nhỏ nhất."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Không có số tự nhiên lớn nhất."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Với mỗi số tự nhiên $a$, số $a+1$ luôn lớn hơn $a$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Biểu diễn số tự nhiên trên tia số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Minh họa",
+      "title": "Tia số tự nhiên",
+      "children": [
+       {
+        "t": "p",
+        "text": "Mỗi số tự nhiên được biểu diễn bởi một điểm trên tia số. Các điểm cách đều nhau biểu diễn các số tự nhiên liên tiếp."
+       },
+       {
+        "t": "figure",
+        "id": "t6-c1-b3-h1"
+       },
+       {
+        "t": "list",
+        "items": [
+         [
+          {
+           "t": "p",
+           "text": "Điểm $A$ biểu diễn số $2$; điểm $B$ biểu diễn số $6$."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Điểm biểu diễn số nhỏ hơn nằm \\textbf{bên trái} điểm biểu diễn số lớn hơn."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Trên tia số, càng về bên phải thì số tự nhiên càng lớn."
+          }
+         ]
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$2<6$"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách so sánh hai số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc 1",
+        "title": "Khác số chữ số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trong hai số tự nhiên có số chữ số khác nhau:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số có nhiều chữ số hơn thì lớn hơn."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "So sánh $987$ và $1\\,025$."
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$987$ có $3$ chữ số."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$1\\,025$ có $4$ chữ số."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vậy:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$987<1\\,025$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc 2",
+        "title": "Cùng số chữ số",
+        "children": [
+         {
+          "t": "p",
+          "text": "So sánh từng cặp chữ số ở cùng một hàng, từ trái sang phải."
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Nếu các chữ số bằng nhau, tiếp tục so sánh ở hàng kế tiếp."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tại hàng đầu tiên có hai chữ số khác nhau, số nào có chữ số lớn hơn thì số đó lớn hơn."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "So sánh $4\\,582$ và $4\\,527$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4\\,582>4\\,527$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì cùng có $4$ nghìn, $5$ trăm nhưng $8$ chục lớn hơn $2$ chục."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Số liền trước, số liền sau",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Số liền sau",
+        "children": [
+         {
+          "t": "p",
+          "text": "Số liền sau của số tự nhiên $a$ là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+1$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Số liền sau của $29$ là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$29+1=30$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Mỗi số tự nhiên đều có một số liền sau."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Số liền trước",
+        "children": [
+         {
+          "t": "p",
+          "text": "Số liền trước của số tự nhiên $a$ khác $0$ là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-1$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Số liền trước của $50$ là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$50-1=49$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $0$ không có số tự nhiên liền trước."
+           }
+          ]
+         }
+        ],
+        "cond": "$a>0$"
+       }
+      ]
+     },
+     {
+      "t": "card",
+      "kicker": "Tính chất",
+      "title": "Hai số tự nhiên liên tiếp",
+      "children": [
+       {
+        "t": "p",
+        "text": "Hai số tự nhiên liên tiếp hơn kém nhau \\textbf{1 đơn vị}."
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$a;\\quad a+1$"
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ"
+       },
+       {
+        "t": "p",
+        "text": "Các số $12$, $13$, $14$ là ba số tự nhiên liên tiếp."
+       },
+       {
+        "t": "figure",
+        "id": "t6-c1-b3-h2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sắp xếp và tìm số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Sắp xếp các số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho các số:"
+         },
+         {
+          "t": "p",
+          "text": "$5\\,208;\\ 5\\,280;\\ 4\\,999;\\ 5\\,082$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Theo thứ tự tăng dần"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4\\,999<5\\,082<5\\,208<5\\,280$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Theo thứ tự giảm dần"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$5\\,280>5\\,208>5\\,082>4\\,999$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tăng dần: từ bé đến lớn. Giảm dần: từ lớn đến bé."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tìm số thỏa điều kiện",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm các số tự nhiên $x$ thỏa mãn:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$3<x\\le8$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Vì $x>3$ nên $x$ lớn hơn $3$."
+         },
+         {
+          "t": "p",
+          "text": "Vì $x\\le8$ nên $x$ không vượt quá $8$."
+         },
+         {
+          "t": "p",
+          "text": "Do đó:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x\\in\\{4;5;6;7;8\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Có tất cả $5$ số tự nhiên thỏa mãn."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ví dụ vận dụng thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Ví dụ 1",
+        "title": "So sánh giá tiền",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một chiếc cặp có giá $185\\,000$ đồng và một chiếc ba lô có giá $208\\,000$ đồng."
+         },
+         {
+          "t": "p",
+          "text": "Hỏi sản phẩm nào có giá cao hơn?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$185\\,000<208\\,000$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vậy chiếc ba lô có giá cao hơn chiếc cặp."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ 2",
+        "title": "Tìm số liền trước",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một thư viện đánh số các cuốn sách theo thứ tự liên tiếp. Cuốn sách đang xét mang số $1\\,000$."
+         },
+         {
+          "t": "p",
+          "text": "Hỏi số trên cuốn sách liền trước và liền sau là bao nhiêu?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 1\\,000-1&=999\\\\ 1\\,000+1&=1\\,001 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vậy hai số cần tìm là $999$ và $1\\,001$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "So sánh",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Khác số chữ số: số có nhiều chữ số hơn lớn hơn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Cùng số chữ số: so sánh từ trái sang phải."
+            }
+           ]
+          ]
+         }
+        ],
+        "n": 1
+       },
+       {
+        "t": "tip",
+        "title": "Số liên tiếp",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+1$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Số liền sau của $a$."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-1\\quad(a>0)$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Số liền trước của $a$."
+         }
+        ],
+        "n": 2
+       },
+       {
+        "t": "tip",
+        "title": "Tia số",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Bên trái: số nhỏ hơn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Bên phải: số lớn hơn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số $0$ là số tự nhiên nhỏ nhất."
+            }
+           ]
+          ]
+         }
+        ],
+        "n": 3
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Quy tắc",
+        "text": "Muốn so sánh hai số tự nhiên, trước hết so sánh số chữ số; nếu bằng nhau thì so sánh từng hàng từ trái sang phải."
+       },
+       {
+        "label": "Bắc cầu",
+        "text": "Nếu $a<b$ và $b<c$ thì $a<c$."
+       },
+       {
+        "label": "Lưu ý",
+        "text": "Số $0$ không có số tự nhiên liền trước; không có số tự nhiên lớn nhất."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "5af5e1f9d6ffb467213986e4a17ceff2dde96c70",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

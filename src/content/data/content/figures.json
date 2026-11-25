@@ -1,0 +1,517 @@
+{
+ "schema": 3,
+ "kind": "figures",
+ "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "tikzjax": {
+   "libraries": [
+    "arrows.meta",
+    "calc",
+    "angles",
+    "quotes",
+    "patterns",
+    "positioning"
+   ],
+   "preamble": "\\definecolor{mtxmau}{HTML}{2457D6}\n\\definecolor{mtxmaunhat}{HTML}{EAF0FD}\n\\definecolor{mtxaxis}{HTML}{2A3150}\n\\definecolor{mtxmuted}{HTML}{586080}\n\\definecolor{mtxcam}{HTML}{E8590C}\n\\definecolor{mtxcamnhat}{HTML}{FFF0E6}\n\\definecolor{mtxdo}{HTML}{D2382C}\n\\definecolor{mtxdonhat}{HTML}{FDECEB}\n\\definecolor{mtxluc}{HTML}{0B8A5F}\n\\definecolor{mtxlucnhat}{HTML}{E3F4EC}\n\\definecolor{mtxtim}{HTML}{7536D4}\n\\definecolor{mtxtimnhat}{HTML}{F1EAFC}\n\\tikzset{>={Stealth[length=2mm,width=1.5mm]}}"
+  },
+  "items": [
+   {
+    "id": "t6-c1-b1-h1",
+    "source": "Chương 1/T6-C1-B1.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.95]\n\\draw[mtxaxis, line width=0.8pt] (0,0) rectangle (7.2,4.4);\n\\draw[mtxmau, line width=1.1pt] (3.7,2.2) circle (1.45);\n\\node[font=\\footnotesize] at (3.7,3.85) {$C$};\n\n\\fill[mtxmau] (3.1,2.75) circle (1.2pt);\n\\node[font=\\footnotesize] at (3.1,2.45) {$2$};\n\n\\fill[mtxmau] (4.25,2.55) circle (1.2pt);\n\\node[font=\\footnotesize] at (4.25,2.25) {$4$};\n\n\\fill[mtxmau] (3.7,1.55) circle (1.2pt);\n\\node[font=\\footnotesize] at (3.7,1.25) {$6$};\n\n\\fill[mtxmuted] (1.3,3.0) circle (1.2pt);\n\\node[font=\\footnotesize] at (1.3,2.7) {$1$};\n\n\\fill[mtxmuted] (5.95,1.1) circle (1.2pt);\n\\node[font=\\footnotesize] at (5.95,0.8) {$3$};\n\\end{tikzpicture}",
+    "hash": "43c3069ff3",
+    "asset": null
+   },
+   {
+    "id": "t6-c1-b3-h1",
+    "source": "Chương 1/T6-C1-B3.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[x=1.1cm,y=1cm]\n\\draw[mtxaxis,line width=1pt,-{Stealth[length=2.5mm]}]\n(-0.3,0)--(9.1,0);\n\n\\foreach \\x in {0,...,8}{\n\\draw[mtxaxis,line width=0.8pt]\n(\\x,0.1)--(\\x,-0.1);\n\\node[below,font=\\footnotesize] at (\\x,-0.12) {$\\x$};\n}\n\n\\fill[mtxmau] (2,0) circle (2pt);\n\\fill[mtxdo] (6,0) circle (2pt);\n\n\\node[above,font=\\footnotesize,mtxmau]\nat (2,0.16) {$A$};\n\n\\node[above,font=\\footnotesize,mtxdo]\nat (6,0.16) {$B$};\n\n\\end{tikzpicture}",
+    "hash": "30f6d0de84",
+    "asset": null
+   },
+   {
+    "id": "t6-c1-b3-h2",
+    "source": "Chương 1/T6-C1-B3.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[x=1.4cm,y=1cm]\n\\draw[mtxaxis,-{Stealth[length=2mm]},line width=0.9pt]\n(-0.4,0)--(4,0);\n\n\\foreach \\x/\\n in {0/11,1/12,2/13,3/14}{\n\\draw[mtxaxis] (\\x,0.1)--(\\x,-0.1);\n\\node[below,font=\\footnotesize] at (\\x,-0.13) {$\\n$};\n}\n\n\\foreach \\x in {1,2,3}{\n\\fill[mtxmau] (\\x,0) circle (1.7pt);\n}\n\\end{tikzpicture}",
+    "hash": "bfbf2a961e",
+    "asset": null
+   },
+   {
+    "id": "t6-c1-b7-h1",
+    "source": "Chương 1/T6-C1-B7.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[\nnode distance=0.45cm,\nevery node/.style={font=\\footnotesize}\n]\n\n\\node[\ndraw=mtxmau,\nfill=mtxmaunhat,\nrounded corners=3pt,\nminimum width=5.5cm,\nminimum height=0.65cm,\nalign=center\n] (A) {Lũy thừa};\n\n\\node[\ndraw=mtxmau,\nrounded corners=3pt,\nminimum width=5.5cm,\nminimum height=0.65cm,\nalign=center,\nbelow=of A\n] (B) {Nhân và chia (từ trái sang phải)};\n\n\\node[\ndraw=mtxmau,\nrounded corners=3pt,\nminimum width=5.5cm,\nminimum height=0.65cm,\nalign=center,\nbelow=of B\n] (C) {Cộng và trừ (từ trái sang phải)};\n\n\\draw[mtxmau,-{Stealth[length=2mm]}]\n(A.south)--(B.north);\n\n\\draw[mtxmau,-{Stealth[length=2mm]}]\n(B.south)--(C.north);\n\n\\end{tikzpicture}",
+    "hash": "8749421424",
+    "asset": "svg-t6-c1-b7-h1"
+   },
+   {
+    "id": "t6-c1-on-tap-h1",
+    "source": "Chương 1/T6-C1-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[x=1.15cm,y=1cm]\n\\draw[mtxaxis,line width=1pt,-{Stealth[length=2.5mm]}]\n(-0.3,0)--(8.2,0);\n\\foreach \\x in {0,...,7}{\n  \\draw[mtxaxis] (\\x,0.12)--(\\x,-0.12);\n  \\node[below,font=\\footnotesize] at (\\x,-0.14) {$\\x$};\n}\n\\fill[mtxmau] (2,0) circle (1.8pt);\n\\fill[mtxmau] (5,0) circle (1.8pt);\n\\node[above,font=\\footnotesize] at (2,0.18) {$A$};\n\\node[above,font=\\footnotesize] at (5,0.18) {$B$};\n\\end{tikzpicture}",
+    "hash": "05d97adcbc",
+    "asset": null
+   },
+   {
+    "id": "t6-c2-b10-h1",
+    "source": "Chương 2/T6-C2-B10.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[\nlevel distance=0.95cm,\nlevel 1/.style={sibling distance=3cm},\nlevel 2/.style={sibling distance=1.45cm},\nevery node/.style={\n  draw=mtxmau,\n  rounded corners=2pt,\n  inner sep=3pt,\n  font=\\footnotesize\n},\nedge from parent/.style={\n  draw=mtxmau,\n  line width=0.8pt\n}\n]\n\\node {$60$}\nchild {\n  node {$6$}\n  child {node[fill=mtxmaunhat] {$2$}}\n  child {node[fill=mtxmaunhat] {$3$}}\n}\nchild {\n  node {$10$}\n  child {node[fill=mtxmaunhat] {$2$}}\n  child {node[fill=mtxmaunhat] {$5$}}\n};\n\\end{tikzpicture}",
+    "hash": "e573b293ac",
+    "asset": null
+   },
+   {
+    "id": "t6-c2-b10-h2",
+    "source": "Chương 2/T6-C2-B10.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[x=1cm,y=0.58cm]\n\\draw[mtxmau,line width=0.9pt]\n(1.5,0.5)--(1.5,-4.5);\n\n\\node[font=\\footnotesize] at (0.8,0) {$84$};\n\\node[font=\\footnotesize] at (0.8,-1) {$42$};\n\\node[font=\\footnotesize] at (0.8,-2) {$21$};\n\\node[font=\\footnotesize] at (0.8,-3) {$7$};\n\\node[font=\\footnotesize] at (0.8,-4) {$1$};\n\n\\node[font=\\footnotesize] at (2.1,0) {$2$};\n\\node[font=\\footnotesize] at (2.1,-1) {$2$};\n\\node[font=\\footnotesize] at (2.1,-2) {$3$};\n\\node[font=\\footnotesize] at (2.1,-3) {$7$};\n\\end{tikzpicture}",
+    "hash": "491508abde",
+    "asset": null
+   },
+   {
+    "id": "t6-c2-on-tap-h1",
+    "source": "Chương 2/T6-C2-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[\nlevel distance=0.85cm,\nlevel 1/.style={sibling distance=2.7cm},\nlevel 2/.style={sibling distance=1.25cm},\nevery node/.style={font=\\footnotesize},\nedge from parent/.style={draw=mtxmau,thick}\n]\n\\node[draw=mtxmau,rounded corners,inner sep=3pt] {$60$}\nchild {\nnode {$6$}\nchild {node[mtxmau] {$2$}}\nchild {node[mtxmau] {$3$}}\n}\nchild {\nnode {$10$}\nchild {node[mtxmau] {$2$}}\nchild {node[mtxmau] {$5$}}\n};\n\\end{tikzpicture}",
+    "hash": "dd2166ff7a",
+    "asset": null
+   },
+   {
+    "id": "t6-c3-b13-h1",
+    "source": "Chương 3/T6-C3-B13.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[x=1cm,y=1cm]\n\\draw[mtxaxis,line width=0.9pt,<->,>=Stealth]\n(-0.15,0)--(7.35,0);\n\n\\foreach \\val [count=\\idx from 0] in {-4,-3,-2,-1,0,1,2,3,4}{\n  \\pgfmathsetmacro{\\xx}{0.4+0.8*\\idx}\n  \\draw[mtxaxis,line width=0.8pt]\n  (\\xx,-0.09)--(\\xx,0.09);\n  \\node[below,font=\\footnotesize] at (\\xx,-0.09) {$\\val$};\n}\n\n\\fill[mtxmau] (1.2,0) circle (1.7pt);\n\\node[above,font=\\footnotesize] at (1.2,0.12) {$A$};\n\n\\fill[mtxmau] (5.2,0) circle (1.7pt);\n\\node[above,font=\\footnotesize] at (5.2,0.12) {$B$};\n\\end{tikzpicture}",
+    "hash": "40dfb110e5",
+    "asset": null
+   },
+   {
+    "id": "t6-c3-b14-h1",
+    "source": "Chương 3/T6-C3-B14.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[x=0.8cm,y=1cm]\n\\draw[mtxaxis,line width=0.9pt,->,>=Stealth]\n(-3.5,0)--(3.65,0);\n\\foreach \\x in {-3,-2,-1,0,1,2,3}{\n  \\draw[mtxaxis] (\\x,-0.09)--(\\x,0.09);\n  \\node[below,font=\\footnotesize] at (\\x,-0.09) {$\\x$};\n}\n\\fill[mtxmau] (-3,0) circle (1.8pt);\n\\fill[mtxmau] (3,0) circle (1.8pt);\n\\draw[mtxmau,thick,<->,>=Stealth]\n(-3,0.47) to[bend left=28] (3,0.47);\n\\end{tikzpicture}",
+    "hash": "c059eea67f",
+    "asset": null
+   },
+   {
+    "id": "t6-c3-on-tap-h1",
+    "source": "Chương 3/T6-C3-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[x=0.68cm,y=1cm]\n\\draw[mtxaxis,line width=0.9pt,<->,>=Stealth]\n(-4.7,0)--(4.7,0);\n\\foreach \\x in {-4,-3,-2,-1,0,1,2,3,4}{\n\\draw[mtxaxis] (\\x,-0.09)--(\\x,0.09);\n\\node[below,font=\\footnotesize] at (\\x,-0.1) {$\\x$};\n}\n\\fill[mtxmau] (-3,0) circle (1.7pt);\n\\fill[mtxmau] (2,0) circle (1.7pt);\n\\node[above,font=\\footnotesize] at (-3,0.1) {$A$};\n\\node[above,font=\\footnotesize] at (2,0.1) {$B$};\n\\end{tikzpicture}",
+    "hash": "644216df73",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b18-h1",
+    "source": "Chương 4/T6-C4-B18.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\\coordinate (A) at (0,3.46);\n\\coordinate (B) at (-2,0);\n\\coordinate (C) at (2,0);\n\n\\draw[mtxmau,line width=1.2pt] (A)--(B)--(C)--cycle;\n\n\\foreach \\p/\\pos in {A/above,B/below left,C/below right}\n{\n\\fill[mtxmau] (\\p) circle (1.4pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\n\\draw[mtxmau,line width=0.9pt]\n($(A)!0.5!(B)+(-0.11,-0.06)$)--\n($(A)!0.5!(B)+(0.11,0.06)$);\n\n\\draw[mtxmau,line width=0.9pt]\n($(A)!0.5!(C)+(-0.11,0.06)$)--\n($(A)!0.5!(C)+(0.11,-0.06)$);\n\n\\draw[mtxmau,line width=0.9pt]\n(0,-0.12)--(0,0.12);\n\n\\pic[draw=mtxcam,angle radius=5mm] {angle=B--A--C};\n\\pic[draw=mtxcam,angle radius=5mm] {angle=C--B--A};\n\\pic[draw=mtxcam,angle radius=5mm] {angle=A--C--B};\n\n\\end{tikzpicture}",
+    "hash": "da09082965",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b18-h2",
+    "source": "Chương 4/T6-C4-B18.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (A) at (0,3);\n\\coordinate (B) at (3,3);\n\\coordinate (C) at (3,0);\n\\coordinate (D) at (0,0);\n\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmuted,dashed] (A)--(C);\n\\draw[mtxmuted,dashed] (B)--(D);\n\n\\foreach \\p/\\pos in {A/above left,B/above right,C/below right,D/below left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\n\\draw[mtxmau]\n(0.25,3)--(0.25,2.75)--(0,2.75)\n(2.75,3)--(2.75,2.75)--(3,2.75)\n(3,0.25)--(2.75,0.25)--(2.75,0)\n(0.25,0)--(0.25,0.25)--(0,0.25);\n\n\\end{tikzpicture}",
+    "hash": "ddcdbc91d0",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b18-h3",
+    "source": "Chương 4/T6-C4-B18.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\n\\foreach \\name/\\angle in\n{A/90,B/30,C/-30,D/-90,E/-150,F/150}\n{\n\\coordinate (\\name) at (\\angle:2);\n}\n\n\\coordinate (O) at (0,0);\n\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--(E)--(F)--cycle;\n\n\\draw[mtxmuted,dashed]\n(A)--(D)\n(B)--(E)\n(C)--(F);\n\n\\foreach \\name in {A,B,C,D,E,F}\n{\n\\draw[mtxcam] (O)--(\\name);\n\\fill[mtxmau] (\\name) circle (1.2pt);\n}\n\n\\fill[mtxmau] (O) circle (1.3pt);\n\n\\node[above,font=\\footnotesize] at (A) {$A$};\n\\node[right,font=\\footnotesize] at (B) {$B$};\n\\node[right,font=\\footnotesize] at (C) {$C$};\n\\node[below,font=\\footnotesize] at (D) {$D$};\n\\node[left,font=\\footnotesize] at (E) {$E$};\n\\node[left,font=\\footnotesize] at (F) {$F$};\n\\node[below right,font=\\footnotesize] at (O) {$O$};\n\n\\end{tikzpicture}",
+    "hash": "e62092c813",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b19-h1",
+    "source": "Chương 4/T6-C4-B19.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\\coordinate (A) at (0,2.6);\n\\coordinate (B) at (4.6,2.6);\n\\coordinate (C) at (4.6,0);\n\\coordinate (D) at (0,0);\n\\coordinate (O) at (2.3,1.3);\n\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmuted,dashed]\n(A)--(C) (B)--(D);\n\n\\foreach \\p/\\pos in\n{A/above left,B/above right,C/below right,D/below left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\n\\fill[mtxmau] (O) circle (1.3pt);\n\\node[above,font=\\footnotesize] at (O) {$O$};\n\n\\draw[mtxmau]\n(0.3,2.6)--(0.3,2.3)--(0,2.3)\n(4.3,2.6)--(4.3,2.3)--(4.6,2.3)\n(4.6,0.3)--(4.3,0.3)--(4.3,0)\n(0.3,0)--(0.3,0.3)--(0,0.3);\n\\end{tikzpicture}",
+    "hash": "6e0a98ddc0",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b19-h2",
+    "source": "Chương 4/T6-C4-B19.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (A) at (0,2.2);\n\\coordinate (B) at (2.6,0);\n\\coordinate (C) at (0,-2.2);\n\\coordinate (D) at (-2.6,0);\n\\coordinate (O) at (0,0);\n\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmuted,dashed]\n(A)--(C) (B)--(D);\n\n\\draw[mtxmau]\n(0,0.25)--(0.25,0.25)--(0.25,0);\n\n\\foreach \\p/\\pos in\n{A/above,B/right,C/below,D/left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\n\\fill[mtxmau] (O) circle (1.3pt);\n\\node[below right,font=\\footnotesize] at (O) {$O$};\n\\end{tikzpicture}",
+    "hash": "c408a75b0d",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b19-h3",
+    "source": "Chương 4/T6-C4-B19.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (4.4,0);\n\\coordinate (C) at (5.5,2.5);\n\\coordinate (D) at (1.1,2.5);\n\\coordinate (O) at (2.75,1.25);\n\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmuted,dashed]\n(A)--(C) (B)--(D);\n\n\\foreach \\p/\\pos in\n{A/below left,B/below right,C/above right,D/above left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\n\\fill[mtxmau] (O) circle (1.3pt);\n\\node[above,font=\\footnotesize] at (O) {$O$};\n\\end{tikzpicture}",
+    "hash": "b7247fcac7",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b19-h4",
+    "source": "Chương 4/T6-C4-B19.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (A) at (1.2,2.5);\n\\coordinate (B) at (4.2,2.5);\n\\coordinate (C) at (5.4,0);\n\\coordinate (D) at (0,0);\n\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmuted,dashed]\n(A)--(C) (B)--(D);\n\n\\foreach \\p/\\pos in\n{A/above left,B/above right,C/below right,D/below left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\n\\draw[mtxcam,line width=0.9pt]\n(0.49,1.30)--(0.72,1.19)\n(4.68,1.19)--(4.91,1.30);\n\n\\end{tikzpicture}",
+    "hash": "aca196a1a6",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b20-h1",
+    "source": "Chương 4/T6-C4-B20.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.72]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (3,0);\n\\coordinate (C) at (3,3);\n\\coordinate (D) at (0,3);\n\n\\fill[mtxmaunhat] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmau]\n(0.28,0)--(0.28,0.28)--(0,0.28);\n\n\\foreach \\p/\\pos in\n{A/below left,B/below right,C/above right,D/above left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\n\\node[below,font=\\footnotesize] at (1.5,0) {$a$};\n\\node[right,font=\\footnotesize] at (3,1.5) {$a$};\n\\end{tikzpicture}",
+    "hash": "52c7a8686a",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b20-h2",
+    "source": "Chương 4/T6-C4-B20.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.72]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (4.5,0);\n\\coordinate (C) at (4.5,2.5);\n\\coordinate (D) at (0,2.5);\n\n\\fill[mtxmaunhat] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmau]\n(0.28,0)--(0.28,0.28)--(0,0.28);\n\n\\foreach \\p/\\pos in\n{A/below left,B/below right,C/above right,D/above left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\n\\node[below,font=\\footnotesize] at (2.25,0) {$a$};\n\\node[right,font=\\footnotesize] at (4.5,1.25) {$b$};\n\\end{tikzpicture}",
+    "hash": "278932d3ed",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b20-h3",
+    "source": "Chương 4/T6-C4-B20.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.72]\n\\coordinate (A) at (1,2.6);\n\\coordinate (B) at (4,2.6);\n\\coordinate (C) at (5,0);\n\\coordinate (D) at (0,0);\n\\coordinate (H) at (1,0);\n\n\\fill[mtxmaunhat] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmuted,dashed] (A)--(H);\n\\draw[mtxaxis]\n(1,0.27)--(1.27,0.27)--(1.27,0);\n\n\\node[above,font=\\footnotesize] at (2.5,2.6) {$a$};\n\\node[below,font=\\footnotesize] at (2.5,0) {$b$};\n\\node[right,font=\\footnotesize] at (1,1.3) {$h$};\n\n\\foreach \\p/\\pos in\n{A/above left,B/above right,C/below right,D/below left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\\end{tikzpicture}",
+    "hash": "ee06c7da51",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b20-h4",
+    "source": "Chương 4/T6-C4-B20.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.72]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (4.5,0);\n\\coordinate (C) at (5.5,2.6);\n\\coordinate (D) at (1,2.6);\n\\coordinate (H) at (1,0);\n\n\\fill[mtxmaunhat] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmuted,dashed] (D)--(H);\n\\draw[mtxaxis]\n(1,0.27)--(1.27,0.27)--(1.27,0);\n\n\\node[below,font=\\footnotesize] at (2.25,0) {$a$};\n\\node[left,font=\\footnotesize] at (0.5,1.3) {$b$};\n\\node[right,font=\\footnotesize] at (1,1.35) {$h$};\n\n\\foreach \\p/\\pos in\n{A/below left,B/below right,C/above right,D/above left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\\end{tikzpicture}",
+    "hash": "ba294d3a45",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b20-h5",
+    "source": "Chương 4/T6-C4-B20.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.76]\n\\coordinate (A) at (0,2.2);\n\\coordinate (B) at (3,0);\n\\coordinate (C) at (0,-2.2);\n\\coordinate (D) at (-3,0);\n\\coordinate (O) at (0,0);\n\n\\fill[mtxmaunhat] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\draw[mtxmuted,dashed] (A)--(C) (B)--(D);\n\\draw[mtxaxis]\n(0,0.28)--(0.28,0.28)--(0.28,0);\n\n\\foreach \\p/\\pos in\n{A/above,B/right,C/below,D/left}\n{\n\\fill[mtxmau] (\\p) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\p) {$\\p$};\n}\n\n\\node[above right,font=\\footnotesize] at (0.3,0.55) {$m$};\n\\node[below,font=\\footnotesize] at (1.5,0) {$n$};\n\\node[above right,font=\\footnotesize] at (1.55,1.25) {$a$};\n\\end{tikzpicture}",
+    "hash": "fd6e34a377",
+    "asset": null
+   },
+   {
+    "id": "t6-c4-b20-h6",
+    "source": "Chương 4/T6-C4-B20.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[scale=0.65]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (10,0);\n\\coordinate (C) at (10,6);\n\\coordinate (D) at (0,6);\n\n\\fill[mtxmaunhat] (A) rectangle (C);\n\\draw[mtxmau,line width=1.3pt] (A) rectangle (C);\n\n\\coordinate (E) at (5,4.5);\n\\coordinate (F) at (7,3);\n\\coordinate (G) at (5,1.5);\n\\coordinate (H) at (3,3);\n\n\\fill[mtxcamnhat] (E)--(F)--(G)--(H)--cycle;\n\\draw[mtxcam,line width=1.2pt]\n(E)--(F)--(G)--(H)--cycle;\n\n\\draw[mtxmuted,dashed] (E)--(G) (H)--(F);\n\n\\node[below,font=\\footnotesize] at (5,0) {$20$ m};\n\\node[right,font=\\footnotesize] at (10,3) {$12$ m};\n\\node[right,font=\\footnotesize] at (5,3.8) {$8$ m};\n\\node[below,font=\\footnotesize] at (6,3) {$6$ m};\n\\node[above,font=\\footnotesize] at (5,6) {Sân trường};\n\\node[below,font=\\footnotesize] at (5,2.35) {Bồn hoa};\n\\end{tikzpicture}",
+    "hash": "2c327d2aba",
+    "asset": "svg-t6-c4-b20-h6"
+   },
+   {
+    "id": "t6-c4-b20-h7",
+    "source": "Chương 4/T6-C4-B20.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[scale=0.64]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (7.5,0);\n\\coordinate (C) at (7.5,3);\n\\coordinate (D) at (0,3);\n\n\\fill[mtxlucnhat] (A) rectangle (C);\n\n\\draw[mtxmau,line width=1.3pt]\n(0,0)--(3.15,0)\n(3.65,0)--(7.5,0)--(7.5,3)--(0,3)--cycle;\n\n\\draw[mtxcam,dashed,line width=1pt]\n(3.15,0)--(3.65,0);\n\n\\node[below,font=\\footnotesize] at (3.75,-0.55) {$30$ m};\n\\node[right,font=\\footnotesize] at (7.5,1.5) {$12$ m};\n\\node[below,font=\\footnotesize] at (3.4,0) {$2$ m};\n\\node[above,font=\\footnotesize] at (3.75,3) {Khu vườn};\n\\end{tikzpicture}",
+    "hash": "346dfdb4f6",
+    "asset": "svg-t6-c4-b20-h7"
+   },
+   {
+    "id": "t6-c5-b21-h1",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\fill[mtxmaunhat] (-1.55,-0.9) rectangle (0,0.9);\n\\draw[mtxmau,line width=1.1pt]\n(-1.55,-0.9) rectangle (1.55,0.9);\n\\draw[mtxmau,dashed,line width=1.1pt]\n(0,-1.3)--(0,1.3);\n\\node[above,font=\\footnotesize,mtxmau] at (0,1.3) {$d$};\n\\node[font=\\footnotesize] at (-0.8,0) {Phần 1};\n\\node[font=\\footnotesize] at (0.8,0) {Phần 2};\n\\end{tikzpicture}",
+    "hash": "e62cabe564",
+    "asset": "svg-t6-c5-b21-h1"
+   },
+   {
+    "id": "t6-c5-b21-h2",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (A) at (-1.6,-0.85);\n\\coordinate (B) at (1.6,-0.85);\n\\coordinate (C) at (1.6,0.85);\n\\coordinate (D) at (-1.6,0.85);\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\\draw[mtxdo,dashed,line width=1.1pt]\n(A)--(C);\n\\node[below left,font=\\footnotesize] at (A) {$A$};\n\\node[below right,font=\\footnotesize] at (B) {$B$};\n\\node[above right,font=\\footnotesize] at (C) {$C$};\n\\node[above left,font=\\footnotesize] at (D) {$D$};\n\\end{tikzpicture}",
+    "hash": "acca507c03",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b21-h3",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\\draw[mtxmau,line width=1.1pt]\n(-1.8,-1)--(1.8,-1)--(1.8,1)--(-1.8,1)--cycle;\n\\draw[mtxdo,dashed,line width=1pt]\n(0,-1.3)--(0,1.3);\n\\draw[mtxdo,dashed,line width=1pt]\n(-2.1,0)--(2.1,0);\n\\end{tikzpicture}",
+    "hash": "a044ed0d76",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b21-h4",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\\draw[mtxmau,line width=1.1pt]\n(-1.2,-1.2) rectangle (1.2,1.2);\n\\draw[mtxdo,dashed,line width=1pt]\n(-1.45,0)--(1.45,0);\n\\draw[mtxdo,dashed,line width=1pt]\n(0,-1.45)--(0,1.45);\n\\draw[mtxdo,dashed,line width=1pt]\n(-1.2,-1.2)--(1.2,1.2);\n\\draw[mtxdo,dashed,line width=1pt]\n(-1.2,1.2)--(1.2,-1.2);\n\\end{tikzpicture}",
+    "hash": "5c3050cba0",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b21-h5",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (A) at (0,2.5);\n\\coordinate (B) at (-1.45,0);\n\\coordinate (C) at (1.45,0);\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--cycle;\n\\draw[mtxdo,dashed,line width=1pt]\n(A)--($(B)!0.5!(C)$);\n\\draw[mtxdo,dashed,line width=1pt]\n(B)--($(A)!0.5!(C)$);\n\\draw[mtxdo,dashed,line width=1pt]\n(C)--($(A)!0.5!(B)$);\n\\node[above,font=\\footnotesize] at (A) {$A$};\n\\node[below left,font=\\footnotesize] at (B) {$B$};\n\\node[below right,font=\\footnotesize] at (C) {$C$};\n\\end{tikzpicture}",
+    "hash": "631ac3a33f",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b21-h6",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.95]\n\\draw[mtxmau,line width=1.1pt]\n(0:1.4)--(60:1.4)--(120:1.4)--\n(180:1.4)--(240:1.4)--(300:1.4)--cycle;\n\\draw[mtxdo,dashed,line width=0.9pt]\n(0:1.4)--(180:1.4);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(60:1.4)--(240:1.4);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(120:1.4)--(300:1.4);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(30:1.2124)--(210:1.2124);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(90:1.2124)--(270:1.2124);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(150:1.2124)--(330:1.2124);\n\\end{tikzpicture}",
+    "hash": "8ab02127f0",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b21-h7",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.88]\n\\coordinate (A) at (0,1.35);\n\\coordinate (B) at (1.75,0);\n\\coordinate (C) at (0,-1.35);\n\\coordinate (D) at (-1.75,0);\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\\draw[mtxdo,dashed,line width=1pt]\n(A)--(C);\n\\draw[mtxdo,dashed,line width=1pt]\n(B)--(D);\n\\end{tikzpicture}",
+    "hash": "fb20037e90",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b21-h8",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.95]\n\\coordinate (A) at (-1.8,0);\n\\coordinate (B) at (1.8,0);\n\\coordinate (C) at (1.05,1.65);\n\\coordinate (D) at (-1.05,1.65);\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\\draw[mtxdo,dashed,line width=1pt]\n(0,-0.3)--(0,2);\n\\end{tikzpicture}",
+    "hash": "48e0589bd7",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b21-h9",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.95]\n\\coordinate (A) at (-1.65,-0.9);\n\\coordinate (B) at (0.9,-0.9);\n\\coordinate (C) at (1.65,0.9);\n\\coordinate (D) at (-0.9,0.9);\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\\end{tikzpicture}",
+    "hash": "5afc52fd51",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b21-h10",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.95]\n\\draw[mtxmau,line width=1.1pt]\n(0,0) circle (1.35);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(-1.35,0)--(1.35,0);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(0,-1.35)--(0,1.35);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(-0.955,-0.955)--(0.955,0.955);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(-0.955,0.955)--(0.955,-0.955);\n\\fill[mtxmau] (0,0) circle (1.5pt);\n\\node[below right,font=\\footnotesize] at (0,0) {$O$};\n\\end{tikzpicture}",
+    "hash": "518a5131ee",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b21-h11",
+    "source": "Chương 5/T6-C5-B21.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.95]\n\\coordinate (A) at (-2,0);\n\\coordinate (B) at (2,0);\n\\coordinate (M) at (0,0);\n\\draw[mtxmau,line width=1.3pt] (A)--(B);\n\\draw[mtxdo,dashed,line width=1pt]\n(0,-0.85)--(0,1.05);\n\\fill[mtxmau] (A) circle (1.5pt);\n\\fill[mtxmau] (B) circle (1.5pt);\n\\fill[mtxmau] (M) circle (1.5pt);\n\\node[below,font=\\footnotesize] at (A) {$A$};\n\\node[below,font=\\footnotesize] at (B) {$B$};\n\\node[below right,font=\\footnotesize] at (M) {$M$};\n\\node[above,font=\\footnotesize] at (0,1.05) {$d$};\n\\draw[mtxaxis]\n(0,0.16)--(0.16,0.16)--(0.16,0);\n\\end{tikzpicture}",
+    "hash": "0e3e425a40",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h1",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.95]\n\\coordinate (A) at (-1.65,-0.8);\n\\coordinate (B) at (0.8,-0.8);\n\\coordinate (C) at (1.65,0.8);\n\\coordinate (D) at (-0.8,0.8);\n\\coordinate (O) at (0,0);\n\\fill[mtxmaunhat] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmuted,dashed]\n(A)--(C) (B)--(D);\n\\fill[mtxmau] (O) circle (1.8pt);\n\\node[below,font=\\footnotesize] at (O) {$O$};\n\\node[below left,font=\\footnotesize] at (A) {$A$};\n\\node[below right,font=\\footnotesize] at (B) {$B$};\n\\node[above right,font=\\footnotesize] at (C) {$C$};\n\\node[above left,font=\\footnotesize] at (D) {$D$};\n\\end{tikzpicture}",
+    "hash": "6fa1f85ea2",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h2",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.95]\n\\coordinate (A) at (-2.1,0);\n\\coordinate (B) at (2.1,0);\n\\coordinate (O) at (0,0);\n\\draw[mtxmau,line width=1.3pt] (A)--(B);\n\\draw[mtxmuted,dashed]\n(0,-0.75)--(0,0.9);\n\\fill[mtxmau] (A) circle (1.8pt);\n\\fill[mtxmau] (B) circle (1.8pt);\n\\fill[mtxmau] (O) circle (1.8pt);\n\\node[below,font=\\footnotesize] at (A) {$A$};\n\\node[below,font=\\footnotesize] at (B) {$B$};\n\\node[below right,font=\\footnotesize] at (O) {$O$};\n\\draw[mtxmau,line width=0.8pt]\n(-1.15,-0.12)--(-1.15,0.12);\n\\draw[mtxmau,line width=0.8pt]\n(1.15,-0.12)--(1.15,0.12);\n\\end{tikzpicture}",
+    "hash": "5780ad717d",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h3",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.92]\n\\fill[mtxmaunhat] (0,0) circle (1.45);\n\\draw[mtxmau,line width=1.1pt]\n(0,0) circle (1.45);\n\\draw[mtxmuted,dashed]\n(-1.45,0)--(1.45,0);\n\\draw[mtxmuted,dashed]\n(0,-1.45)--(0,1.45);\n\\draw[mtxmuted,dashed]\n(-1.025,-1.025)--(1.025,1.025);\n\\fill[mtxmau] (0,0) circle (1.8pt);\n\\node[below right,font=\\footnotesize] at (0,0) {$O$};\n\\end{tikzpicture}",
+    "hash": "394b293d07",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h4",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (A) at (-1.65,-0.85);\n\\coordinate (B) at (0.85,-0.85);\n\\coordinate (C) at (1.65,0.85);\n\\coordinate (D) at (-0.85,0.85);\n\\coordinate (O) at (0,0);\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\\draw[mtxdo,dashed,line width=0.9pt]\n(A)--(C) (B)--(D);\n\\fill[mtxmau] (O) circle (1.8pt);\n\\node[below,font=\\footnotesize] at (O) {$O$};\n\\end{tikzpicture}",
+    "hash": "b2243ab1ed",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h5",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (A) at (-1.65,-0.9);\n\\coordinate (B) at (1.65,-0.9);\n\\coordinate (C) at (1.65,0.9);\n\\coordinate (D) at (-1.65,0.9);\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\\draw[mtxdo,dashed,line width=0.9pt]\n(A)--(C) (B)--(D);\n\\fill[mtxmau] (0,0) circle (1.8pt);\n\\node[below,font=\\footnotesize] at (0,0) {$O$};\n\\end{tikzpicture}",
+    "hash": "dcbfcd2021",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h6",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (A) at (0,1.35);\n\\coordinate (B) at (1.8,0);\n\\coordinate (C) at (0,-1.35);\n\\coordinate (D) at (-1.8,0);\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\\draw[mtxdo,dashed,line width=0.9pt]\n(A)--(C) (B)--(D);\n\\fill[mtxmau] (0,0) circle (1.8pt);\n\\node[below right,font=\\footnotesize] at (0,0) {$O$};\n\\end{tikzpicture}",
+    "hash": "0329fa24ca",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h7",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.88]\n\\coordinate (A) at (-1.2,-1.2);\n\\coordinate (B) at (1.2,-1.2);\n\\coordinate (C) at (1.2,1.2);\n\\coordinate (D) at (-1.2,1.2);\n\\draw[mtxmau,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\\draw[mtxdo,dashed,line width=0.9pt]\n(A)--(C) (B)--(D);\n\\fill[mtxmau] (0,0) circle (1.8pt);\n\\node[below,font=\\footnotesize] at (0,0) {$O$};\n\\end{tikzpicture}",
+    "hash": "2af21f7313",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h8",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.9]\n\\draw[mtxmau,line width=1.1pt]\n(0:1.5)--(60:1.5)--(120:1.5)--\n(180:1.5)--(240:1.5)--(300:1.5)--cycle;\n\\draw[mtxdo,dashed,line width=0.9pt]\n(0:1.5)--(180:1.5);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(60:1.5)--(240:1.5);\n\\draw[mtxdo,dashed,line width=0.9pt]\n(120:1.5)--(300:1.5);\n\\fill[mtxmau] (0,0) circle (1.8pt);\n\\node[below right,font=\\footnotesize] at (0,0) {$O$};\n\\end{tikzpicture}",
+    "hash": "f6b52d2df9",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h9",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.73]\n\\draw[mtxmau,line width=1.1pt]\n(-1.4,0)--(1.4,0)--(0,2.425)--cycle;\n\\end{tikzpicture}",
+    "hash": "0d7c18d254",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-b22-h10",
+    "source": "Chương 5/T6-C5-B22.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.73]\n\\draw[mtxmau,line width=1.1pt]\n(-1.8,0)--(1.8,0)--(1.05,1.55)--(-1.05,1.55)--cycle;\n\\end{tikzpicture}",
+    "hash": "5cd9e1ca6e",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-on-tap-h1",
+    "source": "Chương 5/T6-C5-ÔT.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\\coordinate (A) at (-1.8,0);\n\\coordinate (B) at (1.8,0);\n\\coordinate (C) at (1,1.7);\n\\coordinate (D) at (-1,1.7);\n\n\\fill[mtxmaunhat] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmau,thick] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxdo,dashed,thick] (0,-0.35)--(0,2.05);\n\\node[mtxdo,right,font=\\footnotesize] at (0,1.95) {$d$};\n\\node[font=\\footnotesize] at (0,-0.65) {Hình thang cân};\n\\end{tikzpicture}",
+    "hash": "13faee2911",
+    "asset": "svg-t6-c5-on-tap-h1"
+   },
+   {
+    "id": "t6-c5-on-tap-h2",
+    "source": "Chương 5/T6-C5-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}\n\\coordinate (A) at (-1.5,0);\n\\coordinate (B) at (1.5,0);\n\\coordinate (M) at (0,0);\n\n\\draw[mtxmau,very thick] (A)--(B);\n\\draw[mtxdo,dashed] (0,-0.65)--(0,0.85);\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\\fill (M) circle (1.5pt);\n\\node[below,font=\\footnotesize] at (A) {$A$};\n\\node[below,font=\\footnotesize] at (B) {$B$};\n\\node[below right,font=\\footnotesize] at (M) {$M$};\n\\node[right,font=\\footnotesize] at (0,0.7) {$d$};\n\\draw[mtxaxis] (0,0.2)--(0.2,0.2)--(0.2,0);\n\\end{tikzpicture}",
+    "hash": "01adb33681",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-on-tap-h3",
+    "source": "Chương 5/T6-C5-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\\coordinate (A) at (-1.6,-0.7);\n\\coordinate (B) at (1.2,-0.7);\n\\coordinate (C) at (2,0.7);\n\\coordinate (D) at (-0.8,0.7);\n\\coordinate (O) at (0.2,0);\n\n\\fill[mtxmaunhat] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmau,thick] (A)--(B)--(C)--(D)--cycle;\n\\draw[mtxmuted,dashed] (A)--(C) (B)--(D);\n\n\\foreach \\P/\\pos in {A/below left,B/below right,C/above right,D/above left}\n{\n\\fill (\\P) circle (1.3pt);\n\\node[\\pos,font=\\footnotesize] at (\\P) {$\\P$};\n}\n\\fill[mtxdo] (O) circle (1.8pt);\n\\node[above,font=\\footnotesize] at (O) {$O$};\n\\end{tikzpicture}",
+    "hash": "745c7bb029",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-on-tap-h4",
+    "source": "Chương 5/T6-C5-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.95]\n\\foreach \\x/\\y in {0/1.05,1.05/0,0/-1.05,-1.05/0}\n{\n\\fill[mtxmaunhat] (\\x,\\y) circle (0.36);\n\\draw[mtxmau,thick] (\\x,\\y) circle (0.36);\n}\n\\end{tikzpicture}",
+    "hash": "021ad8f034",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-on-tap-h5",
+    "source": "Chương 5/T6-C5-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}\n\\foreach \\x/\\y in {-1.25/0.7,1.25/0.7,-1.25/-0.7,1.25/-0.7}\n{\n\\fill[mtxmaunhat] (\\x,\\y) circle (0.3);\n\\draw[mtxmau,thick] (\\x,\\y) circle (0.3);\n}\n\\fill[mtxdo] (0,0) circle (1.8pt);\n\\node[below right,font=\\footnotesize] at (0,0) {$O$};\n\\end{tikzpicture}",
+    "hash": "fc8f9ad21f",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-on-tap-h6",
+    "source": "Chương 5/T6-C5-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\\fill[mtxmaunhat]\n(0,0)--(2,0)--(2,1)--(1,1)--(1,2)--(0,2)--cycle;\n\n\\draw[mtxmau,thick]\n(0,0)--(2,0)--(2,1)--(1,1)--(1,2)--(0,2)--cycle;\n\n\\draw[mtxmuted] (1,0)--(1,1);\n\\draw[mtxmuted] (0,1)--(1,1);\n\\end{tikzpicture}",
+    "hash": "e60990e633",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-on-tap-h7",
+    "source": "Chương 5/T6-C5-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\\fill[mtxmaunhat]\n(0,0)--(2,0)--(2,1)--(1,1)--(1,2)--(0,2)--cycle;\n\\draw[mtxmau,thick]\n(0,0)--(2,0)--(2,1)--(1,1)--(1,2)--(0,2)--cycle;\n\\draw[mtxmuted] (1,0)--(1,1) (0,1)--(1,1);\n\\draw[mtxdo,dashed,thick] (-0.3,-0.3)--(1.55,1.55);\n\\node[above right,font=\\footnotesize] at (1.35,1.35) {$d$};\n\\end{tikzpicture}",
+    "hash": "d38e27db8f",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-on-tap-h8",
+    "source": "Chương 5/T6-C5-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.85]\n\\fill[mtxmaunhat] (-1,-1) rectangle (1,1);\n\\draw[mtxmau,thick] (-1,-1) rectangle (1,1);\n\\draw[mtxdo,dashed] (-1.35,0)--(1.35,0);\n\\draw[mtxdo,dashed] (0,-1.35)--(0,1.35);\n\\draw[mtxdo,dashed] (-1.25,-1.25)--(1.25,1.25);\n\\draw[mtxdo,dashed] (-1.25,1.25)--(1.25,-1.25);\n\\end{tikzpicture}",
+    "hash": "42578c2e6c",
+    "asset": null
+   },
+   {
+    "id": "t6-c5-on-tap-h9",
+    "source": "Chương 5/T6-C5-ÔT.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}\n\\coordinate (A) at (-1.25,0);\n\\coordinate (B) at (1.25,0);\n\\coordinate (O) at (0,0);\n\n\\fill[mtxmaunhat] (A) circle (0.52);\n\\fill[mtxmaunhat] (B) circle (0.52);\n\\draw[mtxmau,thick] (A) circle (0.52);\n\\draw[mtxmau,thick] (B) circle (0.52);\n\n\\draw[mtxmuted,dashed] (A)--(B);\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\\fill[mtxdo] (O) circle (1.6pt);\n\n\\node[below,font=\\footnotesize] at (A) {$A$};\n\\node[below,font=\\footnotesize] at (B) {$B$};\n\\node[below,font=\\footnotesize] at (O) {$O$};\n\\end{tikzpicture}",
+    "hash": "e16b04e5b3",
+    "asset": null
+   },
+   {
+    "id": "kttx-2-a-h1",
+    "source": "KTTX/T6-KTTX LẦN 2.A.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (6,0);\n\\coordinate (C) at (6,3.5);\n\\coordinate (D) at (0,3.5);\n\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\node[below,font=\\footnotesize] at (3,0) {$9\\text{ cm}$};\n\\node[right,font=\\footnotesize] at (6,1.75) {$5\\text{ cm}$};\n\\end{tikzpicture}",
+    "hash": "e6d2fe26b0",
+    "asset": null
+   },
+   {
+    "id": "kttx-2-b-h1",
+    "source": "KTTX/T6-KTTX LẦN 2.B.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (6,0);\n\\coordinate (C) at (6,3.5);\n\\coordinate (D) at (0,3.5);\n\n\\draw[mtxmau,line width=1.2pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\node[below,font=\\footnotesize] at (3,0) {$9\\text{ cm}$};\n\\node[right,font=\\footnotesize] at (6,1.75) {$5\\text{ cm}$};\n\\end{tikzpicture}",
+    "hash": "e6d2fe26b0",
+    "asset": null
+   },
+   {
+    "id": "gk1-a-h1",
+    "source": "KTĐK/T6-KTGK1- A.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[scale=0.72]\n\n\\draw[mtxaxis,line width=1pt]\n(0,0)--(1.8,0)--(1.8,1.1)--(0,1.1)--cycle;\n\\node[font=\\footnotesize] at (0.9,-0.45) {Hình A};\n\n\n\\draw[mtxaxis,line width=1pt]\n(3,0)--(5.4,0)--(5,1.1)--(3.4,1.1)--cycle;\n\\node[font=\\footnotesize] at (4.2,-0.45) {Hình B};\n\n\n\\draw[mtxaxis,line width=1pt]\n(7,0.55)--(8,1.45)--(9,0.55)--(8,-0.35)--cycle;\n\\node[font=\\footnotesize] at (8,-0.75) {Hình C};\n\n\n\\draw[mtxaxis,line width=1pt]\n(10.5,0)--(12.5,0)--(13.1,1.1)--(11.1,1.1)--cycle;\n\\node[font=\\footnotesize] at (11.8,-0.45) {Hình D};\n\\end{tikzpicture}",
+    "hash": "7d22ca139b",
+    "asset": "svg-gk1-a-h1"
+   },
+   {
+    "id": "gk1-a-h2",
+    "source": "KTĐK/T6-KTGK1- A.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.8]\n\\coordinate (A) at (0,2.5);\n\\coordinate (B) at (4,2.5);\n\\coordinate (C) at (4,0);\n\\coordinate (D) at (0,0);\n\n\\draw[mtxaxis,line width=1.1pt]\n(A)--(B)--(C)--(D)--cycle;\n\n\\node[above left,font=\\footnotesize] at (A) {$A$};\n\\node[above right,font=\\footnotesize] at (B) {$B$};\n\\node[below right,font=\\footnotesize] at (C) {$C$};\n\\node[below left,font=\\footnotesize] at (D) {$D$};\n\n\\node[above,font=\\footnotesize] at (2,2.5) {$8$ cm};\n\\node[right,font=\\footnotesize] at (4,1.25) {$5$ cm};\n\n\\draw[mtxaxis]\n(0,2.2)--(0.3,2.2)--(0.3,2.5);\n\\end{tikzpicture}",
+    "hash": "4f95944701",
+    "asset": null
+   },
+   {
+    "id": "gk1-b-h1",
+    "source": "KTĐK/T6-KTGK1.B.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[scale=0.7]\n\n\\draw[mtxaxis,line width=1pt]\n(1,1.7)--(0,0)--(2,0)--cycle;\n\\node[font=\\footnotesize] at (1,-0.5) {Hình A};\n\n\n\\draw[mtxaxis,line width=1pt]\n(3.2,0)--(5.5,0)--(5.5,1.5)--(3.2,1.5)--cycle;\n\\node[font=\\footnotesize] at (4.35,-0.5) {Hình B};\n\n\n\\foreach \\i in {0,...,5}{\n\\coordinate (P\\i) at ({8+1.15*cos(60*\\i+30)},{0.85+1.15*sin(60*\\i+30)});\n}\n\\draw[mtxaxis,line width=1pt]\n(P0)--(P1)--(P2)--(P3)--(P4)--(P5)--cycle;\n\\node[font=\\footnotesize] at (8,-0.7) {Hình C};\n\n\n\\draw[mtxaxis,line width=1pt]\n(11,0.85)--(12.1,1.7)--(13.2,0.85)--(12.1,0)--cycle;\n\\node[font=\\footnotesize] at (12.1,-0.5) {Hình D};\n\\end{tikzpicture}",
+    "hash": "1178fcde1d",
+    "asset": "svg-gk1-b-h1"
+   },
+   {
+    "id": "gk1-b-h2",
+    "source": "KTĐK/T6-KTGK1.B.tex",
+    "engine": "tikzjax",
+    "tikz": "\\begin{tikzpicture}[scale=0.8]\n\\coordinate (M) at (0,3);\n\\coordinate (N) at (3,3);\n\\coordinate (P) at (3,0);\n\\coordinate (Q) at (0,0);\n\n\\draw[mtxaxis,line width=1.1pt]\n(M)--(N)--(P)--(Q)--cycle;\n\n\\node[above left,font=\\footnotesize] at (M) {$M$};\n\\node[above right,font=\\footnotesize] at (N) {$N$};\n\\node[below right,font=\\footnotesize] at (P) {$P$};\n\\node[below left,font=\\footnotesize] at (Q) {$Q$};\n\n\\node[above,font=\\footnotesize] at (1.5,3) {$7$ cm};\n\n\\draw[mtxaxis]\n(0,2.7)--(0.3,2.7)--(0.3,3);\n\\end{tikzpicture}",
+    "hash": "345db4e57b",
+    "asset": null
+   },
+   {
+    "id": "gk1-b-h3",
+    "source": "KTĐK/T6-KTGK1.B.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[scale=0.16]\n\\fill[mtxmaunhat] (0,0) rectangle (30,18);\n\\draw[mtxaxis,line width=1.1pt]\n(0,0) rectangle (30,18);\n\n\\fill[mtxlucnhat] (2,2) rectangle (28,16);\n\\draw[mtxmau,line width=1.1pt]\n(2,2) rectangle (28,16);\n\n\\node[font=\\footnotesize] at (15,9) {Đất trồng cây};\n\\node[font=\\footnotesize] at (15,1) {Lối đi};\n\n\\node[above,font=\\footnotesize] at (15,18) {$30$ m};\n\\node[right,font=\\footnotesize] at (30,9) {$18$ m};\n\n\\draw[mtxaxis,<->] (0,12)--(2,12);\n\\node[above,font=\\footnotesize] at (1,12) {$2$ m};\n\n\\draw[mtxaxis,<->] (22,16)--(22,18);\n\\node[right,font=\\footnotesize] at (22,17) {$2$ m};\n\\end{tikzpicture}",
+    "hash": "a0e559929e",
+    "asset": "svg-gk1-b-h3"
+   }
+  ]
+ }
+}

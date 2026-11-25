@@ -1,0 +1,639 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c3-b15",
+  "kind": "lesson",
+  "chapterId": "chuong-3",
+  "number": 15,
+  "title": "Quy tắc dấu ngoặc",
+  "kicker": "Toán 6 · Chương III · Bài 15",
+  "chips": [
+   "Bỏ dấu ngoặc",
+   "Đặt dấu ngoặc",
+   "Tính hợp lí",
+   "Tìm số chưa biết"
+  ],
+  "source": "Chương 3/T6-C3-B15.tex",
+  "parts": [
+   {
+    "title": "Quy tắc bỏ dấu ngoặc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc 1",
+        "title": "Trước ngoặc có dấu cộng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi bỏ dấu ngoặc có dấu cộng đứng trước, ta \\textbf{giữ nguyên dấu} của tất cả các số hạng trong ngoặc."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+(b-c)=a+b-c$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n12+(8-5)&=12+8-5\\\\\n&=15.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n(-15)+(-7+12)\n&=-15-7+12\\\\\n&=-10.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Dấu cộng trước ngoặc:} Bỏ ngoặc, giữ nguyên dấu các số hạng."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc 2",
+        "title": "Trước ngoặc có dấu trừ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi bỏ dấu ngoặc có dấu trừ đứng trước, ta phải \\textbf{đổi dấu tất cả} các số hạng trong ngoặc."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-(b-c)=a-b+c$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n18-(7-12)&=18-7+12\\\\\n&=23.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n25-(-8+13)&=25+8-13\\\\\n&=20.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Dấu trừ trước ngoặc:} Bỏ ngoặc, đổi dấu tất cả các số hạng trong ngoặc."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Ghi nhớ",
+        "text": "Trước ngoặc là dấu cộng thì giữ nguyên dấu; trước ngoặc là dấu trừ thì đổi dấu tất cả các số hạng bên trong."
+       },
+       {
+        "label": "Chú ý",
+        "text": "Nếu trước ngoặc không ghi dấu phép tính thì trong biểu thức chỉ có cộng, trừ, ta hiểu đó là dấu cộng khi dấu ngoặc đứng đầu biểu thức."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Quy tắc đặt dấu ngoặc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc 1",
+        "title": "Đặt ngoặc sau dấu cộng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi đặt dấu ngoặc có dấu cộng đứng trước, ta \\textbf{giữ nguyên dấu} các số hạng đưa vào ngoặc."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+b-c=a+(b-c)$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "math",
+          "tex": "15+8-3=15+(8-3)."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "math",
+          "tex": "(-12)+7-5=(-12)+(7-5)."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đặt dấu cộng trước ngoặc thì các số hạng bên trong \\textbf{không đổi dấu}."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc 2",
+        "title": "Đặt ngoặc sau dấu trừ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi đặt dấu ngoặc có dấu trừ đứng trước, ta phải \\textbf{đổi dấu tất cả} các số hạng đưa vào ngoặc."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-b+c=a-(b-c)$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "math",
+          "tex": "20-8+5=20-(8-5)."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "math",
+          "tex": "35-12-8=35-(12+8)."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đặt dấu trừ trước ngoặc thì tất cả các số hạng đưa vào ngoặc đều phải \\textbf{đổi dấu}."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các công thức cần nhớ",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Tổng hợp",
+      "title": "Bỏ ngoặc và đặt ngoặc",
+      "children": [
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Dấu cộng trước ngoặc",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} a+(b+c)&=a+b+c\\\\ a+(b-c)&=a+b-c \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Dấu trừ trước ngoặc",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} a-(b+c)&=a-b-c\\\\ a-(b-c)&=a-b+c \\end{aligned}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Các công thức trên đúng với mọi số nguyên $a,b,c$. Có thể sử dụng theo cả hai chiều để bỏ ngoặc hoặc đặt ngoặc."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bỏ dấu ngoặc và tính hợp lí",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Ghép các số đối nhau",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "math",
+          "tex": "A=45-(17+45)+17."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nA&=45-17-45+17\\\\\n&=(45-45)+(17-17)\\\\\n&=0+0\\\\\n&=0.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "math",
+          "tex": "B=(-28)+(15-12)+28."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nB&=-28+15-12+28\\\\\n&=(-28+28)+(15-12)\\\\\n&=0+3\\\\\n&=3.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Sau khi bỏ ngoặc, ưu tiên nhóm các số đối nhau để tạo thành tổng bằng $0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Nhóm các số để tính nhanh",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "math",
+          "tex": "C=64-(19-36)-81."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nC&=64-19+36-81\\\\\n&=(64+36)-(19+81)\\\\\n&=100-100\\\\\n&=0.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "p",
+          "text": "Tính:"
+         },
+         {
+          "t": "math",
+          "tex": "D=-37-(13-8)+(37+13)."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nD&=-37-13+8+37+13\\\\\n&=(-37+37)+(-13+13)+8\\\\\n&=0+0+8\\\\\n&=8.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Sử dụng tính chất giao hoán, kết hợp của phép cộng để nhóm các số có tổng tròn chục, tròn trăm."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vận dụng quy tắc dấu ngoặc",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 3",
+        "title": "Tính giá trị biểu thức",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho biểu thức:"
+         },
+         {
+          "t": "math",
+          "tex": "P=a-(b-c)."
+         },
+         {
+          "t": "p",
+          "text": "Tính giá trị của $P$ khi:"
+         },
+         {
+          "t": "math",
+          "tex": "a=18,\\quad b=-7,\\quad c=5."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Thay các giá trị đã cho vào biểu thức, ta được:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nP&=18-[(-7)-5]\\\\\n&=18-(-7)+5\\\\\n&=18+7+5\\\\\n&=30.\n\\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Vậy $P=30$."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Khi thay số nguyên âm vào biểu thức, nên đặt số đó trong dấu ngoặc để tránh nhầm dấu."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 4",
+        "title": "Tìm số nguyên chưa biết",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x$, biết:"
+         },
+         {
+          "t": "math",
+          "tex": "x-(16-9)=-4."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nx-16+9&=-4\\\\\nx-7&=-4\\\\\nx&=-4+7\\\\\nx&=3.\n\\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x$, biết:"
+         },
+         {
+          "t": "math",
+          "tex": "x+(-12+5)=-10."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\nx-12+5&=-10\\\\\nx-7&=-10\\\\\nx&=-10+7\\\\\nx&=-3.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Bỏ dấu ngoặc, thu gọn các số đã biết rồi tìm số nguyên chưa biết."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Trước ngoặc có dấu cộng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Bỏ ngoặc hoặc đặt ngoặc đều giữ nguyên dấu các số hạng."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a+(b-c)=a+b-c$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Trước ngoặc có dấu trừ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Bỏ ngoặc hoặc đặt ngoặc đều đổi dấu tất cả các số hạng."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-(b-c)=a-b+c$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Lỗi thường gặp",
+        "children": [
+         {
+          "t": "p",
+          "text": "Không được chỉ đổi dấu số hạng đầu tiên khi bỏ dấu ngoặc có dấu trừ."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$14-(6-9)=17$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Bước 1",
+        "text": "Quan sát dấu đứng trước ngoặc để xác định giữ nguyên dấu hay đổi dấu các số hạng."
+       },
+       {
+        "label": "Bước 2",
+        "text": "Bỏ dấu ngoặc cẩn thận, đặc biệt khi trong ngoặc có nhiều số hạng."
+       },
+       {
+        "label": "Bước 3",
+        "text": "Nhóm các số đối nhau hoặc các số có tổng tròn chục, tròn trăm để tính hợp lí."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "f8483bce76eca15a56e52e6146a50cb703c8139b",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

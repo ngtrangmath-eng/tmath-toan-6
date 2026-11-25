@@ -1,0 +1,133 @@
+// @vitest-environment jsdom
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { act, createElement } from 'react';
+import { createRoot, type Root } from 'react-dom/client';
+import { MemoryRouter } from 'react-router-dom';
+import { AuthProvider, useAuth, useTrial } from '../../src/lib/hooks';
+import { LearnIndex } from '../../src/pages/LearnIndex';
+import { clearTrial, recordTrialLesson, TRIAL_LESSON_ID } from '../../src/lib/trial';
+import type { Curriculum, Lesson, LessonProgress, User } from '../../src/domain/types';
+
+const api = vi.hoisted(() => ({ getSession: vi.fn(), getCurriculum: vi.fn(), listMyProgress: vi.fn() }));
+vi.mock('../../src/data', () => ({ api }));
+
+let root: Root;
+let host: HTMLDivElement;
+const lesson = (id: string, title: string, number: number): Lesson => ({
+  id, title, number, kind: 'lesson', chapterId: 'c1', kicker: '', chips: [], parts: [], objectives: '', expansion: [], expansionEnabled: false, status: 'published',
+});
+const cur: Curriculum = {
+  subject: 'Toán', grade: 6, book: 'Kết nối tri thức với cuộc sống',
+  semesters: [{ id: 'hk1', title: 'Học kì I', chapterIds: ['c1'] }, { id: 'hk2', title: 'Học kì II', chapterIds: [] }],
+  chapters: [{ id: 'c1', roman: 'I', short: 'I', title: 'Số tự nhiên', semesterId: 'hk1', lessonIds: ['b1', 'b2', 'missing'] }],
+  lessons: [lesson('b1', 'Ước chung và ước chung lớn nhất', 1), lesson('b2', 'Thứ tự thực hiện phép tính', 2)],
+};
+
+beforeEach(() => {
+  vi.stubGlobal('IS_REACT_ACT_ENVIRONMENT', true);
+  api.getSession.mockReset().mockResolvedValue(null);
+  api.getCurriculum.mockReset().mockResolvedValue(cur);
+  api.listMyProgress.mockReset().mockResolvedValue([]);
+  clearTrial();
+  host = document.createElement('div');
+  document.body.appendChild(host);
+  root = createRoot(host);
+});
+afterEach(async () => { await act(async () => root.unmount()); host.remove(); vi.unstubAllGlobals(); vi.unstubAllEnvs(); });
+
+async function mountLearn(auth = false) {
+  const page = createElement(MemoryRouter, { future: { v7_startTransition: true, v7_relativeSplatPath: true } }, createElement(LearnIndex));
+  await act(async () => root.render(auth ? createElement(AuthProvider, null, page) : page));
+}
+async function search(value: string) {
+  await act(async () => {
+    const input = host.querySelector<HTMLInputElement>('#tim-bai')!;
+    Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value')!.set!.call(input, value);
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+}
+
+describe('Tìm bài và tiếp tục học', () => {
+  it('tìm không dấu, bỏ khoảng trắng thừa và không hiển thị học kì rỗng', async () => {
+    await mountLearn();
+    await search('  UOC   CHUNG  ');
+    expect(host.querySelectorAll('.lesson-link')).toHaveLength(1);
+    expect(host.querySelector('.lesson-title')?.textContent).toContain('Ước chung');
+    expect([...host.querySelectorAll('.semester h2')].map((h) => h.textContent)).toEqual(['Học kì I']);
+    expect(host.querySelector('[role="status"]')?.textContent).toContain('1 bài học');
+  });
+
+  it('tìm theo số bài và tên bài không dấu', async () => {
+    await mountLearn();
+    await search('BAI 2');
+    expect(host.querySelectorAll('.lesson-link')).toHaveLength(1);
+    expect(host.querySelector('.lesson-title')?.textContent).toContain('Thứ tự');
+    await search('thu tu');
+    expect(host.querySelectorAll('.lesson-link')).toHaveLength(1);
+  });
+
+  it('báo khi không có kết quả và khôi phục danh sách bằng một nút', async () => {
+    await mountLearn();
+    await search('khong co bai nay');
+    expect(host.textContent).toContain('Chưa tìm thấy bài học');
+    expect(host.querySelectorAll('.semester')).toHaveLength(0);
+    await act(async () => {
+      [...host.querySelectorAll('button')].find((b) => b.textContent === 'Xem tất cả bài học')!.click();
+    });
+    expect(host.querySelectorAll('.lesson-link')).toHaveLength(2);
+    expect(host.querySelector<HTMLInputElement>('#tim-bai')?.value).toBe('');
+  });
+
+  it('lọc theo tiến độ và mở lại bài đang học', async () => {
+    api.getSession.mockResolvedValue({ id: 'hs1', displayName: 'Học sinh', role: 'student' } as User);
+    api.listMyProgress.mockResolvedValue([{ lessonId: 'b1', status: 'in_progress', lastSection: 'vi-du', lastOpenedAt: '2026-11-08T02:00:00Z' } as LessonProgress]);
+    await mountLearn(true);
+    expect(host.querySelector('.learn-continue a')?.getAttribute('href')).toBe('/tu-hoc/b1');
+    await act(async () => {
+      const select = host.querySelector<HTMLSelectElement>('#loc-tien-do')!;
+      select.value = 'not_started';
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+    expect(host.querySelectorAll('.lesson-link')).toHaveLength(1);
+    expect(host.querySelector('.lesson-title')?.textContent).toContain('Thứ tự');
+  });
+});
+
+describe('Khôi phục kết nối và tiến độ học thử', () => {
+  function SessionProbe() { const { ready } = useAuth(); return createElement('p', null, ready ? 'Sẵn sàng' : 'Đang tải'); }
+  it('khởi động lỗi có thông báo và thử lại được', async () => {
+    api.getSession.mockRejectedValueOnce(new Error('Mất kết nối máy chủ'));
+    await act(async () => root.render(createElement(AuthProvider, null, createElement(SessionProbe))));
+    expect(host.querySelector('[role="alert"]')?.textContent).toContain('Mất kết nối máy chủ');
+    await act(async () => host.querySelector<HTMLButtonElement>('button')!.click());
+    expect(host.textContent).toBe('Sẵn sàng');
+    expect(api.getSession).toHaveBeenCalledTimes(2);
+  });
+
+  it('xóa bộ nhớ ở thẻ khác làm mới phiên, thay đổi học thử không gọi lại máy chủ', async () => {
+    await act(async () => root.render(createElement(AuthProvider, null, createElement(SessionProbe))));
+    await act(async () => window.dispatchEvent(new StorageEvent('storage', { key: 'tmath.v1.trial' })));
+    expect(api.getSession).toHaveBeenCalledTimes(1);
+    await act(async () => window.dispatchEvent(new StorageEvent('storage', { key: null })));
+    expect(api.getSession).toHaveBeenCalledTimes(2);
+  });
+
+  it('tiến độ cập nhật trong trang ngay khi học thử và khi xóa học thử', async () => {
+    function TrialProbe() { const trial = useTrial(); return createElement('p', null, trial.lesson?.lastSection ?? 'Chưa học'); }
+    await act(async () => root.render(createElement(TrialProbe)));
+    expect(host.textContent).toBe('Chưa học');
+    await act(async () => recordTrialLesson(TRIAL_LESSON_ID, { section: 'vi-du' }));
+    expect(host.textContent).toBe('vi-du');
+    await act(async () => clearTrial());
+    expect(host.textContent).toBe('Chưa học');
+  });
+
+  it('bản máy chủ chỉ làm mới phiên khi thay đổi phiên máy chủ', async () => {
+    vi.stubEnv('VITE_TMATH_BACKEND', 'gas');
+    await act(async () => root.render(createElement(AuthProvider, null, createElement(SessionProbe))));
+    await act(async () => window.dispatchEvent(new StorageEvent('storage', { key: 'tmath.v1.db' })));
+    expect(api.getSession).toHaveBeenCalledTimes(1);
+    await act(async () => window.dispatchEvent(new StorageEvent('storage', { key: 'tmath.gas.session' })));
+    expect(api.getSession).toHaveBeenCalledTimes(2);
+  });
+});

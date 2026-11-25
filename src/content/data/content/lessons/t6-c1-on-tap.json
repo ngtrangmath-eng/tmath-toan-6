@@ -1,0 +1,764 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c1-on-tap",
+  "kind": "review",
+  "chapterId": "chuong-1",
+  "number": 7.5,
+  "title": "Ôn tập Chương I",
+  "kicker": "Toán 6 · Kết nối tri thức · Ôn tập Chương I",
+  "chips": [
+   "Tập hợp",
+   "Số tự nhiên",
+   "Phép tính",
+   "Lũy thừa",
+   "Bài tập luyện tập"
+  ],
+  "source": "Chương 1/T6-C1-ÔT.tex",
+  "parts": [
+   {
+    "title": "Tập hợp và phần tử",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Kiến thức",
+        "title": "Tập hợp và kí hiệu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tập hợp gồm các đối tượng xác định, gọi là các \\textbf{phần tử}."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A=\\{1;2;3;4\\}$"
+           }
+          ]
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$2\\in A$",
+            "text": "$2$ thuộc tập hợp $A$."
+           },
+           {
+            "sym": "$5\\notin A$",
+            "text": "$5$ không thuộc tập hợp $A$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} \\mathbb N&=\\{0;1;2;3;\\ldots\\}\\\\ \\mathbb N^*&=\\{1;2;3;4;\\ldots\\} \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tên tập hợp viết bằng chữ cái in hoa; các phần tử liệt kê trong dấu ngoặc nhọn."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Hai cách mô tả tập hợp",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Cách 1: Liệt kê phần tử"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$B=\\{0;2;4;6\\}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách 2: Nêu tính chất đặc trưng"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$B=\\{x\\in\\mathbb N\\mid x<7,\\ x\\text{ chẵn}\\}$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Mỗi phần tử chỉ liệt kê một lần."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Thứ tự liệt kê không quan trọng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các phần tử ngăn cách bằng dấu chấm phẩy."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách ghi số và thứ tự số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Kiến thức",
+        "title": "Hệ thập phân và La Mã",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hệ thập phân dùng mười chữ số từ $0$ đến $9$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\overline{abc}=100a+10b+c$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Với $a\\ne0$ và $a,b,c$ là các chữ số."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$405=4\\cdot100+0\\cdot10+5$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Số La Mã từ 1 đến 30"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathrm I=1,\\quad\\mathrm V=5,\\quad\\mathrm X=10$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ví dụ: $\\mathrm{IV}=4$, $\\mathrm{IX}=9$, $\\mathrm{XIV}=14$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Thứ tự các số tự nhiên",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Số có nhiều chữ số hơn thì lớn hơn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Cùng số chữ số: so sánh từng hàng từ trái sang phải."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nếu $a<b$ và $b<c$ thì $a<c$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-1<a<a+1\\quad(a>0)$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $0$ là số tự nhiên nhỏ nhất; không có số tự nhiên lớn nhất."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "card",
+      "kicker": "Minh họa",
+      "title": "Các số tự nhiên trên tia số",
+      "children": [
+       {
+        "t": "figure",
+        "id": "t6-c1-on-tap-h1"
+       },
+       {
+        "t": "p",
+        "text": "Điểm $A$ biểu diễn số $2$, điểm $B$ biểu diễn số $5$."
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$2<5$"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Trên tia số, điểm biểu diễn số nhỏ hơn nằm bên trái điểm biểu diễn số lớn hơn."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các phép tính trên tập hợp số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Phép cộng và phép trừ",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Phép cộng"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} a+b&=b+a\\\\ (a+b)+c&=a+(b+c)\\\\ a+0&=a \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Phép trừ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} a-0&=a\\\\ a-a&=0\\\\ a-b-c&=a-(b+c) \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Phép trừ $a-b$ trong $\\mathbb N$ thực hiện được khi $a\\ge b$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Phép nhân và phép chia",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Phép nhân"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} ab&=ba\\\\ (ab)c&=a(bc)\\\\ a(b+c)&=ab+ac \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Phép chia"
+         },
+         {
+          "t": "p",
+          "text": "Với $b\\ne0$:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=bq+r,\\quad0\\le r<b$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$r=0$: Phép chia hết."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$0<r<b$: Phép chia có dư."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Lũy thừa với số mũ tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Cơ số và số mũ",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^n=\\underbrace{a\\cdot a\\cdots a}_{n\\text{ thừa số}}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Với $n$ là số tự nhiên dương."
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$a$ là cơ số."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$n$ là số mũ."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$a^2$ đọc là $a$ bình phương."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$a^3$ đọc là $a$ lập phương."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2^4=2\\cdot2\\cdot2\\cdot2=16$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Nhân và chia lũy thừa",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Nhân hai lũy thừa cùng cơ số"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^m\\cdot a^n=a^{m+n}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Chia hai lũy thừa cùng cơ số"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^m:a^n=a^{m-n}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Điều kiện phép chia: $a\\ne0$, $m\\ge n$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Quy ước"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^1=a;\\quad a^0=1\\ (a\\ne0)$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Thứ tự thực hiện các phép tính",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Biểu thức không có ngoặc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Thực hiện theo thứ tự:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Lũy thừa."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nhân và chia."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Cộng và trừ."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n30+2^3\\cdot5\n&=30+8\\cdot5\\\\\n&=30+40\\\\\n&=70.\n\\end{aligned}"
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Biểu thức có dấu ngoặc",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(\\ )\\ \\longrightarrow\\ [\\ ]\\ \\longrightarrow\\ \\{\\ \\}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n&100-[24:(2+4)+7]\\\\\n&=100-[24:6+7]\\\\\n&=100-[4+7]\\\\\n&=100-11\\\\\n&=89.\n\\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các phép tính cùng mức ưu tiên được thực hiện từ trái sang phải."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Tập hợp số tự nhiên",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathbb N=\\{0;1;2;\\ldots\\}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathbb N^*=\\{1;2;3;\\ldots\\}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Hai quy tắc lũy thừa",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^m a^n=a^{m+n}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a^m:a^n=a^{m-n}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Khi chia: $a\\ne0$, $m\\ge n$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Tránh nhầm lẫn",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Không chia cho $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số dư nhỏ hơn số chia."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Lũy thừa tính trước nhân chia."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Tập hợp",
+        "text": "Viết đúng dấu ngoặc nhọn, dấu chấm phẩy, kí hiệu thuộc và không thuộc."
+       },
+       {
+        "label": "Tính nhanh",
+        "text": "Vận dụng tính chất giao hoán, kết hợp và phân phối để tính hợp lí."
+       },
+       {
+        "label": "Phép chia",
+        "text": "Số chia khác $0$, số dư nhỏ hơn số chia."
+       },
+       {
+        "label": "Thứ tự",
+        "text": "Ngoặc trước; sau đó lũy thừa, nhân chia, cộng trừ."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "e2333a97b1babbc1a9ee9ad3859a501251b87ed6",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

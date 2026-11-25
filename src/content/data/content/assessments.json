@@ -1,0 +1,122 @@
+{
+ "schema": 3,
+ "kind": "assessments",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": [
+  {
+   "id": "kttx-1-a",
+   "type": "thuong-xuyen",
+   "title": "Luyện kiểm tra thường xuyên lần 1 – Đề A",
+   "variant": "A",
+   "source": "KTTX/KTTX TOÁN 6 LẦN 1.-Atex.tex",
+   "questionIds": [
+    "kttx-1-a-c1",
+    "kttx-1-a-c2",
+    "kttx-1-a-c3"
+   ],
+   "durationMinutes": null,
+   "mode": "tu-luyen",
+   "status": "published",
+   "shuffle": false
+  },
+  {
+   "id": "kttx-1-b",
+   "type": "thuong-xuyen",
+   "title": "Luyện kiểm tra thường xuyên lần 1 – Đề B",
+   "variant": "B",
+   "source": "KTTX/KTTX-TOÁN 6 LẦN 1.B.tex",
+   "questionIds": [
+    "kttx-1-b-c1",
+    "kttx-1-b-c2",
+    "kttx-1-b-c3"
+   ],
+   "durationMinutes": null,
+   "mode": "tu-luyen",
+   "status": "published",
+   "shuffle": false
+  },
+  {
+   "id": "kttx-2-a",
+   "type": "thuong-xuyen",
+   "title": "Luyện kiểm tra thường xuyên lần 2 – Đề A",
+   "variant": "A",
+   "source": "KTTX/T6-KTTX LẦN 2.A.tex",
+   "questionIds": [
+    "kttx-2-a-c1",
+    "kttx-2-a-c2"
+   ],
+   "durationMinutes": null,
+   "mode": "tu-luyen",
+   "status": "published",
+   "shuffle": false
+  },
+  {
+   "id": "kttx-2-b",
+   "type": "thuong-xuyen",
+   "title": "Luyện kiểm tra thường xuyên lần 2 – Đề B",
+   "variant": "B",
+   "source": "KTTX/T6-KTTX LẦN 2.B.tex",
+   "questionIds": [
+    "kttx-2-b-c1",
+    "kttx-2-b-c2"
+   ],
+   "durationMinutes": null,
+   "mode": "tu-luyen",
+   "status": "published",
+   "shuffle": false
+  },
+  {
+   "id": "gk1-a",
+   "type": "giua-ki",
+   "title": "Ôn kiểm tra giữa học kì I – Đề A",
+   "variant": "A",
+   "source": "KTĐK/T6-KTGK1- A.tex",
+   "questionIds": [
+    "gk1-a-c1",
+    "gk1-a-c2",
+    "gk1-a-c3",
+    "gk1-a-c4",
+    "gk1-a-c5",
+    "gk1-a-c6",
+    "gk1-a-c7",
+    "gk1-a-c8",
+    "gk1-a-c9",
+    "gk1-a-c10",
+    "gk1-a-c11",
+    "gk1-a-c12",
+    "gk1-a-c13"
+   ],
+   "durationMinutes": null,
+   "mode": "tu-luyen",
+   "status": "published",
+   "shuffle": false
+  },
+  {
+   "id": "gk1-b",
+   "type": "giua-ki",
+   "title": "Ôn kiểm tra giữa học kì I – Đề B",
+   "variant": "B",
+   "source": "KTĐK/T6-KTGK1.B.tex",
+   "questionIds": [
+    "gk1-b-c1",
+    "gk1-b-c2",
+    "gk1-b-c3",
+    "gk1-b-c4",
+    "gk1-b-c5",
+    "gk1-b-c6",
+    "gk1-b-c7",
+    "gk1-b-c8",
+    "gk1-b-c9",
+    "gk1-b-c10",
+    "gk1-b-c11",
+    "gk1-b-c12",
+    "gk1-b-c13"
+   ],
+   "durationMinutes": null,
+   "mode": "tu-luyen",
+   "status": "published",
+   "shuffle": false
+  }
+ ]
+}

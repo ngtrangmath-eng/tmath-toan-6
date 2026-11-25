@@ -1,0 +1,618 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c5-b21",
+  "kind": "lesson",
+  "chapterId": "chuong-5",
+  "number": 21,
+  "title": "Hình có trục đối xứng",
+  "kicker": "Toán 6 · Chương V · Bài 21",
+  "chips": [
+   "Khái niệm",
+   "Nhận biết trục đối xứng",
+   "Các hình phẳng",
+   "Ghi nhớ nhanh"
+  ],
+  "source": "Chương 5/T6-C5-B21.tex",
+  "parts": [
+   {
+    "title": "Khái niệm trục đối xứng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Hình có trục đối xứng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một hình được gọi là \\textbf{hình có trục đối xứng} nếu có một đường thẳng chia hình thành hai phần mà khi gấp theo đường thẳng đó, hai phần chồng khít lên nhau."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Gấp theo trục}\\Rightarrow \\text{Hai phần chồng khít}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h1"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đường thẳng $d$ được gọi là \\textbf{trục đối xứng} của hình."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Cách xác định trục đối xứng",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Quan sát hình và dự đoán vị trí trục đối xứng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tưởng tượng gấp hình theo đường thẳng đã chọn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nếu hai phần chồng khít thì đường thẳng đó là trục đối xứng."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Đường chéo của hình chữ nhật không phải là trục đối xứng nếu hình chữ nhật đó không phải hình vuông."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h2"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Không phải đường thẳng nào chia hình thành hai phần cũng là trục đối xứng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Trục đối xứng của các hình phẳng quen thuộc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình chữ nhật",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có }2\\text{ trục đối xứng}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h3"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Một trục đi qua trung điểm của hai cạnh dài đối diện."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Một trục đi qua trung điểm của hai cạnh ngắn đối diện."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai trục đối xứng vuông góc với nhau và đi qua tâm hình chữ nhật."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình vuông",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có }4\\text{ trục đối xứng}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h4"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Hai trục đi qua trung điểm của các cặp cạnh đối diện."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai trục là các đường thẳng chứa hai đường chéo."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hình vuông có nhiều hơn hình chữ nhật không phải hình vuông $2$ trục đối xứng."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Tam giác đều",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có }3\\text{ trục đối xứng}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h5"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Mỗi trục đi qua một đỉnh và trung điểm của cạnh đối diện."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Lục giác đều",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có }6\\text{ trục đối xứng}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h6"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Ba trục đi qua các cặp đỉnh đối diện."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Ba trục đi qua trung điểm các cặp cạnh đối diện."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Trục đối xứng của một số hình khác",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình thoi",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có }2\\text{ trục đối xứng}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h7"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai trục đối xứng là các đường thẳng chứa hai đường chéo của hình thoi."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình thang cân",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có }1\\text{ trục đối xứng}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h8"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Trục đối xứng đi qua trung điểm của hai đáy và vuông góc với hai đáy."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình bình hành",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có }0\\text{ trục đối xứng}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h9"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hình bình hành thông thường không có trục đối xứng."
+           },
+           {
+            "t": "p",
+            "text": "Hình chữ nhật, hình thoi và hình vuông là những trường hợp đặc biệt có trục đối xứng."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Hình tròn",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có vô số trục đối xứng}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h10"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Mọi đường thẳng đi qua tâm hình tròn đều là trục đối xứng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Trục đối xứng của đoạn thẳng và hình trong thực tế",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Hình học",
+        "title": "Đoạn thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một trục đối xứng của đoạn thẳng là đường thẳng đi qua trung điểm và vuông góc với đoạn thẳng đó."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-b21-h11"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đường thẳng $d$ chia đoạn thẳng $AB$ thành hai phần bằng nhau tại trung điểm $M$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Thực tế",
+        "title": "Đối xứng quanh ta",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tính đối xứng có thể gặp trong tự nhiên, nghệ thuật và kiến trúc."
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Hình ảnh con bướm với hai cánh cân đối."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chiếc lá có hai nửa cân đối qua gân chính."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Một số bông hoa có các cánh phân bố đều."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Họa tiết trang trí, cửa sổ hoặc công trình kiến trúc có bố cục cân đối."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Cần quan sát hình cụ thể để xác định trục đối xứng; không phải mọi chiếc lá, bông hoa hay đồ vật đều đối xứng hoàn toàn."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Hai trục đối xứng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hình chữ nhật và hình thoi không phải hình vuông đều có $2$ trục."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$2\\text{ trục}$"
+           }
+          ]
+         }
+        ],
+        "n": 2
+       },
+       {
+        "t": "tip",
+        "title": "Bốn trục đối xứng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hình vuông có hai trục qua trung điểm các cạnh đối diện và hai trục qua các đỉnh đối diện."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$4\\text{ trục}$"
+           }
+          ]
+         }
+        ],
+        "n": 4
+       },
+       {
+        "t": "tip",
+        "title": "Cách kiểm tra",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tưởng tượng gấp hình theo đường thẳng đang xét."
+         },
+         {
+          "t": "p",
+          "text": "Hai phần chồng khít thì đó là trục đối xứng."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Nhớ số trục",
+        "text": "Hình thang cân: $1$; hình chữ nhật: $2$; hình thoi: $2$; tam giác đều: $3$; hình vuông: $4$; lục giác đều: $6$; hình tròn: vô số."
+       },
+       {
+        "label": "Chú ý",
+        "text": "Hình bình hành thông thường không có trục đối xứng. Không nhầm tính đối xứng của hình bình hành với tính đối xứng của hình chữ nhật và hình thoi."
+       },
+       {
+        "label": "Phương pháp",
+        "text": "Quan sát, dự đoán trục, tưởng tượng gấp hình và kiểm tra hai phần có chồng khít hay không."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "bc6ff362ef9ecbf7f369ad1e7f65b197f881845d",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

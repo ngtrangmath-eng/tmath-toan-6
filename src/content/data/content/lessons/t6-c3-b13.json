@@ -1,0 +1,721 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c3-b13",
+  "kind": "lesson",
+  "chapterId": "chuong-3",
+  "number": 13,
+  "title": "Tập hợp các số nguyên",
+  "kicker": "Toán 6 · Chương III · Bài 13",
+  "chips": [
+   "Số nguyên âm",
+   "Tập hợp số nguyên",
+   "Trục số",
+   "So sánh số nguyên"
+  ],
+  "source": "Chương 3/T6-C3-B13.tex",
+  "parts": [
+   {
+    "title": "Làm quen với số nguyên âm",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Số nguyên âm và số nguyên dương",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Các số $-1;-2;-3;-4;\\ldots$ là các \\textbf{số nguyên âm}."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các số $1;2;3;4;\\ldots$ là các \\textbf{số nguyên dương}."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số $0$ không phải là số nguyên âm, cũng không phải là số nguyên dương."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách đọc số nguyên âm"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$-5$",
+            "text": "Âm năm"
+           },
+           {
+            "sym": "$-12$",
+            "text": "Âm mười hai"
+           },
+           {
+            "sym": "$-100$",
+            "text": "Âm một trăm"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số nguyên âm được viết với dấu trừ $(-)$ ở phía trước số tự nhiên khác $0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ứng dụng",
+        "title": "Số nguyên âm trong thực tế",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "\\textbf{Nhiệt độ:} Nhiệt độ thấp hơn $0^\\circ C$ là $5^\\circ C$ được ghi là $-5^\\circ C$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "\\textbf{Độ cao:} Một địa điểm nằm dưới mực nước biển $30$ m được biểu diễn bằng $-30$ m."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "\\textbf{Tiền nợ:} Khoản nợ $200\\,000$ đồng có thể biểu diễn bằng số $-200\\,000$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "\\textbf{Thời gian:} Năm $100$ trước Công nguyên có thể biểu diễn bằng số $-100$ theo quy ước trong bài học."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số nguyên âm thường được dùng để biểu diễn những đại lượng thấp hơn một mốc quy ước hoặc những khoản còn thiếu, còn nợ."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tập hợp các số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Tập hợp số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tập hợp các số nguyên được kí hiệu là $\\mathbb{Z}$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathbb{Z}=\\{\\ldots;-3;-2;-1;0;1;2;3;\\ldots\\}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Tập hợp số nguyên gồm"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Các số nguyên âm."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các số nguyên dương."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các số tự nhiên đều là số nguyên. Ta có:"
+           },
+           {
+            "t": "math",
+            "tex": "\\mathbb{N}\\subset\\mathbb{Z}."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Kí hiệu",
+        "title": "Thuộc và không thuộc",
+        "children": [
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$\\in$",
+            "text": "Thuộc một tập hợp"
+           },
+           {
+            "sym": "$\\notin$",
+            "text": "Không thuộc một tập hợp"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} -5&\\in\\mathbb{Z}\\\\ 0&\\in\\mathbb{Z}\\\\ 7&\\in\\mathbb{N}\\\\ -3&\\notin\\mathbb{N} \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Mọi số tự nhiên đều thuộc $\\mathbb{Z}$, nhưng số nguyên âm không thuộc $\\mathbb{N}$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Biểu diễn số nguyên trên trục số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Trục số",
+        "title": "Vị trí các số nguyên",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c3-b13-h1"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Điểm $0$ là gốc của trục số."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chiều từ trái sang phải là chiều dương."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chiều từ phải sang trái là chiều âm."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các điểm biểu diễn số nguyên cách đều nhau khi các số nguyên liên tiếp."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Đọc trục số"
+         },
+         {
+          "t": "p",
+          "text": "Điểm $A$ biểu diễn số $-3$."
+         },
+         {
+          "t": "p",
+          "text": "Điểm $B$ biểu diễn số $2$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Vị trí trên trục số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trên trục số nằm ngang:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Các số nguyên âm nằm bên trái điểm $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các số nguyên dương nằm bên phải điểm $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số nguyên càng lớn được biểu diễn bởi điểm càng nằm về bên phải."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-4<-3<-2<-1<0<1<2<3<4$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Điểm biểu diễn số $-4$ nằm bên trái điểm biểu diễn số $-2$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Điểm biểu diễn số $3$ nằm bên phải điểm biểu diễn số $0$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Trên trục số, điểm nằm bên trái biểu diễn số \\textbf{nhỏ hơn} điểm nằm bên phải."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Thứ tự trong tập hợp các số nguyên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "So sánh",
+        "title": "Quy tắc so sánh số nguyên",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Trường hợp 1"
+         },
+         {
+          "t": "p",
+          "text": "Mọi số nguyên âm đều nhỏ hơn $0$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-8<0;\\qquad -2<0$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Trường hợp 2"
+         },
+         {
+          "t": "p",
+          "text": "Mọi số nguyên dương đều lớn hơn $0$ và lớn hơn mọi số nguyên âm."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$5>0;\\qquad 3>-7$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Trường hợp 3"
+         },
+         {
+          "t": "p",
+          "text": "Trong hai số nguyên âm, số được biểu diễn bởi điểm nằm bên trái là số nhỏ hơn."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-9<-4;\\qquad -6<-2$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Sắp xếp",
+        "title": "Thứ tự tăng dần và giảm dần",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Thứ tự tăng dần"
+         },
+         {
+          "t": "p",
+          "text": "Sắp xếp từ số nhỏ nhất đến số lớn nhất."
+         },
+         {
+          "t": "p",
+          "text": "Ví dụ: Sắp xếp các số"
+         },
+         {
+          "t": "math",
+          "tex": "3;\\ -5;\\ 0;\\ -2;\\ 7."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-5;\\ -2;\\ 0;\\ 3;\\ 7$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Thứ tự giảm dần"
+         },
+         {
+          "t": "p",
+          "text": "Sắp xếp từ số lớn nhất đến số nhỏ nhất."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$7;\\ 3;\\ 0;\\ -2;\\ -5$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "\\textbf{Mẹo nhớ:} Trên trục số, đi sang phải thì số tăng dần; đi sang trái thì số giảm dần."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tìm số nguyên thỏa mãn điều kiện",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Ví dụ 1",
+        "title": "Liệt kê số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm các số nguyên $x$ thỏa mãn:"
+         },
+         {
+          "t": "math",
+          "tex": "-3<x\\le 2."
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách thực hiện"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$x$ lớn hơn $-3$ nên không lấy $-3$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$x$ nhỏ hơn hoặc bằng $2$ nên có lấy $2$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x\\in\\{-2;-1;0;1;2\\}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ 2",
+        "title": "Tìm số nguyên theo khoảng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm các số nguyên $x$ thỏa mãn:"
+         },
+         {
+          "t": "math",
+          "tex": "-5\\le x<1."
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách thực hiện"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$x$ lớn hơn hoặc bằng $-5$ nên có lấy $-5$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$x$ nhỏ hơn $1$ nên không lấy $1$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x\\in\\{-5;-4;-3;-2;-1;0\\}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Tập hợp số nguyên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Gồm các số nguyên âm, số $0$ và các số nguyên dương."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\mathbb{N}\\subset\\mathbb{Z}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Vai trò của số 0",
+        "children": [
+         {
+          "t": "p",
+          "text": "Số $0$ không phải số nguyên âm, cũng không phải số nguyên dương."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-3<0<3$"
+           }
+          ]
+         }
+        ],
+        "n": 0
+       },
+       {
+        "t": "tip",
+        "title": "Lỗi thường gặp",
+        "children": [
+         {
+          "t": "p",
+          "text": "Không kết luận $-8>-3$ vì $8>3$."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-8<-3$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Số nằm bên trái trên trục số là số nhỏ hơn."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "a2907db3f16d94496d6a748c2ca3a6d68941aa57",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

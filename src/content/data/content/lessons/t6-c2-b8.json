@@ -1,0 +1,915 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c2-b8",
+  "kind": "lesson",
+  "chapterId": "chuong-2",
+  "number": 8,
+  "title": "Quan hệ chia hết và tính chất",
+  "kicker": "Chương II · Bài 8 · Kiến thức cần nhớ",
+  "chips": [
+   "Quan hệ chia hết",
+   "Ước và bội",
+   "Tính chất",
+   "Vận dụng"
+  ],
+  "source": "Chương 2/T6-C2-B8.tex",
+  "parts": [
+   {
+    "title": "Quan hệ chia hết",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Quan hệ chia hết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $a,b\\in\\mathbb{N}$, với $b\\ne0$."
+         },
+         {
+          "t": "p",
+          "text": "Nếu tồn tại số tự nhiên $k$ sao cho:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b\\cdot k$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "thì $a$ chia hết cho $b$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Kí hiệu"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\vdots b$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đọc là: $a$ chia hết cho $b$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Vì $24=6\\cdot4$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$24\\vdots6$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Phân biệt",
+        "title": "Chia hết và chia có dư",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Phép chia hết"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$35=5\\cdot7$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Suy ra $35\\vdots5$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Phép chia có dư"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$37=5\\cdot7+2$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì số dư bằng $2$ nên $37$ không chia hết cho $5$."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Phép chia hết có số dư bằng $0$. Phép chia có dư có số dư khác $0$ và nhỏ hơn số chia."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ước và bội của một số tự nhiên",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Ước và bội",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $a\\vdots b$, với $b\\ne0$, thì:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$a$ là \\textbf{bội} của $b$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$b$ là \\textbf{ước} của $a$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$30\\vdots5$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Do đó:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$30$ là bội của $5$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$5$ là ước của $30$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Muốn kiểm tra một số có là ước của số khác hay không, ta xét phép chia tương ứng."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Kí hiệu",
+        "title": "Tập hợp các ước và bội",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Tập hợp các ước"
+         },
+         {
+          "t": "p",
+          "text": "Ư(12) là tập hợp các ước của $12$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\{1;2;3;4;6;12\\}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Tập hợp các bội"
+         },
+         {
+          "t": "p",
+          "text": "B(5) là tập hợp các bội của $5$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\{0;5;10;15;20;\\ldots\\}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $0$ là bội của mọi số tự nhiên khác $0$. Số $0$ không là ước của số tự nhiên nào."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách tìm ước và bội",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Tìm các ước",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn tìm các ước của số tự nhiên $a>0$:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Chia $a$ lần lượt cho các số từ $1$ đến $a$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Những số mà $a$ chia hết là các ước của $a$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tìm các ước của $18$."
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\{1;2;3;6;9;18\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vậy Ư(18)= $\\{1;2;3;6;9;18\\}$"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $1$ và chính số $a$ luôn là ước của số tự nhiên $a>0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Phương pháp",
+        "title": "Tìm các bội",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn tìm các bội của số tự nhiên $a>0$:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Nhân $a$ lần lượt với $0$, $1$, $2$, $3$, ..."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các tích nhận được là bội của $a$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tìm các bội của $6$ nhỏ hơn $40$."
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 6\\cdot0&=0\\\\ 6\\cdot1&=6\\\\ 6\\cdot2&=12\\\\ 6\\cdot3&=18 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vậy các bội của 6 nhỏ hơn 40 là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\{0;6;12;18;24;30;36\\}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính chất chia hết của một tổng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Tính chất 1",
+        "title": "Các số hạng cùng chia hết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $a\\vdots m$ và $b\\vdots m$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(a+b)\\vdots m$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Với $m\\ne0$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Xét tổng $48+36$ có chia hết cho $6$ không."
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$48\\vdots6;\\quad36\\vdots6$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Suy ra:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(48+36)\\vdots6$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tính chất 2",
+        "title": "Một số hạng không chia hết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $a\\vdots m$ nhưng $b$ không chia hết cho $m$ thì $a+b$ không chia hết cho $m$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Xét tổng $42+17$ có chia hết cho $7$ không."
+         },
+         {
+          "t": "p",
+          "text": "Ta có:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$42\\vdots7$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$17$ không chia hết cho $7$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vậy $42+17$ không chia hết cho $7$."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Khi đúng một số hạng không chia hết cho $m$, còn các số hạng khác đều chia hết cho $m$, thì tổng không chia hết cho $m$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính chất chia hết của một hiệu",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Quy tắc",
+      "title": "Xét hiệu hai số tự nhiên",
+      "children": [
+       {
+        "t": "p",
+        "text": "Cho $a,b,m\\in\\mathbb N$, với $a\\ge b$, $m\\ne0$."
+       },
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Cùng chia hết",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu $a\\vdots m$ và $b\\vdots m$ thì:"
+           },
+           {
+            "t": "math",
+            "tex": "(a-b)\\vdots m."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Đúng một số chia hết",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu đúng một trong hai số $a,b$ chia hết cho $m$ thì $a-b$ không chia hết cho $m$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ 1"
+       },
+       {
+        "t": "p",
+        "text": "Vì $72\\vdots8$ và $24\\vdots8$ nên:"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$(72-24)\\vdots8$"
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ 2"
+       },
+       {
+        "t": "p",
+        "text": "Vì $60\\vdots5$ nhưng $17$ không chia hết cho $5$ nên $60-17$ không chia hết cho $5$."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán vận dụng",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Không tính giá trị",
+        "children": [
+         {
+          "t": "p",
+          "text": "Không thực hiện phép tính, xét biểu thức:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$48+36-12$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "có chia hết cho $6$ không."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Vì $48$, $36$, $12$ đều chia hết cho $6$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(48+36-12)\\vdots6$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tổng có chứa tích",
+        "children": [
+         {
+          "t": "p",
+          "text": "Không tính giá trị, xét biểu thức:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$7\\cdot19+8$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "có chia hết cho $7$ không."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Ta có $7\\cdot19$ chia hết cho $7$, nhưng $8$ không chia hết cho $7$."
+         },
+         {
+          "t": "p",
+          "text": "Vậy $7\\cdot19+8$ không chia hết cho $7$."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 3",
+        "title": "Tìm ước có điều kiện",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm các số tự nhiên $x$ là ước của $24$ và $x>3$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Các ước của $24$ là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\{1;2;3;4;6;8;12;24\\}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Do $x>3$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x\\in\\{4;6;8;12;24\\}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 4",
+        "title": "Tìm số chưa biết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm $x\\in\\mathbb N$, $x<10$, sao cho:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(12+x)\\vdots3$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Giải"
+         },
+         {
+          "t": "p",
+          "text": "Vì $12\\vdots3$ nên tổng $12+x$ chia hết cho $3$ khi và chỉ khi $x\\vdots3$."
+         },
+         {
+          "t": "p",
+          "text": "Do $x<10$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x\\in\\{0;3;6;9\\}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Quan hệ chia hết",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b\\cdot k$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Với $b\\ne0$."
+         },
+         {
+          "t": "p",
+          "text": "$a$ là bội của $b$; $b$ là ước của $a$."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Tổng chia hết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $a\\vdots m$ và $b\\vdots m$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(a+b)\\vdots m$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Với $m\\ne0$."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Lưu ý quan trọng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu đúng một số hạng không chia hết cho $m$ và các số hạng còn lại đều chia hết cho $m$ thì tổng không chia hết cho $m$."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Ước",
+        "text": "Muốn tìm ước của $a>0$, xét các phép chia từ $a:1$ đến $a:a$."
+       },
+       {
+        "label": "Bội",
+        "text": "Muốn tìm bội của $a>0$, nhân $a$ lần lượt với $0$, $1$, $2$, $3$, ..."
+       },
+       {
+        "label": "Tính chất",
+        "text": "Có thể xét tính chia hết của từng số hạng mà không cần tính giá trị của tổng hoặc hiệu."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "663c4fdfefa8a03480713a0c93806e9d0b646352",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}

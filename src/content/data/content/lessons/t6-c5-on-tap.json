@@ -1,0 +1,411 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c5-on-tap",
+  "kind": "review",
+  "chapterId": "chuong-5",
+  "number": 22.5,
+  "title": "Ôn tập Chương V",
+  "kicker": "Chương V · Tính đối xứng của hình phẳng trong tự nhiên",
+  "chips": [
+   "Trục đối xứng",
+   "Tâm đối xứng",
+   "Nhận biết hình",
+   "Bài tập luyện tập"
+  ],
+  "source": "Chương 5/T6-C5-ÔT.tex",
+  "parts": [
+   {
+    "title": "Hình có trục đối xứng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Hình có trục đối xứng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một hình được gọi là \\textbf{hình có trục đối xứng} nếu có một đường thẳng chia hình thành hai phần mà khi gấp hình theo đường thẳng đó, hai phần chồng khít lên nhau."
+         },
+         {
+          "t": "p",
+          "text": "Đường thẳng đó gọi là \\textbf{trục đối xứng} của hình."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-on-tap-h1"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đường thẳng $d$ là trục đối xứng của hình thang cân."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Cách nhận biết: Quan sát hình hoặc tưởng tượng gấp hình theo một đường thẳng."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ghi nhớ",
+        "title": "Trục đối xứng của các hình",
+        "children": [
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "1 trục",
+            "text": "Hình thang cân."
+           },
+           {
+            "sym": "2 trục",
+            "text": "Hình chữ nhật không phải hình vuông; hình thoi không phải hình vuông."
+           },
+           {
+            "sym": "3 trục",
+            "text": "Tam giác đều."
+           },
+           {
+            "sym": "4 trục",
+            "text": "Hình vuông."
+           },
+           {
+            "sym": "6 trục",
+            "text": "Lục giác đều."
+           },
+           {
+            "sym": "Vô số trục",
+            "text": "Hình tròn."
+           },
+           {
+            "sym": "Không có",
+            "text": "Hình bình hành thông thường, không phải hình chữ nhật hay hình thoi."
+           }
+          ]
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Đối với đoạn thẳng"
+         },
+         {
+          "t": "p",
+          "text": "Đường thẳng đi qua trung điểm và vuông góc với đoạn thẳng là một trục đối xứng của đoạn thẳng đó."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-on-tap-h2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hình có tâm đối xứng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Hình có tâm đối xứng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một hình được gọi là \\textbf{hình có tâm đối xứng} nếu khi quay hình một nửa vòng quanh một điểm, hình chồng khít với chính nó."
+         },
+         {
+          "t": "p",
+          "text": "Điểm đó gọi là \\textbf{tâm đối xứng} của hình."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$180^\\circ=\\text{nửa vòng}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c5-on-tap-h3"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hình bình hành có tâm đối xứng là giao điểm $O$ của hai đường chéo."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ghi nhớ",
+        "title": "Tâm đối xứng của các hình",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Những hình có tâm đối xứng"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Đoạn thẳng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hình tròn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hình bình hành."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hình chữ nhật."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hình thoi."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hình vuông."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Lục giác đều."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Vị trí tâm đối xứng"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Đoạn thẳng",
+            "text": "Trung điểm của đoạn thẳng."
+           },
+           {
+            "sym": "Hình tròn",
+            "text": "Tâm của hình tròn."
+           },
+           {
+            "sym": "Các tứ giác",
+            "text": "Giao điểm hai đường chéo của hình bình hành, hình chữ nhật, hình thoi, hình vuông."
+           },
+           {
+            "sym": "Lục giác đều",
+            "text": "Giao điểm các đường chéo nối hai đỉnh đối diện."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tam giác đều và hình thang cân không có tâm đối xứng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phân biệt và ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Trục đối xứng",
+        "children": [
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tưởng tượng gấp hình."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Hai phần của hình chồng khít lên nhau khi gấp theo một đường thẳng."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Gấp hình}$"
+           }
+          ]
+         }
+        ],
+        "n": 1
+       },
+       {
+        "t": "tip",
+        "title": "Tâm đối xứng",
+        "children": [
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tưởng tượng quay hình."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Hình chồng khít với chính nó khi quay nửa vòng quanh một điểm."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$180^\\circ$"
+           }
+          ]
+         }
+        ],
+        "n": 2
+       },
+       {
+        "t": "tip",
+        "title": "Chú ý",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một hình có thể:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Có cả trục và tâm đối xứng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chỉ có một loại đối xứng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Không có loại đối xứng nào."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Cả hai loại",
+        "text": "Hình chữ nhật, hình thoi, hình vuông, lục giác đều và hình tròn đều có trục đối xứng và tâm đối xứng."
+       },
+       {
+        "label": "Chỉ có trục",
+        "text": "Tam giác đều và hình thang cân có trục đối xứng nhưng không có tâm đối xứng."
+       },
+       {
+        "label": "Chỉ có tâm",
+        "text": "Hình bình hành thông thường có tâm đối xứng nhưng không có trục đối xứng."
+       },
+       {
+        "label": "Quan sát thực tế",
+        "text": "Tính đối xứng của chữ cái, biển báo, đồ vật và họa tiết được xét theo hình dạng cụ thể nhìn thấy."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "ab6a1eaeafa93bf552ca0e604aa4ac33d3f61380",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-11-02T21:46:08+07:00"
+ }
+}

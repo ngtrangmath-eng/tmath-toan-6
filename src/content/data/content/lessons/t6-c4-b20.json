@@ -1,0 +1,629 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c4-b20",
+  "kind": "lesson",
+  "chapterId": "chuong-4",
+  "number": 20,
+  "title": "Chu vi và diện tích một số tứ giác đã học",
+  "kicker": "Chương IV · Bài 20 · Toán 6",
+  "chips": [
+   "Công thức",
+   "Hình minh họa",
+   "Hình ghép",
+   "Toán thực tế"
+  ],
+  "source": "Chương 4/T6-C4-B20.tex",
+  "parts": [
+   {
+    "title": "Hình vuông và hình chữ nhật",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Công thức",
+        "title": "Hình vuông",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c4-b20-h1"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} P&=4a\\\\ S&=a\\cdot a \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Hình vuông có cạnh $6$ m."
+         },
+         {
+          "t": "math",
+          "tex": "P=4\\cdot6=24\\text{ (m)}."
+         },
+         {
+          "t": "math",
+          "tex": "S=6\\cdot6=36\\text{ (m}^2\\text{)}."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Công thức",
+        "title": "Hình chữ nhật",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c4-b20-h2"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} P&=2(a+b)\\\\ S&=a\\cdot b \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Hình chữ nhật dài $12$ m, rộng $5$ m."
+         },
+         {
+          "t": "math",
+          "tex": "P=2(12+5)=34\\text{ (m)}."
+         },
+         {
+          "t": "math",
+          "tex": "S=12\\cdot5=60\\text{ (m}^2\\text{)}."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hình thang và hình bình hành",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Công thức",
+        "title": "Hình thang",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c4-b20-h3"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$S=\\dfrac{(a+b)\\cdot h}{2}$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$a,b$: độ dài hai đáy."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$h$: chiều cao vuông góc với hai đáy."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chu vi bằng tổng bốn cạnh."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Hai đáy dài $8$ m, $14$ m; chiều cao $5$ m."
+         },
+         {
+          "t": "math",
+          "tex": "S=(8+14)\\cdot5:2\n=55\\text{ (m}^2\\text{)}."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Công thức",
+        "title": "Hình bình hành",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c4-b20-h4"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} P&=2(a+b)\\\\ S&=a\\cdot h \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$a,b$: hai cạnh kề."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$h$: chiều cao ứng với đáy $a$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Đáy $10$ cm, chiều cao $6$ cm; cạnh bên $7$ cm."
+         },
+         {
+          "t": "math",
+          "tex": "P=2(10+7)=34\\text{ (cm)}."
+         },
+         {
+          "t": "math",
+          "tex": "S=10\\cdot6=60\\text{ (cm}^2\\text{)}."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hình thoi",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Công thức",
+      "title": "Chu vi và diện tích hình thoi",
+      "children": [
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Hình minh họa",
+          "children": [
+           {
+            "t": "figure",
+            "id": "t6-c4-b20-h5"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Công thức",
+          "children": [
+           {
+            "t": "math",
+            "tex": "\\begin{aligned}\nP&=4a\\\\[2pt]\nS&=\\dfrac{m\\cdot n}{2}\n\\end{aligned}"
+           },
+           {
+            "t": "p",
+            "text": "$a$: độ dài cạnh."
+           },
+           {
+            "t": "p",
+            "text": "$m,n$: độ dài hai đường chéo."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Ví dụ"
+       },
+       {
+        "t": "p",
+        "text": "Một hình thoi có cạnh $5$ cm, hai đường chéo dài $6$ cm và $8$ cm."
+       },
+       {
+        "t": "p",
+        "text": "Chu vi:"
+       },
+       {
+        "t": "math",
+        "tex": "P=4\\cdot5=20\\text{ (cm)}."
+       },
+       {
+        "t": "p",
+        "text": "Diện tích:"
+       },
+       {
+        "t": "math",
+        "tex": "S=6\\cdot8:2=24\\text{ (cm}^2\\text{)}."
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chiều cao của hình bình hành không phải là cạnh bên. Diện tích hình thoi dùng độ dài của \\textbf{cả hai đường chéo}."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ví dụ thực tế: Tính diện tích hình ghép",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Ví dụ",
+      "title": "Sân trường và bồn hoa",
+      "children": [
+       {
+        "t": "p",
+        "text": "Một sân trường hình chữ nhật dài $20$ m, rộng $12$ m. Ở giữa sân có một bồn hoa hình thoi với hai đường chéo dài $8$ m và $6$ m."
+       },
+       {
+        "t": "figure",
+        "id": "t6-c4-b20-h6"
+       },
+       {
+        "t": "subtitle",
+        "text": "Yêu cầu"
+       },
+       {
+        "t": "list",
+        "items": [
+         [
+          {
+           "t": "p",
+           "text": "Tính diện tích sân trường."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Tính diện tích bồn hoa."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Tính diện tích phần sân còn lại."
+          }
+         ]
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Lời giải"
+       },
+       {
+        "t": "p",
+        "text": "Diện tích sân trường là:"
+       },
+       {
+        "t": "math",
+        "tex": "20\\cdot12=240\\text{ (m}^2\\text{)}."
+       },
+       {
+        "t": "p",
+        "text": "Diện tích bồn hoa là:"
+       },
+       {
+        "t": "math",
+        "tex": "8\\cdot6:2=24\\text{ (m}^2\\text{)}."
+       },
+       {
+        "t": "p",
+        "text": "Diện tích phần sân còn lại là:"
+       },
+       {
+        "t": "math",
+        "tex": "240-24=216\\text{ (m}^2\\text{)}."
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$S_{\\text{còn lại}}=216\\text{ m}^2$"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ví dụ thực tế: Rào vườn và tính tiền",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Bài toán",
+        "title": "Làm hàng rào",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một khu vườn hình chữ nhật có chiều dài $30$ m, chiều rộng $12$ m. Người ta làm hàng rào xung quanh khu vườn nhưng chừa một cổng rộng $2$ m. Giá làm hàng rào là $80\\,000$ đồng mỗi mét."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c4-b20-h7"
+         },
+         {
+          "t": "subtitle",
+          "text": "Yêu cầu"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Tính diện tích khu vườn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tính chiều dài hàng rào cần làm."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tính số tiền làm hàng rào."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Lời giải",
+        "title": "Tính theo từng bước",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Bước 1: Diện tích"
+         },
+         {
+          "t": "p",
+          "text": "Diện tích khu vườn là:"
+         },
+         {
+          "t": "math",
+          "tex": "30\\cdot12=360\\text{ (m}^2\\text{)}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Bước 2: Chu vi"
+         },
+         {
+          "t": "p",
+          "text": "Chu vi khu vườn là:"
+         },
+         {
+          "t": "math",
+          "tex": "2(30+12)=84\\text{ (m)}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Bước 3: Chiều dài hàng rào"
+         },
+         {
+          "t": "p",
+          "text": "Do chừa cổng rộng $2$ m nên chiều dài hàng rào là:"
+         },
+         {
+          "t": "math",
+          "tex": "84-2=82\\text{ (m)}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Bước 4: Số tiền"
+         },
+         {
+          "t": "p",
+          "text": "Số tiền làm hàng rào là:"
+         },
+         {
+          "t": "math",
+          "tex": "82\\cdot80\\,000\n=6\\,560\\,000\\text{ (đồng)}."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$6\\,560\\,000\\text{ đồng}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Chừa cổng thì trừ độ rộng cổng khỏi \\textbf{chu vi}, không trừ khỏi diện tích khu vườn."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Chu vi",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chu vi là tổng độ dài các cạnh bao quanh hình."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$P_{\\text{chữ nhật}}=2(a+b)$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Diện tích",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chọn đúng công thức theo loại hình và dữ kiện đề bài."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$S_{\\text{bình hành}}=a\\cdot h$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Hình ghép",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chia hình thành các hình đơn giản, rồi cộng hoặc trừ diện tích."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$S_{\\text{còn lại}}=S_{\\text{lớn}}-S_{\\text{bỏ}}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Đơn vị",
+        "text": "Chu vi dùng đơn vị độ dài; diện tích dùng đơn vị vuông. Đổi về cùng đơn vị trước khi tính."
+       },
+       {
+        "label": "Hình ghép",
+        "text": "Xác định rõ phần cần tìm; cộng các phần không chồng nhau hoặc lấy diện tích hình lớn trừ phần bị bỏ."
+       },
+       {
+        "label": "Bài toán tiền",
+        "text": "Độ dài hoặc diện tích cần thi công nhân với đơn giá tương ứng."
+       },
+       {
+        "label": "Kiểm tra",
+        "text": "Chiều cao phải vuông góc với đáy; không nhầm chiều cao với cạnh bên."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texHash": "308ecf8a0bb6b07ccdcb9dde8414b9e62275df59",
+  "version": 1,
+  "status": "published",
+  "objectives": "",
+  "expansion": [],
+  "expansionEnabled": true,
+  "updatedAt": "2026-10-30T20:28:10+07:00"
+ }
+}
