@@ -16,6 +16,6 @@ Mã nguồn gốc và máy chủ Apps Script được giữ trong các thư mụ
 
 Tự học → Chương IV có hoạt động **ShapeLab – Xưởng sáng tạo hình học**, cũng tìm được bằng tên hoặc từ khóa không dấu. Hoạt động chạy trực tiếp ở `/shapelab/`, có đường quay lại đúng Chương IV.
 
-Tệp `public/shapelab/index.html` được tích hợp từ học liệu HTML của giáo viên. Giữ nguyên mã 5 cấp độ và khóa lưu tiến độ `tmath-shapelab-v1`; bổ sung điều hướng quay lại và hỗ trợ thiết lập giảm chuyển động. Điểm ShapeLab lưu riêng trên trình duyệt, chưa ghép vào hồ sơ tài khoản. Giao diện của học liệu dùng Tailwind CDN và Google Fonts như bản giáo viên gửi.
+Tệp `public/shapelab/index.html` được tích hợp từ học liệu HTML v2.1 mới của giáo viên, gồm 6 cấp độ và 37 nhiệm vụ. Cấp độ Họa sĩ hình học bổ sung bảng thực hành Thước & Compa và hướng dẫn dựng 7 hình theo từng bước. Giữ nguyên mã hoạt động của tệp mới và khóa lưu tiến độ `tmath-shapelab-v1`, tương thích điểm/nhiệm vụ của bản cũ; bổ sung điều hướng quay lại và hỗ trợ thiết lập giảm chuyển động. Điểm ShapeLab lưu riêng trên trình duyệt, chưa ghép vào hồ sơ tài khoản. Giao diện của học liệu dùng Tailwind CDN và Google Fonts như bản giáo viên gửi.
 
-Kiểm chứng đợt tích hợp: 139 ca kiểm thử đạt; TypeScript và bản dựng đạt; thử trong trình duyệt các cấp độ nhận biết, phòng thí nghiệm, thêm/xoay hình, tính diện tích và phương án STEM; kiểm tra màn hình 360px và điều hướng quay lại Chương IV.
+Kiểm chứng bản v2.1: 142 ca kiểm thử; TypeScript và bản dựng; kiểm tra khôi phục tiến độ cũ, compa/bán kính/vạch đường tròn, hướng dẫn dựng tam giác đều và chấm hoàn thành; kiểm tra màn hình 360px. Các luồng nhận biết hình, phòng thí nghiệm và chấm diện tích tiếp tục có kiểm thử hồi quy.

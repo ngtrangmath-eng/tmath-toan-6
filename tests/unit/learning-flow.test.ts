@@ -70,7 +70,7 @@ describe('Tìm bài và tiếp tục học', () => {
   it('tìm thấy ShapeLab bằng tên hoặc từ khóa không dấu', async () => {
     includeGeometry();
     await mountLearn();
-    for (const term of ['shapelab', 'xuong sang tao hinh hoc', 'lap ghep']) {
+    for (const term of ['shapelab', 'xuong sang tao hinh hoc', 'lap ghep', 'thuoc compa']) {
       await search(term);
       expect(host.querySelector('#chuong-4 .chapter-lab')).not.toBeNull();
       expect(host.querySelector('[role="status"]')?.textContent).toContain('1 hoạt động thực hành');
