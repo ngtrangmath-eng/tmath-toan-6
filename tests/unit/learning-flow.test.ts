@@ -48,6 +48,36 @@ async function search(value: string) {
 }
 
 describe('Tìm bài và tiếp tục học', () => {
+  function includeGeometry() {
+    api.getCurriculum.mockResolvedValue({
+      ...cur,
+      semesters: [{ ...cur.semesters[0], chapterIds: ['c1', 'chuong-4'] }, cur.semesters[1]],
+      chapters: [...cur.chapters, { id: 'chuong-4', short: 'Chương IV', title: 'Một số hình phẳng trong thực tiễn', semesterId: 'hk1', lessonIds: ['b18'] }],
+      lessons: [...cur.lessons, { ...lesson('b18', 'Tam giác đều. Hình vuông. Hình lục giác đều', 18), chapterId: 'chuong-4' }],
+    });
+  }
+
+  it('đặt ShapeLab đúng Chương IV và dẫn tới ứng dụng đã đóng gói', async () => {
+    includeGeometry();
+    await mountLearn();
+    expect(host.querySelectorAll('.chapter-lab')).toHaveLength(1);
+    expect(host.querySelector('#c1 .chapter-lab')).toBeNull();
+    const link = host.querySelector('#chuong-4 .chapter-lab a');
+    expect(link?.textContent).toContain('Mở ShapeLab');
+    expect(link?.getAttribute('href')).toMatch(/\/shapelab\/$/);
+  });
+
+  it('tìm thấy ShapeLab bằng tên hoặc từ khóa không dấu', async () => {
+    includeGeometry();
+    await mountLearn();
+    for (const term of ['shapelab', 'xuong sang tao hinh hoc', 'lap ghep']) {
+      await search(term);
+      expect(host.querySelector('#chuong-4 .chapter-lab')).not.toBeNull();
+      expect(host.querySelector('[role="status"]')?.textContent).toContain('1 hoạt động thực hành');
+      expect(host.textContent).not.toContain('Chưa tìm thấy bài học');
+    }
+  });
+
   it('tìm không dấu, bỏ khoảng trắng thừa và không hiển thị học kì rỗng', async () => {
     await mountLearn();
     await search('  UOC   CHUNG  ');

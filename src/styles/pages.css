@@ -36,7 +36,14 @@
 .learn-continue p { margin: 0; }
 .learn-results { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
 .learn-results p { margin: 0; }
-.chapter-block { margin: 14px 0 22px; }
+.chapter-block { margin: 14px 0 22px; scroll-margin-top: 90px; }
+.chapter-lab { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 20px; margin: 14px 0; border: 1px solid #bfdbfe; border-left: 5px solid #2563eb; border-radius: 18px; background: linear-gradient(120deg, #eff6ff, #fff 75%); }
+.chapter-lab-icon { display: grid; place-items: center; width: 56px; height: 56px; flex-shrink: 0; border-radius: 16px; color: #2563eb; background: #dbeafe; }
+.chapter-lab-copy { flex: 1 1 260px; min-width: 0; }
+.chapter-lab h4 { margin: 8px 0; font-size: 1.15rem; line-height: 1.4; }
+.chapter-lab p { margin: 0 0 8px; color: var(--ink-soft); }
+.chapter-lab > a { flex-shrink: 0; }
+@media (max-width: 500px) { .chapter-lab { padding: 16px; gap: 12px; } .chapter-lab > a { width: 100%; justify-content: center; } }
 .chapter-roman { color: var(--violet); }
 .lesson-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .lesson-link { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; text-decoration: none; color: var(--ink); min-height: 52px; }

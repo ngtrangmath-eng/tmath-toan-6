@@ -1,10 +1,11 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { api } from '../data';
 import type { Lesson, LessonProgress } from '../domain/types';
 import { Empty, ErrorState, Loading } from '../components/States';
 import { useAsync, useAuth, useTitle } from '../lib/hooks';
 import { PageHero } from '../components/PageHero';
+import { ShapeLabCard, SHAPELAB_CHAPTER, SHAPELAB_SEARCH } from '../components/ShapeLabCard';
 
 export const STATUS_LABEL: Record<LessonProgress['status'], { t: string; cls: string }> = {
   not_started: { t: 'Chưa học', cls: 'tag-grey' },
@@ -20,16 +21,25 @@ export function LearnIndex() {
   const { user } = useAuth();
   const [q, setQ] = useState('');
   const [status, setStatus] = useState<LessonProgress['status'] | ''>('');
+  const [params] = useSearchParams();
+  const chapterTarget = params.get('chuong');
   const data = useAsync(async () => {
     const [cur, progress] = await Promise.all([api.getCurriculum(), user ? api.listMyProgress() : Promise.resolve([])]);
     return { cur, progress };
   }, [user?.id]);
+  useEffect(() => {
+    if (!data.loading && chapterTarget && data.data?.cur.chapters.some((ch) => ch.id === chapterTarget)) {
+      document.getElementById(chapterTarget)?.scrollIntoView?.({ block: 'start' });
+    }
+  }, [data.loading, data.data, chapterTarget]);
   if (data.loading) return <Loading />;
   if (data.error || !data.data) return <ErrorState error={data.error} onRetry={data.reload} />;
   const { cur, progress } = data.data;
   const term = searchText(q);
   const activeStatus = user ? status : '';
   const filtered = !!term || !!activeStatus;
+  const showShapeLab = cur.chapters.some((ch) => ch.id === SHAPELAB_CHAPTER) && !activeStatus
+    && (!term || searchText(SHAPELAB_SEARCH).includes(term));
   const matches = (lesson: Lesson) => {
     const ch = cur.chapters.find((c) => c.id === lesson.chapterId);
     const text = searchText(`${lesson.title} ${lesson.number ? `Bài ${lesson.number}` : 'Ôn tập'} ${lesson.chips.join(' ')} ${ch?.title ?? ''}`);
@@ -64,14 +74,14 @@ export function LearnIndex() {
         <Link className="btn" to={`/tu-hoc/${continuing.lessonId}`}>Học tiếp →</Link>
       </div>}
       {filtered && <div className="learn-results">
-        <p className="small muted" role="status">Tìm thấy {count} bài học phù hợp.</p>
+        <p className="small muted" role="status">Tìm thấy {count} bài học{showShapeLab ? ' và 1 hoạt động thực hành' : ''} phù hợp.</p>
         <button className="btn btn-ghost btn-sm" onClick={clearFilters}>Xóa bộ lọc</button>
       </div>}
-      {filtered && count === 0 && <Empty title="Chưa tìm thấy bài học" action={<button className="btn btn-secondary" onClick={clearFilters}>Xem tất cả bài học</button>}>
+      {filtered && count === 0 && !showShapeLab && <Empty title="Chưa tìm thấy bài học" action={<button className="btn btn-secondary" onClick={clearFilters}>Xem tất cả bài học</button>}>
         Em thử từ khóa khác hoặc thay đổi bộ lọc tiến độ nhé.
       </Empty>}
       {cur.semesters.map((s) => {
-        if (filtered && !s.chapterIds.some((cid) => cur.chapters.find((c) => c.id === cid)?.lessonIds.some((id) => cur.lessons.some((l) => l.id === id && matches(l))))) return null;
+        if (filtered && !(showShapeLab && s.chapterIds.includes(SHAPELAB_CHAPTER)) && !s.chapterIds.some((cid) => cur.chapters.find((c) => c.id === cid)?.lessonIds.some((id) => cur.lessons.some((l) => l.id === id && matches(l))))) return null;
         return (
         <section key={s.id} className="semester">
           <h2>{s.title}</h2>
@@ -80,12 +90,14 @@ export function LearnIndex() {
             const ch = cur.chapters.find((c) => c.id === cid);
             if (!ch) return null;
             const lessons = ch.lessonIds.map((id) => cur.lessons.find((l) => l.id === id)).filter((l): l is Lesson => !!l && matches(l));
-            if (filtered && !lessons.length) return null;
+            const hasShapeLab = showShapeLab && cid === SHAPELAB_CHAPTER;
+            if (filtered && !lessons.length && !hasShapeLab) return null;
             return (
-              <div key={cid} className="chapter-block">
+              <div key={cid} id={cid} className="chapter-block">
                 <h3><span className="chapter-roman">{ch.short}.</span> {ch.title}</h3>
+                {hasShapeLab && <ShapeLabCard />}
                 {lessons.length === 0 ? (
-                  <p className="muted small">Chương này chưa có học liệu trên website.</p>
+                  !hasShapeLab && <p className="muted small">Chương này chưa có học liệu trên website.</p>
                 ) : (
                   <ul className="lesson-list">
                     {lessons.map((l) => {
