@@ -18,4 +18,6 @@ Tự học → Chương IV có hoạt động **ShapeLab – Xưởng sáng tạ
 
 Tệp `public/shapelab/index.html` được tích hợp từ học liệu HTML v2.1 mới của giáo viên, gồm 6 cấp độ và 37 nhiệm vụ. Cấp độ Họa sĩ hình học bổ sung bảng thực hành Thước & Compa và hướng dẫn dựng 7 hình theo từng bước. Giữ nguyên mã hoạt động của tệp mới và khóa lưu tiến độ `tmath-shapelab-v1`, tương thích điểm/nhiệm vụ của bản cũ; bổ sung điều hướng quay lại và hỗ trợ thiết lập giảm chuyển động. Điểm ShapeLab lưu riêng trên trình duyệt, chưa ghép vào hồ sơ tài khoản. Giao diện của học liệu dùng Tailwind CDN và Google Fonts như bản giáo viên gửi.
 
-Kiểm chứng bản v2.1: 142 ca kiểm thử; TypeScript và bản dựng; kiểm tra khôi phục tiến độ cũ, compa/bán kính/vạch đường tròn, hướng dẫn dựng tam giác đều và chấm hoàn thành; kiểm tra màn hình 360px. Các luồng nhận biết hình, phòng thí nghiệm và chấm diện tích tiếp tục có kiểm thử hồi quy.
+Tệp cập nhật tiếp theo bổ sung mở khóa cấp độ tuần tự: cần hoàn thành cấp trước để vào cấp sau; cấp dựng hình cần ít nhất 3 nhiệm vụ, cấp lắp ghép cần ít nhất 3 thử thách. Điểm và nhiệm vụ cũ vẫn được giữ; đặt lại tiến độ đưa người học về cấp 1.
+
+Kiểm chứng bản hiện tại: 147 ca kiểm thử; TypeScript và bản dựng; kiểm tra khôi phục tiến độ cũ, dụng cụ dựng hình, chấm diện tích, mở khóa sau 7 câu nhận biết, ngưỡng chuyển cấp dựng hình/lắp ghép và đặt lại tiến độ. Thử trong trình duyệt xác nhận cấp 2 mở sau khi hoàn thành đủ 7 câu ở cấp 1.

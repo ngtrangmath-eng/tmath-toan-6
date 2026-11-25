@@ -23,6 +23,24 @@ function openLab(progress?: string) {
 const button = (selector: string) => lab.window.document.querySelector<HTMLButtonElement>(selector)!;
 const score = () => lab.window.document.querySelector('#score')?.textContent;
 
+// Tiến độ học sinh đã hoàn thành ở các cấp trước, dùng để thử từng hoạt động được mở khóa.
+const prerequisites = [
+  Array.from({ length: 7 }, (_, i) => `r${i}`),
+  Array.from({ length: 7 }, (_, i) => `u${i}`),
+  ['d_tri', 'd_sq', 'd_rect'],
+  ['p0', 'p1', 'p2'],
+  Array.from({ length: 7 }, (_, i) => `m${i}`),
+];
+function reopenWithDone(ids: string[]) {
+  lab.window.close();
+  lab = openLab(JSON.stringify({ done: Object.fromEntries(ids.map((id) => [id, true])), points: ids.length * 10 }));
+}
+function openUnlockedLevel(index: number) {
+  reopenWithDone(prerequisites.slice(0, index).flat());
+  button(`[data-level="${index}"]`).click();
+  return Number(score());
+}
+
 beforeEach(() => { lab = openLab(); });
 afterEach(() => { lab.window.close(); });
 
@@ -48,21 +66,21 @@ describe('ShapeLab được tích hợp từ tệp học liệu', () => {
   });
 
   it('chấm diện tích độc lập với gợi ý và không cộng điểm lặp', () => {
-    button('[data-level="4"]').click();
+    const before = openUnlockedLevel(4);
     const answer = lab.window.document.querySelector<HTMLInputElement>('#num')!;
     answer.value = '40';
     button('#check').click();
-    expect(score()).toBe('0');
+    expect(Number(score())).toBe(before);
     answer.value = '1600';
     button('#check').click();
     expect(lab.window.document.querySelector('#feedback')?.textContent).toContain('Chính xác!');
-    expect(score()).toBe('10');
+    expect(Number(score())).toBe(before + 10);
     button('#check').click();
-    expect(score()).toBe('10');
+    expect(Number(score())).toBe(before + 10);
   });
 
   it('phòng thí nghiệm hiện đủ 7 hình và bật được đường chéo hình vuông', () => {
-    button('[data-level="1"]').click();
+    openUnlockedLevel(1);
     expect(lab.window.document.querySelectorAll('[data-shape]')).toHaveLength(7);
     button('[data-shape="sq"]').click();
     button('#diag').click();
@@ -77,16 +95,16 @@ describe('ShapeLab được tích hợp từ tệp học liệu', () => {
     expect(lab.window.document.querySelector('#completed')?.textContent).toBe('6/37 nhiệm vụ');
     expect(JSON.parse(lab.window.localStorage.getItem('tmath-shapelab-v1')!)).toEqual(previous);
     const progress = [...lab.window.document.querySelectorAll('#nav [data-level]')].map((b) => b.textContent?.replace(/\s+/g, ' '));
-    expect(progress[2]).toContain('0/11');
-    expect(progress[3]).toContain('2/4');
-    expect(progress[5]).toContain('1/1');
+    expect(progress[2]).toContain('Khóa');
+    expect(button('[data-level="3"]').getAttribute('aria-disabled')).toBe('true');
+    expect(button('[data-level="5"]').getAttribute('aria-disabled')).toBe('true');
   });
 
   it('mở được dụng cụ Thước & Compa và không chấm đúng bảng vẽ trống', () => {
-    button('[data-level="2"]').click();
+    const before = openUnlockedLevel(2);
     expect(lab.window.document.querySelector('#sketchBoard')).not.toBeNull();
     button('#sketchCheck').click();
-    expect(score()).toBe('0');
+    expect(Number(score())).toBe(before);
     expect(lab.window.document.querySelector('#feedback')?.textContent?.trim()).not.toBe('');
     button('#toggleCompass').click();
     button('#rPlus').click();
@@ -96,14 +114,70 @@ describe('ShapeLab được tích hợp từ tệp học liệu', () => {
   });
 
   it('hướng dẫn dựng hình có đủ 7 hình và ghi điểm khi hoàn thành các bước', () => {
-    button('[data-level="2"]').click();
+    const before = openUnlockedLevel(2);
     button('#subGuide').click();
     expect(lab.window.document.querySelectorAll('[data-drawshape]')).toHaveLength(7);
     for (let step = 0; step < 12 && !button('#nextStep').disabled; step++) button('#nextStep').click();
     expect(button('#nextStep').disabled).toBe(true);
     expect(JSON.parse(lab.window.localStorage.getItem('tmath-shapelab-v1')!).done.d_tri).toBe(true);
-    expect(score()).toBe('10');
+    expect(Number(score())).toBe(before + 10);
     button('#practiceThis').click();
     expect(lab.window.document.querySelector('#sketchBoard')).not.toBeNull();
+  });
+
+  it('khóa các cấp sau khi mới bắt đầu và không cho nhảy cấp', () => {
+    for (let i = 1; i < 6; i++) expect(button(`[data-level="${i}"]`).getAttribute('aria-disabled')).toBe('true');
+    button('[data-level="2"]').click();
+    expect(lab.window.document.querySelector('#view')?.textContent).toContain('Nhà thám hiểm hình học');
+    expect(lab.window.document.querySelector('#sketchBoard')).toBeNull();
+    expect(score()).toBe('0');
+  });
+
+  it('mở cấp 2 khi làm đúng đủ 7 câu nhận biết hình', () => {
+    const names = ['Tam giác đều', 'Hình vuông', 'Lục giác đều', 'Hình chữ nhật', 'Hình thoi', 'Hình bình hành', 'Hình thang cân'];
+    for (const [index, name] of names.entries()) {
+      const answer = [...lab.window.document.querySelectorAll<HTMLButtonElement>('[data-answer]')].find((b) => b.textContent?.includes(name))!;
+      answer.click();
+      if (index < names.length - 1) {
+        expect(button('[data-level="1"]').getAttribute('aria-disabled')).toBe('true');
+        button('#next').click();
+      }
+    }
+    expect(score()).toBe('70');
+    expect(button('[data-level="1"]').hasAttribute('aria-disabled')).toBe(false);
+    expect(button('[data-level="2"]').getAttribute('aria-disabled')).toBe('true');
+    button('[data-level="1"]').click();
+    expect(lab.window.document.querySelector('#view')?.textContent).toContain('Phòng thí nghiệm hình học');
+  });
+
+  it('hoàn thành nhiệm vụ dựng hình thứ 3 mở cấp 4 và hiện nút chuyển tiếp', () => {
+    reopenWithDone([...prerequisites.slice(0, 2).flat(), 'd_sq', 'd_rect']);
+    expect(button('[data-level="3"]').getAttribute('aria-disabled')).toBe('true');
+    button('[data-level="2"]').click();
+    button('#subGuide').click();
+    for (let step = 0; step < 12 && !button('#nextStep').disabled; step++) button('#nextStep').click();
+    expect(button('[data-level="3"]').hasAttribute('aria-disabled')).toBe(false);
+    button('#goNextFromL3').click();
+    expect(lab.window.document.querySelector('#view')?.textContent).toContain('Kỹ sư lắp ghép');
+    expect(button('[data-level="4"]').getAttribute('aria-disabled')).toBe('true');
+  });
+
+  it('3 thử thách lắp ghép đủ mở cấp 5 dù chưa hoàn thành xưởng tự do', () => {
+    reopenWithDone(prerequisites.slice(0, 4).flat());
+    button('[data-level="3"]').click();
+    expect(button('[data-level="4"]').hasAttribute('aria-disabled')).toBe(false);
+    button('#goNextFromL4').click();
+    expect(lab.window.document.querySelector('#num')).not.toBeNull();
+    expect(button('[data-level="5"]').getAttribute('aria-disabled')).toBe('true');
+  });
+
+  it('đặt lại tiến độ ở cấp cao đưa về cấp 1 và khóa lại các cấp sau', () => {
+    openUnlockedLevel(4);
+    button('#resetBtn').click();
+    button('#confirmReset').click();
+    expect(score()).toBe('0');
+    expect(lab.window.localStorage.getItem('tmath-shapelab-v1')).toBeNull();
+    expect(lab.window.document.querySelector('#view')?.textContent).toContain('Nhà thám hiểm hình học');
+    for (let i = 1; i < 6; i++) expect(button(`[data-level="${i}"]`).getAttribute('aria-disabled')).toBe('true');
   });
 });
