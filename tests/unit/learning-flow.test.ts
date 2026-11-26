@@ -78,6 +78,45 @@ describe('Tìm bài và tiếp tục học', () => {
     }
   });
 
+  function includeSymmetry() {
+    includeGeometry();
+    const geometry = api.getCurriculum.getMockImplementation()!();
+    api.getCurriculum.mockImplementation(async () => {
+      const content = await geometry;
+      return {
+        ...content,
+        semesters: [{ ...content.semesters[0], chapterIds: [...content.semesters[0].chapterIds, 'chuong-5'] }, content.semesters[1]],
+        chapters: [...content.chapters, { id: 'chuong-5', short: 'Chương V', title: 'Tính đối xứng của hình phẳng trong tự nhiên', semesterId: 'hk1', lessonIds: [] }],
+      };
+    });
+  }
+
+  it('đặt SymmetryLab ở Chương V và giữ ShapeLab tại Chương IV', async () => {
+    includeSymmetry();
+    await mountLearn();
+    expect(host.querySelectorAll('.chapter-lab')).toHaveLength(2);
+    expect(host.querySelector('#chuong-4 .chapter-lab a')?.getAttribute('href')).toMatch(/\/shapelab\/$/);
+    const link = host.querySelector('#chuong-5 .chapter-lab a');
+    expect(link?.textContent).toContain('Mở SymmetryLab');
+    expect(link?.getAttribute('href')).toMatch(/\/symmetrylab\/$/);
+    expect(host.querySelector('#chuong-5')?.textContent).not.toContain('chưa có học liệu');
+  });
+
+  it('tìm được app Chương V không dấu và đếm đúng hai hoạt động', async () => {
+    includeSymmetry();
+    await mountLearn();
+    for (const term of ['symmetrylab', 'xuong sang tao doi xung', 'soi guong', 'truc doi xung']) {
+      await search(term);
+      expect(host.querySelector('#chuong-5 .chapter-lab')).not.toBeNull();
+      expect(host.querySelector('#chuong-4')).toBeNull();
+      expect(host.querySelector('[role="status"]')?.textContent).toContain('1 hoạt động thực hành');
+      expect(host.textContent).not.toContain('Chưa tìm thấy bài học');
+    }
+    await search('xuong sang tao');
+    expect(host.querySelector('[role="status"]')?.textContent).toContain('2 hoạt động thực hành');
+    expect(host.querySelectorAll('.chapter-lab')).toHaveLength(2);
+  });
+
   it('tìm không dấu, bỏ khoảng trắng thừa và không hiển thị học kì rỗng', async () => {
     await mountLearn();
     await search('  UOC   CHUNG  ');
