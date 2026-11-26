@@ -74,3 +74,40 @@ describe('Tự đánh giá cần hỗ trợ', () => {
     expect(host.textContent).toContain('Đã lưu tự đánh giá, nhưng chưa gửi được câu hỏi. Mất mạng');
   });
 });
+
+async function openObjectives(id: string) {
+  api.getSession.mockResolvedValue(null);
+  api.getLesson.mockResolvedValue({ ...lesson, id });
+  await act(async () => root.render(createElement(ToastProvider, null,
+    createElement(AuthProvider, null, createElement(MemoryRouter, {
+      initialEntries: [`/tu-hoc/${id}?muc=muc-tieu`], future: { v7_startTransition: true, v7_relativeSplatPath: true },
+    }, createElement(Routes, null, createElement(Route, { path: '/tu-hoc/:lessonId', element: createElement(LessonPage) })))))));
+}
+
+describe('Video mở đầu Chương I', () => {
+  it.each([1, 2, 3, 4, 5, 6, 7])('ghép đúng video Bài %i và cho khách chủ động phát', async (number) => {
+    await openObjectives(`t6-c1-b${number}`);
+    const video = host.querySelector('video')!;
+    expect(video).not.toBeNull();
+    expect(video.getAttribute('src')).toMatch(new RegExp(`/video/chuong-1/bai-${number}\\.mp4$`));
+    expect(video.getAttribute('poster')).toMatch(new RegExp(`/video/chuong-1/bai-${number}-poster\\.webp$`));
+    expect(video.getAttribute('aria-label')).toContain(`Bài ${number}:`);
+    expect(video.controls).toBe(true);
+    expect(video.autoplay).toBe(false);
+    expect(video.preload).toBe('none');
+    expect(host.querySelector('.lesson-opening-video a')?.getAttribute('href')).toBe(video.getAttribute('src'));
+  });
+
+  it.each(['t6-c1-on-tap', 't6-c2-b8'])('không ghép nhầm video vào %s', async (id) => {
+    await openObjectives(id);
+    expect(host.querySelector('video')).toBeNull();
+    expect(host.textContent).toContain('Yêu cầu cần đạt');
+  });
+
+  it('giữ liên kết mở video riêng khi trình duyệt báo lỗi phát', async () => {
+    await openObjectives('t6-c1-b1');
+    await act(async () => host.querySelector('video')!.dispatchEvent(new Event('error')));
+    expect(host.querySelector('[role="alert"]')?.textContent).toContain('Chưa phát được video');
+    expect(host.querySelector('.lesson-opening-video a')?.getAttribute('href')).toMatch(/bai-1\.mp4$/);
+  });
+});

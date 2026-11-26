@@ -12,6 +12,7 @@ import { TrialInvite } from '../components/TrialInvite';
 import { TRIAL_LESSON_ID, TRIAL_PRACTICE_SET, recordTrialLesson } from '../lib/trial';
 import { RobotTAssistant, type RobotMood } from '../components/RobotT';
 import { QuickQuizSection } from './QuickQuiz';
+import { LessonOpeningVideo } from '../components/LessonOpeningVideo';
 
 const SECTIONS: { key: LessonSectionKey; label: string; optional?: boolean }[] = [
   { key: 'muc-tieu', label: 'Mục tiêu bài học' },
@@ -135,7 +136,10 @@ function LessonView({ lesson, initial, quizId, nQuestions }: { lesson: Lesson; i
             {SECTIONS[idx].optional && <span className="tag tag-violet">Mở rộng · tự chọn</span>}
           </h2>
           <div className="content">
-            {current === 'muc-tieu' && <Objectives lesson={lesson} progress={progress} onSaved={setProgress} />}
+            {current === 'muc-tieu' && <>
+              <LessonOpeningVideo lessonId={lesson.id} title={lesson.title} />
+              <Objectives lesson={lesson} progress={progress} onSaved={setProgress} />
+            </>}
             {current === 'trong-tam' && <PartsView parts={parts.core} empty="Bài này chưa có kiến thức trọng tâm." />}
             {current === 'vi-du' && (
               <PartsView parts={parts.example} hideSolutions empty={lesson.kind === 'review' ? 'Bài ôn tập không có mục ví dụ riêng. Em chuyển sang Luyện tập để làm các bài tập của chương.' : 'Giáo viên chưa thêm ví dụ minh họa cho bài này.'} />
