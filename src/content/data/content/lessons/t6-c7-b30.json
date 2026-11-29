@@ -1,0 +1,872 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c7-b30",
+  "kind": "lesson",
+  "chapterId": "chuong-7",
+  "number": 30,
+  "title": "Làm tròn và ước lượng",
+  "kicker": "Toán 6 · Chương VII · Bài 30",
+  "chips": [
+   "Làm tròn số",
+   "Số thập phân âm",
+   "Ước lượng",
+   "Vận dụng"
+  ],
+  "source": "content-sources/chuong-7/T6-C7-B30.tex",
+  "parts": [
+   {
+    "title": "Làm tròn số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Làm tròn số thập phân",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn làm tròn một số thập phân dương đến một hàng nào đó, ta thực hiện:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Xác định hàng cần làm tròn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Xét chữ số ngay bên phải hàng làm tròn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nếu chữ số đó nhỏ hơn $5$ thì giữ nguyên chữ số ở hàng làm tròn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nếu chữ số đó lớn hơn hoặc bằng $5$ thì tăng chữ số ở hàng làm tròn thêm $1$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 0,1,2,3,4&:\\text{ Giữ nguyên}\\\\ 5,6,7,8,9&:\\text{ Tăng thêm }1 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu hàng làm tròn thuộc phần nguyên, thay các chữ số bên phải thuộc phần nguyên bằng $0$ và bỏ phần thập phân."
+           },
+           {
+            "t": "p",
+            "text": "Nếu hàng làm tròn thuộc phần thập phân, bỏ các chữ số bên phải hàng đó."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Minh họa",
+        "title": "Quy tắc làm tròn",
+        "children": [
+         {
+          "t": "p",
+          "text": "Làm tròn đến hàng đơn vị."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b30-h1"
+         },
+         {
+          "t": "subtitle",
+          "text": "Hai trường hợp"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Nhỏ hơn $5$",
+            "text": "$4{,}2\\approx4$"
+           },
+           {
+            "sym": "Từ $5$ trở lên",
+            "text": "$4{,}7\\approx5$"
+           },
+           {
+            "sym": "Đúng bằng $5$",
+            "text": "$4{,}5\\approx5$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Kí hiệu $\\approx$ đọc là “gần bằng” hoặc “xấp xỉ”."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Làm tròn đến các hàng khác nhau",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Kiến thức",
+      "title": "Xác định hàng làm tròn",
+      "children": [
+       {
+        "t": "p",
+        "text": "Xét số thập phân $376{,}584$."
+       },
+       {
+        "t": "figure",
+        "id": "t6-c7-b30-h2"
+       },
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Hàng làm tròn"
+          },
+          {
+           "text": "Chữ số quyết định"
+          },
+          {
+           "text": "Kết quả"
+          }
+         ],
+         [
+          {
+           "text": "Hàng trăm"
+          },
+          {
+           "text": "$7$"
+          },
+          {
+           "text": "$400$"
+          }
+         ],
+         [
+          {
+           "text": "Hàng chục"
+          },
+          {
+           "text": "$6$"
+          },
+          {
+           "text": "$380$"
+          }
+         ],
+         [
+          {
+           "text": "Hàng đơn vị"
+          },
+          {
+           "text": "$5$"
+          },
+          {
+           "text": "$377$"
+          }
+         ],
+         [
+          {
+           "text": "Hàng phần mười"
+          },
+          {
+           "text": "$8$"
+          },
+          {
+           "text": "$376{,}6$"
+          }
+         ],
+         [
+          {
+           "text": "Hàng phần trăm"
+          },
+          {
+           "text": "$4$"
+          },
+          {
+           "text": "$376{,}58$"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "hint",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chữ số thập phân thứ nhất thuộc hàng phần mười; chữ số thập phân thứ hai thuộc hàng phần trăm."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các trường hợp cần chú ý",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Làm tròn số tự nhiên",
+        "children": [
+         {
+          "t": "p",
+          "text": "Áp dụng quy tắc làm tròn tương tự đối với số tự nhiên."
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Hàng chục",
+            "text": "$127\\approx130$"
+           },
+           {
+            "sym": "Hàng trăm",
+            "text": "$1248\\approx1200$"
+           },
+           {
+            "sym": "Hàng nghìn",
+            "text": "$3785\\approx4000$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Thay các chữ số bên phải hàng làm tròn bằng chữ số $0$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Lưu ý",
+        "title": "Trường hợp có nhớ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu chữ số ở hàng làm tròn là $9$ và cần tăng thêm $1$ thì thực hiện nhớ sang hàng bên trái."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Làm tròn đến hàng phần mười:"
+           },
+           {
+            "t": "p",
+            "text": "$7{,}96\\approx8{,}0$."
+           },
+           {
+            "t": "p",
+            "text": "Làm tròn đến hàng phần trăm:"
+           },
+           {
+            "t": "p",
+            "text": "$2{,}995\\approx3{,}00$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Giữ số chữ số thập phân phù hợp với hàng làm tròn được yêu cầu."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Làm tròn số thập phân âm",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Làm tròn số âm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn làm tròn một số thập phân âm, ta thực hiện:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Tìm số đối của số thập phân âm."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Làm tròn số đối đó theo hàng yêu cầu."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đặt dấu trừ trước kết quả nếu kết quả khác $0$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Làm tròn $-12{,}768$ đến hàng phần trăm."
+         },
+         {
+          "t": "math",
+          "tex": "12{,}768\\approx12{,}77."
+         },
+         {
+          "t": "p",
+          "text": "Do đó:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-12{,}768\\approx-12{,}77$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Các trường hợp thường gặp",
+        "children": [
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Số ban đầu"
+            },
+            {
+             "text": "Hàng làm tròn"
+            },
+            {
+             "text": "Kết quả"
+            }
+           ],
+           [
+            {
+             "text": "$-8{,}3$"
+            },
+            {
+             "text": "Đơn vị"
+            },
+            {
+             "text": "$-8$"
+            }
+           ],
+           [
+            {
+             "text": "$-8{,}5$"
+            },
+            {
+             "text": "Đơn vị"
+            },
+            {
+             "text": "$-9$"
+            }
+           ],
+           [
+            {
+             "text": "$-3{,}26$"
+            },
+            {
+             "text": "Phần mười"
+            },
+            {
+             "text": "$-3{,}3$"
+            }
+           ],
+           [
+            {
+             "text": "$-5{,}243$"
+            },
+            {
+             "text": "Phần trăm"
+            },
+            {
+             "text": "$-5{,}24$"
+            }
+           ],
+           [
+            {
+             "text": "$-0{,}32$"
+            },
+            {
+             "text": "Đơn vị"
+            },
+            {
+             "text": "$0$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Không làm tròn số âm bằng cách tùy ý tăng hoặc giảm giá trị của số."
+           },
+           {
+            "t": "p",
+            "text": "Hãy làm tròn số đối trước rồi đặt lại dấu."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ước lượng kết quả phép tính",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Phương pháp",
+      "title": "Ước lượng bằng cách làm tròn",
+      "children": [
+       {
+        "t": "p",
+        "text": "Ước lượng giúp xác định nhanh giá trị gần đúng của kết quả một phép tính."
+       },
+       {
+        "t": "list",
+        "items": [
+         [
+          {
+           "t": "p",
+           "text": "Làm tròn các số trong phép tính đến hàng thích hợp hoặc hàng được yêu cầu."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Thực hiện tính nhẩm với các số vừa làm tròn."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Sử dụng kết quả để dự đoán hoặc kiểm tra tính hợp lí của phép tính."
+          }
+         ]
+        ]
+       },
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Phép tính"
+          },
+          {
+           "text": "Sau khi làm tròn"
+          },
+          {
+           "text": "Ước lượng"
+          }
+         ],
+         [
+          {
+           "text": "$12{,}8+9{,}2$"
+          },
+          {
+           "text": "$13+9$"
+          },
+          {
+           "text": "$22$"
+          }
+         ],
+         [
+          {
+           "text": "$28{,}7-11{,}2$"
+          },
+          {
+           "text": "$29-11$"
+          },
+          {
+           "text": "$18$"
+          }
+         ],
+         [
+          {
+           "text": "$19{,}8\\cdot5{,}1$"
+          },
+          {
+           "text": "$20\\cdot5$"
+          },
+          {
+           "text": "$100$"
+          }
+         ],
+         [
+          {
+           "text": "$81{,}2:9{,}8$"
+          },
+          {
+           "text": "$81:10$"
+          },
+          {
+           "text": "$8{,}1$"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "hint",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trong bảng trên, các số được làm tròn đến hàng đơn vị trước khi tính."
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "highlight",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi ước lượng phép chia, không được làm tròn số chia thành $0$. Kết quả ước lượng không nhất thiết bằng kết quả chính xác."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vận dụng vào thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Tính rồi làm tròn",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một mảnh vườn hình chữ nhật có chiều dài $12{,}36$ m và chiều rộng $7{,}42$ m."
+         },
+         {
+          "t": "p",
+          "text": "Tính chu vi và làm tròn kết quả đến hàng phần mười."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b30-h3"
+         },
+         {
+          "t": "p",
+          "text": "Chu vi mảnh vườn là:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      P&=2\\cdot(12{,}36+7{,}42)\\\\\n       &=2\\cdot19{,}78\\\\\n       &=39{,}56\\text{ (m)}.\n    \\end{aligned}"
+         },
+         {
+          "t": "p",
+          "text": "Làm tròn đến hàng phần mười:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$P\\approx39{,}6\\text{ m}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Ước lượng chi phí",
+        "children": [
+         {
+          "t": "p",
+          "text": "Mai muốn mua ba món đồ dùng học tập có giá lần lượt như sau:"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Đồ dùng"
+            },
+            {
+             "text": "Giá (nghìn đồng)"
+            }
+           ],
+           [
+            {
+             "text": "Vở"
+            },
+            {
+             "text": "$18{,}5$"
+            }
+           ],
+           [
+            {
+             "text": "Hộp bút"
+            },
+            {
+             "text": "$32{,}4$"
+            }
+           ],
+           [
+            {
+             "text": "Thước"
+            },
+            {
+             "text": "$9{,}8$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ước lượng tổng chi phí bằng cách làm tròn giá từng món đến hàng chục nghìn đồng."
+         },
+         {
+          "t": "subtitle",
+          "text": "Bước 1. Làm tròn"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      18{,}5&\\approx20\\\\\n      32{,}4&\\approx30\\\\\n      9{,}8&\\approx10.\n    \\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Bước 2. Tính nhẩm"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$20+30+10=60$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Tổng chi phí ước lượng khoảng $60\\,000$ đồng."
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu cần biết chính xác số tiền phải trả, phải tính theo giá thực tế của từng món."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Quy tắc làm tròn",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0,1,2,3,4$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Giữ nguyên chữ số ở hàng làm tròn."
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$5,6,7,8,9$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Tăng thêm $1$."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Làm tròn số âm",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-3{,}67\\approx-3{,}7$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Làm tròn số đối rồi thêm dấu trừ nếu kết quả khác $0$."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Ước lượng",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$9{,}8\\cdot4{,}1\\approx40$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Làm tròn các số trước, tính nhẩm sau."
+         },
+         {
+          "t": "p",
+          "text": "Chọn hàng làm tròn phù hợp."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Phân biệt",
+        "text": "Làm tròn kết quả: tính trước, làm tròn sau. Ước lượng kết quả: làm tròn các số trước, tính nhẩm sau."
+       },
+       {
+        "label": "Tránh nhầm",
+        "text": "Chỉ xét chữ số ngay bên phải hàng làm tròn; không làm tròn liên tiếp qua nhiều hàng. Ví dụ: làm tròn trực tiếp $3{,}449$ đến hàng phần mười được $3{,}4$."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Làm tròn số đến hàng cho trước, kể cả số thập phân âm.\n\nƯớc lượng kết quả phép tính và lựa chọn mức làm tròn phù hợp trong thực tế.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

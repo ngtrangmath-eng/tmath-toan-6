@@ -1,0 +1,740 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c6-b27",
+  "kind": "lesson",
+  "chapterId": "chuong-6",
+  "number": 27,
+  "title": "Hai bài toán về phân số",
+  "kicker": "Toán 6 · Chương VI · Bài 27",
+  "chips": [
+   "Tìm giá trị phân số",
+   "Tìm số ban đầu",
+   "Sơ đồ đoạn thẳng",
+   "Vận dụng"
+  ],
+  "source": "content-sources/chuong-6/T6-C6-B27.tex",
+  "parts": [
+   {
+    "title": "Tìm giá trị phân số của một số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Tìm giá trị phân số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn tìm $\\dfrac{m}{n}$ của một số $a$ cho trước, ta tính:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$b=a\\cdot\\dfrac{m}{n}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "$m,n\\in\\mathbb{N}$; $m,n\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$a$",
+            "text": "Số cho trước."
+           },
+           {
+            "sym": "$\\dfrac{m}{n}$",
+            "text": "Phân số đã biết."
+           },
+           {
+            "sym": "$b$",
+            "text": "Giá trị phân số cần tìm."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Các bước thực hiện"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Xác định số cho trước."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Xác định phân số tương ứng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Lấy số cho trước nhân với phân số."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ: Tìm $\\dfrac{3}{5}$ của $40$."
+           },
+           {
+            "t": "p",
+            "text": "$40\\cdot\\dfrac{3}{5}=24$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Minh họa",
+        "title": "Sơ đồ đoạn thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm $\\dfrac{3}{5}$ của $40$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c6-b27-h1"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Chia $40$ thành $5$ phần bằng nhau."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Mỗi phần có giá trị $40:5=8$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Lấy $3$ phần: $8\\cdot3=24$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$40\\cdot\\dfrac{3}{5}=24$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "\\textbf{Ghi nhớ:} Biết số ban đầu, tìm giá trị một phần của số đó thì thực hiện phép nhân."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán tìm giá trị phân số",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Tính phần đã sử dụng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một cửa hàng có $120$ kg cam. Buổi sáng bán được $\\dfrac{3}{8}$ số cam."
+         },
+         {
+          "t": "p",
+          "text": "Hỏi cửa hàng đã bán bao nhiêu ki-lô-gam cam?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Phân tích"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Ban đầu",
+            "text": "$120$ kg."
+           },
+           {
+            "sym": "Đã bán",
+            "text": "$\\dfrac{3}{8}$ số cam."
+           },
+           {
+            "sym": "Cần tìm",
+            "text": "Số cam đã bán."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Bài giải"
+         },
+         {
+          "t": "p",
+          "text": "Số cam cửa hàng đã bán là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$120\\cdot\\dfrac{3}{8}=45\\text{ (kg)}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $45$ kg cam."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tính phần còn lại",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một bạn có $200\\,000$ đồng, đã tiêu hết $\\dfrac{2}{5}$ số tiền."
+         },
+         {
+          "t": "p",
+          "text": "Hỏi bạn đó còn lại bao nhiêu tiền?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách 1. Tìm số tiền đã tiêu"
+         },
+         {
+          "t": "p",
+          "text": "Số tiền đã tiêu là:"
+         },
+         {
+          "t": "math",
+          "tex": "200\\,000\\cdot\\dfrac{2}{5}=80\\,000"
+         },
+         {
+          "t": "p",
+          "text": "Số tiền còn lại là:"
+         },
+         {
+          "t": "math",
+          "tex": "200\\,000-80\\,000=120\\,000."
+         },
+         {
+          "t": "subtitle",
+          "text": "Cách 2. Tìm phân số còn lại"
+         },
+         {
+          "t": "p",
+          "text": "Phân số chỉ số tiền còn lại là:"
+         },
+         {
+          "t": "math",
+          "tex": "1-\\dfrac{2}{5}=\\dfrac{3}{5}."
+         },
+         {
+          "t": "p",
+          "text": "Số tiền còn lại là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$200\\,000\\cdot\\dfrac{3}{5}=120\\,000$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $120\\,000$ đồng."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Phần còn lại",
+        "text": "Nếu đã sử dụng $\\dfrac{m}{n}$ của một số thì phần còn lại chiếm $1-\\dfrac{m}{n}$ của số đó, với $0<m\\le n$."
+       },
+       {
+        "label": "Hỗn số dương",
+        "text": "Nếu phân số được cho dưới dạng hỗn số dương, hãy đổi về phân số trước khi tính."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tìm một số biết giá trị phân số của nó",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Tìm số ban đầu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn tìm một số biết $\\dfrac{m}{n}$ của số đó bằng $b$, ta tính:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b:\\dfrac{m}{n}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "$m,n\\in\\mathbb{N}$; $m,n\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Đổi phép chia thành phép nhân"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b\\cdot\\dfrac{n}{m}$"
+           }
+          ]
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "$b$",
+            "text": "Giá trị phân số đã biết."
+           },
+           {
+            "sym": "$\\dfrac{m}{n}$",
+            "text": "Phân số tương ứng."
+           },
+           {
+            "sym": "$a$",
+            "text": "Số ban đầu cần tìm."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ: Tìm một số biết $\\dfrac{3}{4}$ của số đó bằng $18$."
+           },
+           {
+            "t": "p",
+            "text": "$18:\\dfrac{3}{4}=18\\cdot\\dfrac{4}{3}=24$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Minh họa",
+        "title": "Sơ đồ đoạn thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tìm một số biết $\\dfrac{3}{4}$ của số đó bằng $18$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c6-b27-h2"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$3$ phần có giá trị bằng $18$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Một phần có giá trị $18:3=6$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Cả $4$ phần có giá trị $6\\cdot4=24$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$18:\\dfrac{3}{4}=24$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "\\textbf{Ghi nhớ:} Biết giá trị một phần, tìm số ban đầu thì thực hiện phép chia cho phân số tương ứng."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán tìm số ban đầu",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Biết giá trị một phần",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một lớp có $18$ học sinh nữ, chiếm $\\dfrac{3}{7}$ số học sinh cả lớp."
+         },
+         {
+          "t": "p",
+          "text": "Hỏi lớp đó có bao nhiêu học sinh?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Phân tích"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Đã biết",
+            "text": "$18$ học sinh nữ."
+           },
+           {
+            "sym": "Tương ứng",
+            "text": "$\\dfrac{3}{7}$ số học sinh."
+           },
+           {
+            "sym": "Cần tìm",
+            "text": "Số học sinh cả lớp."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Bài giải"
+         },
+         {
+          "t": "p",
+          "text": "Số học sinh của lớp là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 18:\\dfrac{3}{7} &=18\\cdot\\dfrac{7}{3}\\\\ &=42. \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $42$ học sinh."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Biết giá trị phần còn lại",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một người đã đi được $\\dfrac{5}{8}$ quãng đường và còn phải đi $12$ km."
+         },
+         {
+          "t": "p",
+          "text": "Hỏi cả quãng đường dài bao nhiêu ki-lô-mét?"
+         },
+         {
+          "t": "subtitle",
+          "text": "Bước 1. Tìm phân số còn lại"
+         },
+         {
+          "t": "p",
+          "text": "Phần quãng đường chưa đi chiếm:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$1-\\dfrac{5}{8}=\\dfrac{3}{8}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Bước 2. Tìm cả quãng đường"
+         },
+         {
+          "t": "p",
+          "text": "Độ dài cả quãng đường là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 12:\\dfrac{3}{8} &=12\\cdot\\dfrac{8}{3}\\\\ &=32\\text{ (km)}. \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $32$ km."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phân biệt hai bài toán về phân số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Tổng hợp",
+      "title": "Nhận dạng và lựa chọn phép tính",
+      "children": [
+       {
+        "t": "figure",
+        "id": "t6-c6-b27-h3"
+       },
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Biết số ban đầu",
+          "children": [
+           {
+            "t": "p",
+            "text": "$b=a\\cdot\\dfrac{m}{n}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Biết giá trị phân số",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b:\\dfrac{m}{n}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "list",
+        "items": [
+         [
+          {
+           "t": "p",
+           "text": "Tìm một phần: dùng phép nhân."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Tìm số ban đầu: dùng phép chia."
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Biết toàn bộ",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\cdot\\dfrac{m}{n}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Biết số ban đầu, tìm giá trị phân số của số đó."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Biết một phần",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$b:\\dfrac{m}{n}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Biết giá trị phân số, tìm lại số ban đầu."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Tìm phần còn lại",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$1-\\dfrac{m}{n}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Tìm đúng phân số chỉ phần còn lại trước khi nhân hoặc chia."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Tránh nhầm",
+        "text": "Không lựa chọn phép tính chỉ dựa vào từ “của”. Cần xác định đề bài cho số ban đầu hay cho giá trị phân số."
+       },
+       {
+        "label": "Kiểm tra",
+        "text": "Xác định đúng đại lượng tương ứng với phân số, rút gọn kết quả và ghi đầy đủ đơn vị."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Tìm giá trị phân số của một số và tìm một số biết giá trị phân số của nó.\n\nPhân biệt hai dạng toán, đọc sơ đồ đoạn thẳng và lựa chọn phép tính phù hợp trong bài toán thực tế.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

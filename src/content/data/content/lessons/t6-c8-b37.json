@@ -1,0 +1,549 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c8-b37",
+  "kind": "lesson",
+  "chapterId": "chuong-8",
+  "number": 37,
+  "title": "Số đo góc",
+  "kicker": "Toán 6 · Chương VIII · Bài 37",
+  "chips": [
+   "Số đo góc",
+   "Đo góc",
+   "Vẽ góc",
+   "So sánh góc",
+   "Các góc đặc biệt"
+  ],
+  "source": "content-sources/chuong-8/T6-C8-B37.tex",
+  "parts": [
+   {
+    "title": "Số đo góc và cách đo góc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Kiến thức",
+        "title": "Số đo của một góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Mỗi góc có một số đo. Đơn vị đo góc thường dùng là độ, kí hiệu là $^\\circ$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b37-h1"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\widehat{xOy}=60^\\circ$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Số đo của góc bẹt bằng $180^\\circ$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số đo mỗi góc không vượt quá $180^\\circ$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Dụng cụ đo góc là thước đo góc."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Thực hành",
+        "title": "Cách đo một góc",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Đặt tâm thước trùng với đỉnh góc."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đặt một cạnh của góc đi qua vạch $0^\\circ$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đọc số đo tại vạch mà cạnh còn lại đi qua, trên đúng hàng số."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b37-h2"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\widehat{xOy}=60^\\circ$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đọc hàng số bắt đầu từ vạch $0^\\circ$ ứng với cạnh $Ox$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vẽ góc có số đo cho trước",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Thực hành",
+      "title": "Vẽ góc có số đo 120 độ",
+      "children": [
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Các bước thực hiện",
+          "children": [
+           {
+            "t": "list",
+            "items": [
+             [
+              {
+               "t": "p",
+               "text": "Vẽ tia $Ox$."
+              }
+             ],
+             [
+              {
+               "t": "p",
+               "text": "Đặt tâm thước tại $O$, vạch $0^\\circ$ nằm trên tia $Ox$."
+              }
+             ],
+             [
+              {
+               "t": "p",
+               "text": "Đánh dấu điểm $M$ tại vạch $120^\\circ$."
+              }
+             ],
+             [
+              {
+               "t": "p",
+               "text": "Vẽ tia $Oy$ đi qua $M$."
+              }
+             ]
+            ]
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Hình minh họa",
+          "children": [
+           {
+            "t": "figure",
+            "id": "t6-c8-b37-h3"
+           },
+           {
+            "t": "p",
+            "text": "$\\widehat{xOy}=120^\\circ$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Đặt thước",
+        "text": "Tâm thước phải trùng với đỉnh góc; một cạnh phải đi qua vạch $0^\\circ$."
+       },
+       {
+        "label": "Đọc số đo",
+        "text": "Không nhầm hai hàng số trên thước. Ước lượng độ mở của góc trước khi đọc kết quả."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "So sánh hai góc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "So sánh góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hai góc được so sánh dựa vào số đo của chúng."
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Bằng nhau",
+            "text": "Hai góc có cùng số đo."
+           },
+           {
+            "sym": "Lớn hơn",
+            "text": "Góc có số đo lớn hơn."
+           },
+           {
+            "sym": "Nhỏ hơn",
+            "text": "Góc có số đo nhỏ hơn."
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b37-h4"
+         },
+         {
+          "t": "p",
+          "text": "Vì $40^\\circ<70^\\circ$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\widehat{A}<\\widehat{B}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Sắp xếp các góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho số đo bốn góc như sau:"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Góc"
+            },
+            {
+             "text": "Số đo"
+            }
+           ],
+           [
+            {
+             "text": "$\\widehat{A}$"
+            },
+            {
+             "text": "$125^\\circ$"
+            }
+           ],
+           [
+            {
+             "text": "$\\widehat{B}$"
+            },
+            {
+             "text": "$45^\\circ$"
+            }
+           ],
+           [
+            {
+             "text": "$\\widehat{C}$"
+            },
+            {
+             "text": "$90^\\circ$"
+            }
+           ],
+           [
+            {
+             "text": "$\\widehat{D}$"
+            },
+            {
+             "text": "$45^\\circ$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Vì $45^\\circ<90^\\circ<125^\\circ$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\widehat{B}=\\widehat{D} <\\widehat{C}<\\widehat{A}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Góc không phụ thuộc vào độ dài phần cạnh được vẽ mà phụ thuộc vào độ mở giữa hai cạnh."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các góc đặc biệt",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Góc nhọn",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b37-h5"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$0^\\circ<\\widehat{O}<90^\\circ$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ví dụ: $30^\\circ$, $45^\\circ$, $60^\\circ$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Góc vuông",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b37-h6"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\widehat{O}=90^\\circ$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Có thể dùng êke để nhận biết góc vuông."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Góc tù",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b37-h7"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$90^\\circ<\\widehat{O}<180^\\circ$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ví dụ: $100^\\circ$, $120^\\circ$, $150^\\circ$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Góc bẹt",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b37-h8"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\widehat{O}=180^\\circ$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Hai cạnh của góc bẹt là hai tia đối nhau."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nhận biết góc trong thực tế",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Thực hành",
+        "title": "Kiểm tra góc vuông bằng êke",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b37-h9"
+         },
+         {
+          "t": "p",
+          "text": "Đặt đỉnh góc vuông của êke trùng với đỉnh $O$."
+         },
+         {
+          "t": "p",
+          "text": "Nếu hai cạnh góc vuông của êke lần lượt nằm trên hai cạnh của góc $xOy$ thì góc đó là góc vuông."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Góc tạo bởi hai kim đồng hồ",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b37-h10"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Lúc 3 giờ",
+            "text": "Hai kim tạo thành góc vuông $90^\\circ$."
+           },
+           {
+            "sym": "Lúc 6 giờ",
+            "text": "Hai kim tạo thành góc bẹt $180^\\circ$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Ghi nhớ",
+        "text": "Góc nhọn nhỏ hơn góc vuông; góc tù lớn hơn góc vuông nhưng nhỏ hơn góc bẹt."
+       },
+       {
+        "label": "Phân loại",
+        "text": "Dựa vào số đo góc, không dựa vào độ dài phần cạnh được vẽ."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Đo, vẽ góc có số đo cho trước và so sánh hai góc.\n\nPhân biệt các góc đặc biệt và nhận biết góc trong các tình huống thực tế.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

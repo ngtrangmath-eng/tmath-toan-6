@@ -1,0 +1,400 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C7B30, 6-C7
+% MyTeX-AutoTags: 6-C7B30, 6-C7
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 30 – Làm tròn và ước lượng.
+% Thiết kế một tờ ôn tập gồm hai trang A4.
+% Không sử dụng kiến thức về độ chính xác và sai số.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Làm tròn số, Số thập phân âm, Ước lượng, Vận dụng}]
+{Toán 6 · Chương VII · Bài 30}
+{Làm tròn và ước lượng}
+
+\mtxsection{Làm tròn số}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Làm tròn số thập phân}
+
+  Muốn làm tròn một số thập phân dương đến một hàng nào đó, ta thực hiện:
+
+  \begin{mtxlist}
+    \item Xác định hàng cần làm tròn.
+    \item Xét chữ số ngay bên phải hàng làm tròn.
+    \item Nếu chữ số đó nhỏ hơn $5$ thì giữ nguyên chữ số ở hàng làm tròn.
+    \item Nếu chữ số đó lớn hơn hoặc bằng $5$ thì tăng chữ số ở hàng làm tròn thêm $1$.
+  \end{mtxlist}
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      0,1,2,3,4&:\text{ Giữ nguyên}\\
+      5,6,7,8,9&:\text{ Tăng thêm }1
+    \end{aligned}$
+  \end{mtxfbox}
+
+  \begin{mtxhl}
+    Nếu hàng làm tròn thuộc phần nguyên, thay các chữ số bên phải thuộc phần nguyên bằng $0$ và bỏ phần thập phân.
+
+    Nếu hàng làm tròn thuộc phần thập phân, bỏ các chữ số bên phải hàng đó.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Minh họa}{Quy tắc làm tròn}
+
+  Làm tròn đến hàng đơn vị.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize,x=0.49cm]
+    \draw[mtxaxis,-{Stealth},thick]
+      (-0.5,0)--(10.7,0);
+
+    \foreach \i in {0,...,10}{
+      \draw[mtxaxis] (\i,-0.1)--(\i,0.1);
+    }
+
+    \node[below] at (0,-0.12) {$4$};
+    \node[below] at (5,-0.12) {$4{,}5$};
+    \node[below] at (10,-0.12) {$5$};
+
+    \fill[mtxmau] (2,0) circle (2pt);
+    \fill[mtxcam] (7,0) circle (2pt);
+
+    \node[above,mtxmau] at (2,0.1) {$4{,}2$};
+    \node[above,mtxcam] at (7,0.1) {$4{,}7$};
+
+    \draw[mtxmau,-{Stealth},thick]
+      (2,0.8) to[bend right=25] (0,0.2);
+
+    \draw[mtxcam,-{Stealth},thick]
+      (7,0.8) to[bend left=25] (10,0.2);
+
+    \draw[mtxmuted,dashed] (5,0.15)--(5,1.15);
+
+    \node[mtxmau] at (2,-1) {$4{,}2\approx4$};
+    \node[mtxcam] at (8,-1) {$4{,}7\approx5$};
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxsubtitle{Hai trường hợp}
+
+  \begin{mtxprops}
+    \mtxprop{Nhỏ hơn $5$}{$4{,}2\approx4$}
+    \mtxprop{Từ $5$ trở lên}{$4{,}7\approx5$}
+    \mtxprop{Đúng bằng $5$}{$4{,}5\approx5$}
+  \end{mtxprops}
+
+  \begin{mtxhl}
+    Kí hiệu $\approx$ đọc là “gần bằng” hoặc “xấp xỉ”.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Làm tròn đến các hàng khác nhau}
+
+\begin{mtxcard}
+  \mtxhead{Kiến thức}{Xác định hàng làm tròn}
+
+  Xét số thập phân $376{,}584$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize,x=1.45cm]
+    \foreach \x/\digit/\lab in {
+      0/3/Trăm,
+      1/7/Chục,
+      2/6/Đơn vị,
+      3/5/Phần mười,
+      4/8/Phần trăm,
+      5/4/Phần nghìn
+    }{
+      \node[draw=mtxmau,fill=mtxmaunhat,
+        rounded corners=2pt,
+        minimum width=0.95cm,
+        minimum height=0.85cm]
+        at (\x,0) {$\digit$};
+
+      \node[mtxaxis] at (\x,0.85) {\lab};
+    }
+
+    \node[mtxaxis] at (2.5,-0.1) {$,$};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (-0.33,-0.55)--(2.33,-0.55)
+      node[midway,below=6pt] {Phần nguyên};
+
+    \draw[mtxcam,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (2.67,-0.55)--(5.33,-0.55)
+      node[midway,below=6pt] {Phần thập phân};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxbang}{3}
+    Hàng làm tròn & Chữ số quyết định & Kết quả\\ \hline
+    Hàng trăm & $7$ & $400$\\ \hline
+    Hàng chục & $6$ & $380$\\ \hline
+    Hàng đơn vị & $5$ & $377$\\ \hline
+    Hàng phần mười & $8$ & $376{,}6$\\ \hline
+    Hàng phần trăm & $4$ & $376{,}58$\\ \hline
+  \end{mtxbang}
+
+  \mtxhint{Chữ số thập phân thứ nhất thuộc hàng phần mười; chữ số thập phân thứ hai thuộc hàng phần trăm.}
+\end{mtxcard}
+
+\mtxsection{Các trường hợp cần chú ý}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Làm tròn số tự nhiên}
+
+  Áp dụng quy tắc làm tròn tương tự đối với số tự nhiên.
+
+  \begin{mtxprops}
+    \mtxprop{Hàng chục}{$127\approx130$}
+    \mtxprop{Hàng trăm}{$1248\approx1200$}
+    \mtxprop{Hàng nghìn}{$3785\approx4000$}
+  \end{mtxprops}
+
+  \mtxhint{Thay các chữ số bên phải hàng làm tròn bằng chữ số $0$.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Lưu ý}{Trường hợp có nhớ}
+
+  Nếu chữ số ở hàng làm tròn là $9$ và cần tăng thêm $1$ thì thực hiện nhớ sang hàng bên trái.
+
+  \begin{mtxhl}
+    Làm tròn đến hàng phần mười:
+
+    $7{,}96\approx8{,}0$.
+
+    Làm tròn đến hàng phần trăm:
+
+    $2{,}995\approx3{,}00$.
+  \end{mtxhl}
+
+  \mtxhint{Giữ số chữ số thập phân phù hợp với hàng làm tròn được yêu cầu.}
+\end{mtxcard}
+\end{mtxraster}
+
+\newpage
+
+\mtxsection{Làm tròn số thập phân âm}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Làm tròn số âm}
+
+  Muốn làm tròn một số thập phân âm, ta thực hiện:
+
+  \begin{mtxlist}
+    \item Tìm số đối của số thập phân âm.
+    \item Làm tròn số đối đó theo hàng yêu cầu.
+    \item Đặt dấu trừ trước kết quả nếu kết quả khác $0$.
+  \end{mtxlist}
+
+  \mtxsubtitle{Ví dụ}
+
+  Làm tròn $-12{,}768$ đến hàng phần trăm.
+
+  \[
+    12{,}768\approx12{,}77.
+  \]
+
+  Do đó:
+
+  \begin{mtxfbox}
+    $-12{,}768\approx-12{,}77$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Ví dụ}{Các trường hợp thường gặp}
+
+  \begin{mtxbang}{3}
+    Số ban đầu & Hàng làm tròn & Kết quả\\ \hline
+    $-8{,}3$ & Đơn vị & $-8$\\ \hline
+    $-8{,}5$ & Đơn vị & $-9$\\ \hline
+    $-3{,}26$ & Phần mười & $-3{,}3$\\ \hline
+    $-5{,}243$ & Phần trăm & $-5{,}24$\\ \hline
+    $-0{,}32$ & Đơn vị & $0$\\ \hline
+  \end{mtxbang}
+
+  \begin{mtxhl}
+    Không làm tròn số âm bằng cách tùy ý tăng hoặc giảm giá trị của số.
+
+    Hãy làm tròn số đối trước rồi đặt lại dấu.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Ước lượng kết quả phép tính}
+
+\begin{mtxcard}
+  \mtxhead{Phương pháp}{Ước lượng bằng cách làm tròn}
+
+  Ước lượng giúp xác định nhanh giá trị gần đúng của kết quả một phép tính.
+
+  \begin{mtxlist}
+    \item Làm tròn các số trong phép tính đến hàng thích hợp hoặc hàng được yêu cầu.
+    \item Thực hiện tính nhẩm với các số vừa làm tròn.
+    \item Sử dụng kết quả để dự đoán hoặc kiểm tra tính hợp lí của phép tính.
+  \end{mtxlist}
+
+  \begin{mtxbang}{3}
+    Phép tính & Sau khi làm tròn & Ước lượng\\ \hline
+    $12{,}8+9{,}2$ & $13+9$ & $22$\\ \hline
+    $28{,}7-11{,}2$ & $29-11$ & $18$\\ \hline
+    $19{,}8\cdot5{,}1$ & $20\cdot5$ & $100$\\ \hline
+    $81{,}2:9{,}8$ & $81:10$ & $8{,}1$\\ \hline
+  \end{mtxbang}
+
+  \mtxhint{Trong bảng trên, các số được làm tròn đến hàng đơn vị trước khi tính.}
+
+  \begin{mtxhl}
+    Khi ước lượng phép chia, không được làm tròn số chia thành $0$.
+    Kết quả ước lượng không nhất thiết bằng kết quả chính xác.
+  \end{mtxhl}
+\end{mtxcard}
+
+\mtxsection{Vận dụng vào thực tế}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Tính rồi làm tròn}
+
+  Một mảnh vườn hình chữ nhật có chiều dài $12{,}36$ m và chiều rộng $7{,}42$ m.
+
+  Tính chu vi và làm tròn kết quả đến hàng phần mười.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat] (0,0) rectangle (3.6,2.161);
+    \draw[mtxmau,thick] (0,0) rectangle (3.6,2.161);
+
+    \foreach \x in {0.6,1.2,1.8,2.4,3}{
+      \draw[mtxmuted,dashed]
+        (\x,0.25)--(\x,1.911);
+    }
+
+    \node[mtxaxis,below] at (1.8,0)
+      {$12{,}36$ m};
+
+    \node[mtxaxis,right] at (3.6,1.08)
+      {$7{,}42$ m};
+  \end{tikzpicture}
+  \end{center}
+
+  Chu vi mảnh vườn là:
+
+  \[
+    \begin{aligned}
+      P&=2\cdot(12{,}36+7{,}42)\\
+       &=2\cdot19{,}78\\
+       &=39{,}56\text{ (m)}.
+    \end{aligned}
+  \]
+
+  Làm tròn đến hàng phần mười:
+
+  \begin{mtxfbox}
+    $P\approx39{,}6\text{ m}$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Ước lượng chi phí}
+
+  Mai muốn mua ba món đồ dùng học tập có giá lần lượt như sau:
+
+  \begin{mtxbang}{2}
+    Đồ dùng & Giá (nghìn đồng)\\ \hline
+    Vở & $18{,}5$\\ \hline
+    Hộp bút & $32{,}4$\\ \hline
+    Thước & $9{,}8$\\ \hline
+  \end{mtxbang}
+
+  Ước lượng tổng chi phí bằng cách làm tròn giá từng món đến hàng chục nghìn đồng.
+
+  \mtxsubtitle{Bước 1. Làm tròn}
+
+  \[
+    \begin{aligned}
+      18{,}5&\approx20\\
+      32{,}4&\approx30\\
+      9{,}8&\approx10.
+    \end{aligned}
+  \]
+
+  \mtxsubtitle{Bước 2. Tính nhẩm}
+
+  \begin{mtxfbox}
+    $20+30+10=60$
+  \end{mtxfbox}
+
+  Tổng chi phí ước lượng khoảng $60\,000$ đồng.
+
+  \mtxhint{Nếu cần biết chính xác số tiền phải trả, phải tính theo giá thực tế của từng món.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Ghi nhớ nhanh}
+
+\begin{mtxraster}[3]
+\begin{mtxtip}[$5$]{Quy tắc làm tròn}
+
+  \begin{mtxgray}
+    $0,1,2,3,4$
+  \end{mtxgray}
+
+  Giữ nguyên chữ số ở hàng làm tròn.
+
+  \begin{mtxgray}
+    $5,6,7,8,9$
+  \end{mtxgray}
+
+  Tăng thêm $1$.
+\end{mtxtip}
+
+\begin{mtxtip}[$-$]{Làm tròn số âm}
+
+  \begin{mtxgray}
+    $-3{,}67\approx-3{,}7$
+  \end{mtxgray}
+
+  Làm tròn số đối rồi thêm dấu trừ nếu kết quả khác $0$.
+\end{mtxtip}
+
+\begin{mtxtip}[$\approx$]{Ước lượng}
+
+  \begin{mtxgray}
+    $9{,}8\cdot4{,}1\approx40$
+  \end{mtxgray}
+
+  Làm tròn các số trước, tính nhẩm sau.
+
+  Chọn hàng làm tròn phù hợp.
+\end{mtxtip}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Phân biệt}{Làm tròn kết quả: tính trước, làm tròn sau. Ước lượng kết quả: làm tròn các số trước, tính nhẩm sau.}
+  \mtxnoteitem{Tránh nhầm}{Chỉ xét chữ số ngay bên phải hàng làm tròn; không làm tròn liên tiếp qua nhiều hàng. Ví dụ: làm tròn trực tiếp $3{,}449$ đến hàng phần mười được $3{,}4$.}
+\end{mtxnote}
+
+\end{document}

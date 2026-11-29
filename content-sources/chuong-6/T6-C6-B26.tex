@@ -1,0 +1,428 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C6B26, 6-C6
+% MyTeX-AutoTags: 6-C6B26, 6-C6
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 26 – Phép nhân và phép chia phân số.
+% Thiết kế một tờ ôn tập gồm hai trang A4.
+% Nội dung bám sát phạm vi kiến thức được cung cấp.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Phép nhân, Tính chất, Phân số nghịch đảo, Phép chia, Vận dụng}]
+{Toán 6 · Chương VI · Bài 26}
+{Phép nhân và phép chia phân số}
+
+\mtxsection{Phép nhân hai phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Nhân hai phân số}
+
+  Muốn nhân hai phân số, ta nhân các tử số với nhau và nhân các mẫu số với nhau.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}\cdot\dfrac{c}{d}
+    =\dfrac{a\cdot c}{b\cdot d}$
+  \end{mtxfbox}
+
+  \mtxhint{$a,b,c,d\in\mathbb{Z}$; $b,d\ne0$.}
+
+  \mtxsubtitle{Minh họa trực quan}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat] (0,0) rectangle (2,3);
+    \fill[mtxcamnhat] (0,1.5) rectangle (3,3);
+    \fill[mtxmau] (0,1.5) rectangle (2,3);
+
+    \draw[mtxaxis,thick] (0,0) rectangle (3,3);
+
+    \foreach \x in {1,2}{
+      \draw[mtxaxis] (\x,0)--(\x,3);
+    }
+
+    \draw[mtxaxis] (0,1.5)--(3,1.5);
+
+    \draw[mtxmau,decorate,
+      decoration={brace,amplitude=4pt}]
+      (0,3.15)--(2,3.15)
+      node[midway,above=5pt] {$\dfrac{2}{3}$};
+
+    \draw[mtxcam,decorate,
+      decoration={brace,amplitude=4pt}]
+      (3.15,3)--(3.15,1.5)
+      node[midway,right=5pt] {$\dfrac{1}{2}$};
+
+    \node[mtxaxis] at (1.5,-0.45)
+      {$\dfrac{2}{3}\cdot\dfrac{1}{2}
+      =\dfrac{2}{6}=\dfrac{1}{3}$};
+  \end{tikzpicture}
+  \end{center}
+
+  Phần tô màu đậm biểu thị tích của hai phân số.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Nhân số nguyên với phân số}
+
+  Muốn nhân một số nguyên với một phân số, ta nhân số nguyên đó với tử số và giữ nguyên mẫu số.
+
+  \begin{mtxfbox}
+    $m\cdot\dfrac{a}{b}
+    =\dfrac{m\cdot a}{b}$
+  \end{mtxfbox}
+
+  \mtxhint{$m,a,b\in\mathbb{Z}$; $b\ne0$.}
+
+  \mtxsubtitle{Ví dụ}
+
+  \[
+    (-3)\cdot\dfrac{2}{5}
+    =\dfrac{(-3)\cdot2}{5}
+    =\dfrac{-6}{5}.
+  \]
+
+  \mtxsep
+  \mtxsubtitle{Quy tắc dấu của tích}
+
+  Sau khi đưa các phân số về mẫu dương:
+
+  \begin{mtxbang}{2}
+    Dấu hai thừa số & Dấu tích\\ \hline
+    $(+)\cdot(+)$ & $+$\\ \hline
+    $(-)\cdot(-)$ & $+$\\ \hline
+    $(+)\cdot(-)$ & $-$\\ \hline
+    $(-)\cdot(+)$ & $-$\\ \hline
+  \end{mtxbang}
+
+  \begin{mtxhl}
+    Hai thừa số cùng dấu: tích dương.
+
+    Hai thừa số khác dấu: tích âm.
+
+    Có thừa số bằng $0$: tích bằng $0$.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Tính chất cơ bản của phép nhân}
+
+\begin{mtxcard}
+  \mtxhead{Tính chất}{Các tính chất của phép nhân phân số}
+
+  Với $x,y,z$ là các phân số bất kì:
+
+  \begin{mtxraster}[3]
+    \begin{mtxlbox}{Giao hoán}
+      $x\cdot y=y\cdot x$
+    \end{mtxlbox}
+
+    \begin{mtxlbox}{Kết hợp}
+      $\begin{aligned}
+        (x\cdot y)\cdot z\\
+        =x\cdot(y\cdot z)
+      \end{aligned}$
+    \end{mtxlbox}
+
+    \begin{mtxlbox}{Nhân với một}
+      $x\cdot1=1\cdot x=x$
+    \end{mtxlbox}
+  \end{mtxraster}
+
+  \begin{mtxcaptions}
+    \tcbitem Đổi chỗ các thừa số.
+    \tcbitem Nhóm các thừa số.
+    \tcbitem Tích không thay đổi.
+  \end{mtxcaptions}
+
+  \mtxsubtitle{Tính chất phân phối}
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      x\cdot(y+z)&=x\cdot y+x\cdot z\\
+      x\cdot(y-z)&=x\cdot y-x\cdot z
+    \end{aligned}$
+  \end{mtxfbox}
+
+  \mtxhint{Có thể vận dụng theo chiều ngược lại để đặt thừa số chung.}
+\end{mtxcard}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Ví dụ}{Rút gọn trước khi nhân}
+
+  \[
+    \begin{aligned}
+      A&=\dfrac{-14}{15}\cdot\dfrac{25}{21}\\
+       &=\dfrac{(-2)\cdot5}{3\cdot3}\\
+       &=\dfrac{-10}{9}.
+    \end{aligned}
+  \]
+
+  \mtxhint{Rút gọn $14$ với $21$ cho $7$; rút gọn $25$ với $15$ cho $5$.}
+
+  \begin{mtxhl}
+    Chỉ rút gọn các thừa số ở tử với các thừa số ở mẫu trong một tích.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Ví dụ}{Đặt thừa số chung}
+
+  \[
+    \begin{aligned}
+      B&=\dfrac{3}{7}\cdot\dfrac{2}{5}
+        +\dfrac{3}{7}\cdot\dfrac{3}{5}\\
+       &=\dfrac{3}{7}\cdot
+        \left(\dfrac{2}{5}+\dfrac{3}{5}\right)\\
+       &=\dfrac{3}{7}\cdot1\\
+       &=\dfrac{3}{7}.
+    \end{aligned}
+  \]
+
+  \mtxhint{Sử dụng tính chất phân phối của phép nhân đối với phép cộng.}
+\end{mtxcard}
+\end{mtxraster}
+
+\newpage
+
+\mtxsection{Phép chia phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Hai phân số nghịch đảo}
+
+  Hai phân số được gọi là nghịch đảo của nhau nếu tích của chúng bằng $1$.
+
+  Phân số nghịch đảo của $\dfrac{a}{b}$ là $\dfrac{b}{a}$, với $a,b\ne0$.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}\cdot\dfrac{b}{a}=1$
+  \end{mtxfbox}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \node[mtxmau] at (0,1.2) {$a$};
+    \node[mtxmau] at (0,0) {$b$};
+    \draw[mtxaxis,thick] (-0.3,0.6)--(0.3,0.6);
+
+    \node[mtxcam] at (3,1.2) {$b$};
+    \node[mtxcam] at (3,0) {$a$};
+    \draw[mtxaxis,thick] (2.7,0.6)--(3.3,0.6);
+
+    \draw[-{Stealth},mtxmau,thick]
+      (0.3,1.2)--(2.65,0);
+
+    \draw[-{Stealth},mtxcam,thick]
+      (0.3,0)--(2.65,1.2);
+
+    \node[mtxaxis] at (1.5,-0.6)
+      {Đổi chỗ tử và mẫu};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxbang}{2}
+    Phân số & Nghịch đảo\\ \hline
+    $\dfrac{2}{5}$ & $\dfrac{5}{2}$\\ \hline
+    $\dfrac{-3}{7}$ & $\dfrac{-7}{3}$\\ \hline
+    $4$ & $\dfrac{1}{4}$\\ \hline
+  \end{mtxbang}
+
+  \begin{mtxhl}
+    Số $0$ không có số nghịch đảo.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Chia hai phân số}
+
+  Muốn chia một phân số cho một phân số khác $0$, ta nhân phân số bị chia với phân số nghịch đảo của số chia.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}:\dfrac{c}{d}
+    =\dfrac{a}{b}\cdot\dfrac{d}{c}$
+  \end{mtxfbox}
+
+  \mtxhint{$a,b,c,d\in\mathbb{Z}$; $b,c,d\ne0$.}
+
+  \mtxsubtitle{Ví dụ}
+
+  \[
+    \begin{aligned}
+      \dfrac{-3}{5}:\dfrac{9}{10}
+      &=\dfrac{-3}{5}\cdot\dfrac{10}{9}\\
+      &=\dfrac{-2}{3}.
+    \end{aligned}
+  \]
+
+  \mtxsep
+  \mtxsubtitle{Các trường hợp đặc biệt}
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      m:\dfrac{a}{b}&=\dfrac{m\cdot b}{a}\\
+      \dfrac{a}{b}:n&=\dfrac{a}{b\cdot n}
+    \end{aligned}$
+  \end{mtxfbox}
+
+  \mtxhint{$b\ne0$; công thức thứ nhất có $a\ne0$, công thức thứ hai có $n\ne0$. Các chữ là số nguyên.}
+
+  \begin{mtxhl}
+    Ví dụ:
+
+    $3:\dfrac{2}{7}
+    =3\cdot\dfrac{7}{2}
+    =\dfrac{21}{2}$.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Thực hiện phép tính và tìm số chưa biết}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Thứ tự thực hiện phép tính}
+
+  \begin{mtxlist}
+    \item Thực hiện phép tính trong ngoặc trước.
+    \item Thực hiện phép nhân và phép chia trước phép cộng và phép trừ.
+    \item Các phép tính cùng mức ưu tiên được thực hiện từ trái sang phải.
+  \end{mtxlist}
+
+  \mtxsubtitle{Ví dụ}
+
+  \[
+    \begin{aligned}
+      A&=\dfrac{1}{2}
+        +\dfrac{3}{4}\cdot\dfrac{2}{3}
+        -\dfrac{1}{5}:\dfrac{2}{5}\\
+       &=\dfrac{1}{2}+\dfrac{1}{2}
+        -\dfrac{1}{2}\\
+       &=\dfrac{1}{2}.
+    \end{aligned}
+  \]
+
+  \mtxhint{Rút gọn kết quả sau mỗi phép tính nếu có thể.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng toán}{Tìm số chưa biết}
+
+  Với $a,b$ là các phân số:
+
+  \begin{mtxprops}
+    \mtxprop{Thừa số}{$a\cdot x=b$\newline $x=b:a$, với $a\ne0$.}
+    \mtxprop{Số bị chia}{$x:a=b$\newline $x=b\cdot a$, với $a\ne0$.}
+    \mtxprop{Số chia}{$a:x=b$\newline $x=a:b$, với $a,b\ne0$.}
+  \end{mtxprops}
+
+  \mtxsubtitle{Ví dụ}
+
+  Tìm $x$ biết $\dfrac{2}{3}\cdot x=\dfrac{-4}{9}$.
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      x&=\dfrac{-4}{9}:\dfrac{2}{3}\\
+       &=\dfrac{-4}{9}\cdot\dfrac{3}{2}\\
+       &=\dfrac{-2}{3}.
+    \end{aligned}$
+  \end{mtxfbox}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Vận dụng vào thực tế}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Vận dụng}{Tính diện tích}
+
+  Một mảnh vườn hình chữ nhật có chiều dài $\dfrac{5}{4}$ m, chiều rộng $\dfrac{2}{3}$ m.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize,scale=0.85]
+    \fill[mtxmaunhat] (0,0) rectangle (3.75,2);
+    \draw[mtxmau,thick] (0,0) rectangle (3.75,2);
+
+    \foreach \x in {0.75,1.5,2.25,3}{
+      \draw[mtxmuted,dashed] (\x,0)--(\x,2);
+    }
+
+    \draw[mtxmuted,dashed] (0,1)--(3.75,1);
+
+    \node[below,mtxaxis] at (1.875,0)
+      {$\dfrac{5}{4}$ m};
+
+    \node[right,mtxaxis] at (3.75,1)
+      {$\dfrac{2}{3}$ m};
+
+    \node[mtxmau] at (1.875,1) {$S=?$};
+  \end{tikzpicture}
+  \end{center}
+
+  Diện tích mảnh vườn là:
+
+  \begin{mtxfbox}
+    $\dfrac{5}{4}\cdot\dfrac{2}{3}
+    =\dfrac{5}{6}\ \text{m}^2$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Vận dụng}{Chia thành các phần bằng nhau}
+
+  Một sợi dây dài $\dfrac{3}{2}$ m được cắt thành các đoạn dài $\dfrac{1}{4}$ m.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \foreach \i in {0,...,5}{
+      \fill[mtxmaunhat]
+        ({0.65*\i},0)
+        rectangle ({0.65*(\i+1)},0.5);
+
+      \draw[mtxmau,thick]
+        ({0.65*\i},0)
+        rectangle ({0.65*(\i+1)},0.5);
+    }
+
+    \draw[mtxaxis,decorate,
+      decoration={brace,amplitude=4pt}]
+      (0,0.65)--(3.9,0.65)
+      node[midway,above=5pt] {$\dfrac{3}{2}$ m};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,mirror,amplitude=3pt}]
+      (0, -0.12)--(0.65,-0.12)
+      node[midway,below=4pt] {$\dfrac{1}{4}$ m};
+  \end{tikzpicture}
+  \end{center}
+
+  Số đoạn dây cắt được là:
+
+  \begin{mtxfbox}
+    $\dfrac{3}{2}:\dfrac{1}{4}
+    =\dfrac{3}{2}\cdot4=6$
+  \end{mtxfbox}
+
+  Đáp số: $6$ đoạn dây.
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Phép nhân}{Tử nhân tử, mẫu nhân mẫu. Có thể rút gọn các thừa số trước khi nhân.}
+  \mtxnoteitem{Phép chia}{Giữ nguyên phân số bị chia, đổi phép chia thành phép nhân và đảo phân số chia. Số chia phải khác $0$.}
+  \mtxnoteitem{Tránh nhầm}{Số đối của $\dfrac{2}{3}$ là $\dfrac{-2}{3}$, còn số nghịch đảo của $\dfrac{2}{3}$ là $\dfrac{3}{2}$.}
+\end{mtxnote}
+
+\end{document}

@@ -1,0 +1,629 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c8-b34",
+  "kind": "lesson",
+  "chapterId": "chuong-8",
+  "number": 34,
+  "title": "Đoạn thẳng. Độ dài đoạn thẳng",
+  "kicker": "Toán 6 · Chương VIII · Bài 34",
+  "chips": [
+   "Đoạn thẳng",
+   "Giao điểm",
+   "Đo độ dài",
+   "So sánh",
+   "Tính độ dài"
+  ],
+  "source": "content-sources/chuong-8/T6-C8-B34.tex",
+  "parts": [
+   {
+    "title": "Đoạn thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Đoạn thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Đoạn thẳng $AB$ là hình gồm hai điểm $A$, $B$ và tất cả các điểm nằm giữa $A$ và $B$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h1"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Hai điểm $A$, $B$ là hai mút của đoạn thẳng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Điểm $M$ thuộc đoạn thẳng $AB$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đoạn thẳng $AB$ và đoạn thẳng $BA$ là cùng một đoạn thẳng."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "So sánh",
+        "title": "Đường thẳng, tia, đoạn thẳng",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h2"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Đường thẳng",
+            "text": "Không giới hạn về hai phía."
+           },
+           {
+            "sym": "Tia",
+            "text": "Có một gốc, không giới hạn về một phía."
+           },
+           {
+            "sym": "Đoạn thẳng",
+            "text": "Có hai mút, giới hạn về hai phía."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Đoạn thẳng cắt đoạn thẳng, tia và đường thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Giao điểm",
+        "title": "Hai đoạn thẳng",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h3"
+         },
+         {
+          "t": "p",
+          "text": "Đoạn thẳng $AB$ và đoạn thẳng $CD$ cắt nhau tại $I$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Giao điểm",
+        "title": "Đoạn thẳng và tia",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h4"
+         },
+         {
+          "t": "p",
+          "text": "Đoạn thẳng $AB$ và tia $Ox$ cắt nhau tại $M$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Giao điểm",
+        "title": "Đoạn và đường thẳng",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h5"
+         },
+         {
+          "t": "p",
+          "text": "Đoạn thẳng $AB$ và đường thẳng $d$ cắt nhau tại $N$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nhận biết và đếm đoạn thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Ví dụ",
+      "title": "Các đoạn thẳng tạo bởi bốn điểm",
+      "children": [
+       {
+        "t": "figure",
+        "id": "t6-c8-b34-h6"
+       },
+       {
+        "t": "p",
+        "text": "Các đoạn thẳng có hai mút là hai trong bốn điểm đã cho:"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$AB,\\ AC,\\ AD,\\ BC,\\ BD,\\ CD$"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Có tất cả $6$ đoạn thẳng phân biệt."
+       },
+       {
+        "t": "box",
+        "variant": "hint",
+        "children": [
+         {
+          "t": "p",
+          "text": "Các nét cong chỉ dùng để đánh dấu từng cặp mút. Khi đếm, mỗi cặp hai điểm phân biệt xác định một đoạn thẳng."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Độ dài đoạn thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Độ dài đoạn thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Mỗi đoạn thẳng có một độ dài là một số dương."
+         },
+         {
+          "t": "p",
+          "text": "Độ dài đoạn thẳng $AB$ còn được gọi là khoảng cách giữa hai điểm $A$ và $B$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h7"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AB=BA=4\\text{ cm}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các đơn vị đo độ dài thường dùng: mm, cm, dm, m, km."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "$1\\text{ cm}=10\\text{ mm}$."
+           },
+           {
+            "t": "p",
+            "text": "$1\\text{ m}=10\\text{ dm}=100\\text{ cm}$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Thực hành",
+        "title": "Đo độ dài đoạn thẳng",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Đặt thước dọc theo đoạn thẳng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đặt vạch số $0$ trùng với một mút."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đọc số chỉ tại mút còn lại."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h8"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AB=3{,}6\\text{ cm}=36\\text{ mm}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu không đặt tại vạch $0$, lấy số chỉ lớn hơn trừ số chỉ nhỏ hơn."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "So sánh độ dài các đoạn thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "So sánh hai đoạn thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hai đoạn thẳng được so sánh dựa vào độ dài của chúng."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h9"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AB=CD<MN$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng toán",
+        "title": "So sánh khác đơn vị",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho các đoạn thẳng có độ dài:"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Đoạn thẳng"
+            },
+            {
+             "text": "Độ dài"
+            }
+           ],
+           [
+            {
+             "text": "$AB$"
+            },
+            {
+             "text": "$45$ mm"
+            }
+           ],
+           [
+            {
+             "text": "$CD$"
+            },
+            {
+             "text": "$5{,}2$ cm"
+            }
+           ],
+           [
+            {
+             "text": "$MN$"
+            },
+            {
+             "text": "$4$ cm"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đổi $45$ mm $=4{,}5$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Vì $4<4{,}5<5{,}2$ nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$MN<AB<CD$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đoạn $MN$ ngắn nhất, đoạn $CD$ dài nhất."
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đổi về cùng đơn vị đo trước khi so sánh."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cộng độ dài các đoạn thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Tính chất",
+      "title": "Khi một điểm nằm giữa hai điểm",
+      "children": [
+       {
+        "t": "p",
+        "text": "Nếu điểm $M$ nằm giữa hai điểm $A$ và $B$ thì:"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$AM+MB=AB$"
+         }
+        ]
+       },
+       {
+        "t": "figure",
+        "id": "t6-c8-b34-h10"
+       },
+       {
+        "t": "grid",
+        "cols": 3,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Tính đoạn lớn",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AB=AM+MB$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Tính đoạn nhỏ",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AM=AB-MB$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Tính đoạn nhỏ",
+          "children": [
+           {
+            "t": "p",
+            "text": "$MB=AB-AM$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "hint",
+        "children": [
+         {
+          "t": "p",
+          "text": "Các công thức trên áp dụng khi $M$ nằm giữa $A$ và $B$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính độ dài và vận dụng thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng toán",
+        "title": "Tính độ dài chưa biết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $M$ nằm giữa $A$ và $B$, biết $AB=9$ cm, $AM=3{,}5$ cm."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h11"
+         },
+         {
+          "t": "p",
+          "text": "Vì $M$ nằm giữa $A$ và $B$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      AM+MB&=AB\\\\\n      MB&=AB-AM\\\\\n        &=9-3{,}5=5{,}5.\n    \\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "$MB=5{,}5\\text{ cm}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Đo khoảng cách thực tế",
+        "children": [
+         {
+          "t": "p",
+          "text": "Ba cây $A$, $B$, $C$ được trồng trên một hàng thẳng, cây $B$ nằm giữa hai cây còn lại."
+         },
+         {
+          "t": "p",
+          "text": "Biết $AB=2{,}5$ m và $BC=3$ m."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b34-h12"
+         },
+         {
+          "t": "p",
+          "text": "Khoảng cách giữa cây $A$ và cây $C$ là:"
+         },
+         {
+          "t": "math",
+          "tex": "AC=AB+BC=2{,}5+3=5{,}5."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AC=5{,}5\\text{ m}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Nhận biết",
+        "text": "Đoạn thẳng có hai mút; đoạn thẳng $AB$ và $BA$ là cùng một đoạn thẳng."
+       },
+       {
+        "label": "Đo và so sánh",
+        "text": "Đọc đúng vạch chia của thước và thống nhất đơn vị đo."
+       },
+       {
+        "label": "Tính độ dài",
+        "text": "Xác định điểm nằm giữa trước khi sử dụng công thức cộng độ dài các đoạn thẳng."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Nhận biết, vẽ và đếm đoạn thẳng.\n\nĐo và so sánh độ dài đoạn thẳng; vận dụng quan hệ cộng độ dài để tính khoảng cách.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

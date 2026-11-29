@@ -1,0 +1,728 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c6-b26",
+  "kind": "lesson",
+  "chapterId": "chuong-6",
+  "number": 26,
+  "title": "Phép nhân và phép chia phân số",
+  "kicker": "Toán 6 · Chương VI · Bài 26",
+  "chips": [
+   "Phép nhân",
+   "Tính chất",
+   "Phân số nghịch đảo",
+   "Phép chia",
+   "Vận dụng"
+  ],
+  "source": "content-sources/chuong-6/T6-C6-B26.tex",
+  "parts": [
+   {
+    "title": "Phép nhân hai phân số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Nhân hai phân số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn nhân hai phân số, ta nhân các tử số với nhau và nhân các mẫu số với nhau."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{b}\\cdot\\dfrac{c}{d} =\\dfrac{a\\cdot c}{b\\cdot d}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a,b,c,d\\in\\mathbb{Z}$; $b,d\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Minh họa trực quan"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c6-b26-h1"
+         },
+         {
+          "t": "p",
+          "text": "Phần tô màu đậm biểu thị tích của hai phân số."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Nhân số nguyên với phân số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn nhân một số nguyên với một phân số, ta nhân số nguyên đó với tử số và giữ nguyên mẫu số."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$m\\cdot\\dfrac{a}{b} =\\dfrac{m\\cdot a}{b}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "$m,a,b\\in\\mathbb{Z}$; $b\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "(-3)\\cdot\\dfrac{2}{5}\n    =\\dfrac{(-3)\\cdot2}{5}\n    =\\dfrac{-6}{5}."
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Quy tắc dấu của tích"
+         },
+         {
+          "t": "p",
+          "text": "Sau khi đưa các phân số về mẫu dương:"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Dấu hai thừa số"
+            },
+            {
+             "text": "Dấu tích"
+            }
+           ],
+           [
+            {
+             "text": "$(+)\\cdot(+)$"
+            },
+            {
+             "text": "$+$"
+            }
+           ],
+           [
+            {
+             "text": "$(-)\\cdot(-)$"
+            },
+            {
+             "text": "$+$"
+            }
+           ],
+           [
+            {
+             "text": "$(+)\\cdot(-)$"
+            },
+            {
+             "text": "$-$"
+            }
+           ],
+           [
+            {
+             "text": "$(-)\\cdot(+)$"
+            },
+            {
+             "text": "$-$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai thừa số cùng dấu: tích dương."
+           },
+           {
+            "t": "p",
+            "text": "Hai thừa số khác dấu: tích âm."
+           },
+           {
+            "t": "p",
+            "text": "Có thừa số bằng $0$: tích bằng $0$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính chất cơ bản của phép nhân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Tính chất",
+      "title": "Các tính chất của phép nhân phân số",
+      "children": [
+       {
+        "t": "p",
+        "text": "Với $x,y,z$ là các phân số bất kì:"
+       },
+       {
+        "t": "grid",
+        "cols": 3,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Giao hoán",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x\\cdot y=y\\cdot x$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Kết hợp",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} (x\\cdot y)\\cdot z\\\\ =x\\cdot(y\\cdot z) \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Nhân với một",
+          "children": [
+           {
+            "t": "p",
+            "text": "$x\\cdot1=1\\cdot x=x$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "list",
+        "items": [
+         [
+          {
+           "t": "p",
+           "text": "Đổi chỗ các thừa số."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Nhóm các thừa số."
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Tích không thay đổi."
+          }
+         ]
+        ]
+       },
+       {
+        "t": "subtitle",
+        "text": "Tính chất phân phối"
+       },
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "$\\begin{aligned} x\\cdot(y+z)&=x\\cdot y+x\\cdot z\\\\ x\\cdot(y-z)&=x\\cdot y-x\\cdot z \\end{aligned}$"
+         }
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "hint",
+        "children": [
+         {
+          "t": "p",
+          "text": "Có thể vận dụng theo chiều ngược lại để đặt thừa số chung."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Rút gọn trước khi nhân",
+        "children": [
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      A&=\\dfrac{-14}{15}\\cdot\\dfrac{25}{21}\\\\\n       &=\\dfrac{(-2)\\cdot5}{3\\cdot3}\\\\\n       &=\\dfrac{-10}{9}.\n    \\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Rút gọn $14$ với $21$ cho $7$; rút gọn $25$ với $15$ cho $5$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Chỉ rút gọn các thừa số ở tử với các thừa số ở mẫu trong một tích."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Đặt thừa số chung",
+        "children": [
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      B&=\\dfrac{3}{7}\\cdot\\dfrac{2}{5}\n        +\\dfrac{3}{7}\\cdot\\dfrac{3}{5}\\\\\n       &=\\dfrac{3}{7}\\cdot\n        \\left(\\dfrac{2}{5}+\\dfrac{3}{5}\\right)\\\\\n       &=\\dfrac{3}{7}\\cdot1\\\\\n       &=\\dfrac{3}{7}.\n    \\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Sử dụng tính chất phân phối của phép nhân đối với phép cộng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phép chia phân số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Hai phân số nghịch đảo",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hai phân số được gọi là nghịch đảo của nhau nếu tích của chúng bằng $1$."
+         },
+         {
+          "t": "p",
+          "text": "Phân số nghịch đảo của $\\dfrac{a}{b}$ là $\\dfrac{b}{a}$, với $a,b\\ne0$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{b}\\cdot\\dfrac{b}{a}=1$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c6-b26-h2"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Phân số"
+            },
+            {
+             "text": "Nghịch đảo"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{2}{5}$"
+            },
+            {
+             "text": "$\\dfrac{5}{2}$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{-3}{7}$"
+            },
+            {
+             "text": "$\\dfrac{-7}{3}$"
+            }
+           ],
+           [
+            {
+             "text": "$4$"
+            },
+            {
+             "text": "$\\dfrac{1}{4}$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số $0$ không có số nghịch đảo."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Chia hai phân số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn chia một phân số cho một phân số khác $0$, ta nhân phân số bị chia với phân số nghịch đảo của số chia."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{b}:\\dfrac{c}{d} =\\dfrac{a}{b}\\cdot\\dfrac{d}{c}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a,b,c,d\\in\\mathbb{Z}$; $b,c,d\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      \\dfrac{-3}{5}:\\dfrac{9}{10}\n      &=\\dfrac{-3}{5}\\cdot\\dfrac{10}{9}\\\\\n      &=\\dfrac{-2}{3}.\n    \\end{aligned}"
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Các trường hợp đặc biệt"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} m:\\dfrac{a}{b}&=\\dfrac{m\\cdot b}{a}\\\\ \\dfrac{a}{b}:n&=\\dfrac{a}{b\\cdot n} \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "$b\\ne0$; công thức thứ nhất có $a\\ne0$, công thức thứ hai có $n\\ne0$. Các chữ là số nguyên."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ:"
+           },
+           {
+            "t": "p",
+            "text": "$3:\\dfrac{2}{7} =3\\cdot\\dfrac{7}{2} =\\dfrac{21}{2}$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Thực hiện phép tính và tìm số chưa biết",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Thứ tự thực hiện phép tính",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Thực hiện phép tính trong ngoặc trước."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Thực hiện phép nhân và phép chia trước phép cộng và phép trừ."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các phép tính cùng mức ưu tiên được thực hiện từ trái sang phải."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      A&=\\dfrac{1}{2}\n        +\\dfrac{3}{4}\\cdot\\dfrac{2}{3}\n        -\\dfrac{1}{5}:\\dfrac{2}{5}\\\\\n       &=\\dfrac{1}{2}+\\dfrac{1}{2}\n        -\\dfrac{1}{2}\\\\\n       &=\\dfrac{1}{2}.\n    \\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Rút gọn kết quả sau mỗi phép tính nếu có thể."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng toán",
+        "title": "Tìm số chưa biết",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với $a,b$ là các phân số:"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Thừa số",
+            "text": "$a\\cdot x=b$\\\\ $x=b:a$, với $a\\ne0$."
+           },
+           {
+            "sym": "Số bị chia",
+            "text": "$x:a=b$\\\\ $x=b\\cdot a$, với $a\\ne0$."
+           },
+           {
+            "sym": "Số chia",
+            "text": "$a:x=b$\\\\ $x=a:b$, với $a,b\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x$ biết $\\dfrac{2}{3}\\cdot x=\\dfrac{-4}{9}$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} x&=\\dfrac{-4}{9}:\\dfrac{2}{3}\\\\ &=\\dfrac{-4}{9}\\cdot\\dfrac{3}{2}\\\\ &=\\dfrac{-2}{3}. \\end{aligned}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vận dụng vào thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Tính diện tích",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một mảnh vườn hình chữ nhật có chiều dài $\\dfrac{5}{4}$ m, chiều rộng $\\dfrac{2}{3}$ m."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c6-b26-h3"
+         },
+         {
+          "t": "p",
+          "text": "Diện tích mảnh vườn là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{5}{4}\\cdot\\dfrac{2}{3} =\\dfrac{5}{6}\\ \\text{m}^2$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Chia thành các phần bằng nhau",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một sợi dây dài $\\dfrac{3}{2}$ m được cắt thành các đoạn dài $\\dfrac{1}{4}$ m."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c6-b26-h4"
+         },
+         {
+          "t": "p",
+          "text": "Số đoạn dây cắt được là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{3}{2}:\\dfrac{1}{4} =\\dfrac{3}{2}\\cdot4=6$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $6$ đoạn dây."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Phép nhân",
+        "text": "Tử nhân tử, mẫu nhân mẫu. Có thể rút gọn các thừa số trước khi nhân."
+       },
+       {
+        "label": "Phép chia",
+        "text": "Giữ nguyên phân số bị chia, đổi phép chia thành phép nhân và đảo phân số chia. Số chia phải khác $0$."
+       },
+       {
+        "label": "Tránh nhầm",
+        "text": "Số đối của $\\dfrac{2}{3}$ là $\\dfrac{-2}{3}$, còn số nghịch đảo của $\\dfrac{2}{3}$ là $\\dfrac{3}{2}$."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Thực hiện phép nhân, phép chia phân số và tìm phân số nghịch đảo.\n\nVận dụng tính chất phép nhân để tính hợp lí, thực hiện phép tính, tìm số chưa biết và giải bài toán thực tế.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

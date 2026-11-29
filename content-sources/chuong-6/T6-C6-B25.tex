@@ -1,0 +1,395 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C6B25, 6-C6
+% MyTeX-AutoTags: 6-C6B25, 6-C6
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 25 – Phép cộng và phép trừ phân số.
+% Thiết kế một tờ ôn tập gồm hai trang A4.
+% Nội dung bám sát phạm vi kiến thức được cung cấp.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Phép cộng, Số đối, Tính chất, Phép trừ, Vận dụng}]
+{Toán 6 · Chương VI · Bài 25}
+{Phép cộng và phép trừ phân số}
+
+\mtxsection{Phép cộng hai phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Cộng hai phân số cùng mẫu}
+
+  Muốn cộng hai phân số cùng mẫu, ta cộng các tử số và giữ nguyên mẫu số.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{m}+\dfrac{b}{m}
+    =\dfrac{a+b}{m}$
+  \end{mtxfbox}
+
+  \mtxhint{Điều kiện: $a,b,m\in\mathbb{Z}$, $m\ne0$.}
+
+  \mtxsubtitle{Minh họa trực quan}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,1.8) rectangle (1.2,2.35);
+    \fill[mtxcam] (0,0.9) rectangle (1.8,1.45);
+
+    \fill[mtxmau] (0,0) rectangle (1.2,0.55);
+    \fill[mtxcam] (1.2,0) rectangle (3,0.55);
+
+    \foreach \y in {0,0.9,1.8}{
+      \draw[mtxaxis,thick] (0,\y)
+        rectangle (3,{\y+0.55});
+      \foreach \x in {0.6,1.2,1.8,2.4}{
+        \draw[mtxaxis] (\x,\y)--(\x,{\y+0.55});
+      }
+    }
+
+    \node[mtxaxis,anchor=west] at (3.15,2.075)
+      {$\dfrac{2}{5}$};
+    \node[mtxaxis,anchor=west] at (3.15,1.175)
+      {$\dfrac{3}{5}$};
+    \node[mtxaxis,anchor=west] at (3.15,0.275)
+      {$\dfrac{5}{5}$};
+
+    \node[mtxaxis] at (-0.25,1.175) {$+$};
+    \node[mtxaxis] at (-0.25,0.275) {$=$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxhl}
+    Ví dụ:
+
+    $\dfrac{-3}{7}+\dfrac{5}{7}
+    =\dfrac{-3+5}{7}
+    =\dfrac{2}{7}$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Cộng hai phân số khác mẫu}
+
+  Muốn cộng hai phân số khác mẫu, ta quy đồng mẫu rồi cộng các phân số cùng mẫu.
+
+  \mtxsubtitle{Các bước thực hiện}
+
+  \begin{mtxlist}
+    \item Đưa các phân số về mẫu dương.
+    \item Quy đồng mẫu các phân số.
+    \item Cộng các tử số, giữ nguyên mẫu chung.
+    \item Rút gọn kết quả nếu có thể.
+  \end{mtxlist}
+
+  \mtxsubtitle{Ví dụ}
+
+  Tính $\dfrac{-2}{3}+\dfrac{5}{6}$.
+
+  Vì $\text{BCNN}(3,6)=6$ nên:
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      \dfrac{-2}{3}+\dfrac{5}{6}
+      &=\dfrac{-4}{6}+\dfrac{5}{6}\\
+      &=\dfrac{-4+5}{6}\\
+      &=\dfrac{1}{6}.
+    \end{aligned}$
+  \end{mtxfbox}
+
+  \begin{mtxhl}
+    Không được cộng riêng tử số và mẫu số:
+
+    $\dfrac{1}{2}+\dfrac{1}{3}
+    \ne\dfrac{2}{5}$.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Số đối của một phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Hai phân số đối nhau}
+
+  Hai phân số được gọi là đối nhau nếu tổng của chúng bằng $0$.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}+
+    \left(-\dfrac{a}{b}\right)=0$
+  \end{mtxfbox}
+
+  \mtxhint{Điều kiện: $a,b\in\mathbb{Z}$, $b\ne0$.}
+
+  Số đối của phân số $\dfrac{a}{b}$ được kí hiệu là $-\dfrac{a}{b}$.
+
+  \begin{mtxfbox}
+    $-\dfrac{a}{b}
+    =\dfrac{-a}{b}
+    =\dfrac{a}{-b}$
+  \end{mtxfbox}
+
+  \begin{mtxhl}
+    Số đối của $\dfrac{-3}{5}$ là $\dfrac{3}{5}$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Minh họa}{Nhận biết số đối}
+
+  Hai phân số đối nhau được biểu diễn bởi hai điểm nằm đối xứng nhau qua điểm $0$ trên trục số.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[-{Stealth},mtxaxis,thick]
+      (-2.3,0)--(2.5,0);
+
+    \foreach \x in {-1.8,-1.2,-0.6,0,0.6,1.2,1.8}{
+      \draw[mtxaxis] (\x,-0.09)--(\x,0.09);
+    }
+
+    \node[below] at (-1.8,-0.1) {$-1$};
+    \node[below] at (0,-0.1) {$0$};
+    \node[below] at (1.8,-0.1) {$1$};
+
+    \fill[mtxmau] (-1.2,0) circle (2pt);
+    \fill[mtxmau] (1.2,0) circle (2pt);
+
+    \node[mtxmau,below] at (-1.2,-0.1)
+      {$-\dfrac{2}{3}$};
+    \node[mtxmau,below] at (1.2,-0.1)
+      {$\dfrac{2}{3}$};
+
+    \draw[mtxmuted,dashed] (-1.2,0)--(-1.2,0.55);
+    \draw[mtxmuted,dashed] (1.2,0)--(1.2,0.55);
+
+    \draw[{Stealth}-{Stealth},mtxmau]
+      (-1.2,0.55)--(0,0.55);
+    \draw[{Stealth}-{Stealth},mtxmau]
+      (0,0.55)--(1.2,0.55);
+
+    \node[mtxaxis] at (0,0.95)
+      {Cách đều điểm $0$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxbang}{2}
+    Phân số & Số đối\\ \hline
+    $\dfrac{4}{7}$ & $\dfrac{-4}{7}$\\ \hline
+    $\dfrac{-5}{9}$ & $\dfrac{5}{9}$\\ \hline
+    $\dfrac{3}{-8}$ & $\dfrac{3}{8}$\\ \hline
+    $0$ & $0$\\ \hline
+  \end{mtxbang}
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Ghi nhớ}{Đổi dấu một phân số để được số đối của nó. Tổng hai phân số đối nhau luôn bằng $0$.}
+\end{mtxnote}
+
+\newpage
+
+\mtxsection{Tính chất cơ bản của phép cộng}
+
+\begin{mtxcard}
+  \mtxhead{Tính chất}{Giao hoán, kết hợp và cộng với số không}
+
+  Với $x,y,z$ là các phân số bất kì:
+
+  \begin{mtxraster}[3]
+    \begin{mtxlbox}{Giao hoán}
+      $x+y=y+x$
+    \end{mtxlbox}
+    \begin{mtxlbox}{Kết hợp}
+      $\begin{aligned}
+        (x+y)+z\\
+        =x+(y+z)
+      \end{aligned}$
+    \end{mtxlbox}
+    \begin{mtxlbox}{Cộng với số không}
+      $x+0=0+x=x$
+    \end{mtxlbox}
+  \end{mtxraster}
+
+  \begin{mtxcaptions}
+    \tcbitem Đổi chỗ các số hạng.
+    \tcbitem Nhóm các số hạng.
+    \tcbitem Tổng không thay đổi.
+  \end{mtxcaptions}
+
+  \mtxsubtitle{Vận dụng tính hợp lí}
+
+  \[
+    \begin{aligned}
+      A&=\dfrac{3}{7}+\dfrac{-2}{5}
+      +\dfrac{4}{7}+\dfrac{2}{5}\\
+      &=\left(\dfrac{3}{7}+\dfrac{4}{7}\right)
+      +\left(\dfrac{-2}{5}+\dfrac{2}{5}\right)\\
+      &=1+0=1.
+    \end{aligned}
+  \]
+
+  \mtxhint{Ưu tiên nhóm các phân số cùng mẫu hoặc các cặp phân số đối nhau.}
+\end{mtxcard}
+
+\mtxsection{Phép trừ hai phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Trừ hai phân số}
+
+  Muốn trừ một phân số cho một phân số, ta cộng số bị trừ với số đối của số trừ.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}-\dfrac{c}{d}
+    =\dfrac{a}{b}+\left(-\dfrac{c}{d}\right)$
+  \end{mtxfbox}
+
+  \mtxhint{$a,b,c,d\in\mathbb{Z}$; $b,d\ne0$.}
+
+  \mtxsubtitle{Trường hợp cùng mẫu}
+
+  \begin{mtxfbox}
+    $\dfrac{a}{m}-\dfrac{b}{m}
+    =\dfrac{a-b}{m}$
+  \end{mtxfbox}
+
+  \mtxhint{$m\ne0$.}
+
+  \begin{mtxhl}
+    Ví dụ:
+
+    $\begin{aligned}
+      \dfrac{2}{3}-\dfrac{-1}{6}
+      &=\dfrac{2}{3}+\dfrac{1}{6}\\
+      &=\dfrac{4}{6}+\dfrac{1}{6}\\
+      &=\dfrac{5}{6}.
+    \end{aligned}$
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Bỏ dấu ngoặc}
+
+  Với $x,y,z$ là các phân số bất kì:
+
+  \mtxsubtitle{Trước ngoặc có dấu cộng}
+
+  Giữ nguyên dấu các số hạng trong ngoặc.
+
+  \begin{mtxfbox}
+    $x+(y-z)=x+y-z$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Trước ngoặc có dấu trừ}
+
+  Đổi dấu tất cả các số hạng trong ngoặc.
+
+  \begin{mtxfbox}
+    $x-(y-z)=x-y+z$
+  \end{mtxfbox}
+
+  \begin{mtxhl}
+    Ví dụ:
+
+    $\begin{aligned}
+      B&=\dfrac{5}{7}
+      -\left(\dfrac{2}{7}-\dfrac{3}{7}\right)\\
+      &=\dfrac{5}{7}-\dfrac{2}{7}+\dfrac{3}{7}\\
+      &=\dfrac{6}{7}.
+    \end{aligned}$
+  \end{mtxhl}
+
+  \mtxem{Chú ý:} Không chỉ đổi dấu số hạng đầu tiên trong ngoặc.
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Các dạng toán vận dụng}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Dạng toán}{Tìm số chưa biết}
+
+  \begin{mtxprops}
+    \mtxprop{Số hạng}{$x+a=b$\newline $x=b-a$}
+    \mtxprop{Số bị trừ}{$x-a=b$\newline $x=b+a$}
+    \mtxprop{Số trừ}{$a-x=b$\newline $x=a-b$}
+  \end{mtxprops}
+
+  \mtxsubtitle{Ví dụ}
+
+  Tìm $x$ biết $x+\dfrac{1}{4}=\dfrac{5}{6}$.
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      x&=\dfrac{5}{6}-\dfrac{1}{4}\\
+       &=\dfrac{10}{12}-\dfrac{3}{12}\\
+       &=\dfrac{7}{12}.
+    \end{aligned}$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Vận dụng}{Bài toán thực tế}
+
+  Ngày thứ nhất, An đọc được $\dfrac{1}{4}$ cuốn sách. Ngày thứ hai, An đọc được $\dfrac{1}{3}$ cuốn sách.
+
+  \mtxsubtitle{Phần sách đã đọc}
+
+  \begin{mtxfbox}
+    $\dfrac{1}{4}+\dfrac{1}{3}
+    =\dfrac{7}{12}$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Phần sách còn lại}
+
+  \begin{mtxfbox}
+    $1-\dfrac{7}{12}=\dfrac{5}{12}$
+  \end{mtxfbox}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,0) rectangle (1.2,0.6);
+    \fill[mtxcam] (1.2,0) rectangle (2.8,0.6);
+    \fill[mtxmaunhat] (2.8,0) rectangle (4.8,0.6);
+
+    \draw[mtxaxis,thick] (0,0) rectangle (4.8,0.6);
+
+    \foreach \i in {1,...,11}{
+      \draw[mtxaxis] ({0.4*\i},0)--({0.4*\i},0.6);
+    }
+
+    \node[mtxaxis] at (0.6,0.95)
+      {$\dfrac{3}{12}$};
+    \node[mtxaxis] at (2,0.95)
+      {$\dfrac{4}{12}$};
+    \node[mtxaxis] at (3.8,0.95)
+      {$\dfrac{5}{12}$};
+
+    \node[mtxaxis] at (0.6,-0.3) {Ngày 1};
+    \node[mtxaxis] at (2,-0.3) {Ngày 2};
+    \node[mtxaxis] at (3.8,-0.3) {Còn lại};
+  \end{tikzpicture}
+  \end{center}
+
+  An còn phải đọc $\dfrac{5}{12}$ cuốn sách.
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Cộng phân số}{Cùng mẫu thì cộng tử, giữ mẫu; khác mẫu thì quy đồng trước khi cộng.}
+  \mtxnoteitem{Trừ phân số}{Giữ nguyên số bị trừ, đổi phép trừ thành phép cộng với số đối của số trừ.}
+  \mtxnoteitem{Tính hợp lí}{Nhóm cùng mẫu, nhóm số đối, chú ý quy tắc dấu ngoặc và rút gọn kết quả.}
+\end{mtxnote}
+
+\end{document}

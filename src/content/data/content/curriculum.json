@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "curriculum",
- "updatedAt": "2026-11-02T21:46:08+07:00",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
  "updatedBy": "tmath-admin",
  "data": {
   "subject": "toan",
@@ -22,7 +22,11 @@
    {
     "id": "hk2",
     "title": "Học kì II",
-    "chapterIds": []
+    "chapterIds": [
+     "chuong-6",
+     "chuong-7",
+     "chuong-8"
+    ]
    }
   ],
   "chapters": [
@@ -100,6 +104,51 @@
      "t6-c5-b21",
      "t6-c5-b22",
      "t6-c5-on-tap"
+    ]
+   },
+   {
+    "id": "chuong-6",
+    "number": 6,
+    "roman": "VI",
+    "short": "Chương VI",
+    "title": "Phân số",
+    "semesterId": "hk2",
+    "lessonIds": [
+     "t6-c6-b23",
+     "t6-c6-b24",
+     "t6-c6-b25",
+     "t6-c6-b26",
+     "t6-c6-b27"
+    ]
+   },
+   {
+    "id": "chuong-7",
+    "number": 7,
+    "roman": "VII",
+    "short": "Chương VII",
+    "title": "Số thập phân",
+    "semesterId": "hk2",
+    "lessonIds": [
+     "t6-c7-b28",
+     "t6-c7-b29",
+     "t6-c7-b30",
+     "t6-c7-b31"
+    ]
+   },
+   {
+    "id": "chuong-8",
+    "number": 8,
+    "roman": "VIII",
+    "short": "Chương VIII",
+    "title": "Những hình hình học cơ bản",
+    "semesterId": "hk2",
+    "lessonIds": [
+     "t6-c8-b32",
+     "t6-c8-b33",
+     "t6-c8-b34",
+     "t6-c8-b35",
+     "t6-c8-b36",
+     "t6-c8-b37"
     ]
    }
   ],
@@ -335,6 +384,141 @@
     "number": 22.5,
     "kind": "review",
     "title": "Ôn tập Chương V",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c6-b23",
+    "chapterId": "chuong-6",
+    "number": 23,
+    "kind": "lesson",
+    "title": "Mở rộng phân số. Phân số bằng nhau",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c6-b24",
+    "chapterId": "chuong-6",
+    "number": 24,
+    "kind": "lesson",
+    "title": "So sánh phân số. Hỗn số dương",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c6-b25",
+    "chapterId": "chuong-6",
+    "number": 25,
+    "kind": "lesson",
+    "title": "Phép cộng và phép trừ phân số",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c6-b26",
+    "chapterId": "chuong-6",
+    "number": 26,
+    "kind": "lesson",
+    "title": "Phép nhân và phép chia phân số",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c6-b27",
+    "chapterId": "chuong-6",
+    "number": 27,
+    "kind": "lesson",
+    "title": "Hai bài toán về phân số",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c7-b28",
+    "chapterId": "chuong-7",
+    "number": 28,
+    "kind": "lesson",
+    "title": "Số thập phân",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c7-b29",
+    "chapterId": "chuong-7",
+    "number": 29,
+    "kind": "lesson",
+    "title": "Tính toán với số thập phân",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c7-b30",
+    "chapterId": "chuong-7",
+    "number": 30,
+    "kind": "lesson",
+    "title": "Làm tròn và ước lượng",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c7-b31",
+    "chapterId": "chuong-7",
+    "number": 31,
+    "kind": "lesson",
+    "title": "Một số bài toán về tỉ số và tỉ số phần trăm",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c8-b32",
+    "chapterId": "chuong-8",
+    "number": 32,
+    "kind": "lesson",
+    "title": "Điểm và đường thẳng",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c8-b33",
+    "chapterId": "chuong-8",
+    "number": 33,
+    "kind": "lesson",
+    "title": "Điểm nằm giữa hai điểm. Tia",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c8-b34",
+    "chapterId": "chuong-8",
+    "number": 34,
+    "kind": "lesson",
+    "title": "Đoạn thẳng. Độ dài đoạn thẳng",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c8-b35",
+    "chapterId": "chuong-8",
+    "number": 35,
+    "kind": "lesson",
+    "title": "Trung điểm của đoạn thẳng",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c8-b36",
+    "chapterId": "chuong-8",
+    "number": 36,
+    "kind": "lesson",
+    "title": "Góc",
+    "status": "published",
+    "version": 1
+   },
+   {
+    "id": "t6-c8-b37",
+    "chapterId": "chuong-8",
+    "number": 37,
+    "kind": "lesson",
+    "title": "Số đo góc",
     "status": "published",
     "version": 1
    }

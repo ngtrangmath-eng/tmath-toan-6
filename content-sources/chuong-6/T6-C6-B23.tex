@@ -1,0 +1,360 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C6B23, 6-C6
+% MyTeX-AutoTags: 6-C6B23, 6-C6
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 23 – Mở rộng phân số. Phân số bằng nhau.
+% Thiết kế một tờ ôn tập gồm hai trang A4.
+% Nội dung được biên soạn theo phạm vi kiến thức đã cung cấp.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Khái niệm phân số, Phân số bằng nhau, Tính chất cơ bản, Rút gọn, Vận dụng}]
+{Toán 6 · Chương VI · Bài 23}
+{Mở rộng phân số.\\Phân số bằng nhau}
+
+\mtxsection{Mở rộng khái niệm phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Phân số}
+
+  Với $a,b\in\mathbb{Z}$ và $b\ne 0$, ta gọi
+  $\dfrac{a}{b}$ là một phân số.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \node[font=\normalsize,mtxmau] (P) at (0,0)
+      {$\dfrac{-3}{5}$};
+    \node[mtxaxis,anchor=west] (A) at (1.3,0.45)
+      {Tử số};
+    \node[mtxaxis,anchor=west] (B) at (1.3,-0.45)
+      {Mẫu số};
+    \draw[-{Stealth},mtxmau,thick]
+      (A.west)--(0.35,0.25);
+    \draw[-{Stealth},mtxmau,thick]
+      (B.west)--(0.2,-0.25);
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item $a$ là tử số, $b$ là mẫu số.
+    \item Tử và mẫu có thể là số nguyên âm.
+    \item Mẫu số luôn khác $0$.
+  \end{mtxlist}
+
+  \begin{mtxhl}
+    Ví dụ: $\dfrac{-3}{5}$; $\dfrac{2}{-7}$;
+    $\dfrac{-4}{-9}$; $\dfrac{0}{3}$ đều là phân số.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Biểu diễn}{Ý nghĩa của phân số}
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}=a:b\quad (b\ne0)$
+  \end{mtxfbox}
+
+  Mọi số nguyên đều viết được dưới dạng phân số có mẫu bằng $1$.
+
+  \begin{mtxfbox}
+    $a=\dfrac{a}{1}\quad (a\in\mathbb{Z})$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Minh họa trực quan}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,0) rectangle (1.8,1);
+    \draw[mtxaxis,thick] (0,0) rectangle (3,1);
+    \foreach \x in {0.6,1.2,1.8,2.4}{
+      \draw[mtxaxis] (\x,0)--(\x,1);
+    }
+    \node[mtxaxis] at (1.5,-0.35)
+      {$\dfrac{3}{5}$};
+  \end{tikzpicture}
+  \end{center}
+
+  Chia hình thành $5$ phần bằng nhau, tô màu $3$ phần.
+
+  \begin{mtxhl}
+    Phần tô màu biểu thị phân số $\dfrac{3}{5}$.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Hai phân số bằng nhau}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Điều kiện bằng nhau}
+
+  Cho $a,b,c,d\in\mathbb{Z}$ với $b,d\ne0$.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}=\dfrac{c}{d}
+    \Longleftrightarrow a\cdot d=b\cdot c$
+  \end{mtxfbox}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \node[mtxaxis] at (-0.25,0.8) {$a$};
+    \node[mtxaxis] at (-0.25,-0.8) {$b$};
+    \node[mtxaxis] at (1.75,0.8) {$c$};
+    \node[mtxaxis] at (1.75,-0.8) {$d$};
+    \draw[mtxaxis,thick] (-0.5,0)--(0,0);
+    \draw[mtxaxis,thick] (1.5,0)--(2,0);
+    \node[mtxaxis] at (0.75,0) {$=$};
+    \draw[-{Stealth},mtxmau,thick]
+      (0,0.65)--(1.5,-0.65);
+    \draw[-{Stealth},mtxcam,thick]
+      (0,-0.65)--(1.5,0.65);
+    \node[mtxmau] at (0.75,-1.35)
+      {$a\cdot d=b\cdot c$};
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxem{Mẹo nhớ:} Nhân chéo, so sánh hai tích.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Ví dụ}{Kiểm tra và tìm số}
+
+  \mtxsubtitle{Kiểm tra hai phân số}
+
+  Hai phân số $\dfrac{-2}{3}$ và $\dfrac{4}{-6}$ bằng nhau vì:
+
+  \[
+    (-2)\cdot(-6)=3\cdot4=12.
+  \]
+
+  Hai phân số $\dfrac{2}{5}$ và $\dfrac{3}{7}$ không bằng nhau vì:
+
+  \[
+    2\cdot7=14\ne15=5\cdot3.
+  \]
+
+  \mtxsep
+  \mtxsubtitle{Tìm số nguyên chưa biết}
+
+  Tìm $x\in\mathbb{Z}$ biết:
+
+  \[
+    \dfrac{x}{6}=\dfrac{-2}{3}.
+  \]
+
+  Theo quy tắc nhân chéo:
+
+  \[
+  \begin{aligned}
+    x\cdot3&=6\cdot(-2)\\
+    x&=(-12):3\\
+    x&=-4.
+  \end{aligned}
+  \]
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Điều kiện}{Mẫu số phải khác $0$. Tử số có thể bằng $0$.}
+  \mtxnoteitem{Ghi nhớ}{Hai phân số bằng nhau không nhất thiết có cùng tử số hoặc cùng mẫu số.}
+\end{mtxnote}
+
+\newpage
+
+\mtxsection{Tính chất cơ bản của phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Tính chất 1}{Nhân cả tử và mẫu}
+
+  Nếu nhân cả tử và mẫu của một phân số với cùng một số nguyên khác $0$ thì được một phân số bằng phân số đã cho.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}
+    =\dfrac{a\cdot m}{b\cdot m}$
+  \end{mtxfbox}
+
+  \mtxhint{Điều kiện: $b\ne0$;
+    $m\in\mathbb{Z}$, $m\ne0$.}
+
+  \begin{mtxhl}
+    Ví dụ:
+    $\dfrac{-2}{3}
+    =\dfrac{(-2)\cdot4}{3\cdot4}
+    =\dfrac{-8}{12}$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Tính chất 2}{Chia cả tử và mẫu}
+
+  Nếu chia cả tử và mẫu của một phân số cho cùng một ước chung của chúng thì được một phân số bằng phân số đã cho.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}
+    =\dfrac{a:n}{b:n}$
+  \end{mtxfbox}
+
+  \mtxhint{Điều kiện: $b\ne0$;
+    $n\in\text{ƯC}(a,b)$, $n\ne0$.}
+
+  \begin{mtxhl}
+    Ví dụ:
+    $\dfrac{-12}{18}
+    =\dfrac{(-12):6}{18:6}
+    =\dfrac{-2}{3}$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Đưa về mẫu dương}
+
+  Khi mẫu số âm, nhân cả tử và mẫu với $-1$ để được phân số có mẫu dương.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{-b}
+    =\dfrac{-a}{b}\quad (b>0)$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Ví dụ}
+
+  \[
+    \dfrac{5}{-7}=\dfrac{-5}{7};
+    \qquad
+    \dfrac{-3}{-8}=\dfrac{3}{8}.
+  \]
+
+  \mtxsubtitle{Quy tắc dấu}
+
+  Với $a,b$ là các số nguyên dương:
+
+  \begin{mtxbang}{2}
+    Phân số & Kết quả\\ \hline
+    $\dfrac{-a}{b}$ & $-\dfrac{a}{b}$\\ \hline
+    $\dfrac{a}{-b}$ & $-\dfrac{a}{b}$\\ \hline
+    $\dfrac{-a}{-b}$ & $\dfrac{a}{b}$\\ \hline
+  \end{mtxbang}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Rút gọn phân số}
+
+  Rút gọn phân số bằng cách chia cả tử và mẫu cho cùng một ước chung có giá trị tuyệt đối lớn hơn $1$.
+
+  \mtxsubtitle{Phân số tối giản}
+
+  Phân số $\dfrac{a}{b}$ là tối giản nếu tử và mẫu không có ước chung nào khác $1$ và $-1$.
+
+  \begin{mtxfbox}
+    $\text{ƯCLN}(|a|,|b|)=1$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Các bước thực hiện}
+
+  \begin{mtxlist}
+    \item Đưa phân số về mẫu dương.
+    \item Tìm $d=\text{ƯCLN}(|a|,|b|)$.
+    \item Chia cả tử và mẫu cho $d$.
+  \end{mtxlist}
+
+  \begin{mtxhl}
+    Ví dụ: Rút gọn $\dfrac{-24}{36}$.
+
+    Vì $\text{ƯCLN}(24,36)=12$ nên
+
+    $\dfrac{-24}{36}
+    =\dfrac{(-24):12}{36:12}
+    =\dfrac{-2}{3}$.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Vận dụng vào thực tế}
+
+\begin{mtxraster}[3]
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Đổi đơn vị}
+
+  Viết $35$ cm dưới dạng phân số của mét.
+
+  Vì $1$ m bằng $100$ cm nên:
+
+  \begin{mtxfbox}
+    $\dfrac{35}{100}
+    =\dfrac{7}{20}\text{ m}$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Phần tổng thể}
+
+  Một lớp có $40$ học sinh, trong đó có $15$ học sinh nữ.
+
+  Phân số biểu thị phần học sinh nữ của lớp là:
+
+  \begin{mtxfbox}
+    $\dfrac{15}{40}
+    =\dfrac{3}{8}$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 3}{Chia đều}
+
+  Chia đều $3$ chiếc bánh như nhau cho $4$ bạn.
+
+  Phần bánh mỗi bạn nhận được là:
+
+  \begin{mtxfbox}
+    $3:4=\dfrac{3}{4}$
+  \end{mtxfbox}
+
+  Mỗi bạn nhận được $\dfrac{3}{4}$ chiếc bánh.
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Ghi nhớ nhanh}
+
+\begin{mtxraster}[3]
+\begin{mtxtip}[!]{Mẫu khác không}
+
+  \begin{mtxgray}
+    $\dfrac{a}{b},\quad b\ne0$
+  \end{mtxgray}
+
+  $\dfrac{0}{5}=0$ nhưng $\dfrac{5}{0}$ không phải là phân số.
+\end{mtxtip}
+
+\begin{mtxtip}[$=$]{Nhớ nhân chéo}
+
+  \begin{mtxgray}
+    $a\cdot d=b\cdot c$
+  \end{mtxgray}
+
+  Dùng để kiểm tra hai phân số bằng nhau hoặc tìm số chưa biết.
+\end{mtxtip}
+
+\begin{mtxtip}[$1$]{Rút gọn đúng}
+
+  \begin{mtxgray}
+    $\text{ƯCLN}(|a|,|b|)=1$
+  \end{mtxgray}
+
+  Ưu tiên mẫu dương. Không chỉ chia riêng tử hoặc riêng mẫu.
+\end{mtxtip}
+\end{mtxraster}
+
+\end{document}

@@ -1,0 +1,610 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c8-b33",
+  "kind": "lesson",
+  "chapterId": "chuong-8",
+  "number": 33,
+  "title": "Điểm nằm giữa hai điểm. Tia",
+  "kicker": "Toán 6 · Chương VIII · Bài 33",
+  "chips": [
+   "Điểm nằm giữa",
+   "Cùng phía và khác phía",
+   "Tia",
+   "Hai tia đối nhau",
+   "Hai tia trùng nhau"
+  ],
+  "source": "content-sources/chuong-8/T6-C8-B33.tex",
+  "parts": [
+   {
+    "title": "Điểm nằm giữa hai điểm",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Điểm nằm giữa",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trong ba điểm phân biệt thẳng hàng, có một và chỉ một điểm nằm giữa hai điểm còn lại."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h1"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Điểm $M$ nằm giữa hai điểm $A$ và $B$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Điểm $A$ không nằm giữa $M$ và $B$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Điểm $B$ không nằm giữa $A$ và $M$."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Lưu ý",
+        "title": "Điều kiện nằm giữa",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu một điểm nằm giữa hai điểm khác thì ba điểm đó thẳng hàng."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h2"
+         },
+         {
+          "t": "p",
+          "text": "Trong hình trên, ba điểm $A$, $B$, $C$ không thẳng hàng."
+         },
+         {
+          "t": "p",
+          "text": "Vì vậy, điểm $C$ không nằm giữa hai điểm $A$ và $B$."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Muốn xác định điểm nằm giữa, trước hết cần quan sát xem ba điểm có cùng nằm trên một đường thẳng hay không."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hai điểm cùng phía và khác phía",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quan hệ",
+        "title": "Hai điểm cùng phía",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h3"
+         },
+         {
+          "t": "p",
+          "text": "Hai điểm $A$ và $B$ nằm cùng phía đối với điểm $O$."
+         },
+         {
+          "t": "p",
+          "text": "Điểm $O$ không nằm giữa hai điểm $A$ và $B$."
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai điểm cùng phía nằm về cùng một phía của điểm được chọn làm mốc trên đường thẳng."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quan hệ",
+        "title": "Hai điểm khác phía",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h4"
+         },
+         {
+          "t": "p",
+          "text": "Hai điểm $A$ và $B$ nằm khác phía đối với điểm $O$."
+         },
+         {
+          "t": "p",
+          "text": "Điểm $O$ nằm giữa hai điểm $A$ và $B$."
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai điểm khác phía nằm về hai phía khác nhau của điểm được chọn làm mốc trên đường thẳng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Đọc và nhận biết vị trí các điểm",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Ví dụ",
+      "title": "Quan sát bốn điểm thẳng hàng",
+      "children": [
+       {
+        "t": "figure",
+        "id": "t6-c8-b33-h5"
+       },
+       {
+        "t": "grid",
+        "cols": 2,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Quan hệ nằm giữa",
+          "children": [
+           {
+            "t": "p",
+            "text": "$B$ nằm giữa $A$ và $C$.\\\\ $C$ nằm giữa $B$ và $D$.\\\\ $B,C$ đều nằm giữa $A$ và $D$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Quan hệ cùng phía, khác phía",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A,C$ khác phía đối với $B$.\\\\ $C,D$ cùng phía đối với $B$.\\\\ $A,B$ cùng phía đối với $C$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Ghi nhớ",
+        "text": "Với ba điểm phân biệt thẳng hàng, điểm nằm giữa chia hai điểm còn lại về hai phía khác nhau."
+       },
+       {
+        "label": "Vẽ hình",
+        "text": "Muốn vẽ điểm $M$ nằm giữa $A$ và $B$, đặt thước qua $A$, $B$ rồi đánh dấu $M$ ở phần nằm giữa hai điểm đó."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tia và cách gọi tên tia",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Tia",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hình gồm điểm $O$ và một phần đường thẳng bị chia ra bởi điểm $O$ được gọi là một tia gốc $O$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h6"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Tia }Ox$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Điểm $O$ là gốc của tia."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tia không bị giới hạn về một phía."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Khi đọc tên tia, đọc tên gốc trước."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Kiến thức",
+        "title": "Tia đi qua một điểm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $A$ và $B$ là hai điểm phân biệt thì tia gốc $A$ đi qua $B$ được gọi là tia $AB$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h7"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tia $AB$ và tia $BA$ là hai tia khác nhau vì có gốc khác nhau."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hai tia đối nhau và hai tia trùng nhau",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Hai tia đối nhau",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hai tia chung gốc và tạo thành một đường thẳng được gọi là hai tia đối nhau."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h8"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Tia }Ox\\text{ và tia }Oy\\text{ đối nhau.}$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Có chung gốc $O$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nằm trên cùng một đường thẳng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hướng về hai phía khác nhau."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Mỗi điểm trên một đường thẳng là gốc chung của hai tia đối nhau."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Hai tia trùng nhau",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hai tia có chung gốc và cùng gồm những điểm như nhau được gọi là hai tia trùng nhau."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h9"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Tia }OA\\text{ và tia }OB\\text{ trùng nhau.}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu $A,B$ cùng phía đối với $O$ trên một đường thẳng thì hai tia $OA$ và $OB$ trùng nhau."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phân biệt đường thẳng, tia và đoạn thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "So sánh",
+      "title": "Nhận biết qua hình vẽ",
+      "children": [
+       {
+        "t": "figure",
+        "id": "t6-c8-b33-h10"
+       },
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Hình"
+          },
+          {
+           "text": "Đặc điểm"
+          },
+          {
+           "text": "Giới hạn"
+          }
+         ],
+         [
+          {
+           "text": "Đường thẳng"
+          },
+          {
+           "text": "Không có gốc"
+          },
+          {
+           "text": "Không giới hạn hai phía"
+          }
+         ],
+         [
+          {
+           "text": "Tia"
+          },
+          {
+           "text": "Có một gốc"
+          },
+          {
+           "text": "Không giới hạn một phía"
+          }
+         ],
+         [
+          {
+           "text": "Đoạn thẳng"
+          },
+          {
+           "text": "Có hai đầu mút"
+          },
+          {
+           "text": "Giới hạn hai phía"
+          }
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán về tia",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Gọi tên các tia",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h11"
+         },
+         {
+          "t": "p",
+          "text": "Các tia gốc $O$ có thể gọi tên là $Ox$, $Oy$, $OA$, $OB$, $OC$."
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Trùng nhau",
+            "text": "$OA$ và $Ox$;\\\\ $OB$, $OC$ và $Oy$."
+           },
+           {
+            "sym": "Đối nhau",
+            "text": "$OA$ và $OB$;\\\\ $OA$ và $OC$."
+           },
+           {
+            "sym": "Số tia phân biệt",
+            "text": "Có đúng hai tia gốc $O$ trên đường thẳng $xy$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Đếm các cặp tia đối nhau",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b33-h12"
+         },
+         {
+          "t": "p",
+          "text": "Trên đường thẳng $xy$ có ba điểm phân biệt $A$, $B$, $C$."
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Gốc $A$: hai tia $Ax$ và $Ay$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Gốc $B$: hai tia $Bx$ và $By$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Gốc $C$: hai tia $Cx$ và $Cy$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} &6\\text{ tia phân biệt}\\\\ &3\\text{ cặp tia đối nhau} \\end{aligned}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Gọi tên tia",
+        "text": "Chữ cái đầu tiên trong tên tia là gốc của tia."
+       },
+       {
+        "label": "Đối nhau",
+        "text": "Chung gốc, cùng đường thẳng và khác hướng."
+       },
+       {
+        "label": "Trùng nhau",
+        "text": "Chung gốc, cùng đường thẳng và cùng hướng. Khi đếm số tia phân biệt, các tia trùng nhau chỉ được tính một lần."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Nhận biết điểm nằm giữa, hai điểm cùng phía hoặc khác phía.\n\nGọi tên tia, nhận biết hai tia đối nhau và hai tia trùng nhau; phân biệt đường thẳng, tia, đoạn thẳng.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

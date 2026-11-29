@@ -1,0 +1,592 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c8-b36",
+  "kind": "lesson",
+  "chapterId": "chuong-8",
+  "number": 36,
+  "title": "Góc",
+  "kicker": "Toán 6 · Chương VIII · Bài 36",
+  "chips": [
+   "Khái niệm góc",
+   "Đỉnh và cạnh",
+   "Góc bẹt",
+   "Điểm trong của góc",
+   "Đếm góc"
+  ],
+  "source": "content-sources/chuong-8/T6-C8-B36.tex",
+  "parts": [
+   {
+    "title": "Góc và các yếu tố của góc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Góc là hình gồm hai tia chung gốc."
+         },
+         {
+          "t": "p",
+          "text": "Gốc chung của hai tia gọi là đỉnh của góc. Hai tia gọi là hai cạnh của góc."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h1"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Tên góc",
+            "text": "Góc $xOy$"
+           },
+           {
+            "sym": "Đỉnh",
+            "text": "$O$"
+           },
+           {
+            "sym": "Hai cạnh",
+            "text": "$Ox$ và $Oy$"
+           },
+           {
+            "sym": "Kí hiệu",
+            "text": "$\\widehat{xOy}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Kiến thức",
+        "title": "Cách gọi tên góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Có thể gọi tên góc bằng ba chữ cái, trong đó chữ cái chỉ đỉnh nằm ở giữa."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h2"
+         },
+         {
+          "t": "p",
+          "text": "Các cách gọi tên góc trong hình:"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Góc $xOy$ hoặc góc $yOx$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Góc $AOB$ hoặc góc $BOA$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Góc $O$ nếu không gây nhầm lẫn."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\widehat{xOy}=\\widehat{yOx} =\\widehat{AOB}=\\widehat{BOA}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các kí hiệu trên cùng chỉ một góc trong hình."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Góc bẹt và cách vẽ góc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Góc bẹt",
+        "children": [
+         {
+          "t": "p",
+          "text": "Góc bẹt là góc có hai cạnh là hai tia đối nhau."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h3"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Đỉnh của góc bẹt là $O$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai cạnh là hai tia đối nhau $Ox$ và $Oy$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai cạnh tạo thành một đường thẳng."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu $O$ nằm giữa hai điểm $A$ và $B$ thì góc $AOB$ là góc bẹt."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Thực hành",
+        "title": "Vẽ góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Vẽ góc $xOy$ bằng thước thẳng."
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Bước 1: Đánh dấu điểm $O$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Bước 2: Vẽ tia $Ox$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Bước 3: Vẽ tia $Oy$ khác tia $Ox$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h4"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hai tia phải có chung gốc là đỉnh của góc cần vẽ."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Gọi tên",
+        "text": "Khi viết tên góc bằng ba chữ cái, chữ cái chỉ đỉnh luôn nằm ở giữa."
+       },
+       {
+        "label": "Tránh nhầm",
+        "text": "Góc $AOB$ có đỉnh $O$; góc $OAB$ có đỉnh $A$. Hai cách viết này không thể tùy ý thay thế cho nhau."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Điểm trong của một góc",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Điểm trong của góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với góc không bẹt, điểm nằm trong miền trong của góc được gọi là điểm trong của góc."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h5"
+         },
+         {
+          "t": "p",
+          "text": "Trong hình, các điểm $M$ và $N$ nằm trong góc $xOy$."
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Phần tô màu minh họa một phần miền trong của góc. Miền trong không bị giới hạn bởi cung tròn minh họa."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Nhận biết",
+        "title": "Điểm không nằm trong góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Điểm nằm trên cạnh, tại đỉnh hoặc ở ngoài miền trong của góc không phải là điểm trong của góc."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h6"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Điểm trong",
+            "text": "$M$"
+           },
+           {
+            "sym": "Trên hai cạnh",
+            "text": "$A$, $B$"
+           },
+           {
+            "sym": "Ngoài góc",
+            "text": "$C$, $D$"
+           },
+           {
+            "sym": "Đỉnh góc",
+            "text": "$O$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các điểm $A,B,C,D,O$ đều không phải là điểm trong của góc $xOy$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán thường gặp",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Gọi tên và đếm góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho ba tia phân biệt $Ox$, $Oy$, $Oz$ chung gốc $O$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h7"
+         },
+         {
+          "t": "p",
+          "text": "Các góc tạo bởi ba tia đã cho là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\widehat{xOy},\\quad \\widehat{xOz},\\quad \\widehat{yOz}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Có tất cả $3$ góc phân biệt."
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Mỗi cặp hai tia phân biệt chung gốc tạo thành một góc."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Đếm góc có góc bẹt",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho bốn tia phân biệt $Ox$, $Oy$, $Oz$, $Ot$ như hình vẽ."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h8"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Ghép $Ox$: $\\widehat{xOy}$, $\\widehat{xOz}$, $\\widehat{xOt}$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Ghép $Oy$: $\\widehat{yOz}$, $\\widehat{yOt}$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Ghép $Oz$: $\\widehat{zOt}$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có }3+2+1=6\\text{ góc.}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Trong đó $\\widehat{xOt}$ là góc bẹt."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 3",
+        "title": "Xác định đỉnh và cạnh",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h9"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Góc"
+            },
+            {
+             "text": "Đỉnh"
+            },
+            {
+             "text": "Hai cạnh"
+            }
+           ],
+           [
+            {
+             "text": "$\\widehat{BAC}$"
+            },
+            {
+             "text": "$A$"
+            },
+            {
+             "text": "$AB$, $AC$"
+            }
+           ],
+           [
+            {
+             "text": "$\\widehat{ABC}$"
+            },
+            {
+             "text": "$B$"
+            },
+            {
+             "text": "$BA$, $BC$"
+            }
+           ],
+           [
+            {
+             "text": "$\\widehat{ACB}$"
+            },
+            {
+             "text": "$C$"
+            },
+            {
+             "text": "$CA$, $CB$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các cạnh của góc là các tia tương ứng, không phải chỉ là các đoạn thẳng được vẽ trong tam giác."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 4",
+        "title": "Vẽ điểm trong của góc",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho góc $AOB$. Vẽ điểm $M$ nằm trong góc $AOB$ và điểm $N$ không nằm trong góc đó."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b36-h10"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Vẽ hai tia $OA$ và $OB$ chung gốc."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đánh dấu $M$ trong miền trong của góc."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đánh dấu $N$ ở ngoài miền trong."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Nhận biết góc",
+        "text": "Hai tia chung gốc tạo thành một góc; gốc chung là đỉnh, hai tia là hai cạnh."
+       },
+       {
+        "label": "Góc bẹt",
+        "text": "Hai cạnh của góc bẹt là hai tia đối nhau."
+       },
+       {
+        "label": "Đếm góc",
+        "text": "Mỗi cặp tia phân biệt chung gốc chỉ được tính một lần; $\\widehat{xOy}$ và $\\widehat{yOx}$ cùng chỉ một góc."
+       },
+       {
+        "label": "Điểm trong",
+        "text": "Điểm thuộc cạnh hoặc trùng với đỉnh không phải là điểm trong của góc."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Nhận biết góc, đỉnh, hai cạnh và góc bẹt.\n\nGọi tên, vẽ góc, nhận biết điểm trong của góc và đếm các góc trên hình.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

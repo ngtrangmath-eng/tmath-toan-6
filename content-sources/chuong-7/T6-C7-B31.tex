@@ -1,0 +1,504 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C7B31, 6-C7
+% MyTeX-AutoTags: 6-C7B31, 6-C7
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 31 – Một số bài toán về tỉ số và tỉ số phần trăm.
+% Thiết kế một tờ ôn tập gồm hai trang A4.
+% Không sử dụng tỉ lệ thức hoặc phương trình.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Tỉ số, Tỉ số phần trăm, Hai bài toán cơ bản, Vận dụng thực tế}]
+{Toán 6 · Chương VII · Bài 31}
+{Một số bài toán về tỉ số\\và tỉ số phần trăm}
+
+\mtxsection{Tỉ số của hai số}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Tỉ số của hai số}
+
+  Thương trong phép chia số $a$ cho số $b$ 
+  ($b\ne0$) được gọi là tỉ số của $a$ và $b$.
+
+  \begin{mtxfbox}
+    $a:b=\dfrac{a}{b}$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Ví dụ}
+
+  Tỉ số của $12$ và $18$ là:
+
+  \[
+    \dfrac{12}{18}=\dfrac{2}{3}.
+  \]
+
+  \mtxsubtitle{Minh họa trực quan}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \foreach \i in {0,1}{
+      \filldraw[fill=mtxmaunhat,draw=mtxmau]
+        ({0.85*\i},1) rectangle
+        ({0.85*\i+0.7},1.7);
+    }
+
+    \foreach \i in {0,1,2}{
+      \filldraw[fill=mtxcamnhat,draw=mtxcam]
+        ({0.85*\i},0) rectangle
+        ({0.85*\i+0.7},0.7);
+    }
+
+    \node[anchor=west,mtxmau] at (2.7,1.35)
+      {$a=12$};
+
+    \node[anchor=west,mtxcam] at (2.7,0.35)
+      {$b=18$};
+
+    \node[mtxaxis] at (1.5,-0.55)
+      {$a:b=2:3$};
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxhint{Mỗi ô vuông biểu thị $6$ đơn vị.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Tỉ số của hai đại lượng}
+
+  Khi tính tỉ số của hai đại lượng cùng loại, phải đưa chúng về cùng một đơn vị đo.
+
+  \mtxsubtitle{Ví dụ}
+
+  Tìm tỉ số của $75$ cm và $2$ m.
+
+  Đổi $2$ m $=200$ cm.
+
+  \begin{mtxfbox}
+    $\dfrac{75}{200}=\dfrac{3}{8}$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Minh họa}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,1) rectangle (1.5,1.55);
+    \fill[mtxmaunhat] (0,0) rectangle (4,0.55);
+
+    \draw[mtxmau,thick] (0,1) rectangle (1.5,1.55);
+    \draw[mtxmau,thick] (0,0) rectangle (4,0.55);
+
+    \node[anchor=west,mtxaxis] at (1.6,1.275)
+      {$75$ cm};
+
+    \node[anchor=west,mtxaxis] at (4.1,0.275)
+      {$200$ cm};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxhl}
+    Không được tính tỉ số bằng cách lấy $75:2$ khi hai đại lượng chưa cùng đơn vị đo.
+  \end{mtxhl}
+
+  \mtxhint{Tỉ số của hai đại lượng cùng loại sau khi đổi về cùng đơn vị không kèm đơn vị đo.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Tỉ số phần trăm}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Tỉ số phần trăm}
+
+  Tỉ số phần trăm là cách biểu diễn tỉ số dưới dạng phần trăm.
+
+  \begin{mtxfbox}
+    $p\%=\dfrac{p}{100}$
+  \end{mtxfbox}
+
+  Muốn tìm tỉ số phần trăm của hai số $a$ và $b$ ($b\ne0$), ta chia $a$ cho $b$, nhân kết quả với $100$ rồi viết kí hiệu \% vào bên phải kết quả.
+
+  \begin{mtxfbox}
+    $\left(\dfrac{a}{b}\cdot100\right)\%$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Ví dụ}
+
+  Tỉ số phần trăm của $18$ và $40$ là:
+
+  \[
+    \dfrac{18}{40}\cdot100\%=45\%.
+  \]
+
+  \begin{mtxhl}
+    Nếu kết quả phép chia không viết được dưới dạng số thập phân hữu hạn, có thể làm tròn theo yêu cầu của đề bài.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Minh họa}{Ý nghĩa của phần trăm}
+
+  Một hình vuông được chia thành $100$ ô vuông bằng nhau, trong đó có $35$ ô được tô màu.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize,x=0.29cm,y=0.29cm]
+    \fill[mtxmaunhat] (0,0) rectangle (10,10);
+
+    \fill[mtxmau] (0,0) rectangle (10,3);
+    \fill[mtxmau] (0,3) rectangle (5,4);
+
+    \draw[mtxaxis,step=1] (0,0) grid (10,10);
+    \draw[mtxaxis,thick] (0,0) rectangle (10,10);
+
+    \node[mtxmau,anchor=west] at (11,7)
+      {$35\%$};
+
+    \node[mtxaxis,anchor=west] at (11,5)
+      {$\dfrac{35}{100}$};
+
+    \node[mtxaxis,anchor=west] at (11,3)
+      {$0{,}35$};
+
+    \node[mtxaxis] at (5,-1.3)
+      {Toàn bộ: $100\%$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $\dfrac{35}{100}=0{,}35=35\%$
+  \end{mtxfbox}
+
+  \mtxhint{Phần chưa tô màu chiếm $65\%$ diện tích hình vuông.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Chuyển đổi và tính tỉ số}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Chuyển đổi các cách viết}
+
+  \begin{mtxbang}{3}
+    Phân số & Số thập phân & Phần trăm\\ \hline
+    $\dfrac{1}{2}$ & $0{,}5$ & $50\%$\\ \hline
+    $\dfrac{1}{4}$ & $0{,}25$ & $25\%$\\ \hline
+    $\dfrac{3}{4}$ & $0{,}75$ & $75\%$\\ \hline
+    $\dfrac{1}{5}$ & $0{,}2$ & $20\%$\\ \hline
+    $\dfrac{5}{4}$ & $1{,}25$ & $125\%$\\ \hline
+  \end{mtxbang}
+
+  \mtxhint{Đổi sang phần trăm: nhân với $100$ rồi thêm kí hiệu \%. Đổi từ phần trăm sang số thập phân: bỏ kí hiệu \% rồi chia cho $100$.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng toán}{Tính tỉ số qua số trung gian}
+
+  Nếu biết tỉ số của $a$ và $b$, tỉ số của $b$ và $c$, ta có:
+
+  \begin{mtxfbox}
+    $\dfrac{a}{c}
+    =\dfrac{a}{b}\cdot\dfrac{b}{c}$
+  \end{mtxfbox}
+
+  \mtxhint{Điều kiện: $b,c\ne0$.}
+
+  \mtxsubtitle{Ví dụ}
+
+  Biết $\dfrac{a}{b}=\dfrac{2}{3}$ và
+  $\dfrac{b}{c}=\dfrac{3}{5}$.
+
+  Khi đó:
+
+  \[
+    \dfrac{a}{c}
+    =\dfrac{2}{3}\cdot\dfrac{3}{5}
+    =\dfrac{2}{5}=40\%.
+  \]
+\end{mtxcard}
+\end{mtxraster}
+
+\newpage
+
+\mtxsection{Hai bài toán cơ bản về tỉ số phần trăm}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Tìm giá trị phần trăm}
+
+  Muốn tìm $p\%$ của số $a$, ta nhân số $a$ với $p$ rồi chia cho $100$.
+
+  \begin{mtxfbox}
+    $b=a\cdot\dfrac{p}{100}$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Ví dụ}
+
+  Tìm $30\%$ của $250$.
+
+  \[
+    250\cdot\dfrac{30}{100}=75.
+  \]
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,0) rectangle (1.5,0.6);
+    \fill[mtxmaunhat] (1.5,0) rectangle (5,0.6);
+
+    \draw[mtxaxis,thick] (0,0) rectangle (5,0.6);
+
+    \draw[mtxaxis] (1.5,0)--(1.5,0.6);
+
+    \node[above,mtxmau] at (0.75,0.65)
+      {$30\%$};
+
+    \node[above,mtxaxis] at (3.25,0.65)
+      {$70\%$};
+
+    \node[below,mtxmau] at (0.75,-0.05)
+      {$75$};
+
+    \draw[mtxaxis,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (0,-0.65)--(5,-0.65)
+      node[midway,below=5pt] {$250$};
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxem{Nhận dạng:} Biết số ban đầu, cần tìm giá trị phần trăm của số đó.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Tìm số ban đầu}
+
+  Muốn tìm một số biết $p\%$ của số đó bằng $b$, ta chia $b$ cho $p$ rồi nhân với $100$.
+
+  \begin{mtxfbox}
+    $a=b:\dfrac{p}{100}$
+  \end{mtxfbox}
+
+  \mtxhint{Điều kiện: $p\ne0$.}
+
+  \mtxsubtitle{Ví dụ}
+
+  Tìm một số biết $25\%$ của số đó bằng $60$.
+
+  \[
+    60:\dfrac{25}{100}=240.
+  \]
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,0) rectangle (1.25,0.6);
+    \fill[mtxmaunhat] (1.25,0) rectangle (5,0.6);
+
+    \draw[mtxaxis,thick] (0,0) rectangle (5,0.6);
+
+    \foreach \x in {1.25,2.5,3.75}{
+      \draw[mtxaxis] (\x,0)--(\x,0.6);
+    }
+
+    \node[above,mtxmau] at (0.625,0.65)
+      {$25\%$};
+
+    \node[below,mtxmau] at (0.625,-0.05)
+      {$60$};
+
+    \draw[mtxaxis,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (0,-0.65)--(5,-0.65)
+      node[midway,below=5pt] {$?$};
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxem{Nhận dạng:} Biết giá trị phần trăm, cần tìm lại số ban đầu.
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Vận dụng vào thực tế}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Bài toán giảm giá}
+
+  Một chiếc áo có giá $300\,000$ đồng, được giảm giá $20\%$.
+
+  \begin{mtxfbox}
+    $\text{Giá mới}
+    =\text{Giá gốc}\cdot\dfrac{100-p}{100}$
+  \end{mtxfbox}
+
+  Trong đó $p\%$ là mức giảm giá, $0\le p\le100$.
+
+  \mtxsubtitle{Bài giải}
+
+  Số tiền được giảm là:
+
+  \[
+    300\,000\cdot20\%=60\,000.
+  \]
+
+  Số tiền phải trả là:
+
+  \[
+    300\,000-60\,000=240\,000.
+  \]
+
+  Đáp số: $240\,000$ đồng.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Bài toán lãi suất}
+
+  Gửi tiết kiệm $5\,000\,000$ đồng trong một năm với lãi suất $6\%$/năm.
+
+  \begin{mtxfbox}
+    $\text{Tiền lãi}
+    =\text{Tiền gửi}\cdot\dfrac{p}{100}$
+  \end{mtxfbox}
+
+  \mtxhint{Áp dụng cho khoản gửi một năm với lãi suất $p\%$/năm.}
+
+  \mtxsubtitle{Bài giải}
+
+  Tiền lãi sau một năm là:
+
+  \[
+    5\,000\,000\cdot6\%=300\,000.
+  \]
+
+  Tổng số tiền nhận được là:
+
+  \[
+    5\,000\,000+300\,000=5\,300\,000.
+  \]
+
+  Đáp số: $5\,300\,000$ đồng.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 3}{Tỉ lệ học sinh}
+
+  Một lớp có $40$ học sinh, trong đó có $24$ học sinh nữ.
+
+  \mtxsubtitle{Tỉ số phần trăm học sinh nữ}
+
+  \[
+    \dfrac{24}{40}\cdot100\%=60\%.
+  \]
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,0)--(0:1.05)
+      arc (0:216:1.05)--cycle;
+
+    \fill[mtxcamnhat] (0,0)--(216:1.05)
+      arc (216:360:1.05)--cycle;
+
+    \draw[mtxaxis,thick] (0,0) circle (1.05);
+
+    \draw[mtxaxis] (0,0)--(0:1.05);
+    \draw[mtxaxis] (0,0)--(216:1.05);
+
+    \fill[mtxmau] (1.5,0.5) rectangle (1.8,0.8);
+    \node[anchor=west] at (1.9,0.65)
+      {Nữ: $60\%$};
+
+    \fill[mtxcamnhat] (1.5,-0.2) rectangle (1.8,0.1);
+    \node[anchor=west] at (1.9,-0.05)
+      {Nam: $40\%$};
+  \end{tikzpicture}
+  \end{center}
+
+  Tỉ số phần trăm học sinh nam là:
+
+  \[
+    100\%-60\%=40\%.
+  \]
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 4}{Nồng độ phần trăm}
+
+  Nồng độ phần trăm theo khối lượng cho biết khối lượng chất tan có trong $100$ đơn vị khối lượng dung dịch.
+
+  \begin{mtxfbox}
+    $C\%=\dfrac{m_{\text{chất tan}}}
+    {m_{\text{dung dịch}}}\cdot100\%$
+  \end{mtxfbox}
+
+  \mtxhint{Các khối lượng phải cùng đơn vị; khối lượng dung dịch khác $0$.}
+
+  \mtxsubtitle{Ví dụ}
+
+  Hòa tan $20$ g muối vào $180$ g nước.
+
+  Khối lượng dung dịch là:
+
+  \[
+    20+180=200\text{ (g)}.
+  \]
+
+  Nồng độ phần trăm của dung dịch là:
+
+  \[
+    \dfrac{20}{200}\cdot100\%=10\%.
+  \]
+
+  Đáp số: $10\%$.
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Ghi nhớ nhanh}
+
+\begin{mtxraster}[3]
+\begin{mtxtip}[$\%$]{Tìm tỉ số phần trăm}
+
+  \begin{mtxgray}
+    $\dfrac{a}{b}\cdot100\%$
+  \end{mtxgray}
+
+  Biết hai số, tìm tỉ số phần trăm của chúng.
+
+  Điều kiện: $b\ne0$.
+\end{mtxtip}
+
+\begin{mtxtip}[$\times$]{Tìm giá trị phần trăm}
+
+  \begin{mtxgray}
+    $b=a\cdot\dfrac{p}{100}$
+  \end{mtxgray}
+
+  Biết số ban đầu và phần trăm tương ứng, thực hiện phép nhân.
+\end{mtxtip}
+
+\begin{mtxtip}[$:$]{Tìm số ban đầu}
+
+  \begin{mtxgray}
+    $a=b:\dfrac{p}{100}$
+  \end{mtxgray}
+
+  Biết giá trị phần trăm, thực hiện phép chia.
+
+  Điều kiện: $p\ne0$.
+\end{mtxtip}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Đơn vị}{Đưa các đại lượng cùng loại về cùng đơn vị đo trước khi tính tỉ số.}
+  \mtxnoteitem{Tránh nhầm}{Giảm giá $20\%$ nghĩa là số tiền phải trả bằng $80\%$ giá ban đầu. Tăng $20\%$ nghĩa là giá trị mới bằng $120\%$ giá trị ban đầu.}
+  \mtxnoteitem{Kiểm tra}{Xác định đúng đại lượng được chọn làm $100\%$ trước khi thực hiện phép tính.}
+\end{mtxnote}
+
+\end{document}

@@ -1,0 +1,805 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c7-b28",
+  "kind": "lesson",
+  "chapterId": "chuong-7",
+  "number": 28,
+  "title": "Số thập phân",
+  "kicker": "Toán 6 · Chương VII · Bài 28",
+  "chips": [
+   "Phân số thập phân",
+   "Số thập phân",
+   "Số đối",
+   "So sánh",
+   "Sắp xếp"
+  ],
+  "source": "content-sources/chuong-7/T6-C7-B28.tex",
+  "parts": [
+   {
+    "title": "Phân số thập phân và số thập phân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Phân số thập phân",
+        "children": [
+         {
+          "t": "p",
+          "text": "Phân số thập phân là phân số có mẫu số là lũy thừa của $10$ với số mũ nguyên dương."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{10};\\quad \\dfrac{a}{100};\\quad \\dfrac{a}{1000};\\quad\\ldots$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\in\\mathbb{Z}$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Các phân số thập phân:"
+         },
+         {
+          "t": "math",
+          "tex": "\\dfrac{7}{10};\\quad\n    \\dfrac{-23}{100};\\quad\n    \\dfrac{125}{1000}."
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Đưa về phân số thập phân"
+         },
+         {
+          "t": "p",
+          "text": "Một số phân số có thể viết thành phân số thập phân bằng cách sử dụng tính chất cơ bản của phân số."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} \\dfrac{3}{4}&=\\dfrac{75}{100}\\\\ \\dfrac{-7}{25}&=\\dfrac{-28}{100} \\end{aligned}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Số thập phân",
+        "children": [
+         {
+          "t": "p",
+          "text": "Mỗi phân số thập phân đều viết được dưới dạng số thập phân."
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Phân số thập phân"
+            },
+            {
+             "text": "Số thập phân"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{7}{10}$"
+            },
+            {
+             "text": "$0{,}7$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{23}{100}$"
+            },
+            {
+             "text": "$0{,}23$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{125}{1000}$"
+            },
+            {
+             "text": "$0{,}125$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{-35}{10}$"
+            },
+            {
+             "text": "$-3{,}5$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Cấu tạo của số thập phân dương"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b28-h1"
+         },
+         {
+          "t": "p",
+          "text": "Số $24{,}375$ có phần nguyên là $24$, phần thập phân gồm các chữ số $3$, $7$, $5$."
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đọc: Hai mươi tư phẩy ba trăm bảy mươi lăm."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Chuyển đổi giữa phân số và số thập phân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Viết thành số thập phân",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Đếm số chữ số $0$ ở mẫu số."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Viết giá trị tuyệt đối của tử số, đặt dấu phẩy sao cho số chữ số ở phần thập phân bằng số chữ số $0$ ở mẫu."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Thêm chữ số $0$ nếu cần và giữ dấu của phân số."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} \\dfrac{37}{10}&=3{,}7\\\\ \\dfrac{37}{100}&=0{,}37\\\\ \\dfrac{37}{1000}&=0{,}037\\\\ \\dfrac{-37}{100}&=-0{,}37 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Đổi hỗn số dương"
+         },
+         {
+          "t": "math",
+          "tex": "2\\dfrac{3}{4}\n    =\\dfrac{11}{4}\n    =\\dfrac{275}{100}\n    =2{,}75."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Viết thành phân số",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Bỏ dấu phẩy để xác định tử số, giữ nguyên dấu của số đã cho."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Viết mẫu số là $10$, $100$, $1000$, … tương ứng với số chữ số ở phần thập phân."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Rút gọn phân số nếu cần."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 0{,}8&=\\dfrac{8}{10}=\\dfrac{4}{5}\\\\ 2{,}35&=\\dfrac{235}{100} =\\dfrac{47}{20}\\\\ -0{,}125&=\\dfrac{-125}{1000} =\\dfrac{-1}{8} \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Có thể thêm hoặc bỏ các chữ số $0$ tận cùng bên phải phần thập phân mà giá trị của số không thay đổi."
+           },
+           {
+            "t": "p",
+            "text": "$2{,}5=2{,}50=2{,}500$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các hàng của số thập phân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Kiến thức",
+      "title": "Giá trị theo vị trí của chữ số",
+      "children": [
+       {
+        "t": "p",
+        "text": "Xét số thập phân $326{,}475$."
+       },
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Hàng"
+          },
+          {
+           "text": "Trăm"
+          },
+          {
+           "text": "Chục"
+          },
+          {
+           "text": "Đơn vị"
+          },
+          {
+           "text": "Phần mười"
+          },
+          {
+           "text": "Phần trăm"
+          },
+          {
+           "text": "Phần nghìn"
+          }
+         ],
+         [
+          {
+           "text": "Chữ số"
+          },
+          {
+           "text": "$3$"
+          },
+          {
+           "text": "$2$"
+          },
+          {
+           "text": "$6$"
+          },
+          {
+           "text": "$4$"
+          },
+          {
+           "text": "$7$"
+          },
+          {
+           "text": "$5$"
+          }
+         ],
+         [
+          {
+           "text": "Giá trị"
+          },
+          {
+           "text": "$300$"
+          },
+          {
+           "text": "$20$"
+          },
+          {
+           "text": "$6$"
+          },
+          {
+           "text": "$\\dfrac{4}{10}$"
+          },
+          {
+           "text": "$\\dfrac{7}{100}$"
+          },
+          {
+           "text": "$\\dfrac{5}{1000}$"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "hint",
+        "children": [
+         {
+          "t": "p",
+          "text": "Bên trái dấu phẩy là phần nguyên; bên phải dấu phẩy là phần thập phân."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Số thập phân âm và số đối",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Số thập phân âm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Số thập phân âm được viết bằng cách thêm dấu trừ vào trước một số thập phân dương."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-2{,}5;\\quad -0{,}75;\\quad -12{,}36$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Số thập phân âm nhỏ hơn $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số thập phân dương lớn hơn $0$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Số $0$ không là số dương cũng không là số âm."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ: Nhiệt độ $-3{,}5^\\circ\\text{C}$ biểu thị nhiệt độ dưới $0^\\circ\\text{C}$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Số đối của số thập phân",
+        "children": [
+         {
+          "t": "p",
+          "text": "Hai số thập phân đối nhau có cùng giá trị tuyệt đối nhưng trái dấu, trừ số $0$ có số đối là chính nó."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số đối của $2{,}5$ là $-2{,}5$."
+           },
+           {
+            "t": "p",
+            "text": "Số đối của $-0{,}8$ là $0{,}8$."
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b28-h2"
+         },
+         {
+          "t": "p",
+          "text": "Hai số đối nhau nằm ở hai phía của điểm $0$ trên trục số nếu chúng khác $0$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "So sánh các số thập phân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "So sánh hai số dương",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "So sánh phần nguyên. Số nào có phần nguyên lớn hơn thì lớn hơn."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nếu phần nguyên bằng nhau, lần lượt so sánh các chữ số ở phần thập phân từ trái sang phải."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tại hàng đầu tiên có chữ số khác nhau, số nào có chữ số lớn hơn thì lớn hơn."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Khác phần nguyên",
+            "text": "$5{,}12>4{,}98$"
+           },
+           {
+            "sym": "Cùng phần nguyên",
+            "text": "$3{,}75>3{,}72$"
+           },
+           {
+            "sym": "Thêm chữ số không",
+            "text": "$2{,}5=2{,}50>2{,}48$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Không so sánh phần thập phân như hai số tự nhiên."
+           },
+           {
+            "t": "p",
+            "text": "Ví dụ: $0{,}9>0{,}12$ vì $0{,}90>0{,}12$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "So sánh có số âm",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Hai số khác dấu"
+         },
+         {
+          "t": "p",
+          "text": "Mọi số thập phân âm đều nhỏ hơn $0$ và nhỏ hơn mọi số thập phân dương."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-2{,}7<0<1{,}5$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Hai số thập phân âm"
+         },
+         {
+          "t": "p",
+          "text": "Trong hai số thập phân âm, số nào có số đối lớn hơn thì số đó nhỏ hơn."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 3{,}8&>3{,}2\\\\ -3{,}8&<-3{,}2 \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ:"
+           },
+           {
+            "t": "p",
+            "text": "Vì $0{,}65<0{,}7$ nên"
+           },
+           {
+            "t": "p",
+            "text": "$-0{,}65>-0{,}7$."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "\\textbf{Mẹo nhớ:} Với hai số âm, so sánh số đối rồi đảo chiều dấu so sánh."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sắp xếp và vận dụng thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng toán",
+        "title": "Sắp xếp các số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Sắp xếp các số sau theo thứ tự tăng dần:"
+         },
+         {
+          "t": "math",
+          "tex": "1{,}5;\\quad -2{,}5;\\quad\n    0;\\quad -1;\\quad 0{,}5."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b28-h3"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-2{,}5<-1<0<0{,}5<1{,}5$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Trên trục số, số nằm bên trái nhỏ hơn số nằm bên phải."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "So sánh nhiệt độ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nhiệt độ tại bốn địa điểm được ghi nhận như sau:"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Địa điểm"
+            },
+            {
+             "text": "Nhiệt độ ($^\\circ$C)"
+            }
+           ],
+           [
+            {
+             "text": "A"
+            },
+            {
+             "text": "$-3{,}5$"
+            }
+           ],
+           [
+            {
+             "text": "B"
+            },
+            {
+             "text": "$2{,}8$"
+            }
+           ],
+           [
+            {
+             "text": "C"
+            },
+            {
+             "text": "$-1{,}2$"
+            }
+           ],
+           [
+            {
+             "text": "D"
+            },
+            {
+             "text": "$0{,}5$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Sắp xếp nhiệt độ"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-3{,}5<-1{,}2<0{,}5<2{,}8$"
+           }
+          ]
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Nhiệt độ thấp nhất: địa điểm A."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nhiệt độ cao nhất: địa điểm B."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nhiệt độ dưới $0^\\circ\\text{C}$: A và C."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Chuyển đổi",
+        "text": "Mẫu số có bao nhiêu chữ số $0$ thì số thập phân tương ứng được viết với bấy nhiêu chữ số sau dấu phẩy."
+       },
+       {
+        "label": "So sánh",
+        "text": "Cùng dương: so sánh từ trái sang phải theo từng hàng. Cùng âm: so sánh số đối rồi đảo chiều dấu."
+       },
+       {
+        "label": "Tránh nhầm",
+        "text": "$-5{,}2<-1{,}3$; $0{,}8>0{,}75$; $3{,}4=3{,}40$. Nhiều chữ số hơn ở phần thập phân không có nghĩa là số đó lớn hơn."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Nhận biết phân số thập phân, số thập phân và các hàng của số thập phân.\n\nChuyển đổi giữa phân số và số thập phân; tìm số đối, so sánh và sắp xếp các số thập phân.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

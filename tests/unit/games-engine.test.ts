@@ -73,8 +73,10 @@ describe('Bộ sinh câu hỏi – đáp án đúng (kiểm tra độc lập)', 
     expect(checked).toBeGreaterThan(2500);
   });
 
-  it('mỗi bài Toán 6 (trừ ôn tập) có mẫu sinh câu hỏi ở mức Cơ bản – cả Chương III, V', () => {
-    const lessons = baseCurriculum.lessons.filter((l) => l.kind === 'lesson').map((l) => l.id);
+  it('mỗi bài Học kì I (trừ ôn tập) có mẫu sinh câu hỏi ở mức Cơ bản – cả Chương III, V', () => {
+    // Học liệu HK2 mới gồm kiến thức; bộ sinh trò chơi hiện được biên soạn cho HK1.
+    const chapterIds = baseCurriculum.semesters.find((s) => s.id === 'hk1')!.chapterIds;
+    const lessons = baseCurriculum.lessons.filter((l) => l.kind === 'lesson' && chapterIds.includes(l.chapterId)).map((l) => l.id);
     expect(lessons).toEqual(expect.arrayContaining(['t6-c3-b13', 't6-c3-b17', 't6-c5-b21', 't6-c5-b22']));
     for (const l of lessons) expect(GENERATORS.some((g) => g.lessonId === l && g.level === 'co-ban'), l).toBe(true);
   });

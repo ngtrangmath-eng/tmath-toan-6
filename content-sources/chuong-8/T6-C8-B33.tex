@@ -1,0 +1,496 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C8B33, 6-C8
+% MyTeX-AutoTags: 6-C8B33, 6-C8
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 33 – Điểm nằm giữa hai điểm. Tia.
+% Bố cục dự kiến: một tờ ôn tập gồm hai trang A4.
+% Hình minh họa bằng TikZ, không sử dụng độ dài để suy luận.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Điểm nằm giữa, Cùng phía và khác phía, Tia, Hai tia đối nhau, Hai tia trùng nhau}]
+{Toán 6 · Chương VIII · Bài 33}
+{Điểm nằm giữa hai điểm. Tia}
+
+\mtxsection{Điểm nằm giữa hai điểm}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Tính chất}{Điểm nằm giữa}
+
+  Trong ba điểm phân biệt thẳng hàng, có một và chỉ một điểm nằm giữa hai điểm còn lại.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxaxis,thick] (-0.4,0)--(4.8,0);
+
+    \fill[mtxmaunhat] (2.1,0) circle (7pt);
+
+    \fill[mtxaxis] (0.5,0) circle (2pt)
+      node[above=3pt] {$A$};
+
+    \fill[mtxmau] (2.1,0) circle (2pt)
+      node[above=6pt] {$M$};
+
+    \fill[mtxaxis] (4,0) circle (2pt)
+      node[above=3pt] {$B$};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (0.5,-0.3)--(4,-0.3)
+      node[midway,below=6pt]
+      {$M$ nằm giữa $A$ và $B$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item Điểm $M$ nằm giữa hai điểm $A$ và $B$.
+    \item Điểm $A$ không nằm giữa $M$ và $B$.
+    \item Điểm $B$ không nằm giữa $A$ và $M$.
+  \end{mtxlist}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Lưu ý}{Điều kiện nằm giữa}
+
+  Nếu một điểm nằm giữa hai điểm khác thì ba điểm đó thẳng hàng.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxaxis,thick] (0,0)--(4.5,0);
+
+    \fill[mtxmau] (0.5,0) circle (2pt)
+      node[below] {$A$};
+
+    \fill[mtxmau] (4,0) circle (2pt)
+      node[below] {$B$};
+
+    \fill[mtxcam] (2.25,1.25) circle (2pt)
+      node[above] {$C$};
+
+    \draw[mtxmuted,dashed]
+      (2.25,1.25)--(2.25,0);
+  \end{tikzpicture}
+  \end{center}
+
+  Trong hình trên, ba điểm $A$, $B$, $C$ không thẳng hàng.
+
+  Vì vậy, điểm $C$ không nằm giữa hai điểm $A$ và $B$.
+
+  \begin{mtxhl}
+    Muốn xác định điểm nằm giữa, trước hết cần quan sát xem ba điểm có cùng nằm trên một đường thẳng hay không.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Hai điểm cùng phía và khác phía}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Quan hệ}{Hai điểm cùng phía}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxaxis,thick] (-0.5,0)--(4.8,0);
+    \draw[mtxmau,line width=1.6pt]
+      (0.8,0)--(4.8,0);
+
+    \fill[mtxaxis] (0.8,0) circle (2pt)
+      node[above] {$O$};
+
+    \fill[mtxmau] (2.3,0) circle (2pt)
+      node[above] {$A$};
+
+    \fill[mtxmau] (4,0) circle (2pt)
+      node[above] {$B$};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (2.3,-0.25)--(4,-0.25)
+      node[midway,below=5pt] {Cùng phía};
+  \end{tikzpicture}
+  \end{center}
+
+  Hai điểm $A$ và $B$ nằm cùng phía đối với điểm $O$.
+
+  Điểm $O$ không nằm giữa hai điểm $A$ và $B$.
+
+  \mtxhint{Hai điểm cùng phía nằm về cùng một phía của điểm được chọn làm mốc trên đường thẳng.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quan hệ}{Hai điểm khác phía}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxaxis,thick] (-0.5,0)--(4.8,0);
+
+    \draw[mtxmau,line width=1.6pt]
+      (-0.5,0)--(2.2,0);
+
+    \draw[mtxcam,line width=1.6pt]
+      (2.2,0)--(4.8,0);
+
+    \fill[mtxmau] (0.5,0) circle (2pt)
+      node[above] {$A$};
+
+    \fill[mtxaxis] (2.2,0) circle (2pt)
+      node[above] {$O$};
+
+    \fill[mtxcam] (4,0) circle (2pt)
+      node[above] {$B$};
+
+    \draw[-{Stealth},mtxmau,thick]
+      (1.9,-0.5)--(0.5,-0.5);
+
+    \draw[-{Stealth},mtxcam,thick]
+      (2.5,-0.5)--(4,-0.5);
+
+    \node[mtxaxis] at (2.2,-0.9)
+      {Khác phía};
+  \end{tikzpicture}
+  \end{center}
+
+  Hai điểm $A$ và $B$ nằm khác phía đối với điểm $O$.
+
+  Điểm $O$ nằm giữa hai điểm $A$ và $B$.
+
+  \mtxhint{Hai điểm khác phía nằm về hai phía khác nhau của điểm được chọn làm mốc trên đường thẳng.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Đọc và nhận biết vị trí các điểm}
+
+\begin{mtxcard}
+  \mtxhead{Ví dụ}{Quan sát bốn điểm thẳng hàng}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxaxis,thick] (-0.5,0)--(7.5,0)
+      node[above left] {$d$};
+
+    \foreach \x/\lab in {0.5/A,2.5/B,4.5/C,6.5/D}{
+      \fill[mtxmau] (\x,0) circle (2pt)
+        node[above=3pt] {$\lab$};
+    }
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxraster}[2]
+    \begin{mtxlbox}{Quan hệ nằm giữa}
+      $B$ nằm giữa $A$ và $C$.\\
+      $C$ nằm giữa $B$ và $D$.\\
+      $B,C$ đều nằm giữa $A$ và $D$.
+    \end{mtxlbox}
+    \begin{mtxlbox}{Quan hệ cùng phía, khác phía}
+      $A,C$ khác phía đối với $B$.\\
+      $C,D$ cùng phía đối với $B$.\\
+      $A,B$ cùng phía đối với $C$.
+    \end{mtxlbox}
+  \end{mtxraster}
+\end{mtxcard}
+
+\begin{mtxnote}
+  \mtxnoteitem{Ghi nhớ}{Với ba điểm phân biệt thẳng hàng, điểm nằm giữa chia hai điểm còn lại về hai phía khác nhau.}
+  \mtxnoteitem{Vẽ hình}{Muốn vẽ điểm $M$ nằm giữa $A$ và $B$, đặt thước qua $A$, $B$ rồi đánh dấu $M$ ở phần nằm giữa hai điểm đó.}
+\end{mtxnote}
+
+\newpage
+
+\mtxsection{Tia và cách gọi tên tia}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Tia}
+
+  Hình gồm điểm $O$ và một phần đường thẳng bị chia ra bởi điểm $O$ được gọi là một tia gốc $O$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmuted,dashed,thick]
+      (-1.2,0)--(0,0);
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(4,0)
+      node[above] {$x$};
+
+    \fill[mtxmau] (0,0) circle (2.2pt)
+      node[above left] {$O$};
+
+    \node[mtxaxis,below] at (0,-0.1)
+      {Gốc};
+
+    \node[mtxmau,below] at (2.2,-0.1)
+      {Tia $Ox$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $\text{Tia }Ox$
+  \end{mtxfbox}
+
+  \begin{mtxlist}
+    \item Điểm $O$ là gốc của tia.
+    \item Tia không bị giới hạn về một phía.
+    \item Khi đọc tên tia, đọc tên gốc trước.
+  \end{mtxlist}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Kiến thức}{Tia đi qua một điểm}
+
+  Nếu $A$ và $B$ là hai điểm phân biệt thì tia gốc $A$ đi qua $B$ được gọi là tia $AB$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(4.5,0);
+
+    \fill[mtxmau] (0,0) circle (2pt)
+      node[above] {$A$};
+
+    \fill[mtxaxis] (2.2,0) circle (2pt)
+      node[above] {$B$};
+
+    \node[mtxaxis] at (2.25,-0.5)
+      {Tia $AB$};
+
+    \draw[mtxcam,very thick,-{Stealth}]
+      (4.5,-1.5)--(0,-1.5);
+
+    \fill[mtxcam] (4.5,-1.5) circle (2pt)
+      node[above] {$B$};
+
+    \fill[mtxaxis] (2.3,-1.5) circle (2pt)
+      node[above] {$A$};
+
+    \node[mtxaxis] at (2.25,-2)
+      {Tia $BA$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxhl}
+    Tia $AB$ và tia $BA$ là hai tia khác nhau vì có gốc khác nhau.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Hai tia đối nhau và hai tia trùng nhau}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Hai tia đối nhau}
+
+  Hai tia chung gốc và tạo thành một đường thẳng được gọi là hai tia đối nhau.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(-2.3,0)
+      node[above] {$x$};
+
+    \draw[mtxcam,very thick,-{Stealth}]
+      (0,0)--(2.3,0)
+      node[above] {$y$};
+
+    \fill[mtxaxis] (0,0) circle (2.2pt)
+      node[above=3pt] {$O$};
+
+    \node[mtxmau] at (-1.15,-0.45)
+      {$Ox$};
+
+    \node[mtxcam] at (1.15,-0.45)
+      {$Oy$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $\text{Tia }Ox\text{ và tia }Oy\text{ đối nhau.}$
+  \end{mtxfbox}
+
+  \begin{mtxlist}
+    \item Có chung gốc $O$.
+    \item Nằm trên cùng một đường thẳng.
+    \item Hướng về hai phía khác nhau.
+  \end{mtxlist}
+
+  \mtxhint{Mỗi điểm trên một đường thẳng là gốc chung của hai tia đối nhau.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Hai tia trùng nhau}
+
+  Hai tia có chung gốc và cùng gồm những điểm như nhau được gọi là hai tia trùng nhau.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(4.5,0);
+
+    \foreach \x/\lab in {0/O,1.5/A,3.2/B}{
+      \fill[mtxaxis] (\x,0) circle (2pt)
+        node[above] {$\lab$};
+    }
+
+    \draw[mtxmau,-{Stealth},thick]
+      (0,-0.5)--(4.5,-0.5);
+
+    \node[mtxmau] at (2.25,-0.8)
+      {Tia $OA$};
+
+    \draw[mtxcam,-{Stealth},thick]
+      (0,-1.25)--(4.5,-1.25);
+
+    \node[mtxcam] at (2.25,-1.55)
+      {Tia $OB$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $\text{Tia }OA\text{ và tia }OB\text{ trùng nhau.}$
+  \end{mtxfbox}
+
+  \mtxhint{Nếu $A,B$ cùng phía đối với $O$ trên một đường thẳng thì hai tia $OA$ và $OB$ trùng nhau.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Phân biệt đường thẳng, tia và đoạn thẳng}
+
+\begin{mtxcard}
+  \mtxhead{So sánh}{Nhận biết qua hình vẽ}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    % Đường thẳng
+    \draw[mtxmau,thick]
+      (-0.5,2)--(4,2);
+
+    \fill[mtxaxis] (0.5,2) circle (1.7pt)
+      node[above] {$A$};
+
+    \fill[mtxaxis] (3,2) circle (1.7pt)
+      node[above] {$B$};
+
+    \node[anchor=west,mtxaxis] at (4.4,2)
+      {Đường thẳng $AB$};
+
+    % Tia
+    \draw[mtxmau,thick,-{Stealth}]
+      (0.5,1)--(4,1);
+
+    \fill[mtxaxis] (0.5,1) circle (1.7pt)
+      node[above] {$A$};
+
+    \fill[mtxaxis] (3,1) circle (1.7pt)
+      node[above] {$B$};
+
+    \node[anchor=west,mtxaxis] at (4.4,1)
+      {Tia $AB$};
+
+    % Đoạn thẳng
+    \draw[mtxmau,thick]
+      (0.5,0)--(3,0);
+
+    \fill[mtxaxis] (0.5,0) circle (1.7pt)
+      node[above] {$A$};
+
+    \fill[mtxaxis] (3,0) circle (1.7pt)
+      node[above] {$B$};
+
+    \node[anchor=west,mtxaxis] at (4.4,0)
+      {Đoạn thẳng $AB$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxbang}{3}
+    Hình & Đặc điểm & Giới hạn\\ \hline
+    Đường thẳng & Không có gốc & Không giới hạn hai phía\\ \hline
+    Tia & Có một gốc & Không giới hạn một phía\\ \hline
+    Đoạn thẳng & Có hai đầu mút & Giới hạn hai phía\\ \hline
+  \end{mtxbang}
+\end{mtxcard}
+
+\mtxsection{Các dạng toán về tia}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Gọi tên các tia}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxaxis,thick]
+      (-0.5,0)--(4.5,0)
+      node[above] {$y$};
+
+    \node[above] at (-0.5,0) {$x$};
+
+    \foreach \x/\lab in {0.3/A,1.7/O,2.9/B,4/C}{
+      \fill[mtxmau] (\x,0) circle (1.8pt)
+        node[below] {$\lab$};
+    }
+  \end{tikzpicture}
+  \end{center}
+
+  Các tia gốc $O$ có thể gọi tên là $Ox$, $Oy$, $OA$, $OB$, $OC$.
+
+  \begin{mtxprops}
+    \mtxprop{Trùng nhau}{$OA$ và $Ox$;\newline $OB$, $OC$ và $Oy$.}
+    \mtxprop{Đối nhau}{$OA$ và $OB$;\newline $OA$ và $OC$.}
+    \mtxprop{Số tia phân biệt}{Có đúng hai tia gốc $O$ trên đường thẳng $xy$.}
+  \end{mtxprops}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Đếm các cặp tia đối nhau}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxaxis,thick]
+      (-0.5,0)--(4.8,0);
+
+    \node[above] at (-0.5,0) {$x$};
+    \node[above] at (4.8,0) {$y$};
+
+    \foreach \x/\lab in {0.5/A,2.15/B,3.8/C}{
+      \fill[mtxmau] (\x,0) circle (2pt)
+        node[below] {$\lab$};
+    }
+  \end{tikzpicture}
+  \end{center}
+
+  Trên đường thẳng $xy$ có ba điểm phân biệt $A$, $B$, $C$.
+
+  \begin{mtxlist}
+    \item Gốc $A$: hai tia $Ax$ và $Ay$.
+    \item Gốc $B$: hai tia $Bx$ và $By$.
+    \item Gốc $C$: hai tia $Cx$ và $Cy$.
+  \end{mtxlist}
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      &6\text{ tia phân biệt}\\
+      &3\text{ cặp tia đối nhau}
+    \end{aligned}$
+  \end{mtxfbox}
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Gọi tên tia}{Chữ cái đầu tiên trong tên tia là gốc của tia.}
+  \mtxnoteitem{Đối nhau}{Chung gốc, cùng đường thẳng và khác hướng.}
+  \mtxnoteitem{Trùng nhau}{Chung gốc, cùng đường thẳng và cùng hướng. Khi đếm số tia phân biệt, các tia trùng nhau chỉ được tính một lần.}
+\end{mtxnote}
+
+\end{document}

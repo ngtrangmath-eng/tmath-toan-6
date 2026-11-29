@@ -1,12 +1,12 @@
 {
  "schema": 3,
  "kind": "manifest",
- "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
  "updatedBy": "tmath-admin",
  "data": {
-  "contentVersion": 3,
-  "digest": "6c09c8973bf7137969090b02e3965b444f7a791d",
-  "builtAt": "2026-11-02T21:46:09+07:00",
+  "contentVersion": 6,
+  "digest": "b1b2b3f39681da4b535fbba50e40b6ccd32e6ec9",
+  "builtAt": "2026-11-29T17:04:24+07:00",
   "files": {
    "content/assessments.json": {
     "sha1": "eaf96169b2179b1d2228a7c30a0fb9ce2ef96a06",
@@ -44,17 +44,417 @@
     "sha1": "622ef811b055f5ca8a453d244df52137379771b9",
     "size": 11760
    },
+   "content/assets/svg-t6-c6-b23-h1.svg": {
+    "sha1": "f028ea731a89393e47a0e6d704f8f285f43fb4fb",
+    "size": 13631
+   },
+   "content/assets/svg-t6-c6-b23-h2.svg": {
+    "sha1": "3ff93ea8fffcababd5f797b768a7cb7323235e72",
+    "size": 4071
+   },
+   "content/assets/svg-t6-c6-b23-h3.svg": {
+    "sha1": "5fb885f8e594fe29a247b8dd79797e9def5c7984",
+    "size": 9228
+   },
+   "content/assets/svg-t6-c6-b24-h1.svg": {
+    "sha1": "fbd53cb3dd76156501a7f00f572e21a20b79e29a",
+    "size": 5395
+   },
+   "content/assets/svg-t6-c6-b24-h2.svg": {
+    "sha1": "2fce8a8de4c17cc293f3a7fbfc4c49d4c7fbd44e",
+    "size": 21778
+   },
+   "content/assets/svg-t6-c6-b25-h1.svg": {
+    "sha1": "d814111c8f2ff6a27a49b4b6b1c0b2e3c992e430",
+    "size": 8912
+   },
+   "content/assets/svg-t6-c6-b25-h2.svg": {
+    "sha1": "6d76c8931065a5d03c76c159d9a5ac56213711ac",
+    "size": 19164
+   },
+   "content/assets/svg-t6-c6-b25-h3.svg": {
+    "sha1": "c9b77516c740cc4acd25653cb05a64c2ec5313db",
+    "size": 20250
+   },
+   "content/assets/svg-t6-c6-b26-h1.svg": {
+    "sha1": "f17030fe56cf638dece47989c208b56e35a58862",
+    "size": 8260
+   },
+   "content/assets/svg-t6-c6-b26-h2.svg": {
+    "sha1": "54a396fe2fc2cd236e795e0640fd138901eb5f53",
+    "size": 19931
+   },
+   "content/assets/svg-t6-c6-b26-h3.svg": {
+    "sha1": "c7d156964d3cfdf566086d16bd2c5a3d7916a102",
+    "size": 11071
+   },
+   "content/assets/svg-t6-c6-b26-h4.svg": {
+    "sha1": "f627fd42a06bf96c1baec954b0cd49e02619a416",
+    "size": 7715
+   },
+   "content/assets/svg-t6-c6-b27-h1.svg": {
+    "sha1": "2d634a0511886a976cef23f10ddcb380735eea60",
+    "size": 21320
+   },
+   "content/assets/svg-t6-c6-b27-h2.svg": {
+    "sha1": "5a0f341c45c704988123fd8d1474bd0aca8eb4cf",
+    "size": 15957
+   },
+   "content/assets/svg-t6-c6-b27-h3.svg": {
+    "sha1": "cacd29fb08ed2ee1548bb5b37cf200d8300ea018",
+    "size": 35219
+   },
+   "content/assets/svg-t6-c7-b28-h1.svg": {
+    "sha1": "7ee86fdb4d731544a503e396343261a4dc8799aa",
+    "size": 25550
+   },
+   "content/assets/svg-t6-c7-b28-h2.svg": {
+    "sha1": "498cecaf39b2b8c3583d93887c4391d966b1e42a",
+    "size": 22648
+   },
+   "content/assets/svg-t6-c7-b28-h3.svg": {
+    "sha1": "c1f311241b224ca1d6d9576735356b290b304d57",
+    "size": 21132
+   },
+   "content/assets/svg-t6-c7-b29-h1.svg": {
+    "sha1": "ec98e2610685c9f7efa906a4c1f9bc688fac20af",
+    "size": 26974
+   },
+   "content/assets/svg-t6-c7-b29-h2.svg": {
+    "sha1": "1039d57275d12abe1ed3dc5e2472803de628acfd",
+    "size": 27748
+   },
+   "content/assets/svg-t6-c7-b29-h3.svg": {
+    "sha1": "a06d32e3dd78a1eba9c359294ef6c3f7048b185c",
+    "size": 27738
+   },
+   "content/assets/svg-t6-c7-b29-h4.svg": {
+    "sha1": "904a1ba42dfa88646616edba9e00841223efdf63",
+    "size": 20178
+   },
+   "content/assets/svg-t6-c7-b30-h1.svg": {
+    "sha1": "29d13f52ed4062a52f52bf8d26df1bb7e286738f",
+    "size": 11247
+   },
+   "content/assets/svg-t6-c7-b30-h2.svg": {
+    "sha1": "ef32e6eb4670a47542360a2b58f4aa34fcbeea7e",
+    "size": 42084
+   },
+   "content/assets/svg-t6-c7-b30-h3.svg": {
+    "sha1": "b653552bc5f7590a5af91b52e78e057c4519abc7",
+    "size": 8930
+   },
+   "content/assets/svg-t6-c7-b31-h1.svg": {
+    "sha1": "18e05cd95d462233fadb4591641567ad81ae7ac8",
+    "size": 9565
+   },
+   "content/assets/svg-t6-c7-b31-h2.svg": {
+    "sha1": "b1838250a413e289d1a1a98794a65cd032487f88",
+    "size": 7664
+   },
+   "content/assets/svg-t6-c7-b31-h3.svg": {
+    "sha1": "61eff98b5be48691b40d4868300d944017b7717e",
+    "size": 15344
+   },
+   "content/assets/svg-t6-c7-b31-h4.svg": {
+    "sha1": "8c0a8c6b22e6bb3d434601b252d804cb8950b4f1",
+    "size": 9268
+   },
+   "content/assets/svg-t6-c7-b31-h5.svg": {
+    "sha1": "db2e96a2966d5755188af989701261eacfb980f2",
+    "size": 9174
+   },
+   "content/assets/svg-t6-c7-b31-h6.svg": {
+    "sha1": "fed2deff4e5559d052369bee4afb874a786bb6f0",
+    "size": 11779
+   },
+   "content/assets/svg-t6-c8-b32-h1.svg": {
+    "sha1": "a03b38bbdd562be8d3339c11edb7b7d6e8492911",
+    "size": 5298
+   },
+   "content/assets/svg-t6-c8-b32-h10.svg": {
+    "sha1": "5522f0ca29a8626a211517c18f652a516f901ec8",
+    "size": 6940
+   },
+   "content/assets/svg-t6-c8-b32-h11.svg": {
+    "sha1": "0d377299d6091e104ae9179fe5697b5bc31bfa79",
+    "size": 13607
+   },
+   "content/assets/svg-t6-c8-b32-h12.svg": {
+    "sha1": "5218df45c52c2fc7c5bedc77864eee7682b8bd36",
+    "size": 5562
+   },
+   "content/assets/svg-t6-c8-b32-h2.svg": {
+    "sha1": "3bc3f00115670d11937bad2c7087eaa3f299fce1",
+    "size": 6590
+   },
+   "content/assets/svg-t6-c8-b32-h3.svg": {
+    "sha1": "fc4582bdb0429e1dc3164e3cf4c9e596d8fbb921",
+    "size": 5519
+   },
+   "content/assets/svg-t6-c8-b32-h4.svg": {
+    "sha1": "2c80eec5673e18c13b52060218ba27e346a2f58f",
+    "size": 6485
+   },
+   "content/assets/svg-t6-c8-b32-h5.svg": {
+    "sha1": "72c99e23c9ee7cae89429f639c787747bbdfb476",
+    "size": 15833
+   },
+   "content/assets/svg-t6-c8-b32-h6.svg": {
+    "sha1": "0cc1e146d0d626ee5a12f0d6553b261c8d7ccf58",
+    "size": 15608
+   },
+   "content/assets/svg-t6-c8-b32-h7.svg": {
+    "sha1": "549dc6717f612d085a4d24eac17281eb269fc796",
+    "size": 17798
+   },
+   "content/assets/svg-t6-c8-b32-h8.svg": {
+    "sha1": "401a07d14f37e617c484628aad5b98a2777a1c73",
+    "size": 4743
+   },
+   "content/assets/svg-t6-c8-b32-h9.svg": {
+    "sha1": "c701c02180d035b3ddf146079dc2cadb8ebb14a8",
+    "size": 3710
+   },
+   "content/assets/svg-t6-c8-b33-h1.svg": {
+    "sha1": "95e49902f7d9ead72deec9d167105476584cb522",
+    "size": 17748
+   },
+   "content/assets/svg-t6-c8-b33-h10.svg": {
+    "sha1": "313e30f7b39e12e087f68f6dd8b55ace0f15c1be",
+    "size": 22414
+   },
+   "content/assets/svg-t6-c8-b33-h11.svg": {
+    "sha1": "9d34354ac1e4ccac56c1d6470219e4e90c3d114e",
+    "size": 9947
+   },
+   "content/assets/svg-t6-c8-b33-h12.svg": {
+    "sha1": "97d9374f6cbe6777256aa79d248cfc5368da8994",
+    "size": 8827
+   },
+   "content/assets/svg-t6-c8-b33-h2.svg": {
+    "sha1": "5966330516ea56c176fba8445f304b1b2ce9a105",
+    "size": 5559
+   },
+   "content/assets/svg-t6-c8-b33-h3.svg": {
+    "sha1": "9cc26b311be3e16d8fdb95ec23d7989f4b3defac",
+    "size": 13337
+   },
+   "content/assets/svg-t6-c8-b33-h4.svg": {
+    "sha1": "5db54a3c492c1b4f05113b2800d00dd2fbf071df",
+    "size": 12977
+   },
+   "content/assets/svg-t6-c8-b33-h5.svg": {
+    "sha1": "6c8722e317dc2c8e95472c25e52b3cb7416c6f37",
+    "size": 8454
+   },
+   "content/assets/svg-t6-c8-b33-h6.svg": {
+    "sha1": "7b10a9ae9ae9a169d02ee3def348ed84159f7d84",
+    "size": 9983
+   },
+   "content/assets/svg-t6-c8-b33-h7.svg": {
+    "sha1": "767449213a4a8496c285afc34983e24cccf26750",
+    "size": 8917
+   },
+   "content/assets/svg-t6-c8-b33-h8.svg": {
+    "sha1": "db7b306df7882b6c94f04ab072bbcf10e1bd793a",
+    "size": 6548
+   },
+   "content/assets/svg-t6-c8-b33-h9.svg": {
+    "sha1": "8cf91508a7ab472b29b98530260fc29b2cd510ca",
+    "size": 9100
+   },
+   "content/assets/svg-t6-c8-b34-h1.svg": {
+    "sha1": "5117e13410fcd23b762531d1d7822fd6ada30f84",
+    "size": 15856
+   },
+   "content/assets/svg-t6-c8-b34-h10.svg": {
+    "sha1": "92b4bcc8e81b4450fe1398df4663422d04ca7eaa",
+    "size": 13115
+   },
+   "content/assets/svg-t6-c8-b34-h11.svg": {
+    "sha1": "dedd052053424a8c09fd498a57ebb9ead25454fa",
+    "size": 14242
+   },
+   "content/assets/svg-t6-c8-b34-h12.svg": {
+    "sha1": "121d6ccf086b85edf52ceb733ec6d9db4d9c1fef",
+    "size": 12249
+   },
+   "content/assets/svg-t6-c8-b34-h2.svg": {
+    "sha1": "53061e617002875e8900f35152fdbf4e31f3c484",
+    "size": 22642
+   },
+   "content/assets/svg-t6-c8-b34-h3.svg": {
+    "sha1": "b4d77c850f96e211bf0eeaaf7f1559ae419cdf36",
+    "size": 8501
+   },
+   "content/assets/svg-t6-c8-b34-h4.svg": {
+    "sha1": "1292515bc0dfde9f94ca2c9f2bee8ea1bde2d4e2",
+    "size": 9309
+   },
+   "content/assets/svg-t6-c8-b34-h5.svg": {
+    "sha1": "5349cbd54542d98c8394546663ac6741bfd24aea",
+    "size": 7456
+   },
+   "content/assets/svg-t6-c8-b34-h6.svg": {
+    "sha1": "3ccd57bd8c54cf9c008773a41cd5202d5a4015b2",
+    "size": 7532
+   },
+   "content/assets/svg-t6-c8-b34-h7.svg": {
+    "sha1": "bb9cc95a42f48342b3e2a606d88176880698d94b",
+    "size": 7240
+   },
+   "content/assets/svg-t6-c8-b34-h8.svg": {
+    "sha1": "e0bbe310e5a305ee085cd2352db77b4c16ed5f07",
+    "size": 19971
+   },
+   "content/assets/svg-t6-c8-b34-h9.svg": {
+    "sha1": "028c43c79f4c9f7f19fa460168f9f17f8894565e",
+    "size": 16999
+   },
+   "content/assets/svg-t6-c8-b35-h1.svg": {
+    "sha1": "6862f829f0686539e3610bd45b3c1b5104551282",
+    "size": 7616
+   },
+   "content/assets/svg-t6-c8-b35-h10.svg": {
+    "sha1": "a4c9b96412f4de5eaa86ebf78e39a68198b49b32",
+    "size": 9856
+   },
+   "content/assets/svg-t6-c8-b35-h11.svg": {
+    "sha1": "34f6ac423e162b525376a9cb41c820cd75fd4604",
+    "size": 14617
+   },
+   "content/assets/svg-t6-c8-b35-h12.svg": {
+    "sha1": "90d786dcfe24b210d6c805bfb857edc09ff312f4",
+    "size": 8126
+   },
+   "content/assets/svg-t6-c8-b35-h13.svg": {
+    "sha1": "98f1d1f72910a6ed59e6fb4d13a4576735e168c7",
+    "size": 10715
+   },
+   "content/assets/svg-t6-c8-b35-h2.svg": {
+    "sha1": "3e68f04d39d375ca5ecabb9827f6d678b229c7bc",
+    "size": 11122
+   },
+   "content/assets/svg-t6-c8-b35-h3.svg": {
+    "sha1": "fe0136a8e26fbcceb8dd5fdfac7fccd2be98299a",
+    "size": 6110
+   },
+   "content/assets/svg-t6-c8-b35-h4.svg": {
+    "sha1": "82bde72cd74467d0482042456c0c3acbf8abdc78",
+    "size": 9498
+   },
+   "content/assets/svg-t6-c8-b35-h5.svg": {
+    "sha1": "221ebcc8e2eac6c38b11b235089b0dcdf89622aa",
+    "size": 6281
+   },
+   "content/assets/svg-t6-c8-b35-h6.svg": {
+    "sha1": "fd5221a8af01ba16534b167a81a15fa482aa54f5",
+    "size": 24350
+   },
+   "content/assets/svg-t6-c8-b35-h7.svg": {
+    "sha1": "ed4fdae7ad4c6222cdd2e59cae36167da628f232",
+    "size": 13259
+   },
+   "content/assets/svg-t6-c8-b35-h8.svg": {
+    "sha1": "7b721ffb0f503a650f7d125ba63cacc81ce03366",
+    "size": 11301
+   },
+   "content/assets/svg-t6-c8-b35-h9.svg": {
+    "sha1": "9e13e1a48777a528a2c1705f36d751dc6931b7df",
+    "size": 13105
+   },
+   "content/assets/svg-t6-c8-b36-h1.svg": {
+    "sha1": "f5767d046f0d166373b51128b95a7b8338374a1e",
+    "size": 14348
+   },
+   "content/assets/svg-t6-c8-b36-h10.svg": {
+    "sha1": "940a736c773dac8909f852d8afd677debbeaced5",
+    "size": 9889
+   },
+   "content/assets/svg-t6-c8-b36-h2.svg": {
+    "sha1": "5cc6eaa85461541fa4dabb9d6233f17cafdef58d",
+    "size": 9270
+   },
+   "content/assets/svg-t6-c8-b36-h3.svg": {
+    "sha1": "b380a6a7f2f6f1e25f5307c3752dec4b71014810",
+    "size": 11592
+   },
+   "content/assets/svg-t6-c8-b36-h4.svg": {
+    "sha1": "ca922080fc7c59df5de132cac7204ad39aacac8b",
+    "size": 16268
+   },
+   "content/assets/svg-t6-c8-b36-h5.svg": {
+    "sha1": "aa29d4803dc7a3e285c88bb570be4348fa019f98",
+    "size": 17741
+   },
+   "content/assets/svg-t6-c8-b36-h6.svg": {
+    "sha1": "1fee14c6b1676ad9cd641eced85b224d31a07303",
+    "size": 14551
+   },
+   "content/assets/svg-t6-c8-b36-h7.svg": {
+    "sha1": "8c070274422b1d3afb142b9f47d76fe85fd65531",
+    "size": 8436
+   },
+   "content/assets/svg-t6-c8-b36-h8.svg": {
+    "sha1": "09597b4cfe3ba9584228e5ac5f5bb9b8927f16df",
+    "size": 9556
+   },
+   "content/assets/svg-t6-c8-b36-h9.svg": {
+    "sha1": "cfb9ad60dfb348a515763751454ff4ff10d8f31b",
+    "size": 5838
+   },
+   "content/assets/svg-t6-c8-b37-h1.svg": {
+    "sha1": "1829f33dee33fb1e69c5b0d3abbaeabf85dcc9a7",
+    "size": 8878
+   },
+   "content/assets/svg-t6-c8-b37-h10.svg": {
+    "sha1": "4b46b7869c8294ca2e9d6a0e98591d062eb393a0",
+    "size": 18478
+   },
+   "content/assets/svg-t6-c8-b37-h2.svg": {
+    "sha1": "584e9336916fe1ab73f7e4455deeb50ad4ad18aa",
+    "size": 29098
+   },
+   "content/assets/svg-t6-c8-b37-h3.svg": {
+    "sha1": "3743cb36635ceaade17b30051dd8bb245577c54e",
+    "size": 24097
+   },
+   "content/assets/svg-t6-c8-b37-h4.svg": {
+    "sha1": "6a7e8b32e902791304bc9941ec53e7953428b432",
+    "size": 6784
+   },
+   "content/assets/svg-t6-c8-b37-h5.svg": {
+    "sha1": "8953c93f94d04728523f5cf705304170d5c949b5",
+    "size": 4516
+   },
+   "content/assets/svg-t6-c8-b37-h6.svg": {
+    "sha1": "322cf80416e3fcfd1b852e079973403bdfb60a11",
+    "size": 4560
+   },
+   "content/assets/svg-t6-c8-b37-h7.svg": {
+    "sha1": "3d7d1a853db6ff044aac76e7bea8a1a5a41298bd",
+    "size": 4963
+   },
+   "content/assets/svg-t6-c8-b37-h8.svg": {
+    "sha1": "48452050858b87b9784e3fc1b0acd835c779d1b1",
+    "size": 5204
+   },
+   "content/assets/svg-t6-c8-b37-h9.svg": {
+    "sha1": "2929c7ad8a8d63511935b0b8cbf6a4c0f73a3b1e",
+    "size": 8507
+   },
    "content/assets.json": {
-    "sha1": "558cc98791d669d6fb41e60f17b6325aaf7ab1b3",
-    "size": 2487
+    "sha1": "cfb6d5ca9fd98bd61e31aee33669e7dd9febf041",
+    "size": 22517
    },
    "content/curriculum.json": {
-    "sha1": "3a6f14b6169e5f1fd6db41a6b78a2f498276e301",
-    "size": 7234
+    "sha1": "602e83932c237964482c3697a0d3b588254d56df",
+    "size": 11073
    },
    "content/figures.json": {
-    "sha1": "d5c4e2be9e60c5418fa784caa30682763d6cc214",
-    "size": 42395
+    "sha1": "52317f7c0461f1ba38e39bc9526918d30f5b8d65",
+    "size": 118154
    },
    "content/games.json": {
     "sha1": "fc927bda25aeb9967007a007b9e21964c8ba86d3",
@@ -163,6 +563,66 @@
    "content/lessons/t6-c5-on-tap.json": {
     "sha1": "6765398b9d34050a4797ee5af22ec769b828dbb7",
     "size": 10122
+   },
+   "content/lessons/t6-c6-b23.json": {
+    "sha1": "e7f46422eb99f194d1d8c8fec67dcece810d9556",
+    "size": 15518
+   },
+   "content/lessons/t6-c6-b24.json": {
+    "sha1": "5026528fb089f6d41b085f21b41d2684f7a0113e",
+    "size": 18476
+   },
+   "content/lessons/t6-c6-b25.json": {
+    "sha1": "ce4bec79e4377ea82907f005d8556ba3d3593693",
+    "size": 16255
+   },
+   "content/lessons/t6-c6-b26.json": {
+    "sha1": "097482943fa5f104114f17a6e9836a4d0b71f9f5",
+    "size": 17907
+   },
+   "content/lessons/t6-c6-b27.json": {
+    "sha1": "11c271222dda5a40153e2a52f8c2b5c66d0007d6",
+    "size": 17458
+   },
+   "content/lessons/t6-c7-b28.json": {
+    "sha1": "9149aedb97766868528af6621d9aa2a5cd957703",
+    "size": 19297
+   },
+   "content/lessons/t6-c7-b29.json": {
+    "sha1": "35f6222cf9cf9780e6179f3f2cc28d3dd2f099bd",
+    "size": 17878
+   },
+   "content/lessons/t6-c7-b30.json": {
+    "sha1": "798e85d788924c6739b9eb28df5ccb1da0a5f0b8",
+    "size": 19911
+   },
+   "content/lessons/t6-c7-b31.json": {
+    "sha1": "ef2bab2fe290d4dcc16a9442d6f3aaa30d0f93a9",
+    "size": 19505
+   },
+   "content/lessons/t6-c8-b32.json": {
+    "sha1": "a67bb6d086e8a5474c3e8ae4f91b8abffc44063e",
+    "size": 14663
+   },
+   "content/lessons/t6-c8-b33.json": {
+    "sha1": "388c0753363211311750244d57a87aaed2cd106e",
+    "size": 14646
+   },
+   "content/lessons/t6-c8-b34.json": {
+    "sha1": "dd291ecdbe165b3950c784d7016b27cc6ba28b75",
+    "size": 14300
+   },
+   "content/lessons/t6-c8-b35.json": {
+    "sha1": "71832a9158561b2f4ab5db8c295c8f4307b96124",
+    "size": 14735
+   },
+   "content/lessons/t6-c8-b36.json": {
+    "sha1": "4244114a982fe2653c52a2a9876081dc6089c3d4",
+    "size": 13822
+   },
+   "content/lessons/t6-c8-b37.json": {
+    "sha1": "042730b496bbb9c6b71c8d692745892b9a045001",
+    "size": 12361
    },
    "content/practice-sets.json": {
     "sha1": "dc4d1e6d2805895464999cb032ed609b276182bc",

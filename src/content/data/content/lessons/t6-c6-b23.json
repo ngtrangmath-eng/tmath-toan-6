@@ -1,0 +1,650 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c6-b23",
+  "kind": "lesson",
+  "chapterId": "chuong-6",
+  "number": 23,
+  "title": "Mở rộng phân số. Phân số bằng nhau",
+  "kicker": "Toán 6 · Chương VI · Bài 23",
+  "chips": [
+   "Khái niệm phân số",
+   "Phân số bằng nhau",
+   "Tính chất cơ bản",
+   "Rút gọn",
+   "Vận dụng"
+  ],
+  "source": "content-sources/chuong-6/T6-C6-B23.tex",
+  "parts": [
+   {
+    "title": "Mở rộng khái niệm phân số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Phân số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với $a,b\\in\\mathbb{Z}$ và $b\\ne 0$, ta gọi $\\dfrac{a}{b}$ là một phân số."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c6-b23-h1"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$a$ là tử số, $b$ là mẫu số."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tử và mẫu có thể là số nguyên âm."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Mẫu số luôn khác $0$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ: $\\dfrac{-3}{5}$; $\\dfrac{2}{-7}$; $\\dfrac{-4}{-9}$; $\\dfrac{0}{3}$ đều là phân số."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Biểu diễn",
+        "title": "Ý nghĩa của phân số",
+        "children": [
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{b}=a:b\\quad (b\\ne0)$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Mọi số nguyên đều viết được dưới dạng phân số có mẫu bằng $1$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=\\dfrac{a}{1}\\quad (a\\in\\mathbb{Z})$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Minh họa trực quan"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c6-b23-h2"
+         },
+         {
+          "t": "p",
+          "text": "Chia hình thành $5$ phần bằng nhau, tô màu $3$ phần."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Phần tô màu biểu thị phân số $\\dfrac{3}{5}$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hai phân số bằng nhau",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Điều kiện bằng nhau",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $a,b,c,d\\in\\mathbb{Z}$ với $b,d\\ne0$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{b}=\\dfrac{c}{d} \\Longleftrightarrow a\\cdot d=b\\cdot c$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c6-b23-h3"
+         },
+         {
+          "t": "p",
+          "text": "\\textbf{Mẹo nhớ:} Nhân chéo, so sánh hai tích."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Ví dụ",
+        "title": "Kiểm tra và tìm số",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Kiểm tra hai phân số"
+         },
+         {
+          "t": "p",
+          "text": "Hai phân số $\\dfrac{-2}{3}$ và $\\dfrac{4}{-6}$ bằng nhau vì:"
+         },
+         {
+          "t": "math",
+          "tex": "(-2)\\cdot(-6)=3\\cdot4=12."
+         },
+         {
+          "t": "p",
+          "text": "Hai phân số $\\dfrac{2}{5}$ và $\\dfrac{3}{7}$ không bằng nhau vì:"
+         },
+         {
+          "t": "math",
+          "tex": "2\\cdot7=14\\ne15=5\\cdot3."
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Tìm số nguyên chưa biết"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x\\in\\mathbb{Z}$ biết:"
+         },
+         {
+          "t": "math",
+          "tex": "\\dfrac{x}{6}=\\dfrac{-2}{3}."
+         },
+         {
+          "t": "p",
+          "text": "Theo quy tắc nhân chéo:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n    x\\cdot3&=6\\cdot(-2)\\\\\n    x&=(-12):3\\\\\n    x&=-4.\n  \\end{aligned}"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Điều kiện",
+        "text": "Mẫu số phải khác $0$. Tử số có thể bằng $0$."
+       },
+       {
+        "label": "Ghi nhớ",
+        "text": "Hai phân số bằng nhau không nhất thiết có cùng tử số hoặc cùng mẫu số."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính chất cơ bản của phân số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Tính chất 1",
+        "title": "Nhân cả tử và mẫu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu nhân cả tử và mẫu của một phân số với cùng một số nguyên khác $0$ thì được một phân số bằng phân số đã cho."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{b} =\\dfrac{a\\cdot m}{b\\cdot m}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Điều kiện: $b\\ne0$; $m\\in\\mathbb{Z}$, $m\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ: $\\dfrac{-2}{3} =\\dfrac{(-2)\\cdot4}{3\\cdot4} =\\dfrac{-8}{12}$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tính chất 2",
+        "title": "Chia cả tử và mẫu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu chia cả tử và mẫu của một phân số cho cùng một ước chung của chúng thì được một phân số bằng phân số đã cho."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{b} =\\dfrac{a:n}{b:n}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Điều kiện: $b\\ne0$; $n\\in\\text{ƯC}(a,b)$, $n\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ: $\\dfrac{-12}{18} =\\dfrac{(-12):6}{18:6} =\\dfrac{-2}{3}$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Đưa về mẫu dương",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi mẫu số âm, nhân cả tử và mẫu với $-1$ để được phân số có mẫu dương."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{-b} =\\dfrac{-a}{b}\\quad (b>0)$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\dfrac{5}{-7}=\\dfrac{-5}{7};\n    \\qquad\n    \\dfrac{-3}{-8}=\\dfrac{3}{8}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Quy tắc dấu"
+         },
+         {
+          "t": "p",
+          "text": "Với $a,b$ là các số nguyên dương:"
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Phân số"
+            },
+            {
+             "text": "Kết quả"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{-a}{b}$"
+            },
+            {
+             "text": "$-\\dfrac{a}{b}$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{a}{-b}$"
+            },
+            {
+             "text": "$-\\dfrac{a}{b}$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{-a}{-b}$"
+            },
+            {
+             "text": "$\\dfrac{a}{b}$"
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Rút gọn phân số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Rút gọn phân số bằng cách chia cả tử và mẫu cho cùng một ước chung có giá trị tuyệt đối lớn hơn $1$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Phân số tối giản"
+         },
+         {
+          "t": "p",
+          "text": "Phân số $\\dfrac{a}{b}$ là tối giản nếu tử và mẫu không có ước chung nào khác $1$ và $-1$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{ƯCLN}(|a|,|b|)=1$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Các bước thực hiện"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Đưa phân số về mẫu dương."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Tìm $d=\\text{ƯCLN}(|a|,|b|)$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Chia cả tử và mẫu cho $d$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Ví dụ: Rút gọn $\\dfrac{-24}{36}$."
+           },
+           {
+            "t": "p",
+            "text": "Vì $\\text{ƯCLN}(24,36)=12$ nên"
+           },
+           {
+            "t": "p",
+            "text": "$\\dfrac{-24}{36} =\\dfrac{(-24):12}{36:12} =\\dfrac{-2}{3}$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vận dụng vào thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Đổi đơn vị",
+        "children": [
+         {
+          "t": "p",
+          "text": "Viết $35$ cm dưới dạng phân số của mét."
+         },
+         {
+          "t": "p",
+          "text": "Vì $1$ m bằng $100$ cm nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{35}{100} =\\dfrac{7}{20}\\text{ m}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Phần tổng thể",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một lớp có $40$ học sinh, trong đó có $15$ học sinh nữ."
+         },
+         {
+          "t": "p",
+          "text": "Phân số biểu thị phần học sinh nữ của lớp là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{15}{40} =\\dfrac{3}{8}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 3",
+        "title": "Chia đều",
+        "children": [
+         {
+          "t": "p",
+          "text": "Chia đều $3$ chiếc bánh như nhau cho $4$ bạn."
+         },
+         {
+          "t": "p",
+          "text": "Phần bánh mỗi bạn nhận được là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$3:4=\\dfrac{3}{4}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Mỗi bạn nhận được $\\dfrac{3}{4}$ chiếc bánh."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Mẫu khác không",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{b},\\quad b\\ne0$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "$\\dfrac{0}{5}=0$ nhưng $\\dfrac{5}{0}$ không phải là phân số."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Nhớ nhân chéo",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\cdot d=b\\cdot c$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Dùng để kiểm tra hai phân số bằng nhau hoặc tìm số chưa biết."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Rút gọn đúng",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{ƯCLN}(|a|,|b|)=1$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Ưu tiên mẫu dương. Không chỉ chia riêng tử hoặc riêng mẫu."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Nhận biết phân số với tử và mẫu là số nguyên, mẫu khác $0$.\n\nKiểm tra hai phân số bằng nhau bằng quy tắc nhân chéo. Vận dụng tính chất cơ bản để đưa về mẫu dương và rút gọn phân số.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

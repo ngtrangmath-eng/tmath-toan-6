@@ -1,0 +1,391 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C7B29, 6-C7
+% MyTeX-AutoTags: 6-C7B29, 6-C7
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 29 – Tính toán với số thập phân.
+% Thiết kế một tờ ôn tập gồm hai trang A4.
+% Chỉ sử dụng số thập phân hữu hạn.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Cộng và trừ, Nhân và chia, Tính hợp lí, Tìm số chưa biết, Vận dụng}]
+{Toán 6 · Chương VII · Bài 29}
+{Tính toán với số thập phân}
+
+\mtxsection{Phép cộng và phép trừ số thập phân}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Cộng hai số thập phân}
+
+  \mtxsubtitle{Hai số cùng dấu}
+
+  Cộng hai giá trị tuyệt đối rồi đặt trước kết quả dấu chung của hai số.
+
+  \begin{mtxfbox}
+    $(-2{,}5)+(-1{,}3)=-3{,}8$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Hai số khác dấu}
+
+  Lấy giá trị tuyệt đối lớn hơn trừ giá trị tuyệt đối nhỏ hơn, rồi đặt trước kết quả dấu của số có giá trị tuyệt đối lớn hơn.
+
+  \begin{mtxfbox}
+    $(-5{,}7)+2{,}4=-3{,}3$
+  \end{mtxfbox}
+
+  Hai số đối nhau có tổng bằng $0$.
+
+  \mtxsubtitle{Minh họa cách đặt tính}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \node[mtxaxis,anchor=east] at (1.7,1.5)
+      {$12{,}35$};
+    \node[mtxaxis,anchor=east] at (1.7,0.85)
+      {$3{,}40$};
+    \node[mtxmau] at (-0.1,0.85) {$+$};
+    \draw[mtxmau,thick] (0,0.55)--(1.8,0.55);
+    \node[mtxmau,anchor=east] at (1.7,0.15)
+      {$15{,}75$};
+    \node[mtxaxis,align=center] at (3.5,0.9)
+      {Các dấu phẩy\\thẳng cột};
+    \draw[-{Stealth},mtxmuted]
+      (2.5,0.9)--(1.3,0.9);
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxhint{Khi đặt tính, viết các chữ số cùng hàng thẳng cột với nhau.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Trừ hai số thập phân}
+
+  Muốn trừ một số thập phân cho một số thập phân, ta cộng số bị trừ với số đối của số trừ.
+
+  \begin{mtxfbox}
+    $a-b=a+(-b)$
+  \end{mtxfbox}
+
+  \mtxhint{$a,b$ là các số thập phân bất kì.}
+
+  \mtxsubtitle{Ví dụ}
+
+  \[
+    \begin{aligned}
+      5{,}2-7{,}8&=-2{,}6\\
+      (-3{,}5)-2{,}1&=-5{,}6\\
+      4{,}2-(-1{,}3)&=5{,}5\\
+      (-6{,}4)-(-2{,}4)&=-4.
+    \end{aligned}
+  \]
+
+  \mtxsubtitle{Minh họa cách đặt tính}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \node[mtxaxis,anchor=east] at (1.7,1.5)
+      {$8{,}50$};
+    \node[mtxaxis,anchor=east] at (1.7,0.85)
+      {$3{,}27$};
+    \node[mtxmau] at (-0.1,0.85) {$-$};
+    \draw[mtxmau,thick] (0,0.55)--(1.8,0.55);
+    \node[mtxmau,anchor=east] at (1.7,0.15)
+      {$5{,}23$};
+    \node[mtxaxis,align=center] at (3.5,0.9)
+      {Có thể thêm $0$\\ở cuối phần\\thập phân};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxhl}
+    Trừ một số âm tức là cộng với số đối dương của số đó.
+
+    $2{,}7-(-3{,}1)=2{,}7+3{,}1=5{,}8$.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Phép nhân và phép chia số thập phân}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Nhân hai số thập phân}
+
+  \begin{mtxlist}
+    \item Xác định dấu của tích theo quy tắc dấu của phép nhân số nguyên.
+    \item Nhân hai giá trị tuyệt đối như nhân các số tự nhiên, tạm thời bỏ dấu phẩy.
+    \item Đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy vào tích.
+  \end{mtxlist}
+
+  \mtxsubtitle{Ví dụ}
+
+  Tính $(-2{,}4)\cdot1{,}25$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \node[draw=mtxmau,fill=mtxmaunhat,
+      rounded corners=3pt,minimum width=2.3cm,
+      align=center] (A) at (0,1.7)
+      {$2{,}4$\\Một chữ số};
+
+    \node[draw=mtxcam,fill=mtxcamnhat,
+      rounded corners=3pt,minimum width=2.3cm,
+      align=center] (B) at (2.8,1.7)
+      {$1{,}25$\\Hai chữ số};
+
+    \node[draw=mtxmau,rounded corners=3pt,
+      minimum width=3.7cm,align=center] (C)
+      at (1.4,0.1)
+      {$24\cdot125=3000$\\Ba chữ số thập phân};
+
+    \draw[-{Stealth},mtxmau] (A.south)--(C.north);
+    \draw[-{Stealth},mtxcam] (B.south)--(C.north);
+
+    \node[mtxmau] at (1.4,-0.85)
+      {$3{,}000=3$};
+  \end{tikzpicture}
+  \end{center}
+
+  Hai thừa số khác dấu nên:
+
+  \begin{mtxfbox}
+    $(-2{,}4)\cdot1{,}25=-3$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Chia hai số thập phân}
+
+  \begin{mtxlist}
+    \item Xác định dấu của thương theo quy tắc dấu của phép chia số nguyên.
+    \item Dịch dấu phẩy của giá trị tuyệt đối của số chia sang phải để được số tự nhiên.
+    \item Dịch dấu phẩy của giá trị tuyệt đối của số bị chia sang phải cùng số hàng rồi thực hiện phép chia.
+  \end{mtxlist}
+
+  \mtxhint{Số chia phải khác $0$.}
+
+  \mtxsubtitle{Ví dụ}
+
+  Tính $(-7{,}56):1{,}2$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \node[draw=mtxmau,fill=mtxmaunhat,
+      rounded corners=3pt,
+      minimum width=3.6cm] (A) at (0,1.5)
+      {$7{,}56:1{,}2$};
+
+    \node[draw=mtxmau,rounded corners=3pt,
+      minimum width=3.6cm] (B) at (0,0)
+      {$75{,}6:12$};
+
+    \draw[-{Stealth},mtxmau,thick]
+      (A.south)--(B.north)
+      node[midway,right] {$\times10$ cả hai số};
+
+    \node[mtxmau] at (0,-0.7)
+      {$75{,}6:12=6{,}3$};
+  \end{tikzpicture}
+  \end{center}
+
+  Hai số khác dấu nên:
+
+  \begin{mtxfbox}
+    $(-7{,}56):1{,}2=-6{,}3$
+  \end{mtxfbox}
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Quy tắc dấu}{Khi nhân hoặc chia hai số khác $0$: cùng dấu cho kết quả dương, khác dấu cho kết quả âm.}
+  \mtxnoteitem{Số không}{$a\cdot0=0$; $0:a=0$ với $a\ne0$. Không thực hiện phép chia cho $0$.}
+\end{mtxnote}
+
+\newpage
+
+\mtxsection{Nhân nhẩm và chia nhẩm}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Dịch chuyển dấu phẩy}
+
+  \begin{mtxbang}{3}
+    Phép tính & Dịch dấu phẩy & Ví dụ\\ \hline
+    Nhân với $10$ & Sang phải $1$ hàng & $2{,}35\cdot10=23{,}5$\\ \hline
+    Nhân với $100$ & Sang phải $2$ hàng & $2{,}35\cdot100=235$\\ \hline
+    Nhân với $0{,}1$ & Sang trái $1$ hàng & $2{,}35\cdot0{,}1=0{,}235$\\ \hline
+    Nhân với $0{,}01$ & Sang trái $2$ hàng & $2{,}35\cdot0{,}01=0{,}0235$\\ \hline
+    Chia cho $10$ & Sang trái $1$ hàng & $36{,}5:10=3{,}65$\\ \hline
+    Chia cho $100$ & Sang trái $2$ hàng & $36{,}5:100=0{,}365$\\ \hline
+    Chia cho $0{,}1$ & Sang phải $1$ hàng & $3{,}6:0{,}1=36$\\ \hline
+    Chia cho $0{,}01$ & Sang phải $2$ hàng & $3{,}6:0{,}01=360$\\ \hline
+  \end{mtxbang}
+
+  \mtxhint{Thêm chữ số $0$ nếu cần. Khi áp dụng các quy tắc trên cho số âm, giữ nguyên dấu âm.}
+\end{mtxcard}
+
+\mtxsection{Tính chất và tính giá trị biểu thức}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Tính chất}{Tính nhanh, tính hợp lí}
+
+  Với $a,b,c$ là các số thập phân:
+
+  \begin{mtxprops}
+    \mtxprop{Giao hoán}{$a+b=b+a$\newline $a\cdot b=b\cdot a$}
+    \mtxprop{Kết hợp}{$(a+b)+c=a+(b+c)$\newline $(ab)c=a(bc)$}
+    \mtxprop{Phân phối}{$a(b+c)=ab+ac$\newline $a(b-c)=ab-ac$}
+    \mtxprop{Đặc biệt}{$a+0=a$\newline $a\cdot1=a$}
+  \end{mtxprops}
+
+  \mtxsubtitle{Ví dụ}
+
+  \[
+    \begin{aligned}
+      A&=2{,}7+5{,}8-2{,}7\\
+       &=2{,}7-2{,}7+5{,}8\\
+       &=5{,}8.
+    \end{aligned}
+  \]
+
+  \[
+    \begin{aligned}
+      B&=3{,}6\cdot2{,}5+6{,}4\cdot2{,}5\\
+       &=(3{,}6+6{,}4)\cdot2{,}5\\
+       &=10\cdot2{,}5=25.
+    \end{aligned}
+  \]
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Thứ tự thực hiện phép tính}
+
+  \begin{mtxlist}
+    \item Thực hiện phép tính trong ngoặc trước, từ ngoặc trong ra ngoặc ngoài.
+    \item Thực hiện lũy thừa nếu có, sau đó thực hiện nhân và chia, cuối cùng cộng và trừ.
+    \item Các phép tính cùng mức ưu tiên thực hiện từ trái sang phải.
+  \end{mtxlist}
+
+  \mtxsubtitle{Quy tắc dấu ngoặc}
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      a+(b-c)&=a+b-c\\
+      a-(b+c)&=a-b-c\\
+      a-(b-c)&=a-b+c
+    \end{aligned}$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Ví dụ}
+
+  \[
+    \begin{aligned}
+      C&=12{,}5-2{,}4\cdot(3{,}5-1)\\
+       &=12{,}5-2{,}4\cdot2{,}5\\
+       &=12{,}5-6\\
+       &=6{,}5.
+    \end{aligned}
+  \]
+
+  \mtxhint{Có thể vận dụng các tính chất đã học để tính hợp lí hơn.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Tìm số chưa biết và vận dụng thực tế}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Dạng toán}{Tìm số chưa biết}
+
+  \begin{mtxprops}
+    \mtxprop{Số hạng}{$x+a=b$\newline $x=b-a$}
+    \mtxprop{Thừa số}{$a\cdot x=b$\newline $x=b:a$, với $a\ne0$.}
+  \end{mtxprops}
+
+  \mtxsubtitle{Ví dụ 1}
+
+  Tìm $x$ biết $x+2{,}75=5{,}2$.
+
+  \[
+    \begin{aligned}
+      x&=5{,}2-2{,}75\\
+       &=2{,}45.
+    \end{aligned}
+  \]
+
+  \mtxsubtitle{Ví dụ 2. Tìm số qua hai bước}
+
+  Tìm $x$ biết $2{,}5\cdot x-1{,}2=6{,}3$.
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      2{,}5\cdot x&=6{,}3+1{,}2\\
+      2{,}5\cdot x&=7{,}5\\
+      x&=7{,}5:2{,}5\\
+      x&=3.
+    \end{aligned}$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Vận dụng}{Bài toán thực tế}
+
+  \mtxsubtitle{Mua hàng}
+
+  Lan mua $2{,}5$ kg táo với giá $32\,000$ đồng/kg và $1{,}2$ kg cam với giá $25\,000$ đồng/kg.
+
+  Tổng số tiền Lan phải trả là:
+
+  \[
+    \begin{aligned}
+      T&=2{,}5\cdot32\,000\\
+       &\quad+1{,}2\cdot25\,000\\
+       &=80\,000+30\,000\\
+       &=110\,000\text{ (đồng)}.
+    \end{aligned}
+  \]
+
+  \mtxsep
+  \mtxsubtitle{Thay đổi nhiệt độ}
+
+  Buổi sáng, nhiệt độ là $-2{,}5^\circ\text{C}$. Đến trưa, nhiệt độ tăng thêm $6{,}8^\circ\text{C}$.
+
+  Nhiệt độ lúc trưa là:
+
+  \begin{mtxfbox}
+    $-2{,}5+6{,}8=4{,}3^\circ\text{C}$
+  \end{mtxfbox}
+
+  \mtxsep
+  \mtxsubtitle{Chia đều}
+
+  Chia đều $4{,}5$ lít nước vào $6$ chai.
+
+  Mỗi chai chứa:
+
+  \[
+    4{,}5:6=0{,}75\text{ (lít)}.
+  \]
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Cộng, trừ}{Đặt các dấu phẩy thẳng cột. Khi trừ số âm, chuyển thành cộng với số đối của nó.}
+  \mtxnoteitem{Nhân, chia}{Xác định đúng dấu của kết quả. Khi nhân cần đếm chữ số thập phân; khi chia cần đưa số chia về số tự nhiên.}
+  \mtxnoteitem{Tính hợp lí}{Nhóm các số đối nhau, nhóm các số tạo tổng hoặc tích tròn và đặt thừa số chung khi thích hợp.}
+  \mtxnoteitem{Vận dụng}{Xác định đúng phép tính, kiểm tra dấu của kết quả và ghi đầy đủ đơn vị.}
+\end{mtxnote}
+
+\end{document}

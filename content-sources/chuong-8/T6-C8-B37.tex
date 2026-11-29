@@ -1,0 +1,483 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C8B37, 6-C8
+% MyTeX-AutoTags: 6-C8B37, 6-C8
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 37 – Số đo góc.
+% Bố cục dự kiến: một tờ ôn tập gồm hai trang A4.
+% Không sử dụng phép cộng số đo góc, tia phân giác,
+% góc kề bù hoặc góc đối đỉnh.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Số đo góc, Đo góc, Vẽ góc, So sánh góc, Các góc đặc biệt}]
+{Toán 6 · Chương VIII · Bài 37}
+{Số đo góc}
+
+\mtxsection{Số đo góc và cách đo góc}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Kiến thức}{Số đo của một góc}
+
+  Mỗi góc có một số đo. Đơn vị đo góc thường dùng là độ, kí hiệu là $^\circ$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat]
+      (0,0)--(0:1.25)
+      arc (0:60:1.25)--cycle;
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(0:3.5)
+      node[right] {$x$};
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(60:3.3)
+      node[above] {$y$};
+
+    \draw[mtxmau,thick]
+      (0:0.75) arc (0:60:0.75);
+
+    \node[mtxmau] at (30:1.35)
+      {$60^\circ$};
+
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[below left] {$O$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $\widehat{xOy}=60^\circ$
+  \end{mtxfbox}
+
+  \begin{mtxlist}
+    \item Số đo của góc bẹt bằng $180^\circ$.
+    \item Số đo mỗi góc không vượt quá $180^\circ$.
+    \item Dụng cụ đo góc là thước đo góc.
+  \end{mtxlist}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Thực hành}{Cách đo một góc}
+
+  \begin{mtxlist}
+    \item Đặt tâm thước trùng với đỉnh góc.
+    \item Đặt một cạnh của góc đi qua vạch $0^\circ$.
+    \item Đọc số đo tại vạch mà cạnh còn lại đi qua, trên đúng hàng số.
+  \end{mtxlist}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize,scale=0.82]
+    % Thân thước đo góc
+    \fill[mtxmaunhat]
+      (-2.65,0) arc (180:0:2.65)--cycle;
+
+    \draw[mtxaxis,thick]
+      (-2.65,0) arc (180:0:2.65)--cycle;
+
+    \draw[mtxmuted]
+      (0:1.7) arc (0:180:1.7);
+
+    % Vạch chia nhỏ 5 độ
+    \foreach \a in {0,5,...,180}{
+      \draw[mtxaxis]
+        (\a:2.65)--(\a:2.53);
+    }
+
+    % Vạch chia 10 độ
+    \foreach \a in {0,10,...,180}{
+      \draw[mtxaxis,thick]
+        (\a:2.65)--(\a:2.42);
+    }
+
+    % Hai hàng số
+    \foreach \a in {0,30,...,180}{
+      \pgfmathtruncatemacro{\b}{180-\a}
+      \node[mtxaxis] at (\a:2.16) {\a};
+      \node[mtxmuted] at (\a:1.48) {\b};
+    }
+
+    % Góc cần đo
+    \draw[mtxmau,line width=1.5pt,-{Stealth}]
+      (0,0)--(3.05,0)
+      node[right] {$x$};
+
+    \draw[mtxcam,line width=1.5pt,-{Stealth}]
+      (0,0)--(60:3.2)
+      node[above] {$y$};
+
+    \draw[mtxmau,thick]
+      (0:0.6) arc (0:60:0.6);
+
+    \node[mtxmau] at (30:1)
+      {$60^\circ$};
+
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[below=3pt] {$O$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $\widehat{xOy}=60^\circ$
+  \end{mtxfbox}
+
+  \mtxhint{Đọc hàng số bắt đầu từ vạch $0^\circ$ ứng với cạnh $Ox$.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Vẽ góc có số đo cho trước}
+
+\begin{mtxcard}
+  \mtxhead{Thực hành}{Vẽ góc có số đo 120 độ}
+
+  \begin{mtxraster}[2]
+    \begin{mtxlbox}{Các bước thực hiện}
+      \begin{mtxlist}
+        \item Vẽ tia $Ox$.
+        \item Đặt tâm thước tại $O$, vạch $0^\circ$ nằm trên tia $Ox$.
+        \item Đánh dấu điểm $M$ tại vạch $120^\circ$.
+        \item Vẽ tia $Oy$ đi qua $M$.
+      \end{mtxlist}
+    \end{mtxlbox}
+
+    \begin{mtxlbox}{Hình minh họa}
+      \begin{center}
+      \begin{tikzpicture}[font=\footnotesize,scale=0.85]
+        \fill[mtxmaunhat]
+          (-2.5,0) arc (180:0:2.5)--cycle;
+
+        \draw[mtxaxis,thick]
+          (-2.5,0) arc (180:0:2.5)--cycle;
+
+        \foreach \a in {0,10,...,180}{
+          \draw[mtxaxis]
+            (\a:2.5)--(\a:2.35);
+        }
+
+        \foreach \a in {0,30,...,180}{
+          \node[mtxaxis] at (\a:2.02) {\a};
+        }
+
+        \draw[mtxmau,very thick,-{Stealth}]
+          (0,0)--(3,0)
+          node[right] {$x$};
+
+        \draw[mtxcam,very thick,-{Stealth}]
+          (0,0)--(120:3)
+          node[above] {$y$};
+
+        \draw[mtxmau,thick]
+          (0:0.65) arc (0:120:0.65);
+
+        \node[mtxmau] at (60:1.05)
+          {$120^\circ$};
+
+        \fill[mtxaxis] (0,0) circle (2pt)
+          node[below] {$O$};
+
+        \fill[mtxcam] (120:2.5) circle (2pt)
+          node[left] {$M$};
+      \end{tikzpicture}
+      \end{center}
+
+      $\widehat{xOy}=120^\circ$.
+    \end{mtxlbox}
+  \end{mtxraster}
+\end{mtxcard}
+
+\begin{mtxnote}
+  \mtxnoteitem{Đặt thước}{Tâm thước phải trùng với đỉnh góc; một cạnh phải đi qua vạch $0^\circ$.}
+  \mtxnoteitem{Đọc số đo}{Không nhầm hai hàng số trên thước. Ước lượng độ mở của góc trước khi đọc kết quả.}
+\end{mtxnote}
+
+\newpage
+
+\mtxsection{So sánh hai góc}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{So sánh góc}
+
+  Hai góc được so sánh dựa vào số đo của chúng.
+
+  \begin{mtxprops}
+    \mtxprop{Bằng nhau}{Hai góc có cùng số đo.}
+    \mtxprop{Lớn hơn}{Góc có số đo lớn hơn.}
+    \mtxprop{Nhỏ hơn}{Góc có số đo nhỏ hơn.}
+  \end{mtxprops}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \begin{scope}
+      \draw[mtxmau,thick]
+        (0:2)--(0,0)--(40:2);
+
+      \draw[mtxmau]
+        (0:0.55) arc (0:40:0.55);
+
+      \node at (20:1.05) {$40^\circ$};
+      \node[below] at (0,0) {$A$};
+    \end{scope}
+
+    \begin{scope}[shift={(3,0)}]
+      \draw[mtxcam,thick]
+        (0:1.8)--(0,0)--(70:2);
+
+      \draw[mtxcam]
+        (0:0.55) arc (0:70:0.55);
+
+      \node at (35:1.05) {$70^\circ$};
+      \node[below] at (0,0) {$B$};
+    \end{scope}
+  \end{tikzpicture}
+  \end{center}
+
+  Vì $40^\circ<70^\circ$ nên:
+
+  \begin{mtxfbox}
+    $\widehat{A}<\widehat{B}$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Ví dụ}{Sắp xếp các góc}
+
+  Cho số đo bốn góc như sau:
+
+  \begin{mtxbang}{2}
+    Góc & Số đo\\ \hline
+    $\widehat{A}$ & $125^\circ$\\ \hline
+    $\widehat{B}$ & $45^\circ$\\ \hline
+    $\widehat{C}$ & $90^\circ$\\ \hline
+    $\widehat{D}$ & $45^\circ$\\ \hline
+  \end{mtxbang}
+
+  Vì $45^\circ<90^\circ<125^\circ$ nên:
+
+  \begin{mtxfbox}
+    $\widehat{B}=\widehat{D}
+    <\widehat{C}<\widehat{A}$
+  \end{mtxfbox}
+
+  \mtxhint{Góc không phụ thuộc vào độ dài phần cạnh được vẽ mà phụ thuộc vào độ mở giữa hai cạnh.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Các góc đặc biệt}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Nhận biết}{Góc nhọn}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat]
+      (0,0)--(0:1.3)
+      arc (0:45:1.3)--cycle;
+
+    \draw[mtxmau,very thick]
+      (0:2.7)--(0,0)--(45:2.7);
+
+    \draw[mtxmau,thick]
+      (0:0.65) arc (0:45:0.65);
+
+    \node at (22.5:1.45) {$45^\circ$};
+    \fill[mtxaxis] (0,0) circle (1.8pt)
+      node[below left] {$O$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $0^\circ<\widehat{O}<90^\circ$
+  \end{mtxfbox}
+
+  Ví dụ: $30^\circ$, $45^\circ$, $60^\circ$.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Nhận biết}{Góc vuông}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \coordinate (O) at (0,0);
+    \coordinate (A) at (2.4,0);
+    \coordinate (B) at (0,2.4);
+
+    \fill[mtxmaunhat]
+      (0,0) rectangle (0.65,0.65);
+
+    \draw[mtxmau,very thick] (A)--(O)--(B);
+
+    \pic[draw=mtxmau,thick,angle radius=6mm]
+      {right angle=A--O--B};
+
+    \node at (1.1,1.1) {$90^\circ$};
+
+    \fill[mtxaxis] (O) circle (1.8pt)
+      node[below left] {$O$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $\widehat{O}=90^\circ$
+  \end{mtxfbox}
+
+  Có thể dùng êke để nhận biết góc vuông.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Nhận biết}{Góc tù}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat]
+      (0,0)--(0:1.1)
+      arc (0:120:1.1)--cycle;
+
+    \draw[mtxmau,very thick]
+      (0:2.4)--(0,0)--(120:2.4);
+
+    \draw[mtxmau,thick]
+      (0:0.65) arc (0:120:0.65);
+
+    \node at (60:1.35) {$120^\circ$};
+    \fill[mtxaxis] (0,0) circle (1.8pt)
+      node[below] {$O$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $90^\circ<\widehat{O}<180^\circ$
+  \end{mtxfbox}
+
+  Ví dụ: $100^\circ$, $120^\circ$, $150^\circ$.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Nhận biết}{Góc bẹt}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat]
+      (0,0)--(0:1.1)
+      arc (0:180:1.1)--cycle;
+
+    \draw[mtxmau,very thick]
+      (-2,0)--(2,0);
+
+    \draw[mtxmau,thick]
+      (0:0.7) arc (0:180:0.7);
+
+    \node at (0,1.4) {$180^\circ$};
+    \fill[mtxaxis] (0,0) circle (1.8pt)
+      node[below] {$O$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $\widehat{O}=180^\circ$
+  \end{mtxfbox}
+
+  Hai cạnh của góc bẹt là hai tia đối nhau.
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Nhận biết góc trong thực tế}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Thực hành}{Kiểm tra góc vuông bằng êke}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    % Hai cạnh của góc
+    \draw[mtxmau,very thick]
+      (3.7,0)--(0,0)--(0,2.6);
+
+    % Êke
+    \filldraw[fill=mtxcamnhat,draw=mtxcam,thick]
+      (0,0)--(3,0)--(0,2.1)--cycle;
+
+    \draw[mtxcam,thick]
+      (0.35,0.3)--(1.9,0.3)--(0.35,1.385)--cycle;
+
+    \draw[mtxmau,thick]
+      (0,0.3)--(0.3,0.3)--(0.3,0);
+
+    \fill[mtxaxis] (0,0) circle (1.8pt)
+      node[below left] {$O$};
+
+    \node[below] at (3.5,0) {$x$};
+    \node[left] at (0,2.5) {$y$};
+    \node[mtxaxis] at (1.8,1.5) {Êke};
+  \end{tikzpicture}
+  \end{center}
+
+  Đặt đỉnh góc vuông của êke trùng với đỉnh $O$.
+
+  Nếu hai cạnh góc vuông của êke lần lượt nằm trên hai cạnh của góc $xOy$ thì góc đó là góc vuông.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Vận dụng}{Góc tạo bởi hai kim đồng hồ}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \foreach \pos/\gio in {0/3,2.8/6}{
+      \begin{scope}[shift={(\pos,0)}]
+        \filldraw[fill=mtxmaunhat,draw=mtxaxis,thick]
+          (0,0) circle (1.05);
+
+        \foreach \n in {1,...,12}{
+          \draw[mtxaxis]
+            ({90-30*\n}:0.95)--
+            ({90-30*\n}:1.05);
+        }
+
+        \node at (90:0.77) {$12$};
+        \node at (0:0.77) {$3$};
+        \node at (270:0.77) {$6$};
+        \node at (180:0.77) {$9$};
+
+        % Kim phút
+        \draw[mtxmau,very thick,-{Stealth}]
+          (0,0)--(90:0.62);
+
+        % Kim giờ
+        \draw[mtxcam,very thick,-{Stealth}]
+          (0,0)--({90-30*\gio}:0.43);
+
+        \fill[mtxaxis] (0,0) circle (1.7pt);
+
+        \node[below] at (0,-1.12)
+          {\gio\ giờ};
+      \end{scope}
+    }
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxprops}
+    \mtxprop{Lúc 3 giờ}{Hai kim tạo thành góc vuông $90^\circ$.}
+    \mtxprop{Lúc 6 giờ}{Hai kim tạo thành góc bẹt $180^\circ$.}
+  \end{mtxprops}
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Ghi nhớ}{Góc nhọn nhỏ hơn góc vuông; góc tù lớn hơn góc vuông nhưng nhỏ hơn góc bẹt.}
+  \mtxnoteitem{Phân loại}{Dựa vào số đo góc, không dựa vào độ dài phần cạnh được vẽ.}
+\end{mtxnote}
+
+\end{document}

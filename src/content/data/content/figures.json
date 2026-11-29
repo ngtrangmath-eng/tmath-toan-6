@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "figures",
- "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
  "updatedBy": "tmath-admin",
  "data": {
   "tikzjax": {
@@ -511,6 +511,806 @@
     "tikz": "\\begin{tikzpicture}[scale=0.16]\n\\fill[mtxmaunhat] (0,0) rectangle (30,18);\n\\draw[mtxaxis,line width=1.1pt]\n(0,0) rectangle (30,18);\n\n\\fill[mtxlucnhat] (2,2) rectangle (28,16);\n\\draw[mtxmau,line width=1.1pt]\n(2,2) rectangle (28,16);\n\n\\node[font=\\footnotesize] at (15,9) {Đất trồng cây};\n\\node[font=\\footnotesize] at (15,1) {Lối đi};\n\n\\node[above,font=\\footnotesize] at (15,18) {$30$ m};\n\\node[right,font=\\footnotesize] at (30,9) {$18$ m};\n\n\\draw[mtxaxis,<->] (0,12)--(2,12);\n\\node[above,font=\\footnotesize] at (1,12) {$2$ m};\n\n\\draw[mtxaxis,<->] (22,16)--(22,18);\n\\node[right,font=\\footnotesize] at (22,17) {$2$ m};\n\\end{tikzpicture}",
     "hash": "a0e559929e",
     "asset": "svg-gk1-b-h3"
+   },
+   {
+    "id": "t6-c6-b23-h1",
+    "source": "content-sources/chuong-6/T6-C6-B23.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\node[font=\\normalsize,mtxmau] (P) at (0,0)\n      {$\\dfrac{-3}{5}$};\n    \\node[mtxaxis,anchor=west] (A) at (1.3,0.45)\n      {Tử số};\n    \\node[mtxaxis,anchor=west] (B) at (1.3,-0.45)\n      {Mẫu số};\n    \\draw[-{Stealth},mtxmau,thick]\n      (A.west)--(0.35,0.25);\n    \\draw[-{Stealth},mtxmau,thick]\n      (B.west)--(0.2,-0.25);\n  \\end{tikzpicture}",
+    "hash": "ba23d9b435",
+    "asset": "svg-t6-c6-b23-h1"
+   },
+   {
+    "id": "t6-c6-b23-h2",
+    "source": "content-sources/chuong-6/T6-C6-B23.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,0) rectangle (1.8,1);\n    \\draw[mtxaxis,thick] (0,0) rectangle (3,1);\n    \\foreach \\x in {0.6,1.2,1.8,2.4}{\n      \\draw[mtxaxis] (\\x,0)--(\\x,1);\n    }\n    \\node[mtxaxis] at (1.5,-0.35)\n      {$\\dfrac{3}{5}$};\n  \\end{tikzpicture}",
+    "hash": "c74d934ddf",
+    "asset": "svg-t6-c6-b23-h2"
+   },
+   {
+    "id": "t6-c6-b23-h3",
+    "source": "content-sources/chuong-6/T6-C6-B23.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\node[mtxaxis] at (-0.25,0.8) {$a$};\n    \\node[mtxaxis] at (-0.25,-0.8) {$b$};\n    \\node[mtxaxis] at (1.75,0.8) {$c$};\n    \\node[mtxaxis] at (1.75,-0.8) {$d$};\n    \\draw[mtxaxis,thick] (-0.5,0)--(0,0);\n    \\draw[mtxaxis,thick] (1.5,0)--(2,0);\n    \\node[mtxaxis] at (0.75,0) {$=$};\n    \\draw[-{Stealth},mtxmau,thick]\n      (0,0.65)--(1.5,-0.65);\n    \\draw[-{Stealth},mtxcam,thick]\n      (0,-0.65)--(1.5,0.65);\n    \\node[mtxmau] at (0.75,-1.35)\n      {$a\\cdot d=b\\cdot c$};\n  \\end{tikzpicture}",
+    "hash": "c9cfbb1b78",
+    "asset": "svg-t6-c6-b23-h3"
+   },
+   {
+    "id": "t6-c6-b24-h1",
+    "source": "content-sources/chuong-6/T6-C6-B24.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,1.25) rectangle (1.2,1.9);\n    \\fill[mtxmau] (0,0) rectangle (2.4,0.65);\n\n    \\draw[mtxaxis,thick] (0,1.25) rectangle (3,1.9);\n    \\draw[mtxaxis,thick] (0,0) rectangle (3,0.65);\n\n    \\foreach \\x in {0.6,1.2,1.8,2.4}{\n      \\draw[mtxaxis] (\\x,1.25)--(\\x,1.9);\n      \\draw[mtxaxis] (\\x,0)--(\\x,0.65);\n    }\n\n    \\node[mtxaxis,anchor=west] at (3.15,1.575)\n      {$\\dfrac{2}{5}$};\n    \\node[mtxaxis,anchor=west] at (3.15,0.325)\n      {$\\dfrac{4}{5}$};\n  \\end{tikzpicture}",
+    "hash": "fbac44bac6",
+    "asset": "svg-t6-c6-b24-h1"
+   },
+   {
+    "id": "t6-c6-b24-h2",
+    "source": "content-sources/chuong-6/T6-C6-B24.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\foreach \\x in {0,1.5}{\n      \\fill[mtxmau] (\\x,0) rectangle ++(1.2,0.9);\n      \\draw[mtxaxis,thick] (\\x,0) rectangle ++(1.2,0.9);\n      \\foreach \\i in {0.3,0.6,0.9}{\n        \\draw[mtxaxis] ({\\x+\\i},0)--({\\x+\\i},0.9);\n      }\n    }\n\n    \\fill[mtxmau] (3,0) rectangle (3.9,0.9);\n    \\draw[mtxaxis,thick] (3,0) rectangle (4.2,0.9);\n\n    \\foreach \\x in {3.3,3.6,3.9}{\n      \\draw[mtxaxis] (\\x,0)--(\\x,0.9);\n    }\n\n    \\node[mtxaxis] at (0.6,-0.3) {$1$};\n    \\node[mtxaxis] at (2.1,-0.3) {$1$};\n    \\node[mtxaxis] at (3.6,-0.3) {$\\dfrac{3}{4}$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,1.05)--(2.7,1.05)\n      node[midway,above=6pt] {Phần nguyên};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,amplitude=4pt}]\n      (3,1.05)--(4.2,1.05)\n      node[midway,above=6pt] {Phần phân số};\n\n    \\node[mtxmau] at (2.1,-1.05)\n      {$2\\dfrac{3}{4}=\\dfrac{11}{4}$};\n  \\end{tikzpicture}",
+    "hash": "1670e45229",
+    "asset": "svg-t6-c6-b24-h2"
+   },
+   {
+    "id": "t6-c6-b25-h1",
+    "source": "content-sources/chuong-6/T6-C6-B25.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,1.8) rectangle (1.2,2.35);\n    \\fill[mtxcam] (0,0.9) rectangle (1.8,1.45);\n\n    \\fill[mtxmau] (0,0) rectangle (1.2,0.55);\n    \\fill[mtxcam] (1.2,0) rectangle (3,0.55);\n\n    \\foreach \\y in {0,0.9,1.8}{\n      \\draw[mtxaxis,thick] (0,\\y)\n        rectangle (3,{\\y+0.55});\n      \\foreach \\x in {0.6,1.2,1.8,2.4}{\n        \\draw[mtxaxis] (\\x,\\y)--(\\x,{\\y+0.55});\n      }\n    }\n\n    \\node[mtxaxis,anchor=west] at (3.15,2.075)\n      {$\\dfrac{2}{5}$};\n    \\node[mtxaxis,anchor=west] at (3.15,1.175)\n      {$\\dfrac{3}{5}$};\n    \\node[mtxaxis,anchor=west] at (3.15,0.275)\n      {$\\dfrac{5}{5}$};\n\n    \\node[mtxaxis] at (-0.25,1.175) {$+$};\n    \\node[mtxaxis] at (-0.25,0.275) {$=$};\n  \\end{tikzpicture}",
+    "hash": "15bb5ebbc3",
+    "asset": "svg-t6-c6-b25-h1"
+   },
+   {
+    "id": "t6-c6-b25-h2",
+    "source": "content-sources/chuong-6/T6-C6-B25.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[-{Stealth},mtxaxis,thick]\n      (-2.3,0)--(2.5,0);\n\n    \\foreach \\x in {-1.8,-1.2,-0.6,0,0.6,1.2,1.8}{\n      \\draw[mtxaxis] (\\x,-0.09)--(\\x,0.09);\n    }\n\n    \\node[below] at (-1.8,-0.1) {$-1$};\n    \\node[below] at (0,-0.1) {$0$};\n    \\node[below] at (1.8,-0.1) {$1$};\n\n    \\fill[mtxmau] (-1.2,0) circle (2pt);\n    \\fill[mtxmau] (1.2,0) circle (2pt);\n\n    \\node[mtxmau,below] at (-1.2,-0.1)\n      {$-\\dfrac{2}{3}$};\n    \\node[mtxmau,below] at (1.2,-0.1)\n      {$\\dfrac{2}{3}$};\n\n    \\draw[mtxmuted,dashed] (-1.2,0)--(-1.2,0.55);\n    \\draw[mtxmuted,dashed] (1.2,0)--(1.2,0.55);\n\n    \\draw[{Stealth}-{Stealth},mtxmau]\n      (-1.2,0.55)--(0,0.55);\n    \\draw[{Stealth}-{Stealth},mtxmau]\n      (0,0.55)--(1.2,0.55);\n\n    \\node[mtxaxis] at (0,0.95)\n      {Cách đều điểm $0$};\n  \\end{tikzpicture}",
+    "hash": "a500d40b0a",
+    "asset": "svg-t6-c6-b25-h2"
+   },
+   {
+    "id": "t6-c6-b25-h3",
+    "source": "content-sources/chuong-6/T6-C6-B25.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,0) rectangle (1.2,0.6);\n    \\fill[mtxcam] (1.2,0) rectangle (2.8,0.6);\n    \\fill[mtxmaunhat] (2.8,0) rectangle (4.8,0.6);\n\n    \\draw[mtxaxis,thick] (0,0) rectangle (4.8,0.6);\n\n    \\foreach \\i in {1,...,11}{\n      \\draw[mtxaxis] ({0.4*\\i},0)--({0.4*\\i},0.6);\n    }\n\n    \\node[mtxaxis] at (0.6,0.95)\n      {$\\dfrac{3}{12}$};\n    \\node[mtxaxis] at (2,0.95)\n      {$\\dfrac{4}{12}$};\n    \\node[mtxaxis] at (3.8,0.95)\n      {$\\dfrac{5}{12}$};\n\n    \\node[mtxaxis] at (0.6,-0.3) {Ngày 1};\n    \\node[mtxaxis] at (2,-0.3) {Ngày 2};\n    \\node[mtxaxis] at (3.8,-0.3) {Còn lại};\n  \\end{tikzpicture}",
+    "hash": "7eee668d06",
+    "asset": "svg-t6-c6-b25-h3"
+   },
+   {
+    "id": "t6-c6-b26-h1",
+    "source": "content-sources/chuong-6/T6-C6-B26.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat] (0,0) rectangle (2,3);\n    \\fill[mtxcamnhat] (0,1.5) rectangle (3,3);\n    \\fill[mtxmau] (0,1.5) rectangle (2,3);\n\n    \\draw[mtxaxis,thick] (0,0) rectangle (3,3);\n\n    \\foreach \\x in {1,2}{\n      \\draw[mtxaxis] (\\x,0)--(\\x,3);\n    }\n\n    \\draw[mtxaxis] (0,1.5)--(3,1.5);\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,3.15)--(2,3.15)\n      node[midway,above=5pt] {$\\dfrac{2}{3}$};\n\n    \\draw[mtxcam,decorate,\n      decoration={brace,amplitude=4pt}]\n      (3.15,3)--(3.15,1.5)\n      node[midway,right=5pt] {$\\dfrac{1}{2}$};\n\n    \\node[mtxaxis] at (1.5,-0.45)\n      {$\\dfrac{2}{3}\\cdot\\dfrac{1}{2}\n      =\\dfrac{2}{6}=\\dfrac{1}{3}$};\n  \\end{tikzpicture}",
+    "hash": "4d7543c5ab",
+    "asset": "svg-t6-c6-b26-h1"
+   },
+   {
+    "id": "t6-c6-b26-h2",
+    "source": "content-sources/chuong-6/T6-C6-B26.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\node[mtxmau] at (0,1.2) {$a$};\n    \\node[mtxmau] at (0,0) {$b$};\n    \\draw[mtxaxis,thick] (-0.3,0.6)--(0.3,0.6);\n\n    \\node[mtxcam] at (3,1.2) {$b$};\n    \\node[mtxcam] at (3,0) {$a$};\n    \\draw[mtxaxis,thick] (2.7,0.6)--(3.3,0.6);\n\n    \\draw[-{Stealth},mtxmau,thick]\n      (0.3,1.2)--(2.65,0);\n\n    \\draw[-{Stealth},mtxcam,thick]\n      (0.3,0)--(2.65,1.2);\n\n    \\node[mtxaxis] at (1.5,-0.6)\n      {Đổi chỗ tử và mẫu};\n  \\end{tikzpicture}",
+    "hash": "8acd1ce33b",
+    "asset": "svg-t6-c6-b26-h2"
+   },
+   {
+    "id": "t6-c6-b26-h3",
+    "source": "content-sources/chuong-6/T6-C6-B26.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,scale=0.85]\n    \\fill[mtxmaunhat] (0,0) rectangle (3.75,2);\n    \\draw[mtxmau,thick] (0,0) rectangle (3.75,2);\n\n    \\foreach \\x in {0.75,1.5,2.25,3}{\n      \\draw[mtxmuted,dashed] (\\x,0)--(\\x,2);\n    }\n\n    \\draw[mtxmuted,dashed] (0,1)--(3.75,1);\n\n    \\node[below,mtxaxis] at (1.875,0)\n      {$\\dfrac{5}{4}$ m};\n\n    \\node[right,mtxaxis] at (3.75,1)\n      {$\\dfrac{2}{3}$ m};\n\n    \\node[mtxmau] at (1.875,1) {$S=?$};\n  \\end{tikzpicture}",
+    "hash": "113ac22e3d",
+    "asset": "svg-t6-c6-b26-h3"
+   },
+   {
+    "id": "t6-c6-b26-h4",
+    "source": "content-sources/chuong-6/T6-C6-B26.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\foreach \\i in {0,...,5}{\n      \\fill[mtxmaunhat]\n        ({0.65*\\i},0)\n        rectangle ({0.65*(\\i+1)},0.5);\n\n      \\draw[mtxmau,thick]\n        ({0.65*\\i},0)\n        rectangle ({0.65*(\\i+1)},0.5);\n    }\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,0.65)--(3.9,0.65)\n      node[midway,above=5pt] {$\\dfrac{3}{2}$ m};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,mirror,amplitude=3pt}]\n      (0, -0.12)--(0.65,-0.12)\n      node[midway,below=4pt] {$\\dfrac{1}{4}$ m};\n  \\end{tikzpicture}",
+    "hash": "9bb71e9f9a",
+    "asset": "svg-t6-c6-b26-h4"
+   },
+   {
+    "id": "t6-c6-b27-h1",
+    "source": "content-sources/chuong-6/T6-C6-B27.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,0) rectangle (3,0.75);\n    \\fill[mtxmaunhat] (3,0) rectangle (5,0.75);\n\n    \\draw[mtxaxis,thick] (0,0) rectangle (5,0.75);\n\n    \\foreach \\x in {1,2,3,4}{\n      \\draw[mtxaxis] (\\x,0)--(\\x,0.75);\n    }\n\n    \\foreach \\x in {0.5,1.5,2.5,3.5,4.5}{\n      \\node[mtxaxis] at (\\x,0.375) {$8$};\n    }\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,0.95)--(5,0.95)\n      node[midway,above=6pt] {$40$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (0,-0.15)--(3,-0.15)\n      node[midway,below=6pt] {$24$};\n\n    \\draw[mtxmuted,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (3,-0.15)--(5,-0.15)\n      node[midway,below=6pt] {$16$};\n\n    \\node[mtxmau] at (1.5,-1.15)\n      {$\\dfrac{3}{5}$ của $40$};\n\n    \\node[mtxaxis] at (4,-1.15)\n      {Còn lại};\n  \\end{tikzpicture}",
+    "hash": "e59e41f8af",
+    "asset": "svg-t6-c6-b27-h1"
+   },
+   {
+    "id": "t6-c6-b27-h2",
+    "source": "content-sources/chuong-6/T6-C6-B27.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,0) rectangle (3.6,0.75);\n    \\fill[mtxmaunhat] (3.6,0) rectangle (4.8,0.75);\n\n    \\draw[mtxaxis,thick] (0,0) rectangle (4.8,0.75);\n\n    \\foreach \\x in {1.2,2.4,3.6}{\n      \\draw[mtxaxis] (\\x,0)--(\\x,0.75);\n    }\n\n    \\foreach \\x in {0.6,1.8,3,4.2}{\n      \\node[mtxaxis] at (\\x,0.375) {$6$};\n    }\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,0.95)--(3.6,0.95)\n      node[midway,above=6pt] {$18$};\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (0,-0.15)--(4.8,-0.15)\n      node[midway,below=6pt] {$?$};\n\n    \\node[mtxaxis] at (2.4,-1)\n      {Số ban đầu};\n  \\end{tikzpicture}",
+    "hash": "64b5f9cead",
+    "asset": "svg-t6-c6-b27-h2"
+   },
+   {
+    "id": "t6-c6-b27-h3",
+    "source": "content-sources/chuong-6/T6-C6-B27.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\node[draw=mtxmau,fill=mtxmaunhat,\n      rounded corners=3pt,\n      minimum width=2.5cm,\n      minimum height=1.05cm,\n      align=center] (A) at (0,0)\n      {Số ban đầu\\\\$a$};\n\n    \\node[draw=mtxcam,fill=mtxcamnhat,\n      rounded corners=3pt,\n      minimum width=2.5cm,\n      minimum height=1.05cm,\n      align=center] (B) at (7,0)\n      {Giá trị phân số\\\\$b$};\n\n    \\draw[-{Stealth},mtxmau,very thick]\n      ($(A.east)+(0,0.2)$)\n      -- ($(B.west)+(0,0.2)$)\n      node[midway,above=3pt]\n      {$\\times\\dfrac{m}{n}$};\n\n    \\draw[-{Stealth},mtxcam,very thick]\n      ($(B.west)+(0,-0.2)$)\n      -- ($(A.east)+(0,-0.2)$)\n      node[midway,below=3pt]\n      {$:\\dfrac{m}{n}$};\n\n    \\node[mtxaxis] at (3.5,1.15)\n      {Tìm giá trị phân số};\n\n    \\node[mtxaxis] at (3.5,-1.15)\n      {Tìm số ban đầu};\n  \\end{tikzpicture}",
+    "hash": "b530aa41f1",
+    "asset": "svg-t6-c6-b27-h3"
+   },
+   {
+    "id": "t6-c7-b28-h1",
+    "source": "content-sources/chuong-7/T6-C7-B28.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\node[font=\\normalsize,mtxmau] at (0.65,0)\n      {$24$};\n    \\node[font=\\normalsize,mtxaxis] at (1.35,0)\n      {$,$};\n    \\node[font=\\normalsize,mtxcam] at (2.05,0)\n      {$375$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0.1,0.3)--(1.15,0.3)\n      node[midway,above=6pt] {Phần nguyên};\n\n    \\draw[mtxcam,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (1.5,-0.3)--(2.6,-0.3)\n      node[midway,below=6pt] {Phần thập phân};\n\n    \\draw[-{Stealth},mtxaxis]\n      (1.35,-1.35)--(1.35,-0.2);\n\n    \\node[mtxaxis] at (1.35,-1.55)\n      {Dấu phẩy};\n  \\end{tikzpicture}",
+    "hash": "3ba3feca3a",
+    "asset": "svg-t6-c7-b28-h1"
+   },
+   {
+    "id": "t6-c7-b28-h2",
+    "source": "content-sources/chuong-7/T6-C7-B28.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.75cm]\n    \\draw[-{Stealth},mtxaxis,thick]\n      (-3.5,0)--(3.7,0);\n\n    \\foreach \\x in {-3,-2,-1,0,1,2,3}{\n      \\draw[mtxaxis] (\\x,-0.09)--(\\x,0.09);\n      \\node[below,mtxaxis] at (\\x,-0.12) {$\\x$};\n    }\n\n    \\fill[mtxmau] (-2.5,0) circle (2pt);\n    \\fill[mtxmau] (2.5,0) circle (2pt);\n\n    \\node[above,mtxmau] at (-2.5,0.15) {$-2{,}5$};\n    \\node[above,mtxmau] at (2.5,0.15) {$2{,}5$};\n\n    \\draw[mtxmuted,dashed] (-2.5,0)--(-2.5,-0.9);\n    \\draw[mtxmuted,dashed] (2.5,0)--(2.5,-0.9);\n\n    \\draw[{Stealth}-{Stealth},mtxmau]\n      (-2.5,-0.9)--(0,-0.9);\n    \\draw[{Stealth}-{Stealth},mtxmau]\n      (0,-0.9)--(2.5,-0.9);\n\n    \\node[below,mtxaxis] at (0,-1.05)\n      {Cách đều điểm $0$};\n  \\end{tikzpicture}",
+    "hash": "e61643bb38",
+    "asset": "svg-t6-c7-b28-h2"
+   },
+   {
+    "id": "t6-c7-b28-h3",
+    "source": "content-sources/chuong-7/T6-C7-B28.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.95cm]\n    \\draw[-{Stealth},mtxaxis,thick]\n      (-3,0)--(2.15,0);\n\n    \\foreach \\x in {-2.5,-2,...,1.5}{\n      \\draw[mtxaxis] (\\x,-0.07)--(\\x,0.07);\n    }\n\n    \\foreach \\x/\\lab in {\n      -2.5/{-2{,}5},\n      -1/{-1},\n      0/{0},\n      0.5/{0{,}5},\n      1.5/{1{,}5}\n    }{\n      \\fill[mtxmau] (\\x,0) circle (1.8pt);\n      \\node[below,mtxaxis] at (\\x,-0.13) {$\\lab$};\n    }\n\n    \\draw[-{Stealth},mtxmau,thick]\n      (-2.5,0.65)--(1.5,0.65)\n      node[midway,above] {Giá trị tăng dần};\n  \\end{tikzpicture}",
+    "hash": "4a0249b138",
+    "asset": "svg-t6-c7-b28-h3"
+   },
+   {
+    "id": "t6-c7-b29-h1",
+    "source": "content-sources/chuong-7/T6-C7-B29.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\node[mtxaxis,anchor=east] at (1.7,1.5)\n      {$12{,}35$};\n    \\node[mtxaxis,anchor=east] at (1.7,0.85)\n      {$3{,}40$};\n    \\node[mtxmau] at (-0.1,0.85) {$+$};\n    \\draw[mtxmau,thick] (0,0.55)--(1.8,0.55);\n    \\node[mtxmau,anchor=east] at (1.7,0.15)\n      {$15{,}75$};\n    \\node[mtxaxis,align=center] at (3.5,0.9)\n      {Các dấu phẩy\\\\thẳng cột};\n    \\draw[-{Stealth},mtxmuted]\n      (2.5,0.9)--(1.3,0.9);\n  \\end{tikzpicture}",
+    "hash": "fe5b674f61",
+    "asset": "svg-t6-c7-b29-h1"
+   },
+   {
+    "id": "t6-c7-b29-h2",
+    "source": "content-sources/chuong-7/T6-C7-B29.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\node[mtxaxis,anchor=east] at (1.7,1.5)\n      {$8{,}50$};\n    \\node[mtxaxis,anchor=east] at (1.7,0.85)\n      {$3{,}27$};\n    \\node[mtxmau] at (-0.1,0.85) {$-$};\n    \\draw[mtxmau,thick] (0,0.55)--(1.8,0.55);\n    \\node[mtxmau,anchor=east] at (1.7,0.15)\n      {$5{,}23$};\n    \\node[mtxaxis,align=center] at (3.5,0.9)\n      {Có thể thêm $0$\\\\ở cuối phần\\\\thập phân};\n  \\end{tikzpicture}",
+    "hash": "206acc04c8",
+    "asset": "svg-t6-c7-b29-h2"
+   },
+   {
+    "id": "t6-c7-b29-h3",
+    "source": "content-sources/chuong-7/T6-C7-B29.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\node[draw=mtxmau,fill=mtxmaunhat,\n      rounded corners=3pt,minimum width=2.3cm,\n      align=center] (A) at (0,1.7)\n      {$2{,}4$\\\\Một chữ số};\n\n    \\node[draw=mtxcam,fill=mtxcamnhat,\n      rounded corners=3pt,minimum width=2.3cm,\n      align=center] (B) at (2.8,1.7)\n      {$1{,}25$\\\\Hai chữ số};\n\n    \\node[draw=mtxmau,rounded corners=3pt,\n      minimum width=3.7cm,align=center] (C)\n      at (1.4,0.1)\n      {$24\\cdot125=3000$\\\\Ba chữ số thập phân};\n\n    \\draw[-{Stealth},mtxmau] (A.south)--(C.north);\n    \\draw[-{Stealth},mtxcam] (B.south)--(C.north);\n\n    \\node[mtxmau] at (1.4,-0.85)\n      {$3{,}000=3$};\n  \\end{tikzpicture}",
+    "hash": "8e8b27cf54",
+    "asset": "svg-t6-c7-b29-h3"
+   },
+   {
+    "id": "t6-c7-b29-h4",
+    "source": "content-sources/chuong-7/T6-C7-B29.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\node[draw=mtxmau,fill=mtxmaunhat,\n      rounded corners=3pt,\n      minimum width=3.6cm] (A) at (0,1.5)\n      {$7{,}56:1{,}2$};\n\n    \\node[draw=mtxmau,rounded corners=3pt,\n      minimum width=3.6cm] (B) at (0,0)\n      {$75{,}6:12$};\n\n    \\draw[-{Stealth},mtxmau,thick]\n      (A.south)--(B.north)\n      node[midway,right] {$\\times10$ cả hai số};\n\n    \\node[mtxmau] at (0,-0.7)\n      {$75{,}6:12=6{,}3$};\n  \\end{tikzpicture}",
+    "hash": "ddfa80b0a6",
+    "asset": "svg-t6-c7-b29-h4"
+   },
+   {
+    "id": "t6-c7-b30-h1",
+    "source": "content-sources/chuong-7/T6-C7-B30.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.49cm]\n    \\draw[mtxaxis,-{Stealth},thick]\n      (-0.5,0)--(10.7,0);\n\n    \\foreach \\i in {0,...,10}{\n      \\draw[mtxaxis] (\\i,-0.1)--(\\i,0.1);\n    }\n\n    \\node[below] at (0,-0.12) {$4$};\n    \\node[below] at (5,-0.12) {$4{,}5$};\n    \\node[below] at (10,-0.12) {$5$};\n\n    \\fill[mtxmau] (2,0) circle (2pt);\n    \\fill[mtxcam] (7,0) circle (2pt);\n\n    \\node[above,mtxmau] at (2,0.1) {$4{,}2$};\n    \\node[above,mtxcam] at (7,0.1) {$4{,}7$};\n\n    \\draw[mtxmau,-{Stealth},thick]\n      (2,0.8) to[bend right=25] (0,0.2);\n\n    \\draw[mtxcam,-{Stealth},thick]\n      (7,0.8) to[bend left=25] (10,0.2);\n\n    \\draw[mtxmuted,dashed] (5,0.15)--(5,1.15);\n\n    \\node[mtxmau] at (2,-1) {$4{,}2\\approx4$};\n    \\node[mtxcam] at (8,-1) {$4{,}7\\approx5$};\n  \\end{tikzpicture}",
+    "hash": "fd9a45a895",
+    "asset": "svg-t6-c7-b30-h1"
+   },
+   {
+    "id": "t6-c7-b30-h2",
+    "source": "content-sources/chuong-7/T6-C7-B30.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=1.45cm]\n    \\foreach \\x/\\digit/\\lab in {\n      0/3/Trăm,\n      1/7/Chục,\n      2/6/Đơn vị,\n      3/5/Phần mười,\n      4/8/Phần trăm,\n      5/4/Phần nghìn\n    }{\n      \\node[draw=mtxmau,fill=mtxmaunhat,\n        rounded corners=2pt,\n        minimum width=0.95cm,\n        minimum height=0.85cm]\n        at (\\x,0) {$\\digit$};\n\n      \\node[mtxaxis] at (\\x,0.85) {\\lab};\n    }\n\n    \\node[mtxaxis] at (2.5,-0.1) {$,$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (-0.33,-0.55)--(2.33,-0.55)\n      node[midway,below=6pt] {Phần nguyên};\n\n    \\draw[mtxcam,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (2.67,-0.55)--(5.33,-0.55)\n      node[midway,below=6pt] {Phần thập phân};\n  \\end{tikzpicture}",
+    "hash": "e94cd65fe1",
+    "asset": "svg-t6-c7-b30-h2"
+   },
+   {
+    "id": "t6-c7-b30-h3",
+    "source": "content-sources/chuong-7/T6-C7-B30.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat] (0,0) rectangle (3.6,2.161);\n    \\draw[mtxmau,thick] (0,0) rectangle (3.6,2.161);\n\n    \\foreach \\x in {0.6,1.2,1.8,2.4,3}{\n      \\draw[mtxmuted,dashed]\n        (\\x,0.25)--(\\x,1.911);\n    }\n\n    \\node[mtxaxis,below] at (1.8,0)\n      {$12{,}36$ m};\n\n    \\node[mtxaxis,right] at (3.6,1.08)\n      {$7{,}42$ m};\n  \\end{tikzpicture}",
+    "hash": "fc17554a1e",
+    "asset": "svg-t6-c7-b30-h3"
+   },
+   {
+    "id": "t6-c7-b31-h1",
+    "source": "content-sources/chuong-7/T6-C7-B31.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\foreach \\i in {0,1}{\n      \\filldraw[fill=mtxmaunhat,draw=mtxmau]\n        ({0.85*\\i},1) rectangle\n        ({0.85*\\i+0.7},1.7);\n    }\n\n    \\foreach \\i in {0,1,2}{\n      \\filldraw[fill=mtxcamnhat,draw=mtxcam]\n        ({0.85*\\i},0) rectangle\n        ({0.85*\\i+0.7},0.7);\n    }\n\n    \\node[anchor=west,mtxmau] at (2.7,1.35)\n      {$a=12$};\n\n    \\node[anchor=west,mtxcam] at (2.7,0.35)\n      {$b=18$};\n\n    \\node[mtxaxis] at (1.5,-0.55)\n      {$a:b=2:3$};\n  \\end{tikzpicture}",
+    "hash": "727276e60e",
+    "asset": "svg-t6-c7-b31-h1"
+   },
+   {
+    "id": "t6-c7-b31-h2",
+    "source": "content-sources/chuong-7/T6-C7-B31.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,1) rectangle (1.5,1.55);\n    \\fill[mtxmaunhat] (0,0) rectangle (4,0.55);\n\n    \\draw[mtxmau,thick] (0,1) rectangle (1.5,1.55);\n    \\draw[mtxmau,thick] (0,0) rectangle (4,0.55);\n\n    \\node[anchor=west,mtxaxis] at (1.6,1.275)\n      {$75$ cm};\n\n    \\node[anchor=west,mtxaxis] at (4.1,0.275)\n      {$200$ cm};\n  \\end{tikzpicture}",
+    "hash": "dee373fb8a",
+    "asset": "svg-t6-c7-b31-h2"
+   },
+   {
+    "id": "t6-c7-b31-h3",
+    "source": "content-sources/chuong-7/T6-C7-B31.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.29cm,y=0.29cm]\n    \\fill[mtxmaunhat] (0,0) rectangle (10,10);\n\n    \\fill[mtxmau] (0,0) rectangle (10,3);\n    \\fill[mtxmau] (0,3) rectangle (5,4);\n\n    \\draw[mtxaxis,step=1] (0,0) grid (10,10);\n    \\draw[mtxaxis,thick] (0,0) rectangle (10,10);\n\n    \\node[mtxmau,anchor=west] at (11,7)\n      {$35\\%$};\n\n    \\node[mtxaxis,anchor=west] at (11,5)\n      {$\\dfrac{35}{100}$};\n\n    \\node[mtxaxis,anchor=west] at (11,3)\n      {$0{,}35$};\n\n    \\node[mtxaxis] at (5,-1.3)\n      {Toàn bộ: $100\\%$};\n  \\end{tikzpicture}",
+    "hash": "5776d137a5",
+    "asset": "svg-t6-c7-b31-h3"
+   },
+   {
+    "id": "t6-c7-b31-h4",
+    "source": "content-sources/chuong-7/T6-C7-B31.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,0) rectangle (1.5,0.6);\n    \\fill[mtxmaunhat] (1.5,0) rectangle (5,0.6);\n\n    \\draw[mtxaxis,thick] (0,0) rectangle (5,0.6);\n\n    \\draw[mtxaxis] (1.5,0)--(1.5,0.6);\n\n    \\node[above,mtxmau] at (0.75,0.65)\n      {$30\\%$};\n\n    \\node[above,mtxaxis] at (3.25,0.65)\n      {$70\\%$};\n\n    \\node[below,mtxmau] at (0.75,-0.05)\n      {$75$};\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (0,-0.65)--(5,-0.65)\n      node[midway,below=5pt] {$250$};\n  \\end{tikzpicture}",
+    "hash": "32b2737269",
+    "asset": "svg-t6-c7-b31-h4"
+   },
+   {
+    "id": "t6-c7-b31-h5",
+    "source": "content-sources/chuong-7/T6-C7-B31.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,0) rectangle (1.25,0.6);\n    \\fill[mtxmaunhat] (1.25,0) rectangle (5,0.6);\n\n    \\draw[mtxaxis,thick] (0,0) rectangle (5,0.6);\n\n    \\foreach \\x in {1.25,2.5,3.75}{\n      \\draw[mtxaxis] (\\x,0)--(\\x,0.6);\n    }\n\n    \\node[above,mtxmau] at (0.625,0.65)\n      {$25\\%$};\n\n    \\node[below,mtxmau] at (0.625,-0.05)\n      {$60$};\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (0,-0.65)--(5,-0.65)\n      node[midway,below=5pt] {$?$};\n  \\end{tikzpicture}",
+    "hash": "337d7ab859",
+    "asset": "svg-t6-c7-b31-h5"
+   },
+   {
+    "id": "t6-c7-b31-h6",
+    "source": "content-sources/chuong-7/T6-C7-B31.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,0)--(0:1.05)\n      arc (0:216:1.05)--cycle;\n\n    \\fill[mtxcamnhat] (0,0)--(216:1.05)\n      arc (216:360:1.05)--cycle;\n\n    \\draw[mtxaxis,thick] (0,0) circle (1.05);\n\n    \\draw[mtxaxis] (0,0)--(0:1.05);\n    \\draw[mtxaxis] (0,0)--(216:1.05);\n\n    \\fill[mtxmau] (1.5,0.5) rectangle (1.8,0.8);\n    \\node[anchor=west] at (1.9,0.65)\n      {Nữ: $60\\%$};\n\n    \\fill[mtxcamnhat] (1.5,-0.2) rectangle (1.8,0.1);\n    \\node[anchor=west] at (1.9,-0.05)\n      {Nam: $40\\%$};\n  \\end{tikzpicture}",
+    "hash": "09f8487616",
+    "asset": "svg-t6-c7-b31-h6"
+   },
+   {
+    "id": "t6-c8-b32-h1",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmau] (0,0) circle (2pt)\n      node[above left] {$A$};\n\n    \\fill[mtxmau] (2.7,0.8) circle (2pt)\n      node[above right] {$B$};\n\n    \\fill[mtxmau] (1.5,-1.1) circle (2pt)\n      node[below] {$C$};\n  \\end{tikzpicture}",
+    "hash": "71b3aa53fd",
+    "asset": "svg-t6-c8-b32-h1"
+   },
+   {
+    "id": "t6-c8-b32-h2",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick] (0,1)--(4,1)\n      node[above left] {$d$};\n\n    \\draw[mtxcam,thick] (0,-0.7)--(4,0.2);\n\n    \\fill[mtxcam] (0.8,-0.52) circle (1.8pt)\n      node[below] {$M$};\n\n    \\fill[mtxcam] (3.2,0.02) circle (1.8pt)\n      node[above] {$N$};\n  \\end{tikzpicture}",
+    "hash": "c779d39411",
+    "asset": "svg-t6-c8-b32-h2"
+   },
+   {
+    "id": "t6-c8-b32-h3",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick] (0,0)--(4.5,0)\n      node[above left] {$d$};\n\n    \\fill[mtxmau] (1,0) circle (2pt)\n      node[above] {$A$};\n\n    \\fill[mtxmau] (3.2,0) circle (2pt)\n      node[above] {$B$};\n  \\end{tikzpicture}",
+    "hash": "dfc9082714",
+    "asset": "svg-t6-c8-b32-h3"
+   },
+   {
+    "id": "t6-c8-b32-h4",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick] (0,0)--(4.5,0)\n      node[above left] {$d$};\n\n    \\fill[mtxcam] (1.5,0.95) circle (2pt)\n      node[above] {$M$};\n\n    \\fill[mtxcam] (3,-0.85) circle (2pt)\n      node[below] {$N$};\n  \\end{tikzpicture}",
+    "hash": "a3f5fd00cc",
+    "asset": "svg-t6-c8-b32-h4"
+   },
+   {
+    "id": "t6-c8-b32-h5",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick] (0,0)--(6,0)\n      node[above left] {$d$};\n\n    \\fill[mtxmau] (1.5,0) circle (2pt)\n      node[above] {$A$};\n\n    \\fill[mtxmau] (4.5,0) circle (2pt)\n      node[above] {$B$};\n\n    \\node[mtxaxis] at (3,-0.55)\n      {Đường thẳng $AB$};\n  \\end{tikzpicture}",
+    "hash": "62bedaa15b",
+    "asset": "svg-t6-c8-b32-h5"
+   },
+   {
+    "id": "t6-c8-b32-h6",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick] (0,0)--(4.8,0)\n      node[above left] {$d$};\n\n    \\foreach \\x/\\lab in {0.8/A,2.4/B,4/C}{\n      \\fill[mtxmau] (\\x,0) circle (2pt)\n        node[above] {$\\lab$};\n    }\n\n    \\node[mtxaxis] at (2.4,-0.6)\n      {$A,B,C$ thẳng hàng};\n  \\end{tikzpicture}",
+    "hash": "e80bde4c76",
+    "asset": "svg-t6-c8-b32-h6"
+   },
+   {
+    "id": "t6-c8-b32-h7",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick] (0,0)--(4.8,0)\n      node[above left] {$d$};\n\n    \\fill[mtxmau] (0.8,0) circle (2pt)\n      node[above] {$A$};\n\n    \\fill[mtxmau] (4,0) circle (2pt)\n      node[above] {$B$};\n\n    \\fill[mtxcam] (2.4,1.2) circle (2pt)\n      node[above] {$C$};\n\n    \\node[mtxaxis] at (2.4,-0.6)\n      {$A,B,C$ không thẳng hàng};\n  \\end{tikzpicture}",
+    "hash": "fdcc414cdb",
+    "asset": "svg-t6-c8-b32-h7"
+   },
+   {
+    "id": "t6-c8-b32-h8",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick]\n      (-1.5,-1)--(1.5,1)\n      node[above] {$a$};\n\n    \\draw[mtxcam,thick]\n      (-1.5,1)--(1.5,-1)\n      node[below] {$b$};\n\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[above=3pt] {$O$};\n  \\end{tikzpicture}",
+    "hash": "992b78fa1a",
+    "asset": "svg-t6-c8-b32-h8"
+   },
+   {
+    "id": "t6-c8-b32-h9",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick]\n      (-1.5,0.65)--(1.5,0.65)\n      node[above left] {$a$};\n\n    \\draw[mtxcam,thick]\n      (-1.5,-0.65)--(1.5,-0.65)\n      node[below left] {$b$};\n  \\end{tikzpicture}",
+    "hash": "b60abf3e7c",
+    "asset": "svg-t6-c8-b32-h9"
+   },
+   {
+    "id": "t6-c8-b32-h10",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick]\n      (-1.5,0)--(1.5,0);\n\n    \\node[above] at (1.3,0) {$a,b$};\n\n    \\fill[mtxmau] (-0.8,0) circle (1.8pt)\n      node[below] {$A$};\n\n    \\fill[mtxmau] (0.8,0) circle (1.8pt)\n      node[below] {$B$};\n  \\end{tikzpicture}",
+    "hash": "43f6be1866",
+    "asset": "svg-t6-c8-b32-h10"
+   },
+   {
+    "id": "t6-c8-b32-h11",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick] (-0.4,1.2)--(4.5,1.2)\n      node[above left] {$a$};\n\n    \\draw[mtxmau,thick] (-0.4,-0.7)--(4.5,-0.7)\n      node[below left] {$b$};\n\n    \\draw[mtxcam,thick] (0.4,-1.3)--(3.8,2.1)\n      node[above right] {$c$};\n\n    \\fill[mtxaxis] (0.2,1.2) circle (1.8pt)\n      node[above] {$A$};\n\n    \\fill[mtxaxis] (1.6,1.2) circle (1.8pt)\n      node[above] {$B$};\n\n    \\fill[mtxaxis] (2.9,1.2) circle (1.8pt)\n      node[below right] {$C$};\n\n    \\fill[mtxaxis] (1,-0.7) circle (1.8pt)\n      node[below right] {$D$};\n\n    \\fill[mtxaxis] (3.5,-0.7) circle (1.8pt)\n      node[above] {$E$};\n  \\end{tikzpicture}",
+    "hash": "e6a36fe491",
+    "asset": "svg-t6-c8-b32-h11"
+   },
+   {
+    "id": "t6-c8-b32-h12",
+    "source": "content-sources/chuong-8/T6-C8-B32.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\coordinate (A) at (1.6,2);\n    \\coordinate (B) at (0,0);\n    \\coordinate (C) at (3.2,0);\n\n    \\draw[mtxmau,thick]\n      ($(A)!-0.25!(B)$)--($(A)!1.2!(B)$);\n\n    \\draw[mtxcam,thick]\n      ($(A)!-0.25!(C)$)--($(A)!1.2!(C)$);\n\n    \\draw[mtxluc,thick]\n      ($(B)!-0.18!(C)$)--($(B)!1.18!(C)$);\n\n    \\fill[mtxaxis] (A) circle (2pt)\n      node[above] {$A$};\n\n    \\fill[mtxaxis] (B) circle (2pt)\n      node[below] {$B$};\n\n    \\fill[mtxaxis] (C) circle (2pt)\n      node[below] {$C$};\n  \\end{tikzpicture}",
+    "hash": "8ba59d40e0",
+    "asset": "svg-t6-c8-b32-h12"
+   },
+   {
+    "id": "t6-c8-b33-h1",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxaxis,thick] (-0.4,0)--(4.8,0);\n\n    \\fill[mtxmaunhat] (2.1,0) circle (7pt);\n\n    \\fill[mtxaxis] (0.5,0) circle (2pt)\n      node[above=3pt] {$A$};\n\n    \\fill[mtxmau] (2.1,0) circle (2pt)\n      node[above=6pt] {$M$};\n\n    \\fill[mtxaxis] (4,0) circle (2pt)\n      node[above=3pt] {$B$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (0.5,-0.3)--(4,-0.3)\n      node[midway,below=6pt]\n      {$M$ nằm giữa $A$ và $B$};\n  \\end{tikzpicture}",
+    "hash": "2c476a668e",
+    "asset": "svg-t6-c8-b33-h1"
+   },
+   {
+    "id": "t6-c8-b33-h2",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxaxis,thick] (0,0)--(4.5,0);\n\n    \\fill[mtxmau] (0.5,0) circle (2pt)\n      node[below] {$A$};\n\n    \\fill[mtxmau] (4,0) circle (2pt)\n      node[below] {$B$};\n\n    \\fill[mtxcam] (2.25,1.25) circle (2pt)\n      node[above] {$C$};\n\n    \\draw[mtxmuted,dashed]\n      (2.25,1.25)--(2.25,0);\n  \\end{tikzpicture}",
+    "hash": "6e1211bb67",
+    "asset": "svg-t6-c8-b33-h2"
+   },
+   {
+    "id": "t6-c8-b33-h3",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxaxis,thick] (-0.5,0)--(4.8,0);\n    \\draw[mtxmau,line width=1.6pt]\n      (0.8,0)--(4.8,0);\n\n    \\fill[mtxaxis] (0.8,0) circle (2pt)\n      node[above] {$O$};\n\n    \\fill[mtxmau] (2.3,0) circle (2pt)\n      node[above] {$A$};\n\n    \\fill[mtxmau] (4,0) circle (2pt)\n      node[above] {$B$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (2.3,-0.25)--(4,-0.25)\n      node[midway,below=5pt] {Cùng phía};\n  \\end{tikzpicture}",
+    "hash": "001cdded16",
+    "asset": "svg-t6-c8-b33-h3"
+   },
+   {
+    "id": "t6-c8-b33-h4",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxaxis,thick] (-0.5,0)--(4.8,0);\n\n    \\draw[mtxmau,line width=1.6pt]\n      (-0.5,0)--(2.2,0);\n\n    \\draw[mtxcam,line width=1.6pt]\n      (2.2,0)--(4.8,0);\n\n    \\fill[mtxmau] (0.5,0) circle (2pt)\n      node[above] {$A$};\n\n    \\fill[mtxaxis] (2.2,0) circle (2pt)\n      node[above] {$O$};\n\n    \\fill[mtxcam] (4,0) circle (2pt)\n      node[above] {$B$};\n\n    \\draw[-{Stealth},mtxmau,thick]\n      (1.9,-0.5)--(0.5,-0.5);\n\n    \\draw[-{Stealth},mtxcam,thick]\n      (2.5,-0.5)--(4,-0.5);\n\n    \\node[mtxaxis] at (2.2,-0.9)\n      {Khác phía};\n  \\end{tikzpicture}",
+    "hash": "75e35b038c",
+    "asset": "svg-t6-c8-b33-h4"
+   },
+   {
+    "id": "t6-c8-b33-h5",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxaxis,thick] (-0.5,0)--(7.5,0)\n      node[above left] {$d$};\n\n    \\foreach \\x/\\lab in {0.5/A,2.5/B,4.5/C,6.5/D}{\n      \\fill[mtxmau] (\\x,0) circle (2pt)\n        node[above=3pt] {$\\lab$};\n    }\n  \\end{tikzpicture}",
+    "hash": "f11ad61c03",
+    "asset": "svg-t6-c8-b33-h5"
+   },
+   {
+    "id": "t6-c8-b33-h6",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmuted,dashed,thick]\n      (-1.2,0)--(0,0);\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(4,0)\n      node[above] {$x$};\n\n    \\fill[mtxmau] (0,0) circle (2.2pt)\n      node[above left] {$O$};\n\n    \\node[mtxaxis,below] at (0,-0.1)\n      {Gốc};\n\n    \\node[mtxmau,below] at (2.2,-0.1)\n      {Tia $Ox$};\n  \\end{tikzpicture}",
+    "hash": "c9c2fb4c7b",
+    "asset": "svg-t6-c8-b33-h6"
+   },
+   {
+    "id": "t6-c8-b33-h7",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(4.5,0);\n\n    \\fill[mtxmau] (0,0) circle (2pt)\n      node[above] {$A$};\n\n    \\fill[mtxaxis] (2.2,0) circle (2pt)\n      node[above] {$B$};\n\n    \\node[mtxaxis] at (2.25,-0.5)\n      {Tia $AB$};\n\n    \\draw[mtxcam,very thick,-{Stealth}]\n      (4.5,-1.5)--(0,-1.5);\n\n    \\fill[mtxcam] (4.5,-1.5) circle (2pt)\n      node[above] {$B$};\n\n    \\fill[mtxaxis] (2.3,-1.5) circle (2pt)\n      node[above] {$A$};\n\n    \\node[mtxaxis] at (2.25,-2)\n      {Tia $BA$};\n  \\end{tikzpicture}",
+    "hash": "c2d628c77d",
+    "asset": "svg-t6-c8-b33-h7"
+   },
+   {
+    "id": "t6-c8-b33-h8",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(-2.3,0)\n      node[above] {$x$};\n\n    \\draw[mtxcam,very thick,-{Stealth}]\n      (0,0)--(2.3,0)\n      node[above] {$y$};\n\n    \\fill[mtxaxis] (0,0) circle (2.2pt)\n      node[above=3pt] {$O$};\n\n    \\node[mtxmau] at (-1.15,-0.45)\n      {$Ox$};\n\n    \\node[mtxcam] at (1.15,-0.45)\n      {$Oy$};\n  \\end{tikzpicture}",
+    "hash": "91ed7cb958",
+    "asset": "svg-t6-c8-b33-h8"
+   },
+   {
+    "id": "t6-c8-b33-h9",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(4.5,0);\n\n    \\foreach \\x/\\lab in {0/O,1.5/A,3.2/B}{\n      \\fill[mtxaxis] (\\x,0) circle (2pt)\n        node[above] {$\\lab$};\n    }\n\n    \\draw[mtxmau,-{Stealth},thick]\n      (0,-0.5)--(4.5,-0.5);\n\n    \\node[mtxmau] at (2.25,-0.8)\n      {Tia $OA$};\n\n    \\draw[mtxcam,-{Stealth},thick]\n      (0,-1.25)--(4.5,-1.25);\n\n    \\node[mtxcam] at (2.25,-1.55)\n      {Tia $OB$};\n  \\end{tikzpicture}",
+    "hash": "3ef294fe69",
+    "asset": "svg-t6-c8-b33-h9"
+   },
+   {
+    "id": "t6-c8-b33-h10",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \n    \\draw[mtxmau,thick]\n      (-0.5,2)--(4,2);\n\n    \\fill[mtxaxis] (0.5,2) circle (1.7pt)\n      node[above] {$A$};\n\n    \\fill[mtxaxis] (3,2) circle (1.7pt)\n      node[above] {$B$};\n\n    \\node[anchor=west,mtxaxis] at (4.4,2)\n      {Đường thẳng $AB$};\n\n    \n    \\draw[mtxmau,thick,-{Stealth}]\n      (0.5,1)--(4,1);\n\n    \\fill[mtxaxis] (0.5,1) circle (1.7pt)\n      node[above] {$A$};\n\n    \\fill[mtxaxis] (3,1) circle (1.7pt)\n      node[above] {$B$};\n\n    \\node[anchor=west,mtxaxis] at (4.4,1)\n      {Tia $AB$};\n\n    \n    \\draw[mtxmau,thick]\n      (0.5,0)--(3,0);\n\n    \\fill[mtxaxis] (0.5,0) circle (1.7pt)\n      node[above] {$A$};\n\n    \\fill[mtxaxis] (3,0) circle (1.7pt)\n      node[above] {$B$};\n\n    \\node[anchor=west,mtxaxis] at (4.4,0)\n      {Đoạn thẳng $AB$};\n  \\end{tikzpicture}",
+    "hash": "6ff90d1b32",
+    "asset": "svg-t6-c8-b33-h10"
+   },
+   {
+    "id": "t6-c8-b33-h11",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxaxis,thick]\n      (-0.5,0)--(4.5,0)\n      node[above] {$y$};\n\n    \\node[above] at (-0.5,0) {$x$};\n\n    \\foreach \\x/\\lab in {0.3/A,1.7/O,2.9/B,4/C}{\n      \\fill[mtxmau] (\\x,0) circle (1.8pt)\n        node[below] {$\\lab$};\n    }\n  \\end{tikzpicture}",
+    "hash": "ca4b85049a",
+    "asset": "svg-t6-c8-b33-h11"
+   },
+   {
+    "id": "t6-c8-b33-h12",
+    "source": "content-sources/chuong-8/T6-C8-B33.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxaxis,thick]\n      (-0.5,0)--(4.8,0);\n\n    \\node[above] at (-0.5,0) {$x$};\n    \\node[above] at (4.8,0) {$y$};\n\n    \\foreach \\x/\\lab in {0.5/A,2.15/B,3.8/C}{\n      \\fill[mtxmau] (\\x,0) circle (2pt)\n        node[below] {$\\lab$};\n    }\n  \\end{tikzpicture}",
+    "hash": "337c44a7b9",
+    "asset": "svg-t6-c8-b33-h12"
+   },
+   {
+    "id": "t6-c8-b34-h1",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmuted,dashed] (-0.5,0)--(4.8,0);\n    \\draw[mtxmau,line width=2pt] (0,0)--(4.3,0);\n\n    \\fill[mtxmau] (0,0) circle (2.2pt)\n      node[above] {$A$};\n\n    \\fill[mtxmau] (4.3,0) circle (2.2pt)\n      node[above] {$B$};\n\n    \\fill[mtxaxis] (1.8,0) circle (1.8pt)\n      node[above] {$M$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (0,-0.3)--(4.3,-0.3)\n      node[midway,below=6pt] {Đoạn thẳng $AB$};\n  \\end{tikzpicture}",
+    "hash": "c684fe202c",
+    "asset": "svg-t6-c8-b34-h1"
+   },
+   {
+    "id": "t6-c8-b34-h2",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \n    \\draw[mtxmau,thick] (-0.5,2)--(4.3,2);\n    \\fill[mtxaxis] (0.5,2) circle (1.7pt)\n      node[above] {$A$};\n    \\fill[mtxaxis] (3.3,2) circle (1.7pt)\n      node[above] {$B$};\n    \\node[below,mtxaxis] at (1.9,1.9)\n      {Đường thẳng $AB$};\n\n    \n    \\draw[mtxcam,thick,-{Stealth}]\n      (0.5,0.8)--(4.3,0.8);\n    \\fill[mtxaxis] (0.5,0.8) circle (1.7pt)\n      node[above] {$A$};\n    \\fill[mtxaxis] (3.3,0.8) circle (1.7pt)\n      node[above] {$B$};\n    \\node[below,mtxaxis] at (1.9,0.7)\n      {Tia $AB$};\n\n    \n    \\draw[mtxluc,line width=1.5pt]\n      (0.5,-0.4)--(3.3,-0.4);\n    \\fill[mtxaxis] (0.5,-0.4) circle (1.7pt)\n      node[above] {$A$};\n    \\fill[mtxaxis] (3.3,-0.4) circle (1.7pt)\n      node[above] {$B$};\n    \\node[below,mtxaxis] at (1.9,-0.5)\n      {Đoạn thẳng $AB$};\n  \\end{tikzpicture}",
+    "hash": "2f742b055c",
+    "asset": "svg-t6-c8-b34-h2"
+   },
+   {
+    "id": "t6-c8-b34-h3",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick] (-1.3,0)--(1.3,0);\n    \\draw[mtxcam,very thick] (-0.9,-1.1)--(0.9,1.1);\n\n    \\fill[mtxaxis] (-1.3,0) circle (1.6pt)\n      node[left] {$A$};\n    \\fill[mtxaxis] (1.3,0) circle (1.6pt)\n      node[right] {$B$};\n    \\fill[mtxaxis] (-0.9,-1.1) circle (1.6pt)\n      node[below] {$C$};\n    \\fill[mtxaxis] (0.9,1.1) circle (1.6pt)\n      node[above] {$D$};\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[above left] {$I$};\n  \\end{tikzpicture}",
+    "hash": "9c0bba5798",
+    "asset": "svg-t6-c8-b34-h3"
+   },
+   {
+    "id": "t6-c8-b34-h4",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick] (-1.3,0)--(1.3,0);\n    \\draw[mtxcam,very thick,-{Stealth}]\n      (-0.9,-1.1)--(0.9,1.1)\n      node[above] {$x$};\n\n    \\fill[mtxaxis] (-1.3,0) circle (1.6pt)\n      node[left] {$A$};\n    \\fill[mtxaxis] (1.3,0) circle (1.6pt)\n      node[right] {$B$};\n    \\fill[mtxaxis] (-0.9,-1.1) circle (1.6pt)\n      node[below] {$O$};\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[above left] {$M$};\n  \\end{tikzpicture}",
+    "hash": "1fa605df91",
+    "asset": "svg-t6-c8-b34-h4"
+   },
+   {
+    "id": "t6-c8-b34-h5",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick] (-1.3,0)--(1.3,0);\n    \\draw[mtxcam,thick] (-0.9,-1.1)--(0.9,1.1)\n      node[above] {$d$};\n\n    \\fill[mtxaxis] (-1.3,0) circle (1.6pt)\n      node[left] {$A$};\n    \\fill[mtxaxis] (1.3,0) circle (1.6pt)\n      node[right] {$B$};\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[above left] {$N$};\n  \\end{tikzpicture}",
+    "hash": "3a3da6ebf8",
+    "asset": "svg-t6-c8-b34-h5"
+   },
+   {
+    "id": "t6-c8-b34-h6",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=1.15cm]\n    \\draw[mtxaxis,thick] (-0.3,0)--(6.3,0);\n\n    \\foreach \\x/\\lab in {0/A,2/B,4/C,6/D}{\n      \\fill[mtxmau] (\\x,0) circle (2pt)\n        node[below] {$\\lab$};\n    }\n\n    \\draw[mtxmau,thick] (0,0) to[bend left=25] (2,0);\n    \\draw[mtxmau,thick] (2,0) to[bend left=25] (4,0);\n    \\draw[mtxmau,thick] (4,0) to[bend left=25] (6,0);\n\n    \\draw[mtxcam,thick] (0,0) to[bend left=35] (4,0);\n    \\draw[mtxcam,thick] (2,0) to[bend left=35] (6,0);\n\n    \\draw[mtxluc,thick] (0,0) to[bend left=40] (6,0);\n  \\end{tikzpicture}",
+    "hash": "1877b0e867",
+    "asset": "svg-t6-c8-b34-h6"
+   },
+   {
+    "id": "t6-c8-b34-h7",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick] (0,0)--(4,0);\n\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[above] {$A$};\n\n    \\fill[mtxaxis] (4,0) circle (2pt)\n      node[above] {$B$};\n\n    \\draw[mtxmuted] (0,-0.15)--(0,-0.75);\n    \\draw[mtxmuted] (4,-0.15)--(4,-0.75);\n\n    \\draw[mtxmau,{Stealth}-{Stealth}]\n      (0,-0.55)--(4,-0.55)\n      node[midway,below] {$4$ cm};\n  \\end{tikzpicture}",
+    "hash": "c88289becb",
+    "asset": "svg-t6-c8-b34-h7"
+   },
+   {
+    "id": "t6-c8-b34-h8",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.9cm]\n    \n    \\filldraw[fill=mtxmaunhat,draw=mtxaxis,\n      rounded corners=2pt]\n      (-0.25,0) rectangle (5.25,1);\n\n    \n    \\foreach \\i in {0,...,50}{\n      \\draw[mtxaxis] ({\\i/10},1)--\n        ({\\i/10},0.83);\n    }\n\n    \n    \\foreach \\i in {0.5,1.5,2.5,3.5,4.5}{\n      \\draw[mtxaxis] (\\i,1)--(\\i,0.7);\n    }\n\n    \n    \\foreach \\i in {0,...,5}{\n      \\draw[mtxaxis,thick] (\\i,1)--(\\i,0.5);\n      \\node[mtxaxis] at (\\i,0.25) {$\\i$};\n    }\n\n    \\node[mtxaxis] at (4.75,-0.3) {cm};\n\n    \n    \\draw[mtxmau,line width=1.7pt]\n      (0,1.55)--(3.6,1.55);\n\n    \\fill[mtxmau] (0,1.55) circle (2pt)\n      node[above] {$A$};\n\n    \\fill[mtxmau] (3.6,1.55) circle (2pt)\n      node[above] {$B$};\n\n    \\draw[mtxmuted,dashed] (0,1.55)--(0,1);\n    \\draw[mtxmuted,dashed] (3.6,1.55)--(3.6,1);\n  \\end{tikzpicture}",
+    "hash": "e7fb32b328",
+    "asset": "svg-t6-c8-b34-h8"
+   },
+   {
+    "id": "t6-c8-b34-h9",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.85cm]\n    \\foreach \\y/\\len/\\a/\\b/\\lab in {\n      1.8/3/A/B/{3\\text{ cm}},\n      0.6/3/C/D/{3\\text{ cm}},\n      -0.6/5/M/N/{5\\text{ cm}}\n    }{\n      \\draw[mtxmau,very thick] (0,\\y)--(\\len,\\y);\n      \\fill[mtxaxis] (0,\\y) circle (1.8pt)\n        node[above] {$\\a$};\n      \\fill[mtxaxis] (\\len,\\y) circle (1.8pt)\n        node[above] {$\\b$};\n      \\node[below,mtxaxis] at ({\\len/2},\\y)\n        {$\\lab$};\n    }\n  \\end{tikzpicture}",
+    "hash": "6698cad554",
+    "asset": "svg-t6-c8-b34-h9"
+   },
+   {
+    "id": "t6-c8-b34-h10",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=1cm]\n    \\draw[mtxmau,line width=1.7pt] (0,0)--(3,0);\n    \\draw[mtxcam,line width=1.7pt] (3,0)--(7,0);\n\n    \\foreach \\x/\\lab in {0/A,3/M,7/B}{\n      \\fill[mtxaxis] (\\x,0) circle (2pt)\n        node[above] {$\\lab$};\n    }\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (0,-0.2)--(3,-0.2)\n      node[midway,below=5pt] {$AM=3$ cm};\n\n    \\draw[mtxcam,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (3,-0.2)--(7,-0.2)\n      node[midway,below=5pt] {$MB=4$ cm};\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,0.65)--(7,0.65)\n      node[midway,above=5pt] {$AB=7$ cm};\n  \\end{tikzpicture}",
+    "hash": "bbb4ec4b5a",
+    "asset": "svg-t6-c8-b34-h10"
+   },
+   {
+    "id": "t6-c8-b34-h11",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.5cm]\n    \\draw[mtxmau,very thick] (0,0)--(3.5,0);\n    \\draw[mtxcam,very thick] (3.5,0)--(9,0);\n\n    \\foreach \\x/\\lab in {0/A,3.5/M,9/B}{\n      \\fill[mtxaxis] (\\x,0) circle (2pt)\n        node[above] {$\\lab$};\n    }\n\n    \\node[below] at (1.75,0) {$3{,}5$ cm};\n    \\node[below,mtxcam] at (6.25,0) {$?$};\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,0.6)--(9,0.6)\n      node[midway,above=5pt] {$9$ cm};\n  \\end{tikzpicture}",
+    "hash": "ed86bb089c",
+    "asset": "svg-t6-c8-b34-h11"
+   },
+   {
+    "id": "t6-c8-b34-h12",
+    "source": "content-sources/chuong-8/T6-C8-B34.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.8cm]\n    \\draw[mtxaxis,thick] (0,0)--(5.5,0);\n\n    \\foreach \\x/\\lab in {0/A,2.5/B,5.5/C}{\n      \\filldraw[fill=mtxcamnhat,draw=mtxaxis]\n        ({\\x-0.1},0) rectangle ({\\x+0.1},0.55);\n\n      \\filldraw[fill=mtxlucnhat,draw=mtxluc]\n        (\\x,0.9) circle (0.4cm);\n\n      \\fill[mtxaxis] (\\x,0) circle (1.8pt)\n        node[below] {$\\lab$};\n    }\n\n    \\node[mtxaxis] at (1.25,-0.65) {$2{,}5$ m};\n    \\node[mtxaxis] at (4,-0.65) {$3$ m};\n  \\end{tikzpicture}",
+    "hash": "91321f4a6c",
+    "asset": "svg-t6-c8-b34-h12"
+   },
+   {
+    "id": "t6-c8-b35-h1",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\coordinate (A) at (0,0);\n    \\coordinate (M) at (2.2,0);\n    \\coordinate (B) at (4.4,0);\n\n    \\draw[mtxmau,line width=1.5pt] (A)--(B);\n\n    \\fill[mtxmaunhat] (M) circle (7pt);\n\n    \\fill[mtxaxis] (A) circle (2pt)\n      node[above] {$A$};\n    \\fill[mtxmau] (M) circle (2.2pt)\n      node[above=6pt] {$M$};\n    \\fill[mtxaxis] (B) circle (2pt)\n      node[above] {$B$};\n\n    \\draw[mtxmau,thick] (1.05,-0.12)--(1.15,0.12);\n    \\draw[mtxmau,thick] (3.25,-0.12)--(3.35,0.12);\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (0,-0.3)--(2.2,-0.3)\n      node[midway,below=5pt] {$MA$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,mirror,amplitude=4pt}]\n      (2.2,-0.3)--(4.4,-0.3)\n      node[midway,below=5pt] {$MB$};\n  \\end{tikzpicture}",
+    "hash": "ca8b811ad8",
+    "asset": "svg-t6-c8-b35-h1"
+   },
+   {
+    "id": "t6-c8-b35-h2",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,line width=1.6pt] (0,0)--(2.2,0);\n    \\draw[mtxcam,line width=1.6pt] (2.2,0)--(4.4,0);\n\n    \\foreach \\x/\\lab in {0/A,2.2/M,4.4/B}{\n      \\fill[mtxaxis] (\\x,0) circle (2pt)\n        node[above] {$\\lab$};\n    }\n\n    \\node[below,mtxmau] at (1.1,0) {$4$ cm};\n    \\node[below,mtxcam] at (3.3,0) {$4$ cm};\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,0.65)--(4.4,0.65)\n      node[midway,above=5pt] {$8$ cm};\n  \\end{tikzpicture}",
+    "hash": "9d78fded15",
+    "asset": "svg-t6-c8-b35-h2"
+   },
+   {
+    "id": "t6-c8-b35-h3",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n      \\draw[mtxluc,thick] (0,0)--(2.6,0);\n\n      \\foreach \\x/\\lab in {0/A,1.3/M,2.6/B}{\n        \\fill[mtxaxis] (\\x,0) circle (1.7pt)\n          node[above] {$\\lab$};\n      }\n\n      \\draw[mtxluc,thick] (0.6,-0.1)--(0.7,0.1);\n      \\draw[mtxluc,thick] (1.9,-0.1)--(2,0.1);\n    \\end{tikzpicture}",
+    "hash": "b4e566c1ce",
+    "asset": "svg-t6-c8-b35-h3"
+   },
+   {
+    "id": "t6-c8-b35-h4",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n      \\draw[mtxmau,thick] (0,0)--(2.6,0);\n\n      \\foreach \\x/\\lab in {0/A,0.8/M,2.6/B}{\n        \\fill[mtxaxis] (\\x,0) circle (1.7pt)\n          node[above] {$\\lab$};\n      }\n\n      \\node[below] at (0.4,0) {$2$};\n      \\node[below] at (1.7,0) {$4{,}5$};\n    \\end{tikzpicture}",
+    "hash": "506b04fadd",
+    "asset": "svg-t6-c8-b35-h4"
+   },
+   {
+    "id": "t6-c8-b35-h5",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n      \\coordinate (A) at (0,0);\n      \\coordinate (B) at (2.6,0);\n      \\coordinate (M) at (1.3,0.9);\n\n      \\draw[mtxmau,thick] (A)--(B);\n      \\draw[mtxmuted,dashed] (A)--(M)--(B);\n\n      \\draw[mtxaxis] (0.59,0.54)--(0.71,0.36);\n      \\draw[mtxaxis] (1.89,0.36)--(2.01,0.54);\n\n      \\fill[mtxaxis] (A) circle (1.7pt)\n        node[below] {$A$};\n      \\fill[mtxaxis] (B) circle (1.7pt)\n        node[below] {$B$};\n      \\fill[mtxcam] (M) circle (1.7pt)\n        node[above] {$M$};\n    \\end{tikzpicture}",
+    "hash": "347f22e988",
+    "asset": "svg-t6-c8-b35-h5"
+   },
+   {
+    "id": "t6-c8-b35-h6",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.65cm]\n    \\filldraw[fill=mtxmaunhat,draw=mtxaxis,\n      rounded corners=2pt]\n      (-0.25,0) rectangle (6.25,0.9);\n\n    \\foreach \\i in {0,...,60}{\n      \\draw[mtxaxis] ({\\i/10},0.9)--\n        ({\\i/10},0.76);\n    }\n\n    \\foreach \\i in {0,...,6}{\n      \\draw[mtxaxis,thick] (\\i,0.9)--(\\i,0.45);\n      \\node[mtxaxis] at (\\i,0.2) {$\\i$};\n    }\n\n    \\draw[mtxmau,very thick] (0,1.4)--(6,1.4);\n\n    \\foreach \\x/\\lab in {0/A,3/M,6/B}{\n      \\fill[mtxmau] (\\x,1.4) circle (2pt)\n        node[above] {$\\lab$};\n\n      \\draw[mtxmuted,dashed]\n        (\\x,1.35)--(\\x,0.9);\n    }\n\n    \\node[mtxaxis] at (5.6,-0.3) {cm};\n  \\end{tikzpicture}",
+    "hash": "922c870923",
+    "asset": "svg-t6-c8-b35-h6"
+   },
+   {
+    "id": "t6-c8-b35-h7",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\filldraw[fill=mtxmaunhat,draw=mtxmuted]\n      (0,0) rectangle (4.4,1.6);\n\n    \\draw[mtxmau,very thick] (0.4,0.8)--(4,0.8);\n\n    \\draw[mtxcam,dashed,thick]\n      (2.2,0)--(2.2,1.6);\n\n    \\foreach \\x/\\lab in {0.4/A,2.2/M,4/B}{\n      \\fill[mtxaxis] (\\x,0.8) circle (1.8pt)\n        node[below=3pt] {$\\lab$};\n    }\n\n    \\draw[mtxcam,thick,-{Stealth}]\n      (0.4,1.05) to[bend left=35] (4,1.05);\n\n    \\node[mtxcam,above] at (2.2,1.65)\n      {Nếp gấp};\n  \\end{tikzpicture}",
+    "hash": "bb18d59c20",
+    "asset": "svg-t6-c8-b35-h7"
+   },
+   {
+    "id": "t6-c8-b35-h8",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick] (0,0)--(4.4,0);\n\n    \\foreach \\x/\\lab in {0/A,2.2/M,4.4/B}{\n      \\fill[mtxaxis] (\\x,0) circle (2pt)\n        node[above] {$\\lab$};\n    }\n\n    \\node[below] at (1.1,0) {$?$};\n    \\node[below] at (3.3,0) {$?$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,0.65)--(4.4,0.65)\n      node[midway,above=5pt] {$10$ cm};\n  \\end{tikzpicture}",
+    "hash": "abc13e1c01",
+    "asset": "svg-t6-c8-b35-h8"
+   },
+   {
+    "id": "t6-c8-b35-h9",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick] (0,0)--(4.4,0);\n\n    \\foreach \\x/\\lab in {0/A,2.2/M,4.4/B}{\n      \\fill[mtxaxis] (\\x,0) circle (2pt)\n        node[above] {$\\lab$};\n    }\n\n    \\node[below] at (1.1,0) {$3{,}5$ cm};\n    \\node[below] at (3.3,0) {$3{,}5$ cm};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,0.65)--(4.4,0.65)\n      node[midway,above=5pt] {$?$};\n  \\end{tikzpicture}",
+    "hash": "dd78ccdbc6",
+    "asset": "svg-t6-c8-b35-h9"
+   },
+   {
+    "id": "t6-c8-b35-h10",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,very thick] (0,0)--(4.4,0);\n\n    \\foreach \\x/\\lab in {0/A,2.2/M,4.4/B}{\n      \\fill[mtxaxis] (\\x,0) circle (2pt)\n        node[above] {$\\lab$};\n    }\n\n    \\node[below] at (1.1,0) {$4$ cm};\n    \\node[below] at (3.3,0) {$?$};\n  \\end{tikzpicture}",
+    "hash": "6887e8b1a6",
+    "asset": "svg-t6-c8-b35-h10"
+   },
+   {
+    "id": "t6-c8-b35-h11",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,x=0.36cm]\n    \\draw[mtxmau,very thick] (0,0)--(12,0);\n\n    \\foreach \\x/\\lab in {0/A,3/N,6/M,12/B}{\n      \\fill[mtxaxis] (\\x,0) circle (1.9pt)\n        node[above] {$\\lab$};\n    }\n\n    \\node[below] at (1.5,0) {$3$};\n    \\node[below] at (4.5,0) {$3$};\n    \\node[below] at (9,0) {$6$};\n\n    \\draw[mtxmau,decorate,\n      decoration={brace,amplitude=4pt}]\n      (0,0.65)--(12,0.65)\n      node[midway,above=5pt] {$12$ cm};\n  \\end{tikzpicture}",
+    "hash": "995a5847a6",
+    "asset": "svg-t6-c8-b35-h11"
+   },
+   {
+    "id": "t6-c8-b35-h12",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\filldraw[fill=mtxcamnhat,draw=mtxcam,thick]\n      (0,0) rectangle (4.4,0.5);\n\n    \\draw[mtxmau,dashed,thick]\n      (2.2,-0.15)--(2.2,0.65);\n\n    \\node[above] at (2.2,0.65) {$M$};\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,mirror,amplitude=3pt}]\n      (0,-0.2)--(2.2,-0.2)\n      node[midway,below=5pt] {$60$ cm};\n\n    \\draw[mtxaxis,decorate,\n      decoration={brace,mirror,amplitude=3pt}]\n      (2.2,-0.2)--(4.4,-0.2)\n      node[midway,below=5pt] {$60$ cm};\n  \\end{tikzpicture}",
+    "hash": "abc23ac813",
+    "asset": "svg-t6-c8-b35-h12"
+   },
+   {
+    "id": "t6-c8-b35-h13",
+    "source": "content-sources/chuong-8/T6-C8-B35.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,line width=2pt] (0,0)--(2.2,0);\n    \\draw[mtxcam,line width=2pt] (2.2,0)--(4.4,0);\n\n    \\draw[mtxaxis,dashed,thick]\n      (2.2,-0.3)--(2.2,0.6);\n\n    \\node[above] at (2.2,0.6) {Vị trí cắt};\n\n    \\node[below] at (1.1,0) {$4{,}2$ m};\n    \\node[below] at (3.3,0) {$4{,}2$ m};\n  \\end{tikzpicture}",
+    "hash": "8745a9ee5c",
+    "asset": "svg-t6-c8-b35-h13"
+   },
+   {
+    "id": "t6-c8-b36-h1",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat]\n      (0,0)--(0:1.2)\n      arc (0:55:1.2)--cycle;\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(3.7,0)\n      node[right] {$x$};\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(55:3.4)\n      node[above] {$y$};\n\n    \\draw[mtxmau,thick]\n      (0:0.65) arc (0:55:0.65);\n\n    \\fill[mtxaxis] (0,0) circle (2.2pt)\n      node[below left] {$O$};\n\n    \\node[mtxmau] at (27.5:1.45)\n      {$\\widehat{xOy}$};\n\n    \\node[mtxaxis,below] at (2.1,-0.15)\n      {Cạnh $Ox$};\n\n    \\node[mtxaxis,rotate=55,above]\n      at (55:2.1) {Cạnh $Oy$};\n\n    \\node[mtxaxis] at (0.35,-0.65)\n      {Đỉnh};\n  \\end{tikzpicture}",
+    "hash": "be079cd9e9",
+    "asset": "svg-t6-c8-b36-h1"
+   },
+   {
+    "id": "t6-c8-b36-h2",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\coordinate (O) at (0,0);\n    \\coordinate (A) at (0:2.4);\n    \\coordinate (B) at (60:2.4);\n\n    \\fill[mtxmaunhat]\n      (O)--(0:0.9)\n      arc (0:60:0.9)--cycle;\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (O)--(0:3.6)\n      node[right] {$x$};\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (O)--(60:3.3)\n      node[above] {$y$};\n\n    \\draw[mtxmau,thick]\n      (0:0.65) arc (0:60:0.65);\n\n    \\fill[mtxaxis] (O) circle (2pt)\n      node[below left] {$O$};\n\n    \\fill[mtxaxis] (A) circle (2pt)\n      node[below] {$A$};\n\n    \\fill[mtxaxis] (B) circle (2pt)\n      node[above left] {$B$};\n  \\end{tikzpicture}",
+    "hash": "46d8e79e14",
+    "asset": "svg-t6-c8-b36-h2"
+   },
+   {
+    "id": "t6-c8-b36-h3",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat]\n      (0,0)--(0:0.8)\n      arc (0:180:0.8)--cycle;\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(-2.1,0)\n      node[left] {$x$};\n\n    \\draw[mtxcam,very thick,-{Stealth}]\n      (0,0)--(2.1,0)\n      node[right] {$y$};\n\n    \\draw[mtxmau,thick]\n      (0:0.8) arc (0:180:0.8);\n\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[below] {$O$};\n\n    \\node[mtxmau] at (0,1.2)\n      {Góc bẹt $xOy$};\n  \\end{tikzpicture}",
+    "hash": "4eb216b6f4",
+    "asset": "svg-t6-c8-b36-h3"
+   },
+   {
+    "id": "t6-c8-b36-h4",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[below] {$O$};\n\n    \\node[mtxaxis] at (0,-0.85) {Bước 1};\n\n    \n    \\draw[mtxmuted,-{Stealth}]\n      (0.35,0.15)--(0.85,0.15);\n\n    \n    \\begin{scope}[shift={(1.15,0)}]\n      \\draw[mtxmau,thick,-{Stealth}]\n        (0,0)--(1.3,0)\n        node[above] {$x$};\n\n      \\fill[mtxaxis] (0,0) circle (1.8pt)\n        node[below] {$O$};\n\n      \\node[mtxaxis] at (0.65,-0.85)\n        {Bước 2};\n    \\end{scope}\n\n    \\draw[mtxmuted,-{Stealth}]\n      (2.65,0.15)--(3.15,0.15);\n\n    \n    \\begin{scope}[shift={(3.4,0)}]\n      \\draw[mtxmau,thick,-{Stealth}]\n        (0,0)--(1.3,0)\n        node[above] {$x$};\n\n      \\draw[mtxmau,thick,-{Stealth}]\n        (0,0)--(60:1.5)\n        node[above] {$y$};\n\n      \\draw[mtxmau]\n        (0:0.35) arc (0:60:0.35);\n\n      \\fill[mtxaxis] (0,0) circle (1.8pt)\n        node[below] {$O$};\n\n      \\node[mtxaxis] at (0.65,-0.85)\n        {Bước 3};\n    \\end{scope}\n  \\end{tikzpicture}",
+    "hash": "09fbbccb3b",
+    "asset": "svg-t6-c8-b36-h4"
+   },
+   {
+    "id": "t6-c8-b36-h5",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \n    \\fill[mtxmaunhat]\n      (0,0)--(0:3.3)\n      arc (0:65:3.3)--cycle;\n\n    \n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(0:3.8)\n      node[right] {$x$};\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(65:3.8)\n      node[above] {$y$};\n\n    \\draw[mtxmau,thick]\n      (0:0.55) arc (0:65:0.55);\n\n    \n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[below left] {$O$};\n\n    \n    \\fill[mtxluc] (25:1.8) circle (2pt)\n      node[above left] {$M$};\n\n    \\fill[mtxluc] (45:2.7) circle (2pt)\n      node[above right] {$N$};\n\n    \\node[mtxmau] at (18:2.7)\n      {Miền trong};\n  \\end{tikzpicture}",
+    "hash": "da096f3694",
+    "asset": "svg-t6-c8-b36-h5"
+   },
+   {
+    "id": "t6-c8-b36-h6",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat]\n      (0,0)--(0:3.3)\n      arc (0:65:3.3)--cycle;\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(0:3.8)\n      node[right] {$x$};\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(65:3.8)\n      node[above] {$y$};\n\n    \\draw[mtxmau,thick]\n      (0:0.55) arc (0:65:0.55);\n\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[below left] {$O$};\n\n    \\fill[mtxcam] (2.4,0) circle (2pt)\n      node[below] {$A$};\n\n    \\fill[mtxcam] (65:2.4) circle (2pt)\n      node[above left] {$B$};\n\n    \\fill[mtxdo] (2.9,-0.85) circle (2pt)\n      node[below] {$C$};\n\n    \\fill[mtxdo] (105:2.5) circle (2pt)\n      node[left] {$D$};\n\n    \\fill[mtxluc] (32:2.1) circle (2pt)\n      node[above right] {$M$};\n  \\end{tikzpicture}",
+    "hash": "c62c122a88",
+    "asset": "svg-t6-c8-b36-h6"
+   },
+   {
+    "id": "t6-c8-b36-h7",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick,-{Stealth}]\n      (0,0)--(0:3.2)\n      node[right] {$x$};\n\n    \\draw[mtxmau,thick,-{Stealth}]\n      (0,0)--(45:3.2)\n      node[above right] {$y$};\n\n    \\draw[mtxmau,thick,-{Stealth}]\n      (0,0)--(105:2.9)\n      node[above] {$z$};\n\n    \\draw[mtxcam,thick]\n      (0:0.65) arc (0:45:0.65);\n\n    \\draw[mtxluc,thick]\n      (45:1) arc (45:105:1);\n\n    \\draw[mtxtim,thick]\n      (0:1.45) arc (0:105:1.45);\n\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[below] {$O$};\n  \\end{tikzpicture}",
+    "hash": "1c43317be9",
+    "asset": "svg-t6-c8-b36-h7"
+   },
+   {
+    "id": "t6-c8-b36-h8",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\draw[mtxmau,thick,-{Stealth}]\n      (0,0)--(2.2,0)\n      node[right] {$x$};\n\n    \\draw[mtxmau,thick,-{Stealth}]\n      (0,0)--(-2.2,0)\n      node[left] {$t$};\n\n    \\draw[mtxcam,thick,-{Stealth}]\n      (0,0)--(45:2.5)\n      node[above right] {$y$};\n\n    \\draw[mtxluc,thick,-{Stealth}]\n      (0,0)--(120:2.5)\n      node[above] {$z$};\n\n    \\draw[mtxmuted]\n      (0:0.6) arc (0:180:0.6);\n\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[below] {$O$};\n  \\end{tikzpicture}",
+    "hash": "668c4a9f66",
+    "asset": "svg-t6-c8-b36-h8"
+   },
+   {
+    "id": "t6-c8-b36-h9",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\coordinate (A) at (0,0);\n    \\coordinate (B) at (3.5,0);\n    \\coordinate (C) at (1.6,2.2);\n\n    \\fill[mtxmaunhat] (A)--(B)--(C)--cycle;\n    \\draw[mtxmau,thick] (A)--(B)--(C)--cycle;\n\n    \\foreach \\p/\\pos in {A/below left,B/below right,C/above}{\n      \\fill[mtxaxis] (\\p) circle (2pt)\n        node[\\pos] {$\\p$};\n    }\n\n    \\pic[draw=mtxmau,angle radius=4mm]\n      {angle=B--A--C};\n\n    \\pic[draw=mtxcam,angle radius=4mm]\n      {angle=C--B--A};\n\n    \\pic[draw=mtxluc,angle radius=4mm]\n      {angle=A--C--B};\n  \\end{tikzpicture}",
+    "hash": "7531b42e7a",
+    "asset": "svg-t6-c8-b36-h9"
+   },
+   {
+    "id": "t6-c8-b36-h10",
+    "source": "content-sources/chuong-8/T6-C8-B36.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat]\n      (0,0)--(0:3)\n      arc (0:60:3)--cycle;\n\n    \\draw[mtxmau,thick,-{Stealth}]\n      (0,0)--(0:3.6);\n\n    \\draw[mtxmau,thick,-{Stealth}]\n      (0,0)--(60:3.4);\n\n    \\draw[mtxmau]\n      (0:0.55) arc (0:60:0.55);\n\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[below left] {$O$};\n\n    \\fill[mtxaxis] (0:2.7) circle (2pt)\n      node[below] {$A$};\n\n    \\fill[mtxaxis] (60:2.7) circle (2pt)\n      node[above left] {$B$};\n\n    \\fill[mtxluc] (30:1.8) circle (2pt)\n      node[above right] {$M$};\n\n    \\fill[mtxdo] (2,-0.7) circle (2pt)\n      node[below] {$N$};\n  \\end{tikzpicture}",
+    "hash": "4c4c9189ea",
+    "asset": "svg-t6-c8-b36-h10"
+   },
+   {
+    "id": "t6-c8-b37-h1",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat]\n      (0,0)--(0:1.25)\n      arc (0:60:1.25)--cycle;\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(0:3.5)\n      node[right] {$x$};\n\n    \\draw[mtxmau,very thick,-{Stealth}]\n      (0,0)--(60:3.3)\n      node[above] {$y$};\n\n    \\draw[mtxmau,thick]\n      (0:0.75) arc (0:60:0.75);\n\n    \\node[mtxmau] at (30:1.35)\n      {$60^\\circ$};\n\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[below left] {$O$};\n  \\end{tikzpicture}",
+    "hash": "bba1df6d6c",
+    "asset": "svg-t6-c8-b37-h1"
+   },
+   {
+    "id": "t6-c8-b37-h2",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,scale=0.82]\n    \n    \\fill[mtxmaunhat]\n      (-2.65,0) arc (180:0:2.65)--cycle;\n\n    \\draw[mtxaxis,thick]\n      (-2.65,0) arc (180:0:2.65)--cycle;\n\n    \\draw[mtxmuted]\n      (0:1.7) arc (0:180:1.7);\n\n    \n    \\foreach \\a in {0,5,...,180}{\n      \\draw[mtxaxis]\n        (\\a:2.65)--(\\a:2.53);\n    }\n\n    \n    \\foreach \\a in {0,10,...,180}{\n      \\draw[mtxaxis,thick]\n        (\\a:2.65)--(\\a:2.42);\n    }\n\n    \n    \\foreach \\a in {0,30,...,180}{\n      \\pgfmathtruncatemacro{\\b}{180-\\a}\n      \\node[mtxaxis] at (\\a:2.16) {\\a};\n      \\node[mtxmuted] at (\\a:1.48) {\\b};\n    }\n\n    \n    \\draw[mtxmau,line width=1.5pt,-{Stealth}]\n      (0,0)--(3.05,0)\n      node[right] {$x$};\n\n    \\draw[mtxcam,line width=1.5pt,-{Stealth}]\n      (0,0)--(60:3.2)\n      node[above] {$y$};\n\n    \\draw[mtxmau,thick]\n      (0:0.6) arc (0:60:0.6);\n\n    \\node[mtxmau] at (30:1)\n      {$60^\\circ$};\n\n    \\fill[mtxaxis] (0,0) circle (2pt)\n      node[below=3pt] {$O$};\n  \\end{tikzpicture}",
+    "hash": "6e64972a86",
+    "asset": "svg-t6-c8-b37-h2"
+   },
+   {
+    "id": "t6-c8-b37-h3",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize,scale=0.85]\n        \\fill[mtxmaunhat]\n          (-2.5,0) arc (180:0:2.5)--cycle;\n\n        \\draw[mtxaxis,thick]\n          (-2.5,0) arc (180:0:2.5)--cycle;\n\n        \\foreach \\a in {0,10,...,180}{\n          \\draw[mtxaxis]\n            (\\a:2.5)--(\\a:2.35);\n        }\n\n        \\foreach \\a in {0,30,...,180}{\n          \\node[mtxaxis] at (\\a:2.02) {\\a};\n        }\n\n        \\draw[mtxmau,very thick,-{Stealth}]\n          (0,0)--(3,0)\n          node[right] {$x$};\n\n        \\draw[mtxcam,very thick,-{Stealth}]\n          (0,0)--(120:3)\n          node[above] {$y$};\n\n        \\draw[mtxmau,thick]\n          (0:0.65) arc (0:120:0.65);\n\n        \\node[mtxmau] at (60:1.05)\n          {$120^\\circ$};\n\n        \\fill[mtxaxis] (0,0) circle (2pt)\n          node[below] {$O$};\n\n        \\fill[mtxcam] (120:2.5) circle (2pt)\n          node[left] {$M$};\n      \\end{tikzpicture}",
+    "hash": "a4866f9c6b",
+    "asset": "svg-t6-c8-b37-h3"
+   },
+   {
+    "id": "t6-c8-b37-h4",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\begin{scope}\n      \\draw[mtxmau,thick]\n        (0:2)--(0,0)--(40:2);\n\n      \\draw[mtxmau]\n        (0:0.55) arc (0:40:0.55);\n\n      \\node at (20:1.05) {$40^\\circ$};\n      \\node[below] at (0,0) {$A$};\n    \\end{scope}\n\n    \\begin{scope}[shift={(3,0)}]\n      \\draw[mtxcam,thick]\n        (0:1.8)--(0,0)--(70:2);\n\n      \\draw[mtxcam]\n        (0:0.55) arc (0:70:0.55);\n\n      \\node at (35:1.05) {$70^\\circ$};\n      \\node[below] at (0,0) {$B$};\n    \\end{scope}\n  \\end{tikzpicture}",
+    "hash": "1801b7a150",
+    "asset": "svg-t6-c8-b37-h4"
+   },
+   {
+    "id": "t6-c8-b37-h5",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat]\n      (0,0)--(0:1.3)\n      arc (0:45:1.3)--cycle;\n\n    \\draw[mtxmau,very thick]\n      (0:2.7)--(0,0)--(45:2.7);\n\n    \\draw[mtxmau,thick]\n      (0:0.65) arc (0:45:0.65);\n\n    \\node at (22.5:1.45) {$45^\\circ$};\n    \\fill[mtxaxis] (0,0) circle (1.8pt)\n      node[below left] {$O$};\n  \\end{tikzpicture}",
+    "hash": "d8a4e4b1ac",
+    "asset": "svg-t6-c8-b37-h5"
+   },
+   {
+    "id": "t6-c8-b37-h6",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\coordinate (O) at (0,0);\n    \\coordinate (A) at (2.4,0);\n    \\coordinate (B) at (0,2.4);\n\n    \\fill[mtxmaunhat]\n      (0,0) rectangle (0.65,0.65);\n\n    \\draw[mtxmau,very thick] (A)--(O)--(B);\n\n    \\pic[draw=mtxmau,thick,angle radius=6mm]\n      {right angle=A--O--B};\n\n    \\node at (1.1,1.1) {$90^\\circ$};\n\n    \\fill[mtxaxis] (O) circle (1.8pt)\n      node[below left] {$O$};\n  \\end{tikzpicture}",
+    "hash": "0f894ed7c3",
+    "asset": "svg-t6-c8-b37-h6"
+   },
+   {
+    "id": "t6-c8-b37-h7",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat]\n      (0,0)--(0:1.1)\n      arc (0:120:1.1)--cycle;\n\n    \\draw[mtxmau,very thick]\n      (0:2.4)--(0,0)--(120:2.4);\n\n    \\draw[mtxmau,thick]\n      (0:0.65) arc (0:120:0.65);\n\n    \\node at (60:1.35) {$120^\\circ$};\n    \\fill[mtxaxis] (0,0) circle (1.8pt)\n      node[below] {$O$};\n  \\end{tikzpicture}",
+    "hash": "a54fb666d9",
+    "asset": "svg-t6-c8-b37-h7"
+   },
+   {
+    "id": "t6-c8-b37-h8",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\fill[mtxmaunhat]\n      (0,0)--(0:1.1)\n      arc (0:180:1.1)--cycle;\n\n    \\draw[mtxmau,very thick]\n      (-2,0)--(2,0);\n\n    \\draw[mtxmau,thick]\n      (0:0.7) arc (0:180:0.7);\n\n    \\node at (0,1.4) {$180^\\circ$};\n    \\fill[mtxaxis] (0,0) circle (1.8pt)\n      node[below] {$O$};\n  \\end{tikzpicture}",
+    "hash": "de144b80e9",
+    "asset": "svg-t6-c8-b37-h8"
+   },
+   {
+    "id": "t6-c8-b37-h9",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \n    \\draw[mtxmau,very thick]\n      (3.7,0)--(0,0)--(0,2.6);\n\n    \n    \\filldraw[fill=mtxcamnhat,draw=mtxcam,thick]\n      (0,0)--(3,0)--(0,2.1)--cycle;\n\n    \\draw[mtxcam,thick]\n      (0.35,0.3)--(1.9,0.3)--(0.35,1.385)--cycle;\n\n    \\draw[mtxmau,thick]\n      (0,0.3)--(0.3,0.3)--(0.3,0);\n\n    \\fill[mtxaxis] (0,0) circle (1.8pt)\n      node[below left] {$O$};\n\n    \\node[below] at (3.5,0) {$x$};\n    \\node[left] at (0,2.5) {$y$};\n    \\node[mtxaxis] at (1.8,1.5) {Êke};\n  \\end{tikzpicture}",
+    "hash": "424e028770",
+    "asset": "svg-t6-c8-b37-h9"
+   },
+   {
+    "id": "t6-c8-b37-h10",
+    "source": "content-sources/chuong-8/T6-C8-B37.tex",
+    "engine": "svg",
+    "tikz": "\\begin{tikzpicture}[font=\\footnotesize]\n    \\foreach \\pos/\\gio in {0/3,2.8/6}{\n      \\begin{scope}[shift={(\\pos,0)}]\n        \\filldraw[fill=mtxmaunhat,draw=mtxaxis,thick]\n          (0,0) circle (1.05);\n\n        \\foreach \\n in {1,...,12}{\n          \\draw[mtxaxis]\n            ({90-30*\\n}:0.95)--\n            ({90-30*\\n}:1.05);\n        }\n\n        \\node at (90:0.77) {$12$};\n        \\node at (0:0.77) {$3$};\n        \\node at (270:0.77) {$6$};\n        \\node at (180:0.77) {$9$};\n\n        \n        \\draw[mtxmau,very thick,-{Stealth}]\n          (0,0)--(90:0.62);\n\n        \n        \\draw[mtxcam,very thick,-{Stealth}]\n          (0,0)--({90-30*\\gio}:0.43);\n\n        \\fill[mtxaxis] (0,0) circle (1.7pt);\n\n        \\node[below] at (0,-1.12)\n          {\\gio\\ giờ};\n      \\end{scope}\n    }\n  \\end{tikzpicture}",
+    "hash": "29e421f0e0",
+    "asset": "svg-t6-c8-b37-h10"
    }
   ]
  }

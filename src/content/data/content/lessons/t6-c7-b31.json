@@ -1,0 +1,809 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c7-b31",
+  "kind": "lesson",
+  "chapterId": "chuong-7",
+  "number": 31,
+  "title": "Một số bài toán về tỉ số và tỉ số phần trăm",
+  "kicker": "Toán 6 · Chương VII · Bài 31",
+  "chips": [
+   "Tỉ số",
+   "Tỉ số phần trăm",
+   "Hai bài toán cơ bản",
+   "Vận dụng thực tế"
+  ],
+  "source": "content-sources/chuong-7/T6-C7-B31.tex",
+  "parts": [
+   {
+    "title": "Tỉ số của hai số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Tỉ số của hai số",
+        "children": [
+         {
+          "t": "p",
+          "text": "Thương trong phép chia số $a$ cho số $b$ ($b\\ne0$) được gọi là tỉ số của $a$ và $b$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a:b=\\dfrac{a}{b}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tỉ số của $12$ và $18$ là:"
+         },
+         {
+          "t": "math",
+          "tex": "\\dfrac{12}{18}=\\dfrac{2}{3}."
+         },
+         {
+          "t": "subtitle",
+          "text": "Minh họa trực quan"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b31-h1"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Mỗi ô vuông biểu thị $6$ đơn vị."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Tỉ số của hai đại lượng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Khi tính tỉ số của hai đại lượng cùng loại, phải đưa chúng về cùng một đơn vị đo."
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tìm tỉ số của $75$ cm và $2$ m."
+         },
+         {
+          "t": "p",
+          "text": "Đổi $2$ m $=200$ cm."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{75}{200}=\\dfrac{3}{8}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Minh họa"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b31-h2"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Không được tính tỉ số bằng cách lấy $75:2$ khi hai đại lượng chưa cùng đơn vị đo."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Tỉ số của hai đại lượng cùng loại sau khi đổi về cùng đơn vị không kèm đơn vị đo."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tỉ số phần trăm",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Tỉ số phần trăm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Tỉ số phần trăm là cách biểu diễn tỉ số dưới dạng phần trăm."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$p\\%=\\dfrac{p}{100}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Muốn tìm tỉ số phần trăm của hai số $a$ và $b$ ($b\\ne0$), ta chia $a$ cho $b$, nhân kết quả với $100$ rồi viết kí hiệu \\% vào bên phải kết quả."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\left(\\dfrac{a}{b}\\cdot100\\right)\\%$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tỉ số phần trăm của $18$ và $40$ là:"
+         },
+         {
+          "t": "math",
+          "tex": "\\dfrac{18}{40}\\cdot100\\%=45\\%."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu kết quả phép chia không viết được dưới dạng số thập phân hữu hạn, có thể làm tròn theo yêu cầu của đề bài."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Minh họa",
+        "title": "Ý nghĩa của phần trăm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một hình vuông được chia thành $100$ ô vuông bằng nhau, trong đó có $35$ ô được tô màu."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b31-h3"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{35}{100}=0{,}35=35\\%$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Phần chưa tô màu chiếm $65\\%$ diện tích hình vuông."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Chuyển đổi và tính tỉ số",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Chuyển đổi các cách viết",
+        "children": [
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "text": "Phân số"
+            },
+            {
+             "text": "Số thập phân"
+            },
+            {
+             "text": "Phần trăm"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{1}{2}$"
+            },
+            {
+             "text": "$0{,}5$"
+            },
+            {
+             "text": "$50\\%$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{1}{4}$"
+            },
+            {
+             "text": "$0{,}25$"
+            },
+            {
+             "text": "$25\\%$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{3}{4}$"
+            },
+            {
+             "text": "$0{,}75$"
+            },
+            {
+             "text": "$75\\%$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{1}{5}$"
+            },
+            {
+             "text": "$0{,}2$"
+            },
+            {
+             "text": "$20\\%$"
+            }
+           ],
+           [
+            {
+             "text": "$\\dfrac{5}{4}$"
+            },
+            {
+             "text": "$1{,}25$"
+            },
+            {
+             "text": "$125\\%$"
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Đổi sang phần trăm: nhân với $100$ rồi thêm kí hiệu \\%. Đổi từ phần trăm sang số thập phân: bỏ kí hiệu \\% rồi chia cho $100$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng toán",
+        "title": "Tính tỉ số qua số trung gian",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu biết tỉ số của $a$ và $b$, tỉ số của $b$ và $c$, ta có:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{c} =\\dfrac{a}{b}\\cdot\\dfrac{b}{c}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Điều kiện: $b,c\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Biết $\\dfrac{a}{b}=\\dfrac{2}{3}$ và $\\dfrac{b}{c}=\\dfrac{3}{5}$."
+         },
+         {
+          "t": "p",
+          "text": "Khi đó:"
+         },
+         {
+          "t": "math",
+          "tex": "\\dfrac{a}{c}\n    =\\dfrac{2}{3}\\cdot\\dfrac{3}{5}\n    =\\dfrac{2}{5}=40\\%."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Hai bài toán cơ bản về tỉ số phần trăm",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Tìm giá trị phần trăm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn tìm $p\\%$ của số $a$, ta nhân số $a$ với $p$ rồi chia cho $100$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$b=a\\cdot\\dfrac{p}{100}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $30\\%$ của $250$."
+         },
+         {
+          "t": "math",
+          "tex": "250\\cdot\\dfrac{30}{100}=75."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b31-h4"
+         },
+         {
+          "t": "p",
+          "text": "\\textbf{Nhận dạng:} Biết số ban đầu, cần tìm giá trị phần trăm của số đó."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tìm số ban đầu",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn tìm một số biết $p\\%$ của số đó bằng $b$, ta chia $b$ cho $p$ rồi nhân với $100$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b:\\dfrac{p}{100}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Điều kiện: $p\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tìm một số biết $25\\%$ của số đó bằng $60$."
+         },
+         {
+          "t": "math",
+          "tex": "60:\\dfrac{25}{100}=240."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b31-h5"
+         },
+         {
+          "t": "p",
+          "text": "\\textbf{Nhận dạng:} Biết giá trị phần trăm, cần tìm lại số ban đầu."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vận dụng vào thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Bài toán giảm giá",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một chiếc áo có giá $300\\,000$ đồng, được giảm giá $20\\%$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Giá mới} =\\text{Giá gốc}\\cdot\\dfrac{100-p}{100}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Trong đó $p\\%$ là mức giảm giá, $0\\le p\\le100$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Bài giải"
+         },
+         {
+          "t": "p",
+          "text": "Số tiền được giảm là:"
+         },
+         {
+          "t": "math",
+          "tex": "300\\,000\\cdot20\\%=60\\,000."
+         },
+         {
+          "t": "p",
+          "text": "Số tiền phải trả là:"
+         },
+         {
+          "t": "math",
+          "tex": "300\\,000-60\\,000=240\\,000."
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $240\\,000$ đồng."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Bài toán lãi suất",
+        "children": [
+         {
+          "t": "p",
+          "text": "Gửi tiết kiệm $5\\,000\\,000$ đồng trong một năm với lãi suất $6\\%$/năm."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Tiền lãi} =\\text{Tiền gửi}\\cdot\\dfrac{p}{100}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Áp dụng cho khoản gửi một năm với lãi suất $p\\%$/năm."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Bài giải"
+         },
+         {
+          "t": "p",
+          "text": "Tiền lãi sau một năm là:"
+         },
+         {
+          "t": "math",
+          "tex": "5\\,000\\,000\\cdot6\\%=300\\,000."
+         },
+         {
+          "t": "p",
+          "text": "Tổng số tiền nhận được là:"
+         },
+         {
+          "t": "math",
+          "tex": "5\\,000\\,000+300\\,000=5\\,300\\,000."
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $5\\,300\\,000$ đồng."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 3",
+        "title": "Tỉ lệ học sinh",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một lớp có $40$ học sinh, trong đó có $24$ học sinh nữ."
+         },
+         {
+          "t": "subtitle",
+          "text": "Tỉ số phần trăm học sinh nữ"
+         },
+         {
+          "t": "math",
+          "tex": "\\dfrac{24}{40}\\cdot100\\%=60\\%."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b31-h6"
+         },
+         {
+          "t": "p",
+          "text": "Tỉ số phần trăm học sinh nam là:"
+         },
+         {
+          "t": "math",
+          "tex": "100\\%-60\\%=40\\%."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 4",
+        "title": "Nồng độ phần trăm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nồng độ phần trăm theo khối lượng cho biết khối lượng chất tan có trong $100$ đơn vị khối lượng dung dịch."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$C\\%=\\dfrac{m_{\\text{chất tan}}} {m_{\\text{dung dịch}}}\\cdot100\\%$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Các khối lượng phải cùng đơn vị; khối lượng dung dịch khác $0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Hòa tan $20$ g muối vào $180$ g nước."
+         },
+         {
+          "t": "p",
+          "text": "Khối lượng dung dịch là:"
+         },
+         {
+          "t": "math",
+          "tex": "20+180=200\\text{ (g)}."
+         },
+         {
+          "t": "p",
+          "text": "Nồng độ phần trăm của dung dịch là:"
+         },
+         {
+          "t": "math",
+          "tex": "\\dfrac{20}{200}\\cdot100\\%=10\\%."
+         },
+         {
+          "t": "p",
+          "text": "Đáp số: $10\\%$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Tìm tỉ số phần trăm",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\dfrac{a}{b}\\cdot100\\%$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Biết hai số, tìm tỉ số phần trăm của chúng."
+         },
+         {
+          "t": "p",
+          "text": "Điều kiện: $b\\ne0$."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Tìm giá trị phần trăm",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$b=a\\cdot\\dfrac{p}{100}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Biết số ban đầu và phần trăm tương ứng, thực hiện phép nhân."
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Tìm số ban đầu",
+        "children": [
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b:\\dfrac{p}{100}$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Biết giá trị phần trăm, thực hiện phép chia."
+         },
+         {
+          "t": "p",
+          "text": "Điều kiện: $p\\ne0$."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Đơn vị",
+        "text": "Đưa các đại lượng cùng loại về cùng đơn vị đo trước khi tính tỉ số."
+       },
+       {
+        "label": "Tránh nhầm",
+        "text": "Giảm giá $20\\%$ nghĩa là số tiền phải trả bằng $80\\%$ giá ban đầu. Tăng $20\\%$ nghĩa là giá trị mới bằng $120\\%$ giá trị ban đầu."
+       },
+       {
+        "label": "Kiểm tra",
+        "text": "Xác định đúng đại lượng được chọn làm $100\\%$ trước khi thực hiện phép tính."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Tính tỉ số và tỉ số phần trăm của hai số, chú ý thống nhất đơn vị.\n\nVận dụng hai bài toán cơ bản về tỉ số phần trăm để giải các tình huống thực tế.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

@@ -1,0 +1,406 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C6B24, 6-C6
+% MyTeX-AutoTags: 6-C6B24, 6-C6
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 24 – So sánh phân số. Hỗn số dương.
+% Thiết kế một tờ ôn tập gồm hai trang A4.
+% Nội dung bám sát phạm vi kiến thức được cung cấp.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Quy đồng mẫu, So sánh phân số, Hỗn số dương, Ghi nhớ nhanh}]
+{Toán 6 · Chương VI · Bài 24}
+{So sánh phân số.\\Hỗn số dương}
+
+\mtxsection{Quy đồng mẫu nhiều phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Quy đồng mẫu}
+
+  Quy đồng mẫu nhiều phân số là viết các phân số đó dưới dạng những phân số bằng chúng và có cùng mẫu số.
+
+  \mtxsubtitle{Ba bước thực hiện}
+
+  \begin{mtxlist}
+    \item Tìm mẫu chung, thường là BCNN của các mẫu số dương.
+    \item Tìm thừa số phụ của mỗi mẫu bằng cách chia mẫu chung cho mẫu đó.
+    \item Nhân cả tử và mẫu của mỗi phân số với thừa số phụ tương ứng.
+  \end{mtxlist}
+
+  \begin{mtxfbox}
+    $\dfrac{a}{b}
+    =\dfrac{a\cdot k}{b\cdot k}$
+  \end{mtxfbox}
+
+  \mtxhint{$b>0$, $k$ là thừa số phụ nguyên dương.}
+
+  \begin{mtxhl}
+    Trước khi quy đồng, cần đưa các phân số về mẫu dương. Có thể rút gọn trước để mẫu chung nhỏ hơn.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Ví dụ}{Quy đồng ba phân số}
+
+  Quy đồng mẫu các phân số:
+
+  \[
+    \dfrac{-2}{3};\quad
+    \dfrac{5}{6};\quad
+    \dfrac{1}{4}.
+  \]
+
+  \mtxsubtitle{Bước 1. Tìm mẫu chung}
+
+  $\text{BCNN}(3,6,4)=12$.
+
+  Vậy chọn mẫu chung là $12$.
+
+  \mtxsubtitle{Bước 2. Tìm thừa số phụ}
+
+  \begin{mtxbang}{4}
+    Mẫu số & $3$ & $6$ & $4$\\ \hline
+    Thừa số phụ & $4$ & $2$ & $3$\\ \hline
+  \end{mtxbang}
+
+  \mtxsubtitle{Bước 3. Quy đồng}
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      \dfrac{-2}{3}
+        &=\dfrac{(-2)\cdot4}{3\cdot4}
+        =\dfrac{-8}{12}\\
+      \dfrac{5}{6}
+        &=\dfrac{5\cdot2}{6\cdot2}
+        =\dfrac{10}{12}\\
+      \dfrac{1}{4}
+        &=\dfrac{1\cdot3}{4\cdot3}
+        =\dfrac{3}{12}
+    \end{aligned}$
+  \end{mtxfbox}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{So sánh hai phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Hai phân số cùng mẫu}
+
+  Trong hai phân số có cùng mẫu dương, phân số nào có tử lớn hơn thì phân số đó lớn hơn.
+
+  \begin{mtxfbox}
+    $\dfrac{a}{m}<\dfrac{b}{m}
+    \Longleftrightarrow a<b$
+  \end{mtxfbox}
+
+  \mtxhint{Điều kiện: $m>0$.}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,1.25) rectangle (1.2,1.9);
+    \fill[mtxmau] (0,0) rectangle (2.4,0.65);
+
+    \draw[mtxaxis,thick] (0,1.25) rectangle (3,1.9);
+    \draw[mtxaxis,thick] (0,0) rectangle (3,0.65);
+
+    \foreach \x in {0.6,1.2,1.8,2.4}{
+      \draw[mtxaxis] (\x,1.25)--(\x,1.9);
+      \draw[mtxaxis] (\x,0)--(\x,0.65);
+    }
+
+    \node[mtxaxis,anchor=west] at (3.15,1.575)
+      {$\dfrac{2}{5}$};
+    \node[mtxaxis,anchor=west] at (3.15,0.325)
+      {$\dfrac{4}{5}$};
+  \end{tikzpicture}
+  \end{center}
+
+  Vì $2<4$ nên $\dfrac{2}{5}<\dfrac{4}{5}$.
+
+  \begin{mtxhl}
+    Với tử số âm: Vì $-5<-2$ nên
+    $\dfrac{-5}{7}<\dfrac{-2}{7}$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Hai phân số khác mẫu}
+
+  Muốn so sánh hai phân số không cùng mẫu, ta thực hiện:
+
+  \begin{mtxlist}
+    \item Đưa các phân số về mẫu dương.
+    \item Quy đồng mẫu hai phân số.
+    \item So sánh các tử số.
+  \end{mtxlist}
+
+  \mtxsubtitle{Ví dụ}
+
+  So sánh $\dfrac{-3}{4}$ và $\dfrac{-2}{3}$.
+
+  Ta có $\text{BCNN}(4,3)=12$.
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      \dfrac{-3}{4}&=\dfrac{-9}{12}\\
+      \dfrac{-2}{3}&=\dfrac{-8}{12}
+    \end{aligned}$
+  \end{mtxfbox}
+
+  Vì $-9<-8$ nên
+
+  \[
+    \dfrac{-9}{12}<\dfrac{-8}{12}.
+  \]
+
+  \mtxem{Kết luận:}
+
+  \begin{mtxfbox}
+    $\dfrac{-3}{4}<\dfrac{-2}{3}$
+  \end{mtxfbox}
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Lưu ý}{Chỉ áp dụng quy tắc so sánh tử số khi các phân số có cùng mẫu dương.}
+\end{mtxnote}
+
+\newpage
+
+\mtxsection{Các cách so sánh và sắp xếp phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Mẹo nhanh}{So sánh với số không và một}
+
+  Xét phân số $\dfrac{a}{b}$ với $b>0$.
+
+  \mtxsubtitle{So sánh với số không}
+
+  \begin{mtxprops}
+    \mtxprop{$a<0$}{$\dfrac{a}{b}<0$}
+    \mtxprop{$a=0$}{$\dfrac{a}{b}=0$}
+    \mtxprop{$a>0$}{$\dfrac{a}{b}>0$}
+  \end{mtxprops}
+
+  \mtxsubtitle{So sánh với số một}
+
+  \begin{mtxprops}
+    \mtxprop{$a<b$}{$\dfrac{a}{b}<1$}
+    \mtxprop{$a=b$}{$\dfrac{a}{b}=1$}
+    \mtxprop{$a>b$}{$\dfrac{a}{b}>1$}
+  \end{mtxprops}
+
+  \begin{mtxhl}
+    Ví dụ:
+
+    $\dfrac{-2}{5}<0<\dfrac{3}{7}$.
+
+    $\dfrac{4}{5}<1<\dfrac{7}{6}$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Ví dụ}{Sắp xếp nhiều phân số}
+
+  Sắp xếp các phân số sau theo thứ tự tăng dần:
+
+  \[
+    \dfrac{1}{2};\quad
+    \dfrac{-2}{3};\quad
+    \dfrac{3}{4};\quad
+    \dfrac{-1}{6}.
+  \]
+
+  \mtxsubtitle{Quy đồng mẫu}
+
+  Chọn mẫu chung là $12$.
+
+  \begin{mtxbang}{2}
+    Phân số & Sau quy đồng\\ \hline
+    $\dfrac{1}{2}$ & $\dfrac{6}{12}$\\ \hline
+    $\dfrac{-2}{3}$ & $\dfrac{-8}{12}$\\ \hline
+    $\dfrac{3}{4}$ & $\dfrac{9}{12}$\\ \hline
+    $\dfrac{-1}{6}$ & $\dfrac{-2}{12}$\\ \hline
+  \end{mtxbang}
+
+  Vì $-8<-2<6<9$ nên:
+
+  \begin{mtxfbox}
+    $\dfrac{-2}{3}<\dfrac{-1}{6}
+    <\dfrac{1}{2}<\dfrac{3}{4}$
+  \end{mtxfbox}
+
+  \mtxhint{Giảm dần: viết theo thứ tự ngược lại.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Hỗn số dương}
+
+\begin{mtxcard}
+  \mtxhead{Khái niệm}{Nhận biết hỗn số dương}
+
+  Hỗn số dương gồm phần nguyên là một số nguyên dương và phần phân số là một phân số dương nhỏ hơn $1$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \foreach \x in {0,1.5}{
+      \fill[mtxmau] (\x,0) rectangle ++(1.2,0.9);
+      \draw[mtxaxis,thick] (\x,0) rectangle ++(1.2,0.9);
+      \foreach \i in {0.3,0.6,0.9}{
+        \draw[mtxaxis] ({\x+\i},0)--({\x+\i},0.9);
+      }
+    }
+
+    \fill[mtxmau] (3,0) rectangle (3.9,0.9);
+    \draw[mtxaxis,thick] (3,0) rectangle (4.2,0.9);
+
+    \foreach \x in {3.3,3.6,3.9}{
+      \draw[mtxaxis] (\x,0)--(\x,0.9);
+    }
+
+    \node[mtxaxis] at (0.6,-0.3) {$1$};
+    \node[mtxaxis] at (2.1,-0.3) {$1$};
+    \node[mtxaxis] at (3.6,-0.3) {$\dfrac{3}{4}$};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,amplitude=4pt}]
+      (0,1.05)--(2.7,1.05)
+      node[midway,above=6pt] {Phần nguyên};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,amplitude=4pt}]
+      (3,1.05)--(4.2,1.05)
+      node[midway,above=6pt] {Phần phân số};
+
+    \node[mtxmau] at (2.1,-1.05)
+      {$2\dfrac{3}{4}=\dfrac{11}{4}$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxprops}
+    \mtxprop{Hỗn số}{$2\dfrac{3}{4}$}
+    \mtxprop{Phần nguyên}{$2$}
+    \mtxprop{Phần phân số}{$\dfrac{3}{4}$}
+    \mtxprop{Cách đọc}{Hai và ba phần tư.}
+  \end{mtxprops}
+\end{mtxcard}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Phân số thành hỗn số}
+
+  Với phân số $\dfrac{a}{b}$, trong đó $a,b$ là các số tự nhiên, $a>b>0$ và $a$ không chia hết cho $b$:
+
+  \begin{mtxlist}
+    \item Chia tử số cho mẫu số.
+    \item Thương là phần nguyên.
+    \item Số dư là tử của phần phân số, giữ nguyên mẫu số.
+  \end{mtxlist}
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      a&=b\cdot q+r\\
+      \dfrac{a}{b}&=q\dfrac{r}{b}
+    \end{aligned}$
+  \end{mtxfbox}
+
+  \mtxhint{$0<r<b$, $q$ là thương.}
+
+  \begin{mtxhl}
+    Ví dụ: $17=5\cdot3+2$ nên
+
+    $\dfrac{17}{5}=3\dfrac{2}{5}$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Hỗn số thành phân số}
+
+  Muốn đổi hỗn số dương thành phân số:
+
+  \begin{mtxlist}
+    \item Nhân phần nguyên với mẫu số.
+    \item Cộng kết quả với tử số.
+    \item Giữ nguyên mẫu số.
+  \end{mtxlist}
+
+  \begin{mtxfbox}
+    $q\dfrac{r}{b}
+    =\dfrac{q\cdot b+r}{b}$
+  \end{mtxfbox}
+
+  \mtxhint{$q,b,r$ là số nguyên dương, $r<b$.}
+
+  \begin{mtxhl}
+    Ví dụ:
+
+    $\begin{aligned}
+      4\dfrac{2}{3}
+      &=\dfrac{4\cdot3+2}{3}\\
+      &=\dfrac{14}{3}.
+    \end{aligned}$
+  \end{mtxhl}
+
+  \mtxem{Mẹo nhớ:} Nhân mẫu, cộng tử, giữ mẫu.
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Chú ý}{Nếu tử số chia hết cho mẫu số thì phân số bằng một số nguyên, không cần viết dưới dạng hỗn số. Ví dụ: $\dfrac{12}{4}=3$.}
+  \mtxnoteitem{Tránh nhầm}{Kí hiệu $2\dfrac{3}{4}$ là hỗn số, biểu thị hai và ba phần tư, không phải tích của $2$ và $\dfrac{3}{4}$.}
+\end{mtxnote}
+
+\mtxsection{Ghi nhớ nhanh}
+
+\begin{mtxraster}[3]
+\begin{mtxtip}[$M$]{Quy đồng mẫu}
+
+  \begin{mtxgray}
+    $M=\text{BCNN}(b,d)$
+  \end{mtxgray}
+
+  Mẫu dương, tìm mẫu chung, tìm thừa số phụ, nhân cả tử và mẫu.
+\end{mtxtip}
+
+\begin{mtxtip}[$<$]{So sánh phân số}
+
+  \begin{mtxgray}
+    $\dfrac{a}{m}<\dfrac{b}{m}$
+  \end{mtxgray}
+
+  Khi $m>0$ và $a<b$.
+
+  Khác mẫu thì quy đồng trước khi so sánh.
+\end{mtxtip}
+
+\begin{mtxtip}[$H$]{Đổi hỗn số}
+
+  \begin{mtxgray}
+    $q\dfrac{r}{b}
+    =\dfrac{qb+r}{b}$
+  \end{mtxgray}
+
+  Phần nguyên dương.
+
+  Phần phân số thỏa mãn:
+
+  $0<\dfrac{r}{b}<1$.
+\end{mtxtip}
+\end{mtxraster}
+
+\end{document}

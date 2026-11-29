@@ -1,0 +1,714 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c7-b29",
+  "kind": "lesson",
+  "chapterId": "chuong-7",
+  "number": 29,
+  "title": "Tính toán với số thập phân",
+  "kicker": "Toán 6 · Chương VII · Bài 29",
+  "chips": [
+   "Cộng và trừ",
+   "Nhân và chia",
+   "Tính hợp lí",
+   "Tìm số chưa biết",
+   "Vận dụng"
+  ],
+  "source": "content-sources/chuong-7/T6-C7-B29.tex",
+  "parts": [
+   {
+    "title": "Phép cộng và phép trừ số thập phân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Cộng hai số thập phân",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Hai số cùng dấu"
+         },
+         {
+          "t": "p",
+          "text": "Cộng hai giá trị tuyệt đối rồi đặt trước kết quả dấu chung của hai số."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-2{,}5)+(-1{,}3)=-3{,}8$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Hai số khác dấu"
+         },
+         {
+          "t": "p",
+          "text": "Lấy giá trị tuyệt đối lớn hơn trừ giá trị tuyệt đối nhỏ hơn, rồi đặt trước kết quả dấu của số có giá trị tuyệt đối lớn hơn."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-5{,}7)+2{,}4=-3{,}3$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Hai số đối nhau có tổng bằng $0$."
+         },
+         {
+          "t": "subtitle",
+          "text": "Minh họa cách đặt tính"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b29-h1"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Khi đặt tính, viết các chữ số cùng hàng thẳng cột với nhau."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Trừ hai số thập phân",
+        "children": [
+         {
+          "t": "p",
+          "text": "Muốn trừ một số thập phân cho một số thập phân, ta cộng số bị trừ với số đối của số trừ."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a-b=a+(-b)$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a,b$ là các số thập phân bất kì."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      5{,}2-7{,}8&=-2{,}6\\\\\n      (-3{,}5)-2{,}1&=-5{,}6\\\\\n      4{,}2-(-1{,}3)&=5{,}5\\\\\n      (-6{,}4)-(-2{,}4)&=-4.\n    \\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Minh họa cách đặt tính"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b29-h2"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Trừ một số âm tức là cộng với số đối dương của số đó."
+           },
+           {
+            "t": "p",
+            "text": "$2{,}7-(-3{,}1)=2{,}7+3{,}1=5{,}8$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Phép nhân và phép chia số thập phân",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Nhân hai số thập phân",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Xác định dấu của tích theo quy tắc dấu của phép nhân số nguyên."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Nhân hai giá trị tuyệt đối như nhân các số tự nhiên, tạm thời bỏ dấu phẩy."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đếm tổng số chữ số ở phần thập phân của hai thừa số để đặt dấu phẩy vào tích."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tính $(-2{,}4)\\cdot1{,}25$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b29-h3"
+         },
+         {
+          "t": "p",
+          "text": "Hai thừa số khác dấu nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-2{,}4)\\cdot1{,}25=-3$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Chia hai số thập phân",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Xác định dấu của thương theo quy tắc dấu của phép chia số nguyên."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Dịch dấu phẩy của giá trị tuyệt đối của số chia sang phải để được số tự nhiên."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Dịch dấu phẩy của giá trị tuyệt đối của số bị chia sang phải cùng số hàng rồi thực hiện phép chia."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Số chia phải khác $0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Tính $(-7{,}56):1{,}2$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c7-b29-h4"
+         },
+         {
+          "t": "p",
+          "text": "Hai số khác dấu nên:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$(-7{,}56):1{,}2=-6{,}3$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Quy tắc dấu",
+        "text": "Khi nhân hoặc chia hai số khác $0$: cùng dấu cho kết quả dương, khác dấu cho kết quả âm."
+       },
+       {
+        "label": "Số không",
+        "text": "$a\\cdot0=0$; $0:a=0$ với $a\\ne0$. Không thực hiện phép chia cho $0$."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nhân nhẩm và chia nhẩm",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Quy tắc",
+      "title": "Dịch chuyển dấu phẩy",
+      "children": [
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "Phép tính"
+          },
+          {
+           "text": "Dịch dấu phẩy"
+          },
+          {
+           "text": "Ví dụ"
+          }
+         ],
+         [
+          {
+           "text": "Nhân với $10$"
+          },
+          {
+           "text": "Sang phải $1$ hàng"
+          },
+          {
+           "text": "$2{,}35\\cdot10=23{,}5$"
+          }
+         ],
+         [
+          {
+           "text": "Nhân với $100$"
+          },
+          {
+           "text": "Sang phải $2$ hàng"
+          },
+          {
+           "text": "$2{,}35\\cdot100=235$"
+          }
+         ],
+         [
+          {
+           "text": "Nhân với $0{,}1$"
+          },
+          {
+           "text": "Sang trái $1$ hàng"
+          },
+          {
+           "text": "$2{,}35\\cdot0{,}1=0{,}235$"
+          }
+         ],
+         [
+          {
+           "text": "Nhân với $0{,}01$"
+          },
+          {
+           "text": "Sang trái $2$ hàng"
+          },
+          {
+           "text": "$2{,}35\\cdot0{,}01=0{,}0235$"
+          }
+         ],
+         [
+          {
+           "text": "Chia cho $10$"
+          },
+          {
+           "text": "Sang trái $1$ hàng"
+          },
+          {
+           "text": "$36{,}5:10=3{,}65$"
+          }
+         ],
+         [
+          {
+           "text": "Chia cho $100$"
+          },
+          {
+           "text": "Sang trái $2$ hàng"
+          },
+          {
+           "text": "$36{,}5:100=0{,}365$"
+          }
+         ],
+         [
+          {
+           "text": "Chia cho $0{,}1$"
+          },
+          {
+           "text": "Sang phải $1$ hàng"
+          },
+          {
+           "text": "$3{,}6:0{,}1=36$"
+          }
+         ],
+         [
+          {
+           "text": "Chia cho $0{,}01$"
+          },
+          {
+           "text": "Sang phải $2$ hàng"
+          },
+          {
+           "text": "$3{,}6:0{,}01=360$"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "box",
+        "variant": "hint",
+        "children": [
+         {
+          "t": "p",
+          "text": "Thêm chữ số $0$ nếu cần. Khi áp dụng các quy tắc trên cho số âm, giữ nguyên dấu âm."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tính chất và tính giá trị biểu thức",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Tính nhanh, tính hợp lí",
+        "children": [
+         {
+          "t": "p",
+          "text": "Với $a,b,c$ là các số thập phân:"
+         },
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Giao hoán",
+            "text": "$a+b=b+a$\\\\ $a\\cdot b=b\\cdot a$"
+           },
+           {
+            "sym": "Kết hợp",
+            "text": "$(a+b)+c=a+(b+c)$\\\\ $(ab)c=a(bc)$"
+           },
+           {
+            "sym": "Phân phối",
+            "text": "$a(b+c)=ab+ac$\\\\ $a(b-c)=ab-ac$"
+           },
+           {
+            "sym": "Đặc biệt",
+            "text": "$a+0=a$\\\\ $a\\cdot1=a$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      A&=2{,}7+5{,}8-2{,}7\\\\\n       &=2{,}7-2{,}7+5{,}8\\\\\n       &=5{,}8.\n    \\end{aligned}"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      B&=3{,}6\\cdot2{,}5+6{,}4\\cdot2{,}5\\\\\n       &=(3{,}6+6{,}4)\\cdot2{,}5\\\\\n       &=10\\cdot2{,}5=25.\n    \\end{aligned}"
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quy tắc",
+        "title": "Thứ tự thực hiện phép tính",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Thực hiện phép tính trong ngoặc trước, từ ngoặc trong ra ngoặc ngoài."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Thực hiện lũy thừa nếu có, sau đó thực hiện nhân và chia, cuối cùng cộng và trừ."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Các phép tính cùng mức ưu tiên thực hiện từ trái sang phải."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Quy tắc dấu ngoặc"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} a+(b-c)&=a+b-c\\\\ a-(b+c)&=a-b-c\\\\ a-(b-c)&=a-b+c \\end{aligned}$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      C&=12{,}5-2{,}4\\cdot(3{,}5-1)\\\\\n       &=12{,}5-2{,}4\\cdot2{,}5\\\\\n       &=12{,}5-6\\\\\n       &=6{,}5.\n    \\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Có thể vận dụng các tính chất đã học để tính hợp lí hơn."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tìm số chưa biết và vận dụng thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng toán",
+        "title": "Tìm số chưa biết",
+        "children": [
+         {
+          "t": "props",
+          "items": [
+           {
+            "sym": "Số hạng",
+            "text": "$x+a=b$\\\\ $x=b-a$"
+           },
+           {
+            "sym": "Thừa số",
+            "text": "$a\\cdot x=b$\\\\ $x=b:a$, với $a\\ne0$."
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 1"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x$ biết $x+2{,}75=5{,}2$."
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      x&=5{,}2-2{,}75\\\\\n       &=2{,}45.\n    \\end{aligned}"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ 2. Tìm số qua hai bước"
+         },
+         {
+          "t": "p",
+          "text": "Tìm $x$ biết $2{,}5\\cdot x-1{,}2=6{,}3$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{aligned} 2{,}5\\cdot x&=6{,}3+1{,}2\\\\ 2{,}5\\cdot x&=7{,}5\\\\ x&=7{,}5:2{,}5\\\\ x&=3. \\end{aligned}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Bài toán thực tế",
+        "children": [
+         {
+          "t": "subtitle",
+          "text": "Mua hàng"
+         },
+         {
+          "t": "p",
+          "text": "Lan mua $2{,}5$ kg táo với giá $32\\,000$ đồng/kg và $1{,}2$ kg cam với giá $25\\,000$ đồng/kg."
+         },
+         {
+          "t": "p",
+          "text": "Tổng số tiền Lan phải trả là:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      T&=2{,}5\\cdot32\\,000\\\\\n       &\\quad+1{,}2\\cdot25\\,000\\\\\n       &=80\\,000+30\\,000\\\\\n       &=110\\,000\\text{ (đồng)}.\n    \\end{aligned}"
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Thay đổi nhiệt độ"
+         },
+         {
+          "t": "p",
+          "text": "Buổi sáng, nhiệt độ là $-2{,}5^\\circ\\text{C}$. Đến trưa, nhiệt độ tăng thêm $6{,}8^\\circ\\text{C}$."
+         },
+         {
+          "t": "p",
+          "text": "Nhiệt độ lúc trưa là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$-2{,}5+6{,}8=4{,}3^\\circ\\text{C}$"
+           }
+          ]
+         },
+         {
+          "t": "sep"
+         },
+         {
+          "t": "subtitle",
+          "text": "Chia đều"
+         },
+         {
+          "t": "p",
+          "text": "Chia đều $4{,}5$ lít nước vào $6$ chai."
+         },
+         {
+          "t": "p",
+          "text": "Mỗi chai chứa:"
+         },
+         {
+          "t": "math",
+          "tex": "4{,}5:6=0{,}75\\text{ (lít)}."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Cộng, trừ",
+        "text": "Đặt các dấu phẩy thẳng cột. Khi trừ số âm, chuyển thành cộng với số đối của nó."
+       },
+       {
+        "label": "Nhân, chia",
+        "text": "Xác định đúng dấu của kết quả. Khi nhân cần đếm chữ số thập phân; khi chia cần đưa số chia về số tự nhiên."
+       },
+       {
+        "label": "Tính hợp lí",
+        "text": "Nhóm các số đối nhau, nhóm các số tạo tổng hoặc tích tròn và đặt thừa số chung khi thích hợp."
+       },
+       {
+        "label": "Vận dụng",
+        "text": "Xác định đúng phép tính, kiểm tra dấu của kết quả và ghi đầy đủ đơn vị."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Thực hiện cộng, trừ, nhân và chia số thập phân.\n\nVận dụng các tính chất và cách nhân, chia nhẩm để tính hợp lí, tìm số chưa biết và giải bài toán thực tế.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

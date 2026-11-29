@@ -1,0 +1,426 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C8B32, 6-C8
+% MyTeX-AutoTags: 6-C8B32, 6-C8
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 32 – Điểm và đường thẳng.
+% Thiết kế một tờ ôn tập gồm hai trang A4.
+% Hình minh họa sử dụng TikZ, không yêu cầu chứng minh hình học.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Điểm, Đường thẳng, Ba điểm thẳng hàng, Vị trí tương đối}]
+{Toán 6 · Chương VIII · Bài 32}
+{Điểm và đường thẳng}
+
+\mtxsection{Điểm và đường thẳng}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Khái niệm}{Điểm}
+
+  Dấu chấm nhỏ trên trang giấy là hình ảnh của một điểm.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,0) circle (2pt)
+      node[above left] {$A$};
+
+    \fill[mtxmau] (2.7,0.8) circle (2pt)
+      node[above right] {$B$};
+
+    \fill[mtxmau] (1.5,-1.1) circle (2pt)
+      node[below] {$C$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item Dùng chữ cái in hoa để đặt tên điểm: $A$, $B$, $C$, $M$, $N$, \ldots
+    \item Hai điểm có vị trí khác nhau gọi là hai điểm phân biệt.
+  \end{mtxlist}
+
+  \begin{mtxhl}
+    Hình vẽ trên có ba điểm phân biệt là $A$, $B$ và $C$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Khái niệm}{Đường thẳng}
+
+  Mép thước thẳng, sợi dây căng thẳng cho ta hình ảnh của đường thẳng.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick] (0,1)--(4,1)
+      node[above left] {$d$};
+
+    \draw[mtxcam,thick] (0,-0.7)--(4,0.2);
+
+    \fill[mtxcam] (0.8,-0.52) circle (1.8pt)
+      node[below] {$M$};
+
+    \fill[mtxcam] (3.2,0.02) circle (1.8pt)
+      node[above] {$N$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item Dùng chữ cái thường: $a$, $b$, $d$, \ldots
+    \item Hoặc dùng tên hai điểm phân biệt thuộc đường thẳng: $MN$, $NM$.
+    \item Đường thẳng không bị giới hạn về hai phía.
+  \end{mtxlist}
+
+  \mtxhint{Hình vẽ chỉ biểu diễn một phần của đường thẳng.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Điểm thuộc và không thuộc đường thẳng}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Quan hệ}{Điểm thuộc đường thẳng}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick] (0,0)--(4.5,0)
+      node[above left] {$d$};
+
+    \fill[mtxmau] (1,0) circle (2pt)
+      node[above] {$A$};
+
+    \fill[mtxmau] (3.2,0) circle (2pt)
+      node[above] {$B$};
+  \end{tikzpicture}
+  \end{center}
+
+  Điểm $A$ nằm trên đường thẳng $d$.
+
+  \begin{mtxfbox}
+    $A\in d$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Các cách diễn đạt}
+
+  \begin{mtxlist}
+    \item Điểm $A$ thuộc đường thẳng $d$.
+    \item Điểm $A$ nằm trên đường thẳng $d$.
+    \item Đường thẳng $d$ đi qua điểm $A$.
+    \item Đường thẳng $d$ chứa điểm $A$.
+  \end{mtxlist}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quan hệ}{Điểm không thuộc đường thẳng}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick] (0,0)--(4.5,0)
+      node[above left] {$d$};
+
+    \fill[mtxcam] (1.5,0.95) circle (2pt)
+      node[above] {$M$};
+
+    \fill[mtxcam] (3,-0.85) circle (2pt)
+      node[below] {$N$};
+  \end{tikzpicture}
+  \end{center}
+
+  Điểm $M$ không nằm trên đường thẳng $d$.
+
+  \begin{mtxfbox}
+    $M\notin d$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Các cách diễn đạt}
+
+  \begin{mtxlist}
+    \item Điểm $M$ không thuộc đường thẳng $d$.
+    \item Điểm $M$ không nằm trên đường thẳng $d$.
+    \item Đường thẳng $d$ không đi qua điểm $M$.
+    \item Đường thẳng $d$ không chứa điểm $M$.
+  \end{mtxlist}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Đường thẳng đi qua hai điểm phân biệt}
+
+\begin{mtxcard}
+  \mtxhead{Tính chất}{Đường thẳng qua hai điểm}
+
+  \begin{mtxfbox}
+    Có một và chỉ một đường thẳng đi qua hai điểm phân biệt.
+  \end{mtxfbox}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick] (0,0)--(6,0)
+      node[above left] {$d$};
+
+    \fill[mtxmau] (1.5,0) circle (2pt)
+      node[above] {$A$};
+
+    \fill[mtxmau] (4.5,0) circle (2pt)
+      node[above] {$B$};
+
+    \node[mtxaxis] at (3,-0.55)
+      {Đường thẳng $AB$};
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxhint{Đặt thước thẳng đi qua hai điểm $A$, $B$ rồi dùng bút vẽ đường thẳng. Đường thẳng $AB$ và đường thẳng $BA$ là cùng một đường thẳng.}
+\end{mtxcard}
+
+\newpage
+
+\mtxsection{Ba điểm thẳng hàng}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Khái niệm}{Ba điểm thẳng hàng}
+
+  Ba điểm được gọi là thẳng hàng nếu chúng cùng thuộc một đường thẳng.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick] (0,0)--(4.8,0)
+      node[above left] {$d$};
+
+    \foreach \x/\lab in {0.8/A,2.4/B,4/C}{
+      \fill[mtxmau] (\x,0) circle (2pt)
+        node[above] {$\lab$};
+    }
+
+    \node[mtxaxis] at (2.4,-0.6)
+      {$A,B,C$ thẳng hàng};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $A\in d,\quad B\in d,\quad C\in d$
+  \end{mtxfbox}
+
+  \mtxhint{Có thể dùng thước thẳng để kiểm tra ba điểm có thẳng hàng hay không.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Khái niệm}{Ba điểm không thẳng hàng}
+
+  Ba điểm được gọi là không thẳng hàng nếu chúng không cùng thuộc bất kì một đường thẳng nào.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick] (0,0)--(4.8,0)
+      node[above left] {$d$};
+
+    \fill[mtxmau] (0.8,0) circle (2pt)
+      node[above] {$A$};
+
+    \fill[mtxmau] (4,0) circle (2pt)
+      node[above] {$B$};
+
+    \fill[mtxcam] (2.4,1.2) circle (2pt)
+      node[above] {$C$};
+
+    \node[mtxaxis] at (2.4,-0.6)
+      {$A,B,C$ không thẳng hàng};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $A\in d,\quad B\in d,\quad C\notin d$
+  \end{mtxfbox}
+
+  \mtxhint{Điểm $C$ không thuộc đường thẳng duy nhất đi qua $A$ và $B$.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Vị trí tương đối của hai đường thẳng}
+
+\begin{mtxraster}[3]
+\begin{mtxcard}
+  \mtxhead{Quan hệ}{Cắt nhau}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick]
+      (-1.5,-1)--(1.5,1)
+      node[above] {$a$};
+
+    \draw[mtxcam,thick]
+      (-1.5,1)--(1.5,-1)
+      node[below] {$b$};
+
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[above=3pt] {$O$};
+  \end{tikzpicture}
+  \end{center}
+
+  Hai đường thẳng cắt nhau có đúng một điểm chung.
+
+  \begin{mtxfbox}
+    $O\in a,\ O\in b$
+  \end{mtxfbox}
+
+  Điểm $O$ gọi là giao điểm của $a$ và $b$.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quan hệ}{Song song}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick]
+      (-1.5,0.65)--(1.5,0.65)
+      node[above left] {$a$};
+
+    \draw[mtxcam,thick]
+      (-1.5,-0.65)--(1.5,-0.65)
+      node[below left] {$b$};
+  \end{tikzpicture}
+  \end{center}
+
+  Hai đường thẳng song song không có điểm chung.
+
+  \begin{mtxfbox}
+    $a\parallel b$
+  \end{mtxfbox}
+
+  Đọc là đường thẳng $a$ song song với đường thẳng $b$.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Quan hệ}{Trùng nhau}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick]
+      (-1.5,0)--(1.5,0);
+
+    \node[above] at (1.3,0) {$a,b$};
+
+    \fill[mtxmau] (-0.8,0) circle (1.8pt)
+      node[below] {$A$};
+
+    \fill[mtxmau] (0.8,0) circle (1.8pt)
+      node[below] {$B$};
+  \end{tikzpicture}
+  \end{center}
+
+  Hai đường thẳng trùng nhau có vô số điểm chung.
+
+  \begin{mtxfbox}
+    $a=b$
+  \end{mtxfbox}
+
+  Mọi điểm thuộc $a$ đều thuộc $b$ và ngược lại.
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Hai đường thẳng phân biệt}{Hai đường thẳng phân biệt hoặc cắt nhau hoặc song song với nhau.}
+  \mtxnoteitem{Nhận biết}{Cắt nhau: một điểm chung. Song song: không có điểm chung. Trùng nhau: vô số điểm chung.}
+\end{mtxnote}
+
+\mtxsection{Các dạng toán thường gặp}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Đọc và nhận biết hình vẽ}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick] (-0.4,1.2)--(4.5,1.2)
+      node[above left] {$a$};
+
+    \draw[mtxmau,thick] (-0.4,-0.7)--(4.5,-0.7)
+      node[below left] {$b$};
+
+    \draw[mtxcam,thick] (0.4,-1.3)--(3.8,2.1)
+      node[above right] {$c$};
+
+    \fill[mtxaxis] (0.2,1.2) circle (1.8pt)
+      node[above] {$A$};
+
+    \fill[mtxaxis] (1.6,1.2) circle (1.8pt)
+      node[above] {$B$};
+
+    \fill[mtxaxis] (2.9,1.2) circle (1.8pt)
+      node[below right] {$C$};
+
+    \fill[mtxaxis] (1,-0.7) circle (1.8pt)
+      node[below right] {$D$};
+
+    \fill[mtxaxis] (3.5,-0.7) circle (1.8pt)
+      node[above] {$E$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item $A,B,C$ thẳng hàng.
+    \item $A,B,D$ không thẳng hàng.
+    \item $C\in a$, $C\in c$, $C\notin b$.
+    \item $a\parallel b$.
+    \item $a$ và $c$ cắt nhau tại $C$.
+    \item $b$ và $c$ cắt nhau tại $D$.
+  \end{mtxlist}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Đếm số đường thẳng}
+
+  Cho ba điểm phân biệt $A$, $B$, $C$ không thẳng hàng. Vẽ các đường thẳng đi qua từng cặp điểm.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \coordinate (A) at (1.6,2);
+    \coordinate (B) at (0,0);
+    \coordinate (C) at (3.2,0);
+
+    \draw[mtxmau,thick]
+      ($(A)!-0.25!(B)$)--($(A)!1.2!(B)$);
+
+    \draw[mtxcam,thick]
+      ($(A)!-0.25!(C)$)--($(A)!1.2!(C)$);
+
+    \draw[mtxluc,thick]
+      ($(B)!-0.18!(C)$)--($(B)!1.18!(C)$);
+
+    \fill[mtxaxis] (A) circle (2pt)
+      node[above] {$A$};
+
+    \fill[mtxaxis] (B) circle (2pt)
+      node[below] {$B$};
+
+    \fill[mtxaxis] (C) circle (2pt)
+      node[below] {$C$};
+  \end{tikzpicture}
+  \end{center}
+
+  Các đường thẳng vẽ được là $AB$, $AC$, $BC$.
+
+  \begin{mtxfbox}
+    $\text{Có }3\text{ đường thẳng phân biệt.}$
+  \end{mtxfbox}
+
+  \mtxhint{Nếu ba điểm phân biệt thẳng hàng thì chỉ có một đường thẳng đi qua các cặp điểm đó.}
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Kí hiệu}{Thuộc: $\in$; không thuộc: $\notin$; song song: $\parallel$.}
+  \mtxnoteitem{Tránh nhầm}{Đường thẳng $AB$ và đường thẳng $BA$ không phải là hai đường thẳng khác nhau. Khi đếm, mỗi đường thẳng phân biệt chỉ được tính một lần.}
+  \mtxnoteitem{Thực tế}{Các cây trồng trên cùng một hàng thẳng cho hình ảnh các điểm thẳng hàng; hai thanh ray thẳng của đường sắt cho hình ảnh hai đường thẳng song song.}
+\end{mtxnote}
+
+\end{document}

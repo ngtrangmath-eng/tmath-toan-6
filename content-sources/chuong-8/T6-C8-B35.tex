@@ -1,0 +1,544 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C8B35, 6-C8
+% MyTeX-AutoTags: 6-C8B35, 6-C8
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 35 – Trung điểm của đoạn thẳng.
+% Bố cục dự kiến: một tờ ôn tập gồm hai trang A4.
+% Chỉ xét các trường hợp đơn giản trên cùng một đường thẳng.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Nhận biết trung điểm, Tính độ dài, Vẽ trung điểm, Vận dụng}]
+{Toán 6 · Chương VIII · Bài 35}
+{Trung điểm của đoạn thẳng}
+
+\mtxsection{Khái niệm trung điểm của đoạn thẳng}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Trung điểm của đoạn thẳng}
+
+  Trung điểm $M$ của đoạn thẳng $AB$ là điểm nằm giữa hai điểm $A$, $B$ và cách đều hai điểm đó.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \coordinate (A) at (0,0);
+    \coordinate (M) at (2.2,0);
+    \coordinate (B) at (4.4,0);
+
+    \draw[mtxmau,line width=1.5pt] (A)--(B);
+
+    \fill[mtxmaunhat] (M) circle (7pt);
+
+    \fill[mtxaxis] (A) circle (2pt)
+      node[above] {$A$};
+    \fill[mtxmau] (M) circle (2.2pt)
+      node[above=6pt] {$M$};
+    \fill[mtxaxis] (B) circle (2pt)
+      node[above] {$B$};
+
+    \draw[mtxmau,thick] (1.05,-0.12)--(1.15,0.12);
+    \draw[mtxmau,thick] (3.25,-0.12)--(3.35,0.12);
+
+    \draw[mtxmau,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (0,-0.3)--(2.2,-0.3)
+      node[midway,below=5pt] {$MA$};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (2.2,-0.3)--(4.4,-0.3)
+      node[midway,below=5pt] {$MB$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxfbox}
+    $\begin{cases}
+      M\text{ nằm giữa }A,B\\
+      MA=MB
+    \end{cases}$
+  \end{mtxfbox}
+
+  \mtxhint{Trung điểm của đoạn thẳng còn được gọi là điểm chính giữa của đoạn thẳng đó.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Tính chất}{Độ dài liên quan đến trung điểm}
+
+  Nếu $M$ là trung điểm của đoạn thẳng $AB$ thì:
+
+  \begin{mtxfbox}
+    $MA=MB=\dfrac{AB}{2}$
+  \end{mtxfbox}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,line width=1.6pt] (0,0)--(2.2,0);
+    \draw[mtxcam,line width=1.6pt] (2.2,0)--(4.4,0);
+
+    \foreach \x/\lab in {0/A,2.2/M,4.4/B}{
+      \fill[mtxaxis] (\x,0) circle (2pt)
+        node[above] {$\lab$};
+    }
+
+    \node[below,mtxmau] at (1.1,0) {$4$ cm};
+    \node[below,mtxcam] at (3.3,0) {$4$ cm};
+
+    \draw[mtxaxis,decorate,
+      decoration={brace,amplitude=4pt}]
+      (0,0.65)--(4.4,0.65)
+      node[midway,above=5pt] {$8$ cm};
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxsubtitle{Ví dụ}
+
+  Cho $AB=8$ cm, $M$ là trung điểm của $AB$.
+
+  Khi đó:
+
+  \[
+    MA=MB=\dfrac{8}{2}=4\text{ cm}.
+  \]
+
+  \begin{mtxhl}
+    Mỗi đoạn thẳng có hai mút phân biệt chỉ có một trung điểm.
+  \end{mtxhl}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Điều kiện nhận biết trung điểm}
+
+\begin{mtxcard}
+  \mtxhead{Nhận biết}{Phân biệt ba trường hợp}
+
+  \begin{mtxraster}[3]
+  \begin{mtxlbox}{Trường hợp 1}
+    \begin{center}
+    \begin{tikzpicture}[font=\footnotesize]
+      \draw[mtxluc,thick] (0,0)--(2.6,0);
+
+      \foreach \x/\lab in {0/A,1.3/M,2.6/B}{
+        \fill[mtxaxis] (\x,0) circle (1.7pt)
+          node[above] {$\lab$};
+      }
+
+      \draw[mtxluc,thick] (0.6,-0.1)--(0.7,0.1);
+      \draw[mtxluc,thick] (1.9,-0.1)--(2,0.1);
+    \end{tikzpicture}
+    \end{center}
+
+    $M$ nằm giữa $A,B$.
+
+    $MA=MB$.
+  \end{mtxlbox}
+
+  \begin{mtxlbox}{Trường hợp 2}
+    \begin{center}
+    \begin{tikzpicture}[font=\footnotesize]
+      \draw[mtxmau,thick] (0,0)--(2.6,0);
+
+      \foreach \x/\lab in {0/A,0.8/M,2.6/B}{
+        \fill[mtxaxis] (\x,0) circle (1.7pt)
+          node[above] {$\lab$};
+      }
+
+      \node[below] at (0.4,0) {$2$};
+      \node[below] at (1.7,0) {$4{,}5$};
+    \end{tikzpicture}
+    \end{center}
+
+    $M$ nằm giữa $A,B$.
+
+    $MA\ne MB$.
+  \end{mtxlbox}
+
+  \begin{mtxlbox}{Trường hợp 3}
+    \begin{center}
+    \begin{tikzpicture}[font=\footnotesize]
+      \coordinate (A) at (0,0);
+      \coordinate (B) at (2.6,0);
+      \coordinate (M) at (1.3,0.9);
+
+      \draw[mtxmau,thick] (A)--(B);
+      \draw[mtxmuted,dashed] (A)--(M)--(B);
+
+      \draw[mtxaxis] (0.59,0.54)--(0.71,0.36);
+      \draw[mtxaxis] (1.89,0.36)--(2.01,0.54);
+
+      \fill[mtxaxis] (A) circle (1.7pt)
+        node[below] {$A$};
+      \fill[mtxaxis] (B) circle (1.7pt)
+        node[below] {$B$};
+      \fill[mtxcam] (M) circle (1.7pt)
+        node[above] {$M$};
+    \end{tikzpicture}
+    \end{center}
+
+    $MA=MB$.
+
+    $M$ không nằm giữa $A,B$.
+  \end{mtxlbox}
+  \end{mtxraster}
+
+  \begin{mtxcaptions}
+    \tcbitem Trung điểm
+    \tcbitem Không là trung điểm
+    \tcbitem Không là trung điểm
+  \end{mtxcaptions}
+\end{mtxcard}
+
+\begin{mtxnote}
+  \mtxnoteitem{Điều kiện}{Để kết luận $M$ là trung điểm của $AB$, cần đồng thời có hai điều kiện: $M$ nằm giữa $A,B$ và $MA=MB$.}
+  \mtxnoteitem{Tránh nhầm}{Chỉ biết $MA=MB$ hoặc chỉ biết $M$ nằm giữa $A,B$ thì chưa đủ để kết luận $M$ là trung điểm của $AB$.}
+\end{mtxnote}
+
+\mtxsection{Cách xác định trung điểm}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Thực hành}{Dùng thước có chia khoảng}
+
+  Xác định trung điểm $M$ của đoạn thẳng $AB$ dài $6$ cm.
+
+  \begin{mtxlist}
+    \item Tính $AB:2=6:2=3$ cm.
+    \item Đặt vạch $0$ của thước tại $A$.
+    \item Đánh dấu điểm $M$ tại vạch $3$ cm trên đoạn thẳng $AB$.
+  \end{mtxlist}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize,x=0.65cm]
+    \filldraw[fill=mtxmaunhat,draw=mtxaxis,
+      rounded corners=2pt]
+      (-0.25,0) rectangle (6.25,0.9);
+
+    \foreach \i in {0,...,60}{
+      \draw[mtxaxis] ({\i/10},0.9)--
+        ({\i/10},0.76);
+    }
+
+    \foreach \i in {0,...,6}{
+      \draw[mtxaxis,thick] (\i,0.9)--(\i,0.45);
+      \node[mtxaxis] at (\i,0.2) {$\i$};
+    }
+
+    \draw[mtxmau,very thick] (0,1.4)--(6,1.4);
+
+    \foreach \x/\lab in {0/A,3/M,6/B}{
+      \fill[mtxmau] (\x,1.4) circle (2pt)
+        node[above] {$\lab$};
+
+      \draw[mtxmuted,dashed]
+        (\x,1.35)--(\x,0.9);
+    }
+
+    \node[mtxaxis] at (5.6,-0.3) {cm};
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxdarkbox{$MA=MB=3\text{ cm}$}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Thực hành}{Dùng cách gấp giấy}
+
+  \begin{mtxlist}
+    \item Vẽ đoạn thẳng $AB$ trên giấy.
+    \item Gấp giấy sao cho điểm $A$ trùng với điểm $B$.
+    \item Mở giấy, đánh dấu giao điểm $M$ của nếp gấp với đoạn thẳng $AB$.
+  \end{mtxlist}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \filldraw[fill=mtxmaunhat,draw=mtxmuted]
+      (0,0) rectangle (4.4,1.6);
+
+    \draw[mtxmau,very thick] (0.4,0.8)--(4,0.8);
+
+    \draw[mtxcam,dashed,thick]
+      (2.2,0)--(2.2,1.6);
+
+    \foreach \x/\lab in {0.4/A,2.2/M,4/B}{
+      \fill[mtxaxis] (\x,0.8) circle (1.8pt)
+        node[below=3pt] {$\lab$};
+    }
+
+    \draw[mtxcam,thick,-{Stealth}]
+      (0.4,1.05) to[bend left=35] (4,1.05);
+
+    \node[mtxcam,above] at (2.2,1.65)
+      {Nếp gấp};
+  \end{tikzpicture}
+  \end{center}
+
+  Điểm $M$ vừa xác định là trung điểm của đoạn thẳng $AB$.
+\end{mtxcard}
+\end{mtxraster}
+
+\newpage
+
+\mtxsection{Các dạng toán về trung điểm}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Tính độ dài mỗi nửa}
+
+  Cho $M$ là trung điểm của đoạn thẳng $AB$ có độ dài $10$ cm. Tính $MA$ và $MB$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,very thick] (0,0)--(4.4,0);
+
+    \foreach \x/\lab in {0/A,2.2/M,4.4/B}{
+      \fill[mtxaxis] (\x,0) circle (2pt)
+        node[above] {$\lab$};
+    }
+
+    \node[below] at (1.1,0) {$?$};
+    \node[below] at (3.3,0) {$?$};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,amplitude=4pt}]
+      (0,0.65)--(4.4,0.65)
+      node[midway,above=5pt] {$10$ cm};
+  \end{tikzpicture}
+  \end{center}
+
+  Vì $M$ là trung điểm của $AB$ nên:
+
+  \[
+    MA=MB=\dfrac{AB}{2}
+    =\dfrac{10}{2}.
+  \]
+
+  \mtxdarkbox{$MA=MB=5\text{ cm}$}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Tính độ dài đoạn thẳng}
+
+  Cho $M$ là trung điểm của đoạn thẳng $AB$, biết $MA=3{,}5$ cm. Tính $AB$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,very thick] (0,0)--(4.4,0);
+
+    \foreach \x/\lab in {0/A,2.2/M,4.4/B}{
+      \fill[mtxaxis] (\x,0) circle (2pt)
+        node[above] {$\lab$};
+    }
+
+    \node[below] at (1.1,0) {$3{,}5$ cm};
+    \node[below] at (3.3,0) {$3{,}5$ cm};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,amplitude=4pt}]
+      (0,0.65)--(4.4,0.65)
+      node[midway,above=5pt] {$?$};
+  \end{tikzpicture}
+  \end{center}
+
+  Vì $M$ là trung điểm của $AB$ nên:
+
+  \[
+    \begin{aligned}
+      AB&=2\cdot MA\\
+        &=2\cdot3{,}5=7\text{ cm}.
+    \end{aligned}
+  \]
+
+  \mtxdarkbox{$AB=7\text{ cm}$}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 3}{Nhận biết trung điểm}
+
+  Cho $M$ nằm giữa $A$ và $B$, biết $AM=4$ cm, $AB=8$ cm.
+
+  Hỏi $M$ có là trung điểm của $AB$ không?
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,very thick] (0,0)--(4.4,0);
+
+    \foreach \x/\lab in {0/A,2.2/M,4.4/B}{
+      \fill[mtxaxis] (\x,0) circle (2pt)
+        node[above] {$\lab$};
+    }
+
+    \node[below] at (1.1,0) {$4$ cm};
+    \node[below] at (3.3,0) {$?$};
+  \end{tikzpicture}
+  \end{center}
+
+  Vì $M$ nằm giữa $A$ và $B$ nên:
+
+  \[
+    MB=AB-AM=8-4=4\text{ cm}.
+  \]
+
+  Ta có $MA=MB=4$ cm.
+
+  Vậy $M$ là trung điểm của đoạn thẳng $AB$.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 4}{Hai trung điểm liên tiếp}
+
+  Cho $AB=12$ cm. Điểm $M$ là trung điểm của $AB$, điểm $N$ là trung điểm của $AM$. Tính $AN$ và $NB$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize,x=0.36cm]
+    \draw[mtxmau,very thick] (0,0)--(12,0);
+
+    \foreach \x/\lab in {0/A,3/N,6/M,12/B}{
+      \fill[mtxaxis] (\x,0) circle (1.9pt)
+        node[above] {$\lab$};
+    }
+
+    \node[below] at (1.5,0) {$3$};
+    \node[below] at (4.5,0) {$3$};
+    \node[below] at (9,0) {$6$};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,amplitude=4pt}]
+      (0,0.65)--(12,0.65)
+      node[midway,above=5pt] {$12$ cm};
+  \end{tikzpicture}
+  \end{center}
+
+  Vì $M$ là trung điểm của $AB$ nên:
+
+  \[
+    AM=MB=12:2=6\text{ cm}.
+  \]
+
+  Vì $N$ là trung điểm của $AM$ nên:
+
+  \[
+    AN=NM=6:2=3\text{ cm}.
+  \]
+
+  Do $N$ nằm giữa $A$ và $B$ nên:
+
+  \[
+    NB=AB-AN=12-3=9\text{ cm}.
+  \]
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Vận dụng trong thực tế}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Vận dụng}{Xác định chính giữa thanh gỗ}
+
+  Một thanh gỗ dài $120$ cm. Cần đánh dấu vị trí chính giữa thanh gỗ.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \filldraw[fill=mtxcamnhat,draw=mtxcam,thick]
+      (0,0) rectangle (4.4,0.5);
+
+    \draw[mtxmau,dashed,thick]
+      (2.2,-0.15)--(2.2,0.65);
+
+    \node[above] at (2.2,0.65) {$M$};
+
+    \draw[mtxaxis,decorate,
+      decoration={brace,mirror,amplitude=3pt}]
+      (0,-0.2)--(2.2,-0.2)
+      node[midway,below=5pt] {$60$ cm};
+
+    \draw[mtxaxis,decorate,
+      decoration={brace,mirror,amplitude=3pt}]
+      (2.2,-0.2)--(4.4,-0.2)
+      node[midway,below=5pt] {$60$ cm};
+  \end{tikzpicture}
+  \end{center}
+
+  Vị trí chính giữa cách mỗi đầu thanh gỗ:
+
+  \begin{mtxfbox}
+    $120:2=60\text{ cm}$
+  \end{mtxfbox}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Vận dụng}{Chia đều sợi dây}
+
+  Một sợi dây dài $8{,}4$ m. Người ta căng thẳng sợi dây rồi cắt tại vị trí chính giữa.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,line width=2pt] (0,0)--(2.2,0);
+    \draw[mtxcam,line width=2pt] (2.2,0)--(4.4,0);
+
+    \draw[mtxaxis,dashed,thick]
+      (2.2,-0.3)--(2.2,0.6);
+
+    \node[above] at (2.2,0.6) {Vị trí cắt};
+
+    \node[below] at (1.1,0) {$4{,}2$ m};
+    \node[below] at (3.3,0) {$4{,}2$ m};
+  \end{tikzpicture}
+  \end{center}
+
+  Độ dài mỗi phần dây sau khi cắt là:
+
+  \begin{mtxfbox}
+    $8{,}4:2=4{,}2\text{ m}$
+  \end{mtxfbox}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Ghi nhớ nhanh}
+
+\begin{mtxraster}[3]
+\begin{mtxtip}[$M$]{Nhận biết}
+
+  $M$ là trung điểm của $AB$ khi:
+
+  \begin{mtxgray}
+    $\begin{cases}
+      M\text{ nằm giữa }A,B\\
+      MA=MB
+    \end{cases}$
+  \end{mtxgray}
+\end{mtxtip}
+
+\begin{mtxtip}[$:$]{Tìm một nửa}
+
+  Nếu $M$ là trung điểm của $AB$ thì:
+
+  \begin{mtxgray}
+    $MA=MB=\dfrac{AB}{2}$
+  \end{mtxgray}
+\end{mtxtip}
+
+\begin{mtxtip}[$\times$]{Tìm đoạn lớn}
+
+  Nếu $M$ là trung điểm của $AB$ thì:
+
+  \begin{mtxgray}
+    $AB=2\cdot MA$
+  \end{mtxgray}
+
+  Hoặc $AB=2\cdot MB$.
+\end{mtxtip}
+\end{mtxraster}
+
+\end{document}

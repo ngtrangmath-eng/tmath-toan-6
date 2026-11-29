@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "assets",
- "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
  "updatedBy": "tmath-admin",
  "data": [
   {
@@ -99,6 +99,806 @@
    "driveId": null,
    "uploadedAt": null,
    "inUse": true
+  },
+  {
+   "id": "svg-t6-c6-b23-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b23-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "f028ea731a89393e47a0e6d704f8f285f43fb4fb",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b23-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b23-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "3ff93ea8fffcababd5f797b768a7cb7323235e72",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b23-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b23-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "5fb885f8e594fe29a247b8dd79797e9def5c7984",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b24-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b24-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "fbd53cb3dd76156501a7f00f572e21a20b79e29a",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b24-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b24-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "2fce8a8de4c17cc293f3a7fbfc4c49d4c7fbd44e",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b25-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b25-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "d814111c8f2ff6a27a49b4b6b1c0b2e3c992e430",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b25-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b25-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "6d76c8931065a5d03c76c159d9a5ac56213711ac",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b25-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b25-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "c9b77516c740cc4acd25653cb05a64c2ec5313db",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b26-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b26-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "f17030fe56cf638dece47989c208b56e35a58862",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b26-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b26-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "54a396fe2fc2cd236e795e0640fd138901eb5f53",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b26-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b26-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "c7d156964d3cfdf566086d16bd2c5a3d7916a102",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b26-h4",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b26-h4.svg",
+   "mime": "image/svg+xml",
+   "sha1": "f627fd42a06bf96c1baec954b0cd49e02619a416",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b27-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b27-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "2d634a0511886a976cef23f10ddcb380735eea60",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b27-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b27-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "5a0f341c45c704988123fd8d1474bd0aca8eb4cf",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c6-b27-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c6-b27-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "cacd29fb08ed2ee1548bb5b37cf200d8300ea018",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b28-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b28-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "7ee86fdb4d731544a503e396343261a4dc8799aa",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b28-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b28-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "498cecaf39b2b8c3583d93887c4391d966b1e42a",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b28-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b28-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "c1f311241b224ca1d6d9576735356b290b304d57",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b29-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b29-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "ec98e2610685c9f7efa906a4c1f9bc688fac20af",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b29-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b29-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "1039d57275d12abe1ed3dc5e2472803de628acfd",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b29-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b29-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "a06d32e3dd78a1eba9c359294ef6c3f7048b185c",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b29-h4",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b29-h4.svg",
+   "mime": "image/svg+xml",
+   "sha1": "904a1ba42dfa88646616edba9e00841223efdf63",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b30-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b30-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "29d13f52ed4062a52f52bf8d26df1bb7e286738f",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b30-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b30-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "ef32e6eb4670a47542360a2b58f4aa34fcbeea7e",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b30-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b30-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "b653552bc5f7590a5af91b52e78e057c4519abc7",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b31-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b31-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "18e05cd95d462233fadb4591641567ad81ae7ac8",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b31-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b31-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "b1838250a413e289d1a1a98794a65cd032487f88",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b31-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b31-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "61eff98b5be48691b40d4868300d944017b7717e",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b31-h4",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b31-h4.svg",
+   "mime": "image/svg+xml",
+   "sha1": "8c0a8c6b22e6bb3d434601b252d804cb8950b4f1",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b31-h5",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b31-h5.svg",
+   "mime": "image/svg+xml",
+   "sha1": "db2e96a2966d5755188af989701261eacfb980f2",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c7-b31-h6",
+   "kind": "figure-svg",
+   "file": "svg-t6-c7-b31-h6.svg",
+   "mime": "image/svg+xml",
+   "sha1": "fed2deff4e5559d052369bee4afb874a786bb6f0",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "a03b38bbdd562be8d3339c11edb7b7d6e8492911",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "3bc3f00115670d11937bad2c7087eaa3f299fce1",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "fc4582bdb0429e1dc3164e3cf4c9e596d8fbb921",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h4",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h4.svg",
+   "mime": "image/svg+xml",
+   "sha1": "2c80eec5673e18c13b52060218ba27e346a2f58f",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h5",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h5.svg",
+   "mime": "image/svg+xml",
+   "sha1": "72c99e23c9ee7cae89429f639c787747bbdfb476",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h6",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h6.svg",
+   "mime": "image/svg+xml",
+   "sha1": "0cc1e146d0d626ee5a12f0d6553b261c8d7ccf58",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h7",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h7.svg",
+   "mime": "image/svg+xml",
+   "sha1": "549dc6717f612d085a4d24eac17281eb269fc796",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h8",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h8.svg",
+   "mime": "image/svg+xml",
+   "sha1": "401a07d14f37e617c484628aad5b98a2777a1c73",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h9",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h9.svg",
+   "mime": "image/svg+xml",
+   "sha1": "c701c02180d035b3ddf146079dc2cadb8ebb14a8",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h10",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h10.svg",
+   "mime": "image/svg+xml",
+   "sha1": "5522f0ca29a8626a211517c18f652a516f901ec8",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h11",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h11.svg",
+   "mime": "image/svg+xml",
+   "sha1": "0d377299d6091e104ae9179fe5697b5bc31bfa79",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b32-h12",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b32-h12.svg",
+   "mime": "image/svg+xml",
+   "sha1": "5218df45c52c2fc7c5bedc77864eee7682b8bd36",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "95e49902f7d9ead72deec9d167105476584cb522",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "5966330516ea56c176fba8445f304b1b2ce9a105",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "9cc26b311be3e16d8fdb95ec23d7989f4b3defac",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h4",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h4.svg",
+   "mime": "image/svg+xml",
+   "sha1": "5db54a3c492c1b4f05113b2800d00dd2fbf071df",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h5",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h5.svg",
+   "mime": "image/svg+xml",
+   "sha1": "6c8722e317dc2c8e95472c25e52b3cb7416c6f37",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h6",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h6.svg",
+   "mime": "image/svg+xml",
+   "sha1": "7b10a9ae9ae9a169d02ee3def348ed84159f7d84",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h7",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h7.svg",
+   "mime": "image/svg+xml",
+   "sha1": "767449213a4a8496c285afc34983e24cccf26750",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h8",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h8.svg",
+   "mime": "image/svg+xml",
+   "sha1": "db7b306df7882b6c94f04ab072bbcf10e1bd793a",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h9",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h9.svg",
+   "mime": "image/svg+xml",
+   "sha1": "8cf91508a7ab472b29b98530260fc29b2cd510ca",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h10",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h10.svg",
+   "mime": "image/svg+xml",
+   "sha1": "313e30f7b39e12e087f68f6dd8b55ace0f15c1be",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h11",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h11.svg",
+   "mime": "image/svg+xml",
+   "sha1": "9d34354ac1e4ccac56c1d6470219e4e90c3d114e",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b33-h12",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b33-h12.svg",
+   "mime": "image/svg+xml",
+   "sha1": "97d9374f6cbe6777256aa79d248cfc5368da8994",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "5117e13410fcd23b762531d1d7822fd6ada30f84",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "53061e617002875e8900f35152fdbf4e31f3c484",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "b4d77c850f96e211bf0eeaaf7f1559ae419cdf36",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h4",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h4.svg",
+   "mime": "image/svg+xml",
+   "sha1": "1292515bc0dfde9f94ca2c9f2bee8ea1bde2d4e2",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h5",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h5.svg",
+   "mime": "image/svg+xml",
+   "sha1": "5349cbd54542d98c8394546663ac6741bfd24aea",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h6",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h6.svg",
+   "mime": "image/svg+xml",
+   "sha1": "3ccd57bd8c54cf9c008773a41cd5202d5a4015b2",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h7",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h7.svg",
+   "mime": "image/svg+xml",
+   "sha1": "bb9cc95a42f48342b3e2a606d88176880698d94b",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h8",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h8.svg",
+   "mime": "image/svg+xml",
+   "sha1": "e0bbe310e5a305ee085cd2352db77b4c16ed5f07",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h9",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h9.svg",
+   "mime": "image/svg+xml",
+   "sha1": "028c43c79f4c9f7f19fa460168f9f17f8894565e",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h10",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h10.svg",
+   "mime": "image/svg+xml",
+   "sha1": "92b4bcc8e81b4450fe1398df4663422d04ca7eaa",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h11",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h11.svg",
+   "mime": "image/svg+xml",
+   "sha1": "dedd052053424a8c09fd498a57ebb9ead25454fa",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b34-h12",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b34-h12.svg",
+   "mime": "image/svg+xml",
+   "sha1": "121d6ccf086b85edf52ceb733ec6d9db4d9c1fef",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "6862f829f0686539e3610bd45b3c1b5104551282",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "3e68f04d39d375ca5ecabb9827f6d678b229c7bc",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "fe0136a8e26fbcceb8dd5fdfac7fccd2be98299a",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h4",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h4.svg",
+   "mime": "image/svg+xml",
+   "sha1": "82bde72cd74467d0482042456c0c3acbf8abdc78",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h5",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h5.svg",
+   "mime": "image/svg+xml",
+   "sha1": "221ebcc8e2eac6c38b11b235089b0dcdf89622aa",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h6",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h6.svg",
+   "mime": "image/svg+xml",
+   "sha1": "fd5221a8af01ba16534b167a81a15fa482aa54f5",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h7",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h7.svg",
+   "mime": "image/svg+xml",
+   "sha1": "ed4fdae7ad4c6222cdd2e59cae36167da628f232",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h8",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h8.svg",
+   "mime": "image/svg+xml",
+   "sha1": "7b721ffb0f503a650f7d125ba63cacc81ce03366",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h9",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h9.svg",
+   "mime": "image/svg+xml",
+   "sha1": "9e13e1a48777a528a2c1705f36d751dc6931b7df",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h10",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h10.svg",
+   "mime": "image/svg+xml",
+   "sha1": "a4c9b96412f4de5eaa86ebf78e39a68198b49b32",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h11",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h11.svg",
+   "mime": "image/svg+xml",
+   "sha1": "34f6ac423e162b525376a9cb41c820cd75fd4604",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h12",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h12.svg",
+   "mime": "image/svg+xml",
+   "sha1": "90d786dcfe24b210d6c805bfb857edc09ff312f4",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b35-h13",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b35-h13.svg",
+   "mime": "image/svg+xml",
+   "sha1": "98f1d1f72910a6ed59e6fb4d13a4576735e168c7",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "f5767d046f0d166373b51128b95a7b8338374a1e",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "5cc6eaa85461541fa4dabb9d6233f17cafdef58d",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "b380a6a7f2f6f1e25f5307c3752dec4b71014810",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h4",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h4.svg",
+   "mime": "image/svg+xml",
+   "sha1": "ca922080fc7c59df5de132cac7204ad39aacac8b",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h5",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h5.svg",
+   "mime": "image/svg+xml",
+   "sha1": "aa29d4803dc7a3e285c88bb570be4348fa019f98",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h6",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h6.svg",
+   "mime": "image/svg+xml",
+   "sha1": "1fee14c6b1676ad9cd641eced85b224d31a07303",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h7",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h7.svg",
+   "mime": "image/svg+xml",
+   "sha1": "8c070274422b1d3afb142b9f47d76fe85fd65531",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h8",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h8.svg",
+   "mime": "image/svg+xml",
+   "sha1": "09597b4cfe3ba9584228e5ac5f5bb9b8927f16df",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h9",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h9.svg",
+   "mime": "image/svg+xml",
+   "sha1": "cfb9ad60dfb348a515763751454ff4ff10d8f31b",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b36-h10",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b36-h10.svg",
+   "mime": "image/svg+xml",
+   "sha1": "940a736c773dac8909f852d8afd677debbeaced5",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h1",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h1.svg",
+   "mime": "image/svg+xml",
+   "sha1": "1829f33dee33fb1e69c5b0d3abbaeabf85dcc9a7",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h2",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h2.svg",
+   "mime": "image/svg+xml",
+   "sha1": "584e9336916fe1ab73f7e4455deeb50ad4ad18aa",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h3",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h3.svg",
+   "mime": "image/svg+xml",
+   "sha1": "3743cb36635ceaade17b30051dd8bb245577c54e",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h4",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h4.svg",
+   "mime": "image/svg+xml",
+   "sha1": "6a7e8b32e902791304bc9941ec53e7953428b432",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h5",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h5.svg",
+   "mime": "image/svg+xml",
+   "sha1": "8953c93f94d04728523f5cf705304170d5c949b5",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h6",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h6.svg",
+   "mime": "image/svg+xml",
+   "sha1": "322cf80416e3fcfd1b852e079973403bdfb60a11",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h7",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h7.svg",
+   "mime": "image/svg+xml",
+   "sha1": "3d7d1a853db6ff044aac76e7bea8a1a5a41298bd",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h8",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h8.svg",
+   "mime": "image/svg+xml",
+   "sha1": "48452050858b87b9784e3fc1b0acd835c779d1b1",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h9",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h9.svg",
+   "mime": "image/svg+xml",
+   "sha1": "2929c7ad8a8d63511935b0b8cbf6a4c0f73a3b1e",
+   "driveId": null
+  },
+  {
+   "id": "svg-t6-c8-b37-h10",
+   "kind": "figure-svg",
+   "file": "svg-t6-c8-b37-h10.svg",
+   "mime": "image/svg+xml",
+   "sha1": "4b46b7869c8294ca2e9d6a0e98591d062eb393a0",
+   "driveId": null
   }
  ]
 }

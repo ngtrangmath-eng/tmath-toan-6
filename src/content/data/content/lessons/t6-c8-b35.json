@@ -1,0 +1,633 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c8-b35",
+  "kind": "lesson",
+  "chapterId": "chuong-8",
+  "number": 35,
+  "title": "Trung điểm của đoạn thẳng",
+  "kicker": "Toán 6 · Chương VIII · Bài 35",
+  "chips": [
+   "Nhận biết trung điểm",
+   "Tính độ dài",
+   "Vẽ trung điểm",
+   "Vận dụng"
+  ],
+  "source": "content-sources/chuong-8/T6-C8-B35.tex",
+  "parts": [
+   {
+    "title": "Khái niệm trung điểm của đoạn thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Định nghĩa",
+        "title": "Trung điểm của đoạn thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Trung điểm $M$ của đoạn thẳng $AB$ là điểm nằm giữa hai điểm $A$, $B$ và cách đều hai điểm đó."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h1"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{cases} M\\text{ nằm giữa }A,B\\\\ MA=MB \\end{cases}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Trung điểm của đoạn thẳng còn được gọi là điểm chính giữa của đoạn thẳng đó."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Tính chất",
+        "title": "Độ dài liên quan đến trung điểm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $M$ là trung điểm của đoạn thẳng $AB$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$MA=MB=\\dfrac{AB}{2}$"
+           }
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h2"
+         },
+         {
+          "t": "subtitle",
+          "text": "Ví dụ"
+         },
+         {
+          "t": "p",
+          "text": "Cho $AB=8$ cm, $M$ là trung điểm của $AB$."
+         },
+         {
+          "t": "p",
+          "text": "Khi đó:"
+         },
+         {
+          "t": "math",
+          "tex": "MA=MB=\\dfrac{8}{2}=4\\text{ cm}."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Mỗi đoạn thẳng có hai mút phân biệt chỉ có một trung điểm."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Điều kiện nhận biết trung điểm",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Nhận biết",
+      "title": "Phân biệt ba trường hợp",
+      "children": [
+       {
+        "t": "grid",
+        "cols": 3,
+        "children": [
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Trường hợp 1",
+          "children": [
+           {
+            "t": "figure",
+            "id": "t6-c8-b35-h3"
+           },
+           {
+            "t": "p",
+            "text": "$M$ nằm giữa $A,B$."
+           },
+           {
+            "t": "p",
+            "text": "$MA=MB$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Trường hợp 2",
+          "children": [
+           {
+            "t": "figure",
+            "id": "t6-c8-b35-h4"
+           },
+           {
+            "t": "p",
+            "text": "$M$ nằm giữa $A,B$."
+           },
+           {
+            "t": "p",
+            "text": "$MA\\ne MB$."
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "labeled",
+          "title": "Trường hợp 3",
+          "children": [
+           {
+            "t": "figure",
+            "id": "t6-c8-b35-h5"
+           },
+           {
+            "t": "p",
+            "text": "$MA=MB$."
+           },
+           {
+            "t": "p",
+            "text": "$M$ không nằm giữa $A,B$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "list",
+        "items": [
+         [
+          {
+           "t": "p",
+           "text": "Trung điểm"
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Không là trung điểm"
+          }
+         ],
+         [
+          {
+           "t": "p",
+           "text": "Không là trung điểm"
+          }
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Điều kiện",
+        "text": "Để kết luận $M$ là trung điểm của $AB$, cần đồng thời có hai điều kiện: $M$ nằm giữa $A,B$ và $MA=MB$."
+       },
+       {
+        "label": "Tránh nhầm",
+        "text": "Chỉ biết $MA=MB$ hoặc chỉ biết $M$ nằm giữa $A,B$ thì chưa đủ để kết luận $M$ là trung điểm của $AB$."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cách xác định trung điểm",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Thực hành",
+        "title": "Dùng thước có chia khoảng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Xác định trung điểm $M$ của đoạn thẳng $AB$ dài $6$ cm."
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Tính $AB:2=6:2=3$ cm."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đặt vạch $0$ của thước tại $A$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đánh dấu điểm $M$ tại vạch $3$ cm trên đoạn thẳng $AB$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h6"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "$MA=MB=3\\text{ cm}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Thực hành",
+        "title": "Dùng cách gấp giấy",
+        "children": [
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Vẽ đoạn thẳng $AB$ trên giấy."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Gấp giấy sao cho điểm $A$ trùng với điểm $B$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Mở giấy, đánh dấu giao điểm $M$ của nếp gấp với đoạn thẳng $AB$."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h7"
+         },
+         {
+          "t": "p",
+          "text": "Điểm $M$ vừa xác định là trung điểm của đoạn thẳng $AB$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán về trung điểm",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Tính độ dài mỗi nửa",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $M$ là trung điểm của đoạn thẳng $AB$ có độ dài $10$ cm. Tính $MA$ và $MB$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h8"
+         },
+         {
+          "t": "p",
+          "text": "Vì $M$ là trung điểm của $AB$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "MA=MB=\\dfrac{AB}{2}\n    =\\dfrac{10}{2}."
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "$MA=MB=5\\text{ cm}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Tính độ dài đoạn thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $M$ là trung điểm của đoạn thẳng $AB$, biết $MA=3{,}5$ cm. Tính $AB$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h9"
+         },
+         {
+          "t": "p",
+          "text": "Vì $M$ là trung điểm của $AB$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "\\begin{aligned}\n      AB&=2\\cdot MA\\\\\n        &=2\\cdot3{,}5=7\\text{ cm}.\n    \\end{aligned}"
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AB=7\\text{ cm}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 3",
+        "title": "Nhận biết trung điểm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $M$ nằm giữa $A$ và $B$, biết $AM=4$ cm, $AB=8$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Hỏi $M$ có là trung điểm của $AB$ không?"
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h10"
+         },
+         {
+          "t": "p",
+          "text": "Vì $M$ nằm giữa $A$ và $B$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "MB=AB-AM=8-4=4\\text{ cm}."
+         },
+         {
+          "t": "p",
+          "text": "Ta có $MA=MB=4$ cm."
+         },
+         {
+          "t": "p",
+          "text": "Vậy $M$ là trung điểm của đoạn thẳng $AB$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 4",
+        "title": "Hai trung điểm liên tiếp",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho $AB=12$ cm. Điểm $M$ là trung điểm của $AB$, điểm $N$ là trung điểm của $AM$. Tính $AN$ và $NB$."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h11"
+         },
+         {
+          "t": "p",
+          "text": "Vì $M$ là trung điểm của $AB$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "AM=MB=12:2=6\\text{ cm}."
+         },
+         {
+          "t": "p",
+          "text": "Vì $N$ là trung điểm của $AM$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "AN=NM=6:2=3\\text{ cm}."
+         },
+         {
+          "t": "p",
+          "text": "Do $N$ nằm giữa $A$ và $B$ nên:"
+         },
+         {
+          "t": "math",
+          "tex": "NB=AB-AN=12-3=9\\text{ cm}."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vận dụng trong thực tế",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Xác định chính giữa thanh gỗ",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một thanh gỗ dài $120$ cm. Cần đánh dấu vị trí chính giữa thanh gỗ."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h12"
+         },
+         {
+          "t": "p",
+          "text": "Vị trí chính giữa cách mỗi đầu thanh gỗ:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$120:2=60\\text{ cm}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Vận dụng",
+        "title": "Chia đều sợi dây",
+        "children": [
+         {
+          "t": "p",
+          "text": "Một sợi dây dài $8{,}4$ m. Người ta căng thẳng sợi dây rồi cắt tại vị trí chính giữa."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b35-h13"
+         },
+         {
+          "t": "p",
+          "text": "Độ dài mỗi phần dây sau khi cắt là:"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$8{,}4:2=4{,}2\\text{ m}$"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "tip",
+        "title": "Nhận biết",
+        "children": [
+         {
+          "t": "p",
+          "text": "$M$ là trung điểm của $AB$ khi:"
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\begin{cases} M\\text{ nằm giữa }A,B\\\\ MA=MB \\end{cases}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Tìm một nửa",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $M$ là trung điểm của $AB$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$MA=MB=\\dfrac{AB}{2}$"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "tip",
+        "title": "Tìm đoạn lớn",
+        "children": [
+         {
+          "t": "p",
+          "text": "Nếu $M$ là trung điểm của $AB$ thì:"
+         },
+         {
+          "t": "box",
+          "variant": "gray",
+          "children": [
+           {
+            "t": "p",
+            "text": "$AB=2\\cdot MA$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Hoặc $AB=2\\cdot MB$."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Nhận biết trung điểm của đoạn thẳng dựa trên hai điều kiện: nằm giữa và cách đều hai đầu mút.\n\nXác định, vẽ trung điểm và tính độ dài các đoạn thẳng liên quan.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

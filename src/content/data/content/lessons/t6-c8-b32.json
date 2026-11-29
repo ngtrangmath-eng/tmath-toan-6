@@ -1,0 +1,614 @@
+{
+ "schema": 3,
+ "kind": "lesson",
+ "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedBy": "tmath-admin",
+ "data": {
+  "id": "t6-c8-b32",
+  "kind": "lesson",
+  "chapterId": "chuong-8",
+  "number": 32,
+  "title": "Điểm và đường thẳng",
+  "kicker": "Toán 6 · Chương VIII · Bài 32",
+  "chips": [
+   "Điểm",
+   "Đường thẳng",
+   "Ba điểm thẳng hàng",
+   "Vị trí tương đối"
+  ],
+  "source": "content-sources/chuong-8/T6-C8-B32.tex",
+  "parts": [
+   {
+    "title": "Điểm và đường thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Điểm",
+        "children": [
+         {
+          "t": "p",
+          "text": "Dấu chấm nhỏ trên trang giấy là hình ảnh của một điểm."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h1"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Dùng chữ cái in hoa để đặt tên điểm: $A$, $B$, $C$, $M$, $N$, …"
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hai điểm có vị trí khác nhau gọi là hai điểm phân biệt."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "highlight",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hình vẽ trên có ba điểm phân biệt là $A$, $B$ và $C$."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Đường thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Mép thước thẳng, sợi dây căng thẳng cho ta hình ảnh của đường thẳng."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h2"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Dùng chữ cái thường: $a$, $b$, $d$, …"
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Hoặc dùng tên hai điểm phân biệt thuộc đường thẳng: $MN$, $NM$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đường thẳng không bị giới hạn về hai phía."
+            }
+           ]
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Hình vẽ chỉ biểu diễn một phần của đường thẳng."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Điểm thuộc và không thuộc đường thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quan hệ",
+        "title": "Điểm thuộc đường thẳng",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h3"
+         },
+         {
+          "t": "p",
+          "text": "Điểm $A$ nằm trên đường thẳng $d$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A\\in d$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Các cách diễn đạt"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Điểm $A$ thuộc đường thẳng $d$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Điểm $A$ nằm trên đường thẳng $d$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đường thẳng $d$ đi qua điểm $A$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đường thẳng $d$ chứa điểm $A$."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quan hệ",
+        "title": "Điểm không thuộc đường thẳng",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h4"
+         },
+         {
+          "t": "p",
+          "text": "Điểm $M$ không nằm trên đường thẳng $d$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$M\\notin d$"
+           }
+          ]
+         },
+         {
+          "t": "subtitle",
+          "text": "Các cách diễn đạt"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "Điểm $M$ không thuộc đường thẳng $d$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Điểm $M$ không nằm trên đường thẳng $d$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đường thẳng $d$ không đi qua điểm $M$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "Đường thẳng $d$ không chứa điểm $M$."
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Đường thẳng đi qua hai điểm phân biệt",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "card",
+      "kicker": "Tính chất",
+      "title": "Đường thẳng qua hai điểm",
+      "children": [
+       {
+        "t": "box",
+        "variant": "formula",
+        "children": [
+         {
+          "t": "p",
+          "text": "Có một và chỉ một đường thẳng đi qua hai điểm phân biệt."
+         }
+        ]
+       },
+       {
+        "t": "figure",
+        "id": "t6-c8-b32-h5"
+       },
+       {
+        "t": "box",
+        "variant": "hint",
+        "children": [
+         {
+          "t": "p",
+          "text": "Đặt thước thẳng đi qua hai điểm $A$, $B$ rồi dùng bút vẽ đường thẳng. Đường thẳng $AB$ và đường thẳng $BA$ là cùng một đường thẳng."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ba điểm thẳng hàng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Ba điểm thẳng hàng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Ba điểm được gọi là thẳng hàng nếu chúng cùng thuộc một đường thẳng."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h6"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A\\in d,\\quad B\\in d,\\quad C\\in d$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Có thể dùng thước thẳng để kiểm tra ba điểm có thẳng hàng hay không."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Khái niệm",
+        "title": "Ba điểm không thẳng hàng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Ba điểm được gọi là không thẳng hàng nếu chúng không cùng thuộc bất kì một đường thẳng nào."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h7"
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$A\\in d,\\quad B\\in d,\\quad C\\notin d$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Điểm $C$ không thuộc đường thẳng duy nhất đi qua $A$ và $B$."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vị trí tương đối của hai đường thẳng",
+    "kind": "core",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 3,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Quan hệ",
+        "title": "Cắt nhau",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h8"
+         },
+         {
+          "t": "p",
+          "text": "Hai đường thẳng cắt nhau có đúng một điểm chung."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$O\\in a,\\ O\\in b$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Điểm $O$ gọi là giao điểm của $a$ và $b$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quan hệ",
+        "title": "Song song",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h9"
+         },
+         {
+          "t": "p",
+          "text": "Hai đường thẳng song song không có điểm chung."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a\\parallel b$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Đọc là đường thẳng $a$ song song với đường thẳng $b$."
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Quan hệ",
+        "title": "Trùng nhau",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h10"
+         },
+         {
+          "t": "p",
+          "text": "Hai đường thẳng trùng nhau có vô số điểm chung."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$a=b$"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "text": "Mọi điểm thuộc $a$ đều thuộc $b$ và ngược lại."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Hai đường thẳng phân biệt",
+        "text": "Hai đường thẳng phân biệt hoặc cắt nhau hoặc song song với nhau."
+       },
+       {
+        "label": "Nhận biết",
+        "text": "Cắt nhau: một điểm chung. Song song: không có điểm chung. Trùng nhau: vô số điểm chung."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Các dạng toán thường gặp",
+    "kind": "example",
+    "blocks": [
+     {
+      "t": "grid",
+      "cols": 2,
+      "children": [
+       {
+        "t": "card",
+        "kicker": "Dạng 1",
+        "title": "Đọc và nhận biết hình vẽ",
+        "children": [
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h11"
+         },
+         {
+          "t": "list",
+          "items": [
+           [
+            {
+             "t": "p",
+             "text": "$A,B,C$ thẳng hàng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$A,B,D$ không thẳng hàng."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$C\\in a$, $C\\in c$, $C\\notin b$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$a\\parallel b$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$a$ và $c$ cắt nhau tại $C$."
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "text": "$b$ và $c$ cắt nhau tại $D$."
+            }
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "t": "card",
+        "kicker": "Dạng 2",
+        "title": "Đếm số đường thẳng",
+        "children": [
+         {
+          "t": "p",
+          "text": "Cho ba điểm phân biệt $A$, $B$, $C$ không thẳng hàng. Vẽ các đường thẳng đi qua từng cặp điểm."
+         },
+         {
+          "t": "figure",
+          "id": "t6-c8-b32-h12"
+         },
+         {
+          "t": "p",
+          "text": "Các đường thẳng vẽ được là $AB$, $AC$, $BC$."
+         },
+         {
+          "t": "box",
+          "variant": "formula",
+          "children": [
+           {
+            "t": "p",
+            "text": "$\\text{Có }3\\text{ đường thẳng phân biệt.}$"
+           }
+          ]
+         },
+         {
+          "t": "box",
+          "variant": "hint",
+          "children": [
+           {
+            "t": "p",
+            "text": "Nếu ba điểm phân biệt thẳng hàng thì chỉ có một đường thẳng đi qua các cặp điểm đó."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ghi nhớ nhanh",
+    "kind": "summary",
+    "blocks": [
+     {
+      "t": "note",
+      "items": [
+       {
+        "label": "Kí hiệu",
+        "text": "Thuộc: $\\in$; không thuộc: $\\notin$; song song: $\\parallel$."
+       },
+       {
+        "label": "Tránh nhầm",
+        "text": "Đường thẳng $AB$ và đường thẳng $BA$ không phải là hai đường thẳng khác nhau. Khi đếm, mỗi đường thẳng phân biệt chỉ được tính một lần."
+       },
+       {
+        "label": "Thực tế",
+        "text": "Các cây trồng trên cùng một hàng thẳng cho hình ảnh các điểm thẳng hàng; hai thanh ray thẳng của đường sắt cho hình ảnh hai đường thẳng song song."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "objectives": "Nhận biết điểm, đường thẳng, điểm thuộc và không thuộc đường thẳng.\n\nNhận biết ba điểm thẳng hàng và vị trí tương đối của hai đường thẳng; đọc, viết các kí hiệu hình học.",
+  "expansion": [],
+  "expansionEnabled": false,
+  "status": "published"
+ }
+}

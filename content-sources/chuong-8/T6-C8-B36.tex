@@ -1,0 +1,533 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C8B36, 6-C8
+% MyTeX-AutoTags: 6-C8B36, 6-C8
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 36 – Góc.
+% Bố cục dự kiến: một tờ ôn tập gồm hai trang A4.
+% Không sử dụng số đo góc, phân loại góc hoặc tia phân giác.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Khái niệm góc, Đỉnh và cạnh, Góc bẹt, Điểm trong của góc, Đếm góc}]
+{Toán 6 · Chương VIII · Bài 36}
+{Góc}
+
+\mtxsection{Góc và các yếu tố của góc}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Góc}
+
+  Góc là hình gồm hai tia chung gốc.
+
+  Gốc chung của hai tia gọi là đỉnh của góc. Hai tia gọi là hai cạnh của góc.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat]
+      (0,0)--(0:1.2)
+      arc (0:55:1.2)--cycle;
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(3.7,0)
+      node[right] {$x$};
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(55:3.4)
+      node[above] {$y$};
+
+    \draw[mtxmau,thick]
+      (0:0.65) arc (0:55:0.65);
+
+    \fill[mtxaxis] (0,0) circle (2.2pt)
+      node[below left] {$O$};
+
+    \node[mtxmau] at (27.5:1.45)
+      {$\widehat{xOy}$};
+
+    \node[mtxaxis,below] at (2.1,-0.15)
+      {Cạnh $Ox$};
+
+    \node[mtxaxis,rotate=55,above]
+      at (55:2.1) {Cạnh $Oy$};
+
+    \node[mtxaxis] at (0.35,-0.65)
+      {Đỉnh};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxprops}
+    \mtxprop{Tên góc}{Góc $xOy$}
+    \mtxprop{Đỉnh}{$O$}
+    \mtxprop{Hai cạnh}{$Ox$ và $Oy$}
+    \mtxprop{Kí hiệu}{$\widehat{xOy}$}
+  \end{mtxprops}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Kiến thức}{Cách gọi tên góc}
+
+  Có thể gọi tên góc bằng ba chữ cái, trong đó chữ cái chỉ đỉnh nằm ở giữa.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \coordinate (O) at (0,0);
+    \coordinate (A) at (0:2.4);
+    \coordinate (B) at (60:2.4);
+
+    \fill[mtxmaunhat]
+      (O)--(0:0.9)
+      arc (0:60:0.9)--cycle;
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (O)--(0:3.6)
+      node[right] {$x$};
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (O)--(60:3.3)
+      node[above] {$y$};
+
+    \draw[mtxmau,thick]
+      (0:0.65) arc (0:60:0.65);
+
+    \fill[mtxaxis] (O) circle (2pt)
+      node[below left] {$O$};
+
+    \fill[mtxaxis] (A) circle (2pt)
+      node[below] {$A$};
+
+    \fill[mtxaxis] (B) circle (2pt)
+      node[above left] {$B$};
+  \end{tikzpicture}
+  \end{center}
+
+  Các cách gọi tên góc trong hình:
+
+  \begin{mtxlist}
+    \item Góc $xOy$ hoặc góc $yOx$.
+    \item Góc $AOB$ hoặc góc $BOA$.
+    \item Góc $O$ nếu không gây nhầm lẫn.
+  \end{mtxlist}
+
+  \begin{mtxfbox}
+    $\widehat{xOy}=\widehat{yOx}
+    =\widehat{AOB}=\widehat{BOA}$
+  \end{mtxfbox}
+
+  \mtxhint{Các kí hiệu trên cùng chỉ một góc trong hình.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Góc bẹt và cách vẽ góc}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Định nghĩa}{Góc bẹt}
+
+  Góc bẹt là góc có hai cạnh là hai tia đối nhau.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat]
+      (0,0)--(0:0.8)
+      arc (0:180:0.8)--cycle;
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(-2.1,0)
+      node[left] {$x$};
+
+    \draw[mtxcam,very thick,-{Stealth}]
+      (0,0)--(2.1,0)
+      node[right] {$y$};
+
+    \draw[mtxmau,thick]
+      (0:0.8) arc (0:180:0.8);
+
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[below] {$O$};
+
+    \node[mtxmau] at (0,1.2)
+      {Góc bẹt $xOy$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item Đỉnh của góc bẹt là $O$.
+    \item Hai cạnh là hai tia đối nhau $Ox$ và $Oy$.
+    \item Hai cạnh tạo thành một đường thẳng.
+  \end{mtxlist}
+
+  \begin{mtxhl}
+    Nếu $O$ nằm giữa hai điểm $A$ và $B$ thì góc $AOB$ là góc bẹt.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Thực hành}{Vẽ góc}
+
+  Vẽ góc $xOy$ bằng thước thẳng.
+
+  \begin{mtxlist}
+    \item Bước 1: Đánh dấu điểm $O$.
+    \item Bước 2: Vẽ tia $Ox$.
+    \item Bước 3: Vẽ tia $Oy$ khác tia $Ox$.
+  \end{mtxlist}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    % Bước 1
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[below] {$O$};
+
+    \node[mtxaxis] at (0,-0.85) {Bước 1};
+
+    % Mũi tên chuyển bước
+    \draw[mtxmuted,-{Stealth}]
+      (0.35,0.15)--(0.85,0.15);
+
+    % Bước 2
+    \begin{scope}[shift={(1.15,0)}]
+      \draw[mtxmau,thick,-{Stealth}]
+        (0,0)--(1.3,0)
+        node[above] {$x$};
+
+      \fill[mtxaxis] (0,0) circle (1.8pt)
+        node[below] {$O$};
+
+      \node[mtxaxis] at (0.65,-0.85)
+        {Bước 2};
+    \end{scope}
+
+    \draw[mtxmuted,-{Stealth}]
+      (2.65,0.15)--(3.15,0.15);
+
+    % Bước 3
+    \begin{scope}[shift={(3.4,0)}]
+      \draw[mtxmau,thick,-{Stealth}]
+        (0,0)--(1.3,0)
+        node[above] {$x$};
+
+      \draw[mtxmau,thick,-{Stealth}]
+        (0,0)--(60:1.5)
+        node[above] {$y$};
+
+      \draw[mtxmau]
+        (0:0.35) arc (0:60:0.35);
+
+      \fill[mtxaxis] (0,0) circle (1.8pt)
+        node[below] {$O$};
+
+      \node[mtxaxis] at (0.65,-0.85)
+        {Bước 3};
+    \end{scope}
+  \end{tikzpicture}
+  \end{center}
+
+  \mtxhint{Hai tia phải có chung gốc là đỉnh của góc cần vẽ.}
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Gọi tên}{Khi viết tên góc bằng ba chữ cái, chữ cái chỉ đỉnh luôn nằm ở giữa.}
+  \mtxnoteitem{Tránh nhầm}{Góc $AOB$ có đỉnh $O$; góc $OAB$ có đỉnh $A$. Hai cách viết này không thể tùy ý thay thế cho nhau.}
+\end{mtxnote}
+
+\newpage
+
+\mtxsection{Điểm trong của một góc}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Khái niệm}{Điểm trong của góc}
+
+  Với góc không bẹt, điểm nằm trong miền trong của góc được gọi là điểm trong của góc.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    % Miền trong của góc
+    \fill[mtxmaunhat]
+      (0,0)--(0:3.3)
+      arc (0:65:3.3)--cycle;
+
+    % Hai cạnh
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(0:3.8)
+      node[right] {$x$};
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(65:3.8)
+      node[above] {$y$};
+
+    \draw[mtxmau,thick]
+      (0:0.55) arc (0:65:0.55);
+
+    % Đỉnh
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[below left] {$O$};
+
+    % Các điểm trong
+    \fill[mtxluc] (25:1.8) circle (2pt)
+      node[above left] {$M$};
+
+    \fill[mtxluc] (45:2.7) circle (2pt)
+      node[above right] {$N$};
+
+    \node[mtxmau] at (18:2.7)
+      {Miền trong};
+  \end{tikzpicture}
+  \end{center}
+
+  Trong hình, các điểm $M$ và $N$ nằm trong góc $xOy$.
+
+  \mtxhint{Phần tô màu minh họa một phần miền trong của góc. Miền trong không bị giới hạn bởi cung tròn minh họa.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Nhận biết}{Điểm không nằm trong góc}
+
+  Điểm nằm trên cạnh, tại đỉnh hoặc ở ngoài miền trong của góc không phải là điểm trong của góc.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat]
+      (0,0)--(0:3.3)
+      arc (0:65:3.3)--cycle;
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(0:3.8)
+      node[right] {$x$};
+
+    \draw[mtxmau,very thick,-{Stealth}]
+      (0,0)--(65:3.8)
+      node[above] {$y$};
+
+    \draw[mtxmau,thick]
+      (0:0.55) arc (0:65:0.55);
+
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[below left] {$O$};
+
+    \fill[mtxcam] (2.4,0) circle (2pt)
+      node[below] {$A$};
+
+    \fill[mtxcam] (65:2.4) circle (2pt)
+      node[above left] {$B$};
+
+    \fill[mtxdo] (2.9,-0.85) circle (2pt)
+      node[below] {$C$};
+
+    \fill[mtxdo] (105:2.5) circle (2pt)
+      node[left] {$D$};
+
+    \fill[mtxluc] (32:2.1) circle (2pt)
+      node[above right] {$M$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxprops}
+    \mtxprop{Điểm trong}{$M$}
+    \mtxprop{Trên hai cạnh}{$A$, $B$}
+    \mtxprop{Ngoài góc}{$C$, $D$}
+    \mtxprop{Đỉnh góc}{$O$}
+  \end{mtxprops}
+
+  \mtxhint{Các điểm $A,B,C,D,O$ đều không phải là điểm trong của góc $xOy$.}
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Các dạng toán thường gặp}
+
+\begin{mtxraster}[2]
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Gọi tên và đếm góc}
+
+  Cho ba tia phân biệt $Ox$, $Oy$, $Oz$ chung gốc $O$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick,-{Stealth}]
+      (0,0)--(0:3.2)
+      node[right] {$x$};
+
+    \draw[mtxmau,thick,-{Stealth}]
+      (0,0)--(45:3.2)
+      node[above right] {$y$};
+
+    \draw[mtxmau,thick,-{Stealth}]
+      (0,0)--(105:2.9)
+      node[above] {$z$};
+
+    \draw[mtxcam,thick]
+      (0:0.65) arc (0:45:0.65);
+
+    \draw[mtxluc,thick]
+      (45:1) arc (45:105:1);
+
+    \draw[mtxtim,thick]
+      (0:1.45) arc (0:105:1.45);
+
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[below] {$O$};
+  \end{tikzpicture}
+  \end{center}
+
+  Các góc tạo bởi ba tia đã cho là:
+
+  \begin{mtxfbox}
+    $\widehat{xOy},\quad
+      \widehat{xOz},\quad
+      \widehat{yOz}$
+  \end{mtxfbox}
+
+  Có tất cả $3$ góc phân biệt.
+
+  \mtxhint{Mỗi cặp hai tia phân biệt chung gốc tạo thành một góc.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Đếm góc có góc bẹt}
+
+  Cho bốn tia phân biệt $Ox$, $Oy$, $Oz$, $Ot$ như hình vẽ.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \draw[mtxmau,thick,-{Stealth}]
+      (0,0)--(2.2,0)
+      node[right] {$x$};
+
+    \draw[mtxmau,thick,-{Stealth}]
+      (0,0)--(-2.2,0)
+      node[left] {$t$};
+
+    \draw[mtxcam,thick,-{Stealth}]
+      (0,0)--(45:2.5)
+      node[above right] {$y$};
+
+    \draw[mtxluc,thick,-{Stealth}]
+      (0,0)--(120:2.5)
+      node[above] {$z$};
+
+    \draw[mtxmuted]
+      (0:0.6) arc (0:180:0.6);
+
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[below] {$O$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item Ghép $Ox$: $\widehat{xOy}$, $\widehat{xOz}$, $\widehat{xOt}$.
+    \item Ghép $Oy$: $\widehat{yOz}$, $\widehat{yOt}$.
+    \item Ghép $Oz$: $\widehat{zOt}$.
+  \end{mtxlist}
+
+  \begin{mtxfbox}
+    $\text{Có }3+2+1=6\text{ góc.}$
+  \end{mtxfbox}
+
+  Trong đó $\widehat{xOt}$ là góc bẹt.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 3}{Xác định đỉnh và cạnh}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \coordinate (A) at (0,0);
+    \coordinate (B) at (3.5,0);
+    \coordinate (C) at (1.6,2.2);
+
+    \fill[mtxmaunhat] (A)--(B)--(C)--cycle;
+    \draw[mtxmau,thick] (A)--(B)--(C)--cycle;
+
+    \foreach \p/\pos in {A/below left,B/below right,C/above}{
+      \fill[mtxaxis] (\p) circle (2pt)
+        node[\pos] {$\p$};
+    }
+
+    \pic[draw=mtxmau,angle radius=4mm]
+      {angle=B--A--C};
+
+    \pic[draw=mtxcam,angle radius=4mm]
+      {angle=C--B--A};
+
+    \pic[draw=mtxluc,angle radius=4mm]
+      {angle=A--C--B};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxbang}{3}
+    Góc & Đỉnh & Hai cạnh\\ \hline
+    $\widehat{BAC}$ & $A$ & $AB$, $AC$\\ \hline
+    $\widehat{ABC}$ & $B$ & $BA$, $BC$\\ \hline
+    $\widehat{ACB}$ & $C$ & $CA$, $CB$\\ \hline
+  \end{mtxbang}
+
+  \mtxhint{Các cạnh của góc là các tia tương ứng, không phải chỉ là các đoạn thẳng được vẽ trong tam giác.}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 4}{Vẽ điểm trong của góc}
+
+  Cho góc $AOB$. Vẽ điểm $M$ nằm trong góc $AOB$ và điểm $N$ không nằm trong góc đó.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmaunhat]
+      (0,0)--(0:3)
+      arc (0:60:3)--cycle;
+
+    \draw[mtxmau,thick,-{Stealth}]
+      (0,0)--(0:3.6);
+
+    \draw[mtxmau,thick,-{Stealth}]
+      (0,0)--(60:3.4);
+
+    \draw[mtxmau]
+      (0:0.55) arc (0:60:0.55);
+
+    \fill[mtxaxis] (0,0) circle (2pt)
+      node[below left] {$O$};
+
+    \fill[mtxaxis] (0:2.7) circle (2pt)
+      node[below] {$A$};
+
+    \fill[mtxaxis] (60:2.7) circle (2pt)
+      node[above left] {$B$};
+
+    \fill[mtxluc] (30:1.8) circle (2pt)
+      node[above right] {$M$};
+
+    \fill[mtxdo] (2,-0.7) circle (2pt)
+      node[below] {$N$};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item Vẽ hai tia $OA$ và $OB$ chung gốc.
+    \item Đánh dấu $M$ trong miền trong của góc.
+    \item Đánh dấu $N$ ở ngoài miền trong.
+  \end{mtxlist}
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Nhận biết góc}{Hai tia chung gốc tạo thành một góc; gốc chung là đỉnh, hai tia là hai cạnh.}
+  \mtxnoteitem{Góc bẹt}{Hai cạnh của góc bẹt là hai tia đối nhau.}
+  \mtxnoteitem{Đếm góc}{Mỗi cặp tia phân biệt chung gốc chỉ được tính một lần; $\widehat{xOy}$ và $\widehat{yOx}$ cùng chỉ một góc.}
+  \mtxnoteitem{Điểm trong}{Điểm thuộc cạnh hoặc trùng với đỉnh không phải là điểm trong của góc.}
+\end{mtxnote}
+
+\end{document}

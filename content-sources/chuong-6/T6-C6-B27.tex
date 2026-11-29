@@ -1,0 +1,432 @@
+% !TEX program = pdflatex
+% MyTeX-Tags: 6-C6B27, 6-C6
+% MyTeX-AutoTags: 6-C6B27, 6-C6
+\documentclass[10pt]{article}
+\usepackage{mytex}
+\mtxsetup{
+  thuonghieu={Khôi Nguyên Education},
+  thuonghieuphu={},
+  logo={},
+  nhan={},
+  chantrang={},
+  ghichu={Lưu hành nội bộ}
+}
+
+\begin{document}
+
+% Toán 6 – Kết nối tri thức với cuộc sống.
+% Phạm vi: Bài 27 – Hai bài toán về phân số.
+% Thiết kế một tờ ôn tập gồm hai trang A4.
+% Nội dung bám sát phạm vi kiến thức được cung cấp.
+% Chưa kiểm tra biên dịch trực tiếp với tệp mytex.sty.
+
+\mtxheader[chips={Tìm giá trị phân số, Tìm số ban đầu, Sơ đồ đoạn thẳng, Vận dụng}]
+{Toán 6 · Chương VI · Bài 27}
+{Hai bài toán về phân số}
+
+\mtxsection{Tìm giá trị phân số của một số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Tìm giá trị phân số}
+
+  Muốn tìm $\dfrac{m}{n}$ của một số $a$ cho trước, ta tính:
+
+  \begin{mtxfbox}
+    $b=a\cdot\dfrac{m}{n}$
+  \end{mtxfbox}
+
+  \mtxhint{$m,n\in\mathbb{N}$; $m,n\ne0$.}
+
+  \begin{mtxprops}
+    \mtxprop{$a$}{Số cho trước.}
+    \mtxprop{$\dfrac{m}{n}$}{Phân số đã biết.}
+    \mtxprop{$b$}{Giá trị phân số cần tìm.}
+  \end{mtxprops}
+
+  \mtxsubtitle{Các bước thực hiện}
+
+  \begin{mtxlist}
+    \item Xác định số cho trước.
+    \item Xác định phân số tương ứng.
+    \item Lấy số cho trước nhân với phân số.
+  \end{mtxlist}
+
+  \begin{mtxhl}
+    Ví dụ: Tìm $\dfrac{3}{5}$ của $40$.
+
+    $40\cdot\dfrac{3}{5}=24$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Minh họa}{Sơ đồ đoạn thẳng}
+
+  Tìm $\dfrac{3}{5}$ của $40$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,0) rectangle (3,0.75);
+    \fill[mtxmaunhat] (3,0) rectangle (5,0.75);
+
+    \draw[mtxaxis,thick] (0,0) rectangle (5,0.75);
+
+    \foreach \x in {1,2,3,4}{
+      \draw[mtxaxis] (\x,0)--(\x,0.75);
+    }
+
+    \foreach \x in {0.5,1.5,2.5,3.5,4.5}{
+      \node[mtxaxis] at (\x,0.375) {$8$};
+    }
+
+    \draw[mtxaxis,decorate,
+      decoration={brace,amplitude=4pt}]
+      (0,0.95)--(5,0.95)
+      node[midway,above=6pt] {$40$};
+
+    \draw[mtxmau,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (0,-0.15)--(3,-0.15)
+      node[midway,below=6pt] {$24$};
+
+    \draw[mtxmuted,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (3,-0.15)--(5,-0.15)
+      node[midway,below=6pt] {$16$};
+
+    \node[mtxmau] at (1.5,-1.15)
+      {$\dfrac{3}{5}$ của $40$};
+
+    \node[mtxaxis] at (4,-1.15)
+      {Còn lại};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item Chia $40$ thành $5$ phần bằng nhau.
+    \item Mỗi phần có giá trị $40:5=8$.
+    \item Lấy $3$ phần: $8\cdot3=24$.
+  \end{mtxlist}
+
+  \begin{mtxfbox}
+    $40\cdot\dfrac{3}{5}=24$
+  \end{mtxfbox}
+
+  \mtxem{Ghi nhớ:} Biết số ban đầu, tìm giá trị một phần của số đó thì thực hiện phép nhân.
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Các dạng toán tìm giá trị phân số}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Tính phần đã sử dụng}
+
+  Một cửa hàng có $120$ kg cam. Buổi sáng bán được $\dfrac{3}{8}$ số cam.
+
+  Hỏi cửa hàng đã bán bao nhiêu ki-lô-gam cam?
+
+  \mtxsubtitle{Phân tích}
+
+  \begin{mtxprops}
+    \mtxprop{Ban đầu}{$120$ kg.}
+    \mtxprop{Đã bán}{$\dfrac{3}{8}$ số cam.}
+    \mtxprop{Cần tìm}{Số cam đã bán.}
+  \end{mtxprops}
+
+  \mtxsubtitle{Bài giải}
+
+  Số cam cửa hàng đã bán là:
+
+  \begin{mtxfbox}
+    $120\cdot\dfrac{3}{8}=45\text{ (kg)}$
+  \end{mtxfbox}
+
+  Đáp số: $45$ kg cam.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Tính phần còn lại}
+
+  Một bạn có $200\,000$ đồng, đã tiêu hết $\dfrac{2}{5}$ số tiền.
+
+  Hỏi bạn đó còn lại bao nhiêu tiền?
+
+  \mtxsubtitle{Cách 1. Tìm số tiền đã tiêu}
+
+  Số tiền đã tiêu là:
+
+  \[
+    200\,000\cdot\dfrac{2}{5}=80\,000
+  \]
+
+  Số tiền còn lại là:
+
+  \[
+    200\,000-80\,000=120\,000.
+  \]
+
+  \mtxsubtitle{Cách 2. Tìm phân số còn lại}
+
+  Phân số chỉ số tiền còn lại là:
+
+  \[
+    1-\dfrac{2}{5}=\dfrac{3}{5}.
+  \]
+
+  Số tiền còn lại là:
+
+  \begin{mtxfbox}
+    $200\,000\cdot\dfrac{3}{5}=120\,000$
+  \end{mtxfbox}
+
+  Đáp số: $120\,000$ đồng.
+\end{mtxcard}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Phần còn lại}{Nếu đã sử dụng $\dfrac{m}{n}$ của một số thì phần còn lại chiếm $1-\dfrac{m}{n}$ của số đó, với $0<m\le n$.}
+  \mtxnoteitem{Hỗn số dương}{Nếu phân số được cho dưới dạng hỗn số dương, hãy đổi về phân số trước khi tính.}
+\end{mtxnote}
+
+\newpage
+
+\mtxsection{Tìm một số biết giá trị phân số của nó}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Quy tắc}{Tìm số ban đầu}
+
+  Muốn tìm một số biết $\dfrac{m}{n}$ của số đó bằng $b$, ta tính:
+
+  \begin{mtxfbox}
+    $a=b:\dfrac{m}{n}$
+  \end{mtxfbox}
+
+  \mtxhint{$m,n\in\mathbb{N}$; $m,n\ne0$.}
+
+  \mtxsubtitle{Đổi phép chia thành phép nhân}
+
+  \begin{mtxfbox}
+    $a=b\cdot\dfrac{n}{m}$
+  \end{mtxfbox}
+
+  \begin{mtxprops}
+    \mtxprop{$b$}{Giá trị phân số đã biết.}
+    \mtxprop{$\dfrac{m}{n}$}{Phân số tương ứng.}
+    \mtxprop{$a$}{Số ban đầu cần tìm.}
+  \end{mtxprops}
+
+  \begin{mtxhl}
+    Ví dụ: Tìm một số biết $\dfrac{3}{4}$ của số đó bằng $18$.
+
+    $18:\dfrac{3}{4}=18\cdot\dfrac{4}{3}=24$.
+  \end{mtxhl}
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Minh họa}{Sơ đồ đoạn thẳng}
+
+  Tìm một số biết $\dfrac{3}{4}$ của số đó bằng $18$.
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \fill[mtxmau] (0,0) rectangle (3.6,0.75);
+    \fill[mtxmaunhat] (3.6,0) rectangle (4.8,0.75);
+
+    \draw[mtxaxis,thick] (0,0) rectangle (4.8,0.75);
+
+    \foreach \x in {1.2,2.4,3.6}{
+      \draw[mtxaxis] (\x,0)--(\x,0.75);
+    }
+
+    \foreach \x in {0.6,1.8,3,4.2}{
+      \node[mtxaxis] at (\x,0.375) {$6$};
+    }
+
+    \draw[mtxmau,decorate,
+      decoration={brace,amplitude=4pt}]
+      (0,0.95)--(3.6,0.95)
+      node[midway,above=6pt] {$18$};
+
+    \draw[mtxaxis,decorate,
+      decoration={brace,mirror,amplitude=4pt}]
+      (0,-0.15)--(4.8,-0.15)
+      node[midway,below=6pt] {$?$};
+
+    \node[mtxaxis] at (2.4,-1)
+      {Số ban đầu};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxlist}
+    \item $3$ phần có giá trị bằng $18$.
+    \item Một phần có giá trị $18:3=6$.
+    \item Cả $4$ phần có giá trị $6\cdot4=24$.
+  \end{mtxlist}
+
+  \begin{mtxfbox}
+    $18:\dfrac{3}{4}=24$
+  \end{mtxfbox}
+
+  \mtxem{Ghi nhớ:} Biết giá trị một phần, tìm số ban đầu thì thực hiện phép chia cho phân số tương ứng.
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Các dạng toán tìm số ban đầu}
+
+\begin{mtxraster}
+\begin{mtxcard}
+  \mtxhead{Dạng 1}{Biết giá trị một phần}
+
+  Một lớp có $18$ học sinh nữ, chiếm $\dfrac{3}{7}$ số học sinh cả lớp.
+
+  Hỏi lớp đó có bao nhiêu học sinh?
+
+  \mtxsubtitle{Phân tích}
+
+  \begin{mtxprops}
+    \mtxprop{Đã biết}{$18$ học sinh nữ.}
+    \mtxprop{Tương ứng}{$\dfrac{3}{7}$ số học sinh.}
+    \mtxprop{Cần tìm}{Số học sinh cả lớp.}
+  \end{mtxprops}
+
+  \mtxsubtitle{Bài giải}
+
+  Số học sinh của lớp là:
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      18:\dfrac{3}{7}
+      &=18\cdot\dfrac{7}{3}\\
+      &=42.
+    \end{aligned}$
+  \end{mtxfbox}
+
+  Đáp số: $42$ học sinh.
+\end{mtxcard}
+
+\begin{mtxcard}
+  \mtxhead{Dạng 2}{Biết giá trị phần còn lại}
+
+  Một người đã đi được $\dfrac{5}{8}$ quãng đường và còn phải đi $12$ km.
+
+  Hỏi cả quãng đường dài bao nhiêu ki-lô-mét?
+
+  \mtxsubtitle{Bước 1. Tìm phân số còn lại}
+
+  Phần quãng đường chưa đi chiếm:
+
+  \begin{mtxfbox}
+    $1-\dfrac{5}{8}=\dfrac{3}{8}$
+  \end{mtxfbox}
+
+  \mtxsubtitle{Bước 2. Tìm cả quãng đường}
+
+  Độ dài cả quãng đường là:
+
+  \begin{mtxfbox}
+    $\begin{aligned}
+      12:\dfrac{3}{8}
+      &=12\cdot\dfrac{8}{3}\\
+      &=32\text{ (km)}.
+    \end{aligned}$
+  \end{mtxfbox}
+
+  Đáp số: $32$ km.
+\end{mtxcard}
+\end{mtxraster}
+
+\mtxsection{Phân biệt hai bài toán về phân số}
+
+\begin{mtxcard}
+  \mtxhead{Tổng hợp}{Nhận dạng và lựa chọn phép tính}
+
+  \begin{center}
+  \begin{tikzpicture}[font=\footnotesize]
+    \node[draw=mtxmau,fill=mtxmaunhat,
+      rounded corners=3pt,
+      minimum width=2.5cm,
+      minimum height=1.05cm,
+      align=center] (A) at (0,0)
+      {Số ban đầu\\$a$};
+
+    \node[draw=mtxcam,fill=mtxcamnhat,
+      rounded corners=3pt,
+      minimum width=2.5cm,
+      minimum height=1.05cm,
+      align=center] (B) at (7,0)
+      {Giá trị phân số\\$b$};
+
+    \draw[-{Stealth},mtxmau,very thick]
+      ($(A.east)+(0,0.2)$)
+      -- ($(B.west)+(0,0.2)$)
+      node[midway,above=3pt]
+      {$\times\dfrac{m}{n}$};
+
+    \draw[-{Stealth},mtxcam,very thick]
+      ($(B.west)+(0,-0.2)$)
+      -- ($(A.east)+(0,-0.2)$)
+      node[midway,below=3pt]
+      {$:\dfrac{m}{n}$};
+
+    \node[mtxaxis] at (3.5,1.15)
+      {Tìm giá trị phân số};
+
+    \node[mtxaxis] at (3.5,-1.15)
+      {Tìm số ban đầu};
+  \end{tikzpicture}
+  \end{center}
+
+  \begin{mtxraster}[2]
+    \begin{mtxlbox}{Biết số ban đầu}
+      $b=a\cdot\dfrac{m}{n}$
+    \end{mtxlbox}
+    \begin{mtxlbox}{Biết giá trị phân số}
+      $a=b:\dfrac{m}{n}$
+    \end{mtxlbox}
+  \end{mtxraster}
+
+  \begin{mtxcaptions}
+    \tcbitem Tìm một phần: dùng phép nhân.
+    \tcbitem Tìm số ban đầu: dùng phép chia.
+  \end{mtxcaptions}
+\end{mtxcard}
+
+\mtxsection{Ghi nhớ nhanh}
+
+\begin{mtxraster}[3]
+\begin{mtxtip}[$\times$]{Biết toàn bộ}
+
+  \begin{mtxgray}
+    $a\cdot\dfrac{m}{n}$
+  \end{mtxgray}
+
+  Biết số ban đầu, tìm giá trị phân số của số đó.
+\end{mtxtip}
+
+\begin{mtxtip}[$:$]{Biết một phần}
+
+  \begin{mtxgray}
+    $b:\dfrac{m}{n}$
+  \end{mtxgray}
+
+  Biết giá trị phân số, tìm lại số ban đầu.
+\end{mtxtip}
+
+\begin{mtxtip}[!]{Tìm phần còn lại}
+
+  \begin{mtxgray}
+    $1-\dfrac{m}{n}$
+  \end{mtxgray}
+
+  Tìm đúng phân số chỉ phần còn lại trước khi nhân hoặc chia.
+\end{mtxtip}
+\end{mtxraster}
+
+\begin{mtxnote}
+  \mtxnoteitem{Tránh nhầm}{Không lựa chọn phép tính chỉ dựa vào từ “của”. Cần xác định đề bài cho số ban đầu hay cho giá trị phân số.}
+  \mtxnoteitem{Kiểm tra}{Xác định đúng đại lượng tương ứng với phân số, rút gọn kết quả và ghi đầy đủ đơn vị.}
+\end{mtxnote}
+
+\end{document}
