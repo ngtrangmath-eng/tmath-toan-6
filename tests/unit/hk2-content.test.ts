@@ -26,7 +26,7 @@ describe('Học liệu Học kì II', () => {
   it('học sinh chưa đăng nhập mở được đủ Bài 23–37 ở đúng chương Học kì II', async () => {
     const api = new LocalApi(memoryStore());
     const curriculum = await api.getCurriculum();
-    expect(curriculum.semesters.find((s) => s.id === 'hk2')?.chapterIds).toEqual(chapters.map((c) => c.id));
+    expect(curriculum.semesters.find((s) => s.id === 'hk2')?.chapterIds).toEqual(expect.arrayContaining(chapters.map((c) => c.id)));
     expect(lessons).toHaveLength(15);
     for (const chapter of chapters) {
       const chapterNumber = chapter.id.slice(-1);

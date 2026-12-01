@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "curriculum",
- "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedAt": "2026-12-01T15:43:06+07:00",
  "updatedBy": "tmath-admin",
  "data": {
   "subject": "toan",
@@ -25,7 +25,8 @@
     "chapterIds": [
      "chuong-6",
      "chuong-7",
-     "chuong-8"
+     "chuong-8",
+     "chuong-9"
     ]
    }
   ],
@@ -150,6 +151,15 @@
      "t6-c8-b36",
      "t6-c8-b37"
     ]
+   },
+   {
+    "id": "chuong-9",
+    "number": 9,
+    "roman": "IX",
+    "short": "Chương IX",
+    "title": "Dữ liệu và xác suất thực nghiệm",
+    "semesterId": "hk2",
+    "lessonIds": []
    }
   ],
   "lessons": [

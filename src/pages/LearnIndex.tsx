@@ -8,11 +8,13 @@ import { PageHero } from '../components/PageHero';
 import { ShapeLabCard, SHAPELAB_CHAPTER, SHAPELAB_SEARCH } from '../components/ShapeLabCard';
 import { SymmetryLabCard, SYMMETRYLAB_CHAPTER, SYMMETRYLAB_SEARCH } from '../components/SymmetryLabCard';
 import { IntegerStudioCard, INTEGER_STUDIO_CHAPTER, INTEGER_STUDIO_SEARCH } from '../components/IntegerStudioCard';
+import { DataProbabilityLabCard, DATA_LAB_CHAPTER, DATA_LAB_SEARCH } from '../components/DataProbabilityLabCard';
 
 const chapterLabs = [
   { chapterId: INTEGER_STUDIO_CHAPTER, search: INTEGER_STUDIO_SEARCH, Card: IntegerStudioCard },
   { chapterId: SHAPELAB_CHAPTER, search: SHAPELAB_SEARCH, Card: ShapeLabCard },
   { chapterId: SYMMETRYLAB_CHAPTER, search: SYMMETRYLAB_SEARCH, Card: SymmetryLabCard },
+  { chapterId: DATA_LAB_CHAPTER, search: DATA_LAB_SEARCH, Card: DataProbabilityLabCard },
 ];
 
 export const STATUS_LABEL: Record<LessonProgress['status'], { t: string; cls: string }> = {
