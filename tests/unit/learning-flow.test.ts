@@ -48,6 +48,39 @@ async function search(value: string) {
 }
 
 describe('Tìm bài và tiếp tục học', () => {
+  it('đặt Drawing Lab ở Chương VIII, giữ bài học và tìm được bằng từ khóa không dấu', async () => {
+    const geometry = { ...lesson('b32', 'Điểm và đường thẳng', 32), chapterId: 'chuong-8' };
+    api.getCurriculum.mockResolvedValue({
+      ...cur,
+      semesters: [cur.semesters[0], { ...cur.semesters[1], chapterIds: ['chuong-8'] }],
+      chapters: [...cur.chapters, { id: 'chuong-8', short: 'VIII', title: 'Những hình hình học cơ bản', semesterId: 'hk2', lessonIds: ['b32'] }],
+      lessons: [...cur.lessons, geometry],
+    });
+    await mountLearn();
+    expect(host.querySelector('#chuong-8 .chapter-lab a')?.getAttribute('href')).toMatch(/\/xuong-hinh-hoc\/$/);
+    expect(host.querySelector('#chuong-8 .lesson-list')?.textContent).toContain('Điểm và đường thẳng');
+    expect(host.querySelector('#c1 .chapter-lab')).toBeNull();
+    await search('xuong ve va do dac');
+    expect(host.querySelector('#chuong-8 .chapter-lab')?.textContent).toContain('12 trạm');
+    expect(host.querySelector('[role="status"]')?.textContent).toContain('1 hoạt động thực hành');
+    expect(host.textContent).not.toContain('Chưa tìm thấy bài học');
+  });
+
+  it('mở xưởng phân số ở Chương VI và tìm được bằng từ khóa không dấu', async () => {
+    api.getCurriculum.mockResolvedValue({
+      ...cur,
+      semesters: [cur.semesters[0], { ...cur.semesters[1], chapterIds: ['chuong-6'] }],
+      chapters: [...cur.chapters, { id: 'chuong-6', short: 'Chương VI', title: 'Phân số', semesterId: 'hk2', lessonIds: [] }],
+    });
+    await mountLearn();
+    expect(host.querySelector('#chuong-6 .chapter-lab a')?.getAttribute('href')).toMatch(/\/xuong-phan-so\/$/);
+    expect(host.querySelector('#chuong-6')?.textContent).toContain('15 trạm');
+    await search('xuong thuc nghiem phan so');
+    expect(host.querySelector('#chuong-6 .chapter-lab')).not.toBeNull();
+    expect(host.querySelector('[role="status"]')?.textContent).toContain('1 hoạt động thực hành');
+    expect(host.textContent).not.toContain('Chưa tìm thấy bài học');
+  });
+
   it('hiện phòng Dữ liệu và Xác suất ở Chương IX dù chưa có bài lí thuyết riêng', async () => {
     api.getCurriculum.mockResolvedValue({
       ...cur,

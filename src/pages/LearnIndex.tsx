@@ -9,11 +9,15 @@ import { ShapeLabCard, SHAPELAB_CHAPTER, SHAPELAB_SEARCH } from '../components/S
 import { SymmetryLabCard, SYMMETRYLAB_CHAPTER, SYMMETRYLAB_SEARCH } from '../components/SymmetryLabCard';
 import { IntegerStudioCard, INTEGER_STUDIO_CHAPTER, INTEGER_STUDIO_SEARCH } from '../components/IntegerStudioCard';
 import { DataProbabilityLabCard, DATA_LAB_CHAPTER, DATA_LAB_SEARCH } from '../components/DataProbabilityLabCard';
+import { GeometryDrawingLabCard, GEOMETRY_DRAWING_LAB_CHAPTER, GEOMETRY_DRAWING_LAB_SEARCH } from '../components/GeometryDrawingLabCard';
+import { FractionLabCard, FRACTION_LAB_CHAPTER, FRACTION_LAB_SEARCH } from '../components/FractionLabCard';
 
 const chapterLabs = [
   { chapterId: INTEGER_STUDIO_CHAPTER, search: INTEGER_STUDIO_SEARCH, Card: IntegerStudioCard },
   { chapterId: SHAPELAB_CHAPTER, search: SHAPELAB_SEARCH, Card: ShapeLabCard },
   { chapterId: SYMMETRYLAB_CHAPTER, search: SYMMETRYLAB_SEARCH, Card: SymmetryLabCard },
+  { chapterId: FRACTION_LAB_CHAPTER, search: FRACTION_LAB_SEARCH, Card: FractionLabCard },
+  { chapterId: GEOMETRY_DRAWING_LAB_CHAPTER, search: GEOMETRY_DRAWING_LAB_SEARCH, Card: GeometryDrawingLabCard },
   { chapterId: DATA_LAB_CHAPTER, search: DATA_LAB_SEARCH, Card: DataProbabilityLabCard },
 ];
 
