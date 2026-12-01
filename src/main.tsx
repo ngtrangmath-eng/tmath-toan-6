@@ -15,6 +15,7 @@ import './styles/robot-t.css';
 import './styles/quick.css';
 import './styles/games.css';
 import './styles/theme-pink.css';
+import './styles/studio.css';
 import { applyMotionPreference } from './lib/motion';
 import { App } from './App';
 

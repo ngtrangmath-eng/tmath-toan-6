@@ -88,6 +88,7 @@ export function LearnIndex() {
           </select>
         </div>}
         </div>
+        <Link className="btn btn-secondary" to="/studio">Khám phá TMath Studio</Link>
       </PageHero>
       {user && continuing && <div className="panel learn-continue">
         <div><h2>Tiếp tục bài đang học</h2><p>{cur.lessons.find((l) => l.id === continuing.lessonId)?.title}</p></div>

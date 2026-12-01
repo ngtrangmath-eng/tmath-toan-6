@@ -14,6 +14,8 @@ function Svg({ size = 22, title, children, ...rest }: P & { children: React.Reac
 }
 const soft = { fill: 'currentColor', fillOpacity: 0.14, stroke: 'none' } as const;
 
+export const IconFlask = (p: P) => <Svg {...p}><path {...soft} d="M9 3h6v6l5.2 8.7A2.2 2.2 0 0 1 18.3 21H5.7a2.2 2.2 0 0 1-1.9-3.3L9 9z" /><path d="M8 3h8M9 3v6l-5.2 8.7A2.2 2.2 0 0 0 5.7 21h12.6a2.2 2.2 0 0 0 1.9-3.3L15 9V3M6.5 14h11" /><circle cx="10" cy="17" r=".7" fill="currentColor" /><circle cx="14" cy="18" r=".7" fill="currentColor" /></Svg>;
+
 export const IconBook = (p: P) => <Svg {...p}><path {...soft} d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z" /><path d="M4 19.5v-14A2.5 2.5 0 0 1 6.5 3H20v18H6.5a2.5 2.5 0 0 1 0-5H20" /><path d="M9 7.5h7M9 11h5" /></Svg>;
 export const IconPencil = (p: P) => <Svg {...p}><path {...soft} d="M15 5l4 4L8 20H4v-4z" /><path d="M4 20h4L19.5 8.5a2.8 2.8 0 0 0-4-4L4 16z" /><path d="M14 6l4 4" /></Svg>;
 export const IconClipboard = (p: P) => <Svg {...p}><rect {...soft} x="5" y="4" width="14" height="17" rx="2.5" /><rect x="5" y="4" width="14" height="17" rx="2.5" /><path d="M9 4.5V3.5h6v1" /><path d="M9 12.5l2 2 4-4.5" /></Svg>;

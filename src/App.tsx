@@ -4,6 +4,7 @@ import { RequireAuth, RequireStaff } from './components/States';
 import { TutorProvider } from './components/Tutor';
 import { AuthProvider, ToastProvider } from './lib/hooks';
 import { Home } from './pages/Home';
+import { Studio } from './pages/Studio';
 import { About } from './pages/About';
 import { LearnIndex } from './pages/LearnIndex';
 import { LessonPage } from './pages/Lesson';
@@ -51,6 +52,7 @@ export function App() {
                 <Route path="hoc-thu/kiem-tra" element={<TrialQuizPage />} />
                 <Route path="demo" element={<Navigate to="/hoc-thu" replace />} />
                 <Route path="tu-hoc" element={<LearnIndex />} />
+                <Route path="studio" element={<Studio />} />
                 <Route path="tu-hoc/:lessonId" element={<LessonPage />} />
                 <Route path="luyen-tap" element={<PracticeIndex />} />
                 <Route path="luyen-tap/lam" element={<PracticeSession />} />

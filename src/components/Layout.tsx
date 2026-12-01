@@ -5,11 +5,12 @@ import { ROLE_LABELS } from '../domain/types';
 import { isStaff, useAuth } from '../lib/hooks';
 import { TutorLauncher } from './Tutor';
 import { Logo } from './Illustrations';
-import { IconBook, IconCheckSquare, IconGamepad, IconHome, IconLogin, IconPencil, IconUser } from './Icons';
+import { IconBook, IconCheckSquare, IconFlask, IconGamepad, IconHome, IconLogin, IconPencil, IconUser } from './Icons';
 import { SyncBadge } from './SyncBadge';
 
 const TABS = [
   { to: '/', label: 'Trang chủ', end: true, icon: IconHome },
+  { to: '/studio', label: 'TMath Studio', icon: IconFlask },
   { to: '/tu-hoc', label: 'Tự học', icon: IconBook },
   { to: '/luyen-tap', label: 'Luyện tập', icon: IconPencil },
   { to: '/kiem-tra', label: 'Kiểm tra', icon: IconCheckSquare },
@@ -54,7 +55,7 @@ export function Layout() {
           <SyncBadge />
           <nav id="menu-chinh" className={`main-nav${open ? ' open' : ''}`} aria-label="Menu chính">
             {TABS.map((t) => (
-              <NavLink key={t.to} to={t.to} end={t.end}><t.icon size={19} />{t.label}</NavLink>
+              <NavLink key={t.to} to={t.to} end={t.end} className={t.to === '/studio' ? 'nav-studio' : undefined}><t.icon size={19} />{t.label}</NavLink>
             ))}
             {user ? (
               <div className="account" ref={acctRef}>
@@ -91,6 +92,7 @@ export function Layout() {
             </div>
           </div>
           <nav className="footer-links" aria-label="Liên kết chân trang">
+            <Link to="/studio">TMath Studio</Link>
             <Link to="/hoc-thu">Học thử miễn phí</Link>
             <Link to="/dang-ky?co-ma-lop=1">Tham gia bằng mã lớp</Link>
             <Link to="/gioi-thieu">Giới thiệu</Link>
