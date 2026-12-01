@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TMath Smart Market – Chương VII (Nâng cấp)</title>
+  <!-- Tailwind CSS 3.4.17 compiled locally from this application and its theme. -->
+  <link rel="stylesheet" href="./tailwind.css" />
+  <!-- Google Fonts: Be Vietnam Pro & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+
+  
+
+  <style>
+    /* Custom scrollbar & smooth animations */
+    * { box-sizing: border-box; }
+    body {
+      background: linear-gradient(180deg, #eef7f6 0%, #e4f0f2 100%);
+      color: #133147;
+      min-height: 100vh;
+    }
+
+    /* Interactive Direct-Manipulation Tokens & Drop Zones */
+    .interactive-card {
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .interactive-card:active {
+      transform: scale(0.95);
+    }
+    .drop-zone {
+      transition: all 0.2s ease;
+    }
+    .drop-zone.drag-over {
+      border-color: #45d6ba !important;
+      background-color: rgba(69, 214, 186, 0.22) !important;
+      transform: scale(1.02);
+      box-shadow: 0 0 0 4px rgba(69, 214, 186, 0.3);
+    }
+    .fruit-token {
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .fruit-token:hover {
+      transform: scale(1.16) rotate(-4deg);
+      filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
+    }
+    .fruit-token:active {
+      cursor: grabbing;
+      transform: scale(0.94);
+    }
+
+    /* Glass & Liquid Animations */
+    .glass-cup {
+      position: relative;
+      border: 3px solid rgba(206, 240, 250, 0.85);
+      border-top: 0;
+      border-radius: 0 0 18px 18px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.14));
+      overflow: hidden;
+      box-shadow: inset 0 -6px 14px rgba(0,0,0,0.22), 0 8px 20px rgba(0,0,0,0.18);
+    }
+    .glass-cup::after {
+      content: '';
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      width: 6px;
+      bottom: 14px;
+      border-radius: 99px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.45), rgba(255,255,255,0.04));
+      pointer-events: none;
+    }
+    .liquid-fill {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      transition: height 0.38s cubic-bezier(0.22, 1, 0.36, 1), bottom 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .liquid-water { background: linear-gradient(180deg, #7ee8fa 0%, #2b9ec2 100%); }
+    .liquid-orange { background: linear-gradient(180deg, #ffd166 0%, #f77f00 100%); }
+    .liquid-apple { background: linear-gradient(180deg, #b5e48c 0%, #52b788 100%); }
+
+    @keyframes popIn {
+      0% { transform: scale(0.75); opacity: 0; }
+      70% { transform: scale(1.06); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-pop { animation: popIn 0.28s ease-out both; }
+
+    @keyframes floatDrop {
+      0% { transform: translateY(-10px); opacity: 0; }
+      40% { opacity: 1; }
+      100% { transform: translateY(4px); opacity: 0.95; }
+    }
+    .animate-drop { animation: floatDrop 0.45s ease-out; }
+
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px); }
+      40% { transform: translateX(6px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+    .animate-shake { animation: gentleShake 0.38s ease-in-out; }
+
+    /* Thermal Receipt jagged edge */
+    .receipt-paper {
+      background: #fffdf5;
+      color: #1a3748;
+      position: relative;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+    }
+
+    /* Confetti canvas */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 90;
+    }
+
+    /* Real Photo Cards & Frost Effect */
+    .real-photo-wrap {
+      position: relative;
+      overflow: hidden;
+      background: #0f2942;
+    }
+    .real-photo-wrap img {
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .real-photo-wrap:hover img {
+      transform: scale(1.06);
+    }
+    .frost-overlay {
+      background: radial-gradient(circle at center, rgba(186, 230, 253, 0.12) 0%, rgba(56, 189, 248, 0.45) 100%);
+      backdrop-filter: blur(1.5px);
+    }
+
+    /* Print Styling for Certificate */
+    @media print {
+      header, #top-dashboard, #lessons-bar, #stations-nav, footer, .no-print, #confetti-canvas {
+        display: none !important;
+      }
+      body {
+        background: white !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      main {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      #certificate-card {
+        box-shadow: none !important;
+        border: 8px double #0f766e !important;
+        margin: 0 !important;
+      }
+    }
+    .tmath-return-nav{max-width:1200px;margin:auto;padding:12px 20px}.tmath-return-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;color:#164d70;font-weight:700}
+  </style>
+</head>
+<body class="antialiased selection:bg-mint-400 selection:text-ocean-950">
+  <nav class="tmath-return-nav no-print" aria-label="Quay về TMath"><a href="../#/tu-hoc?chuong=chuong-7">TMath · Chương VII: Số thập phân</a></nav>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Header with Real Supermarket Background -->
+  <header class="relative overflow-hidden bg-ocean-950 text-white shadow-lg border-b border-white/10">
+    <img src="https://loremflickr.com/1400/420/supermarket,grocery,aisle?lock=700"
+      alt="Không gian siêu thị thông minh"
+      onerror="this.style.display='none'"
+      class="absolute inset-0 w-full h-full object-cover opacity-30 scale-105 pointer-events-none" />
+    <div class="absolute inset-0 bg-gradient-to-r from-ocean-950/95 via-ocean-900/85 to-ocean-800/80 pointer-events-none"></div>
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-7 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-mint-400/15 border border-mint-400/30 text-mint-400 text-xs font-extrabold tracking-widest uppercase mb-2">
+          <span>🧪</span> TMATH STUDIO • LAB 07
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-white">
+          Siêu thị thông minh – <span class="text-mint-400">Smart Market</span>
+        </h1>
+        <p class="text-sky-200/90 text-sm sm:text-base mt-1 font-medium">
+          Toán 6 · Chương VII. Số thập phân · Kết nối tri thức
+        </p>
+        <p class="text-sky-300/75 text-xs sm:text-sm mt-0.5">
+          GV Nguyễn Thị Huyền Trang · THCS Tân An Hội
+        </p>
+      </div>
+
+      <!-- Quick Action Toolbar -->
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button id="btn-sound" onclick="toggleSound()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-semibold border border-white/15 backdrop-blur-sm transition active:scale-95" title="Bật/tắt âm thanh">
+          <span id="sound-icon">🔊</span>
+          <span class="hidden sm:inline" id="sound-label">Âm thanh: Bật</span>
+        </button>
+        <button onclick="openNotebook()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 text-amber-200 text-sm font-semibold border border-amber-300/30 backdrop-blur-sm transition active:scale-95">
+          <span>📘</span>
+          <span>Sổ tay (<span id="notebook-count">0</span>)</span>
+        </button>
+        <button onclick="openResetModal()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 text-rose-200 text-sm font-semibold border border-rose-400/30 backdrop-blur-sm transition active:scale-95">
+          <span>↺</span>
+          <span class="hidden sm:inline">Làm lại từ đầu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="max-w-6xl mx-auto px-3 sm:px-6 py-5 sm:py-7 space-y-5">
+
+    <!-- Progress Dashboard -->
+    <section id="top-dashboard" class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-teal-900/10">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-teal-50 text-teal-700 font-bold text-lg">🛒</span>
+          <div>
+            <strong id="progress-text" class="text-ocean-900 text-sm sm:text-base font-extrabold block">Hoàn thành 0/13 trạm</strong>
+            <span class="text-xs text-slate-500">Tự do chọn bài học. Hoàn thành từng trạm để mở khóa trạm kế tiếp trong bài.</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="progress-percent" class="text-sm font-extrabold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">0%</span>
+          <button id="btn-cert-shortcut" onclick="showCertificate()" class="hidden px-3 py-1 rounded-full bg-amber-100 hover:bg-amber-200 text-amber-800 text-xs font-bold transition">
+            🏆 Xem chứng nhận
+          </button>
+        </div>
+      </div>
+      <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden p-0.5 border border-slate-200/70">
+        <div id="progress-fill" class="h-full rounded-full bg-gradient-to-r from-teal-500 via-emerald-400 to-cyan-400 transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </section>
+
+    <!-- 4 Lesson Cards -->
+    <section id="lessons-bar" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></section>
+
+    <!-- Station Pills Navigation -->
+    <nav id="stations-nav" class="flex flex-wrap items-center gap-2"></nav>
+
+    <!-- Active Station / Certificate Root -->
+    <div id="root"></div>
+
+  </main>
+
+  <footer class="text-center py-6 px-4 text-slate-500 text-xs sm:text-sm">
+    <p class="font-medium">TMATH • Trải nghiệm trước – Kiến tạo kiến thức sau • Tiến độ được tự động lưu trên thiết bị</p>
+  </footer>
+
+  <!-- Modal: Sổ tay kiến thức -->
+  <div id="notebook-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ocean-950/65 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden animate-pop">
+      <div class="bg-ocean-900 text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <span class="text-2xl">📘</span>
+          <div>
+            <h3 class="font-extrabold text-lg">Sổ tay Kiến thức Chương VII</h3>
+            <p class="text-xs text-sky-200">Các quy tắc toán học em đã tự khám phá</p>
+          </div>
+        </div>
+        <button onclick="closeModal('notebook-modal')" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold transition">✕</button>
+      </div>
+      <div id="notebook-body" class="p-5 overflow-y-auto space-y-3 flex-1 bg-slate-50"></div>
+      <div class="px-6 py-3.5 bg-white border-t border-slate-100 flex justify-end">
+        <button onclick="closeModal('notebook-modal')" class="px-5 py-2.5 rounded-xl bg-ocean-900 hover:bg-ocean-800 text-white text-sm font-bold transition">Đóng sổ tay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Xác nhận làm lại từ đầu (thay thế confirm()) -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ocean-950/65 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 animate-pop text-center">
+      <div class="w-14 h-14 mx-auto rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center text-3xl mb-4">⚠️</div>
+      <h3 class="text-xl font-extrabold text-ocean-900">Bắt đầu lại hành trình?</h3>
+      <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+        Toàn bộ tiến độ các trạm đã hoàn thành và ghi chú trong Sổ tay kiến thức trên thiết bị này sẽ được đặt lại từ đầu.
+      </p>
+      <div class="mt-6 flex items-center justify-center gap-3">
+        <button onclick="closeModal('reset-modal')" class="flex-1 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">
+          Hủy bỏ
+        </button>
+        <button onclick="confirmResetAll()" class="flex-1 px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm shadow-md shadow-rose-600/20 transition">
+          Xóa & Làm lại
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Xem ảnh thực tế phóng to (Lightbox) -->
+  <div id="photo-modal" onclick="if(event.target===this) closeModal('photo-modal')" class="fixed inset-0 z-50 hidden items-center justify-center bg-ocean-950/85 backdrop-blur-sm p-4">
+    <div class="bg-ocean-900 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-white/15 animate-pop">
+      <div class="relative">
+        <img id="photo-modal-img" src="" alt="Hình ảnh thực tế" class="w-full max-h-[65vh] object-cover bg-ocean-950" />
+        <button onclick="closeModal('photo-modal')" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-ocean-950/75 hover:bg-ocean-950 text-white font-bold flex items-center justify-center border border-white/20 transition">✕</button>
+      </div>
+      <div class="px-5 py-4 flex items-center justify-between gap-3 bg-ocean-900 text-white">
+        <p id="photo-modal-caption" class="text-sm font-semibold text-sky-100"></p>
+        <span class="text-xs text-mint-400 font-bold shrink-0">📸 Ảnh thực tế</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       1. DỮ LIỆU CHƯƠNG TRÌNH (13 TRẠM - 4 BÀI HỌC - TOÁN 6 CHƯƠNG VII KNTT)
+       ========================================================================= */
+    const STATIONS = [
+      {
+        b: 28,
+        t: "Cân táo cho gian hàng",
+        e: "🍎",
+        photo: "https://loremflickr.com/800/500/red,apples,market?lock=701",
+        photoCaption: "Gian hàng táo đỏ tươi tại siêu thị",
+        story: "Lan đặt mua 1,25 kg táo. Em hãy đặt quả cân 1 kg và các quả cân 0,1 kg, 0,01 kg lên cân để cân đúng đơn hàng.",
+        mode: "scale",
+        controls: [
+          { label: "Quả cân 1 kg", min: 0, max: 3, start: 0, goal: 1, step: 1, unit: "quả" },
+          { label: "Quả cân 0,1 kg", min: 0, max: 9, start: 0, goal: 2, step: 1, unit: "quả" },
+          { label: "Quả cân 0,01 kg", min: 0, max: 9, start: 0, goal: 5, step: 1, unit: "quả" }
+        ],
+        q: "Viết khối lượng theo đơn vị kg dưới dạng số thập phân.",
+        ans: "1.25",
+        hint: "Một đơn vị gồm 10 phần mười (0,1); một phần mười gồm 10 phần trăm (0,01).",
+        rule: "Số thập phân 1,25 gồm phần nguyên là 1 và phần thập phân gồm 2 phần mười, 5 phần trăm: 1,25 = 1 + 2/10 + 5/100."
+      },
+      {
+        b: 28,
+        t: "Tủ đông kem",
+        e: "🍦",
+        photo: "https://loremflickr.com/800/500/icecream,gelato,shop?lock=702",
+        photoCaption: "Tủ đông bảo quản kem lạnh ở nhiệt độ âm",
+        story: "Gian hàng kem cần đặt nhiệt độ −2,5 °C. Mỗi lần điều chỉnh, nhiệt độ thay đổi 0,5 °C. Hãy đưa nhiệt kế đến mức yêu cầu.",
+        mode: "thermo",
+        controls: [
+          { label: "Nấc nhiệt độ (mỗi nấc 0,5 °C)", min: -12, max: 8, start: 0, goal: -5, step: 1, unit: "nấc" }
+        ],
+        q: "Nhập nhiệt độ của tủ đông (°C).",
+        ans: "-2.5",
+        hint: "Nhiệt độ dưới 0 °C được biểu diễn bằng số thập phân âm (có dấu trừ phía trước).",
+        rule: "Số thập phân âm nằm bên trái số 0 trên trục số (ví dụ: −2,5 °C là 2,5 độ dưới 0)."
+      },
+      {
+        b: 28,
+        t: "Đua xe giao hàng",
+        e: "🚲",
+        photo: "https://loremflickr.com/800/500/bicycle,delivery,street?lock=703",
+        photoCaption: "Giao hàng bằng xe đạp thân thiện môi trường",
+        story: "An đi được 1,4 km, Bình đi được 1,35 km trên hai đường dài 2 km. Hãy di chuyển hai xe đến đúng vị trí. Mỗi nấc ứng với 0,05 km.",
+        mode: "race",
+        controls: [
+          { label: "Xe An (mỗi nấc 0,05 km)", min: 0, max: 40, start: 0, goal: 28, step: 1, unit: "nấc" },
+          { label: "Xe Bình (mỗi nấc 0,05 km)", min: 0, max: 40, start: 0, goal: 27, step: 1, unit: "nấc" }
+        ],
+        q: "Ai đi xa hơn? Nhập An hoặc Bình.",
+        ans: "An",
+        hint: "Viết 1,4 thành 1,40 rồi so sánh từng chữ số với 1,35.",
+        rule: "So sánh hai số thập phân dương bằng cách so sánh phần nguyên trước, sau đó so sánh từng hàng phần thập phân từ trái sang phải (1,40 > 1,35)."
+      },
+      {
+        b: 29,
+        t: "Pha nước cho đội bóng",
+        e: "🧃",
+        photo: "https://loremflickr.com/800/500/orange,juice,fresh?lock=704",
+        photoCaption: "Quầy pha chế nước ép cam và táo tươi",
+        extraPhotos: {
+          orange: "https://loremflickr.com/300/300/orange,fruit?lock=741",
+          apple: "https://loremflickr.com/300/300/green,apple,fruit?lock=742"
+        },
+        story: "Đội bóng đặt 0,75 lít nước cam và 0,6 lít nước táo. Hãy rót đúng hai lượng nước vào bình 2 lít. Mỗi lần rót thêm 0,05 lít.",
+        mode: "pour",
+        controls: [
+          { label: "Lượng nước cam (nấc 0,05 lít)", min: 0, max: 20, start: 0, goal: 15, step: 1, unit: "nấc" },
+          { label: "Lượng nước táo (nấc 0,05 lít)", min: 0, max: 20, start: 0, goal: 12, step: 1, unit: "nấc" }
+        ],
+        q: "Tổng lượng nước trong bình là bao nhiêu lít?",
+        ans: "1.35",
+        hint: "Viết 0,6 thành 0,60 rồi cộng thẳng cột: 0,75 + 0,60.",
+        rule: "Khi cộng số thập phân, đặt các chữ số cùng hàng thẳng cột và dấu phẩy thẳng cột với nhau."
+      },
+      {
+        b: 29,
+        t: "Quầy thu ngân",
+        e: "💵",
+        photo: "https://loremflickr.com/800/500/cashier,checkout,store?lock=705",
+        photoCaption: "Thanh toán và tính tiền thừa tại quầy thu ngân",
+        extraPhotos: {
+          notebook: "https://loremflickr.com/320/220/notebook,stationery?lock=751"
+        },
+        story: "Mai mang 100 nghìn đồng mua một quyển sổ giá 32,5 nghìn đồng. Hãy đặt đúng số tiền vào ô thanh toán và chọn giá món hàng.",
+        mode: "cash",
+        controls: [
+          { label: "Tiền khách đưa (nghìn đồng)", min: 0, max: 150, start: 0, goal: 100, step: 5, unit: "nghìn" },
+          { label: "Giá quyển sổ (nghìn đồng)", min: 0, max: 50, start: 0, goal: 32.5, step: 0.5, unit: "nghìn" }
+        ],
+        q: "Nhập tiền thừa theo đơn vị nghìn đồng.",
+        ans: "67.5",
+        hint: "Tiền thừa = tiền đưa − giá hàng = 100,0 − 32,5.",
+        rule: "Trừ số thập phân theo từng hàng; có thể viết thêm chữ số 0 ở tận cùng phần thập phân để dễ đặt tính."
+      },
+      {
+        b: 29,
+        t: "Đóng gói gạo",
+        e: "🛍️",
+        photo: "https://loremflickr.com/800/500/rice,grain,sack?lock=706",
+        photoCaption: "Đóng gói gạo sạch thành từng túi chuẩn khối lượng",
+        story: "Gian hàng cần đóng 4 túi gạo, mỗi túi 1,25 kg. Hãy chuẩn bị đúng số túi và khối lượng mỗi túi.",
+        mode: "bags",
+        controls: [
+          { label: "Số túi gạo", min: 0, max: 8, start: 0, goal: 4, step: 1, unit: "túi" },
+          { label: "Khối lượng mỗi túi (kg)", min: 0, max: 2, start: 0, goal: 1.25, step: 0.25, unit: "kg" }
+        ],
+        q: "Tổng khối lượng gạo (kg) là bao nhiêu?",
+        ans: "5",
+        hint: "Tổng khối lượng bằng số túi nhân khối lượng một túi: 4 × 1,25.",
+        rule: "Nhân số thập phân như nhân số tự nhiên rồi dùng dấu phẩy tách ở tích ra bấy nhiêu chữ số kể từ phải sang trái."
+      },
+      {
+        b: 29,
+        t: "Chia nước vào chai",
+        e: "🥤",
+        photo: "https://loremflickr.com/800/500/water,bottle,drink?lock=707",
+        photoCaption: "Chiết rót nước tinh khiết vào các chai nhỏ đồng đều",
+        story: "Robot T có 2,4 lít nước và các chai dung tích 0,3 lít. Hãy chọn lượng nước ban đầu và dung tích chai để mô phỏng việc chia đều.",
+        mode: "divide",
+        controls: [
+          { label: "Lượng nước ban đầu (lít)", min: 0, max: 3, start: 0, goal: 2.4, step: 0.1, unit: "lít" },
+          { label: "Dung tích mỗi chai (lít)", min: 0.1, max: 0.6, start: 0.1, goal: 0.3, step: 0.1, unit: "lít" }
+        ],
+        q: "Rót đầy được bao nhiêu chai?",
+        ans: "8",
+        hint: "Chuyển phép chia 2,4 : 0,3 thành 24 : 3 bằng cách nhân cả hai số với 10.",
+        rule: "Khi chia hai số thập phân, ta có thể chuyển dấu phẩy sang phải cùng một số chữ số để số chia thành số nguyên."
+      },
+      {
+        b: 30,
+        t: "Cân hàng gần đúng",
+        e: "⚖️",
+        photo: "https://loremflickr.com/800/500/parcel,scale,weighing?lock=708",
+        photoCaption: "Cân điện tử đo kiện hàng trước khi ghi nhãn vận chuyển",
+        story: "Cân điện tử báo kiện hàng nặng 2,746 kg. Nhân viên cần ghi khối lượng làm tròn đến hàng phần trăm. Hãy đặt mốc gần đúng trên thước đo.",
+        mode: "round",
+        controls: [
+          { label: "Mốc làm tròn trên thước (kg)", min: 2.7, max: 2.8, start: 2.7, goal: 2.75, step: 0.01, unit: "kg" }
+        ],
+        q: "Nhập khối lượng đã làm tròn đến hàng phần trăm (kg).",
+        ans: "2.75",
+        hint: "Chữ số ngay sau hàng phần trăm (hàng phần nghìn) là 6 ≥ 5 nên ta làm tròn lên.",
+        rule: "Khi làm tròn số thập phân, nếu chữ số ngay sau hàng làm tròn ≥ 5 thì tăng chữ số ở hàng làm tròn thêm 1 đơn vị."
+      },
+      {
+        b: 30,
+        t: "Ước lượng giỏ hàng",
+        e: "🧺",
+        photo: "https://loremflickr.com/800/500/shopping,basket,grocery?lock=709",
+        photoCaption: "Ước lượng nhanh tổng tiền giỏ hàng siêu thị",
+        extraPhotos: {
+          cake: "https://loremflickr.com/400/260/pastry,cake,bakery?lock=791",
+          milk: "https://loremflickr.com/400/260/milk,bottle,dairy?lock=792"
+        },
+        story: "Giỏ hàng gồm bánh giá 19,6 nghìn đồng và sữa giá 31,2 nghìn đồng. Hãy chọn giá gần đúng của mỗi món khi làm tròn đến hàng đơn vị.",
+        mode: "estimate",
+        controls: [
+          { label: "Giá bánh ước lượng (nghìn)", min: 15, max: 25, start: 15, goal: 20, step: 1, unit: "nghìn" },
+          { label: "Giá sữa ước lượng (nghìn)", min: 25, max: 35, start: 25, goal: 31, step: 1, unit: "nghìn" }
+        ],
+        q: "Ước lượng tổng tiền theo đơn vị nghìn đồng.",
+        ans: "51",
+        hint: "19,6 làm tròn đến hàng đơn vị là 20; 31,2 làm tròn đến hàng đơn vị là 31.",
+        rule: "Ước lượng kết quả phép tính bằng cách làm tròn các số hạng giúp tính nhẩm nhanh và kiểm tra tính hợp lí."
+      },
+      {
+        b: 30,
+        t: "Đóng hộp vận chuyển",
+        e: "📦",
+        photo: "https://loremflickr.com/800/500/cardboard,box,shipping?lock=710",
+        photoCaption: "Đo kích thước hộp carton chuẩn bị giao hàng",
+        story: "Một hộp hàng dài 18,46 cm. Để lập phiếu vận chuyển, hãy đánh dấu độ dài gần đúng đến hàng phần mười trên thước.",
+        mode: "ruler",
+        controls: [
+          { label: "Mốc độ dài làm tròn (cm)", min: 18.0, max: 19.0, start: 18.0, goal: 18.5, step: 0.1, unit: "cm" }
+        ],
+        q: "Nhập độ dài làm tròn đến hàng phần mười (cm).",
+        ans: "18.5",
+        hint: "Xét chữ số hàng phần trăm của 18,46 là 6 (≥ 5).",
+        rule: "Để làm tròn đến hàng phần mười, ta xét chữ số ở hàng phần trăm rồi giữ nguyên hoặc tăng thêm 1."
+      },
+      {
+        b: 31,
+        t: "Giỏ trái cây",
+        e: "🍊",
+        photo: "https://loremflickr.com/800/500/oranges,apples,fruit,market?lock=711",
+        photoCaption: "Quầy cam và táo tươi tại khu nông sản",
+        extraPhotos: {
+          orange: "https://loremflickr.com/400/220/orange,citrus?lock=811",
+          apple: "https://loremflickr.com/400/220/red,apple?lock=812"
+        },
+        story: "Quầy trái cây có 8 quả cam và 12 quả táo. Hãy xếp đúng số quả vào hai giỏ để so sánh số lượng.",
+        mode: "fruit",
+        controls: [
+          { label: "Số quả cam", min: 0, max: 15, start: 0, goal: 8, step: 1, unit: "quả" },
+          { label: "Số quả táo", min: 0, max: 15, start: 0, goal: 12, step: 1, unit: "quả" }
+        ],
+        q: "Tỉ số của số cam và số táo là bao nhiêu? Nhập phân số (ví dụ: 2/3).",
+        ans: "2/3",
+        hint: "Tỉ số là 8 : 12 = 8/12. Chia cả tử và mẫu cho 4 để rút gọn.",
+        rule: "Tỉ số của hai số a và b (b ≠ 0) là thương trong phép chia a cho b, kí hiệu là a : b hoặc a/b (8/12 = 2/3)."
+      },
+      {
+        b: 31,
+        t: "Ngày hội giảm giá",
+        e: "🏷️",
+        photo: "https://loremflickr.com/800/500/backpack,schoolbag,shop?lock=712",
+        photoCaption: "Khu trưng bày balô học sinh dịp khuyến mãi",
+        story: "Một chiếc balô có giá 200 nghìn đồng, được giảm 15%. Hãy đặt giá gốc và điều chỉnh mức giảm trên bảng khuyến mãi.",
+        mode: "discount",
+        controls: [
+          { label: "Giá gốc (nghìn đồng)", min: 0, max: 300, start: 0, goal: 200, step: 10, unit: "nghìn" },
+          { label: "Mức giảm giá (%)", min: 0, max: 50, start: 0, goal: 15, step: 1, unit: "%" }
+        ],
+        q: "Số tiền phải trả sau giảm giá (nghìn đồng) là bao nhiêu?",
+        ans: "170",
+        hint: "Số tiền được giảm là 15% của 200 (= 30 nghìn). Lấy 200 − 30.",
+        rule: "Muốn tìm m% của số a, ta tính a · m/100. Giá sau giảm = Giá gốc − Số tiền được giảm."
+      },
+      {
+        b: 31,
+        t: "Kế hoạch tiết kiệm",
+        e: "🐷",
+        photo: "https://loremflickr.com/800/500/piggybank,coins,saving?lock=713",
+        photoCaption: "Lập kế hoạch chi tiêu và bỏ ống heo tiết kiệm mỗi tháng",
+        story: "Lan có ngân sách 500 nghìn đồng cho tháng này và muốn tiết kiệm 20%. Hãy phân bổ ngân sách bằng cách đưa đúng số tiền và chọn tỉ lệ tiết kiệm.",
+        mode: "budget",
+        controls: [
+          { label: "Ngân sách tháng (nghìn đồng)", min: 0, max: 1000, start: 0, goal: 500, step: 50, unit: "nghìn" },
+          { label: "Tỉ lệ tiết kiệm (%)", min: 0, max: 100, start: 0, goal: 20, step: 5, unit: "%" }
+        ],
+        q: "Lan cần dành bao nhiêu nghìn đồng để tiết kiệm?",
+        ans: "100",
+        hint: "Tính 20% của 500 bằng cách lấy 500 × 20 / 100.",
+        rule: "Tính giá trị phần trăm của một số bằng cách nhân số đó với tỉ số phần trăm tương ứng (500 · 20/100 = 100)."
+      }
+    ];
+
+    /* Helper tạo ảnh thực tế có cơ chế fallback an toàn về placehold.co */
+    function fallbackUrl(text, w = 640, h = 400) {
+      return `https://placehold.co/${w}x${h}/0f2942/45d6ba?text=${encodeURIComponent(text)}`;
+    }
+
+    function photoTag(url, alt, extraClass = '', w = 640, h = 400) {
+      const fb = fallbackUrl(alt, w, h);
+      return `<img src="${url}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src='${fb}'" class="${extraClass}" />`;
+    }
+
+    function openPhotoModal(url, caption) {
+      const img = $('photo-modal-img');
+      img.onerror = function() {
+        this.onerror = null;
+        this.src = fallbackUrl(caption, 800, 500);
+      };
+      img.src = url;
+      img.alt = caption;
+      $('photo-modal-caption').textContent = caption;
+      openModal('photo-modal');
+    }
+
+    const LESSON_META = [
+      { id: 28, title: "Số thập phân", icon: "🔢", color: "teal" },
+      { id: 29, title: "Tính toán với số thập phân", icon: "🧮", color: "sky" },
+      { id: 30, title: "Làm tròn và ước lượng", icon: "📏", color: "amber" },
+      { id: 31, title: "Tỉ số & Tỉ số phần trăm", icon: "🏷️", color: "emerald" }
+    ];
+
+    /* =========================================================================
+       2. TRẠNG THÁI & LƯU TRỮ (LOCAL STORAGE)
+       ========================================================================= */
+    const STORAGE_KEY = 'tmath-smart-market-v2';
+    const LEGACY_KEY = 'tmath-smart-market-v1';
+    const NAME_KEY = 'tmath-smart-market-student';
+
+    const $ = id => document.getElementById(id);
+    let done = new Set();
+    let idx = 0;
+    let vals = [];
+    let touched = false;
+    let complete = false;
+    let soundEnabled = true;
+    let studentName = '';
+
+    // Khôi phục tiến độ (tương thích cả bản v1 cũ)
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_KEY) || '[]';
+      done = new Set(JSON.parse(saved).filter(i => Number.isInteger(i) && i >= 0 && i < STATIONS.length));
+      studentName = localStorage.getItem(NAME_KEY) || '';
+    } catch (e) {}
+
+    const lessonStarts = LESSON_META.map(l => STATIONS.findIndex(s => s.b === l.id));
+
+    const fmt = n => Number(Number(n).toFixed(4)).toLocaleString('vi-VN', { maximumFractionDigits: 4 });
+    const isAllowed = i => i >= 0 && i < STATIONS.length && (lessonStarts.includes(i) || done.has(i - 1) || done.has(i));
+    const repeat = (n, fn) => Array.from({ length: Math.max(0, Math.floor(n)) }, (_, i) => fn(i)).join('');
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify([...done]));
+      } catch (e) {}
+    }
+
+    function saveStudentName(val) {
+      studentName = val;
+      try { localStorage.setItem(NAME_KEY, val); } catch (e) {}
+    }
+
+    /* =========================================================================
+       3. ÂM THANH TƯƠNG TÁC (WEB AUDIO API - KHÔNG CẦN FILE NGOÀI)
+       ========================================================================= */
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!soundEnabled) return null;
+      if (!audioCtx) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) audioCtx = new AudioContext();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+
+    function playTone(freq, duration = 0.08, type = 'sine', volume = 0.08, delay = 0) {
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime + delay);
+        gain.gain.setValueAtTime(0.001, ctx.currentTime + delay);
+        gain.gain.exponentialRampToValueAtTime(volume, ctx.currentTime + delay + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + delay + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(ctx.currentTime + delay);
+        osc.stop(ctx.currentTime + delay + duration + 0.02);
+      } catch (e) {}
+    }
+
+    const SFX = {
+      tick: (up = true) => playTone(up ? 520 : 420, 0.055, 'triangle', 0.06),
+      error: () => {
+        playTone(260, 0.12, 'sawtooth', 0.05, 0);
+        playTone(210, 0.16, 'sawtooth', 0.05, 0.1);
+      },
+      success: () => {
+        playTone(523.25, 0.12, 'sine', 0.09, 0);
+        playTone(659.25, 0.12, 'sine', 0.09, 0.1);
+        playTone(783.99, 0.22, 'sine', 0.1, 0.2);
+      },
+      victory: () => {
+        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 0.22, 'triangle', 0.1, i * 0.11));
+      }
+    };
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      $('sound-icon').textContent = soundEnabled ? '🔊' : '🔇';
+      $('sound-label').textContent = soundEnabled ? 'Âm thanh: Bật' : 'Âm thanh: Tắt';
+      if (soundEnabled) SFX.tick(true);
+    }
+
+    /* =========================================================================
+       4. HIỆU ỨNG PHÁO GIẤY (CONFETTI)
+       ========================================================================= */
+    const confettiCanvas = $('confetti-canvas');
+    const cCtx = confettiCanvas.getContext('2d');
+    let confettiParticles = [];
+    let confettiAnimId = null;
+
+    function resizeConfetti() {
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeConfetti);
+    resizeConfetti();
+
+    function launchConfetti(count = 75) {
+      const colors = ['#14b8a6', '#45d6ba', '#f59e0b', '#fb7185', '#38bdf8', '#a78bfa'];
+      for (let i = 0; i < count; i++) {
+        confettiParticles.push({
+          x: window.innerWidth * (0.2 + Math.random() * 0.6),
+          y: window.innerHeight * 0.35 + (Math.random() * 80 - 40),
+          vx: (Math.random() - 0.5) * 12,
+          vy: -Math.random() * 11 - 4,
+          size: Math.random() * 7 + 4,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rot: Math.random() * 360,
+          vRot: (Math.random() - 0.5) * 14,
+          life: 1
+        });
+      }
+      if (!confettiAnimId) animateConfetti();
+    }
+
+    function animateConfetti() {
+      cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      confettiParticles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.28;
+        p.rot += p.vRot;
+        p.life -= 0.012;
+        cCtx.save();
+        cCtx.globalAlpha = Math.max(0, p.life);
+        cCtx.translate(p.x, p.y);
+        cCtx.rotate((p.rot * Math.PI) / 180);
+        cCtx.fillStyle = p.color;
+        cCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+        cCtx.restore();
+      });
+      confettiParticles = confettiParticles.filter(p => p.life > 0 && p.y < confettiCanvas.height + 30);
+      if (confettiParticles.length > 0) {
+        confettiAnimId = requestAnimationFrame(animateConfetti);
+      } else {
+        cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+        confettiAnimId = null;
+      }
+    }
+
+    /* =========================================================================
+       5. MODAL ĐIỀU KHIỂN (SỔ TAY & LÀM LẠI)
+       ========================================================================= */
+    function openModal(id) {
+      const m = $(id);
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeModal(id) {
+      const m = $(id);
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function openResetModal() {
+      openModal('reset-modal');
+    }
+
+    function confirmResetAll() {
+      done.clear();
+      saveProgress();
+      closeModal('reset-modal');
+      openStation(0);
+    }
+
+    function openNotebook() {
+      const body = $('notebook-body');
+      const completedList = [...done].sort((a, b) => a - b);
+      if (completedList.length === 0) {
+        body.innerHTML = `
+          <div class="text-center py-10 px-4">
+            <div class="text-5xl mb-3">📝</div>
+            <h4 class="font-bold text-ocean-900 text-base">Sổ tay chưa có ghi chú nào</h4>
+            <p class="text-slate-500 text-sm mt-1">Hoàn thành các trạm thực nghiệm để tự động lưu quy tắc kiến thức vào đây nhé!</p>
+          </div>`;
+      } else {
+        body.innerHTML = completedList.map(i => {
+          const s = STATIONS[i];
+          const stNum = i - lessonStarts[s.b - 28] + 1;
+          return `
+            <div class="bg-white rounded-2xl p-3.5 border border-teal-100 shadow-sm flex gap-3.5 items-center">
+              <div class="w-16 h-16 rounded-xl overflow-hidden shrink-0 border border-slate-200 real-photo-wrap cursor-pointer" onclick="openPhotoModal('${s.photo}','${s.photoCaption.replace(/'/g, "\\'")}')">
+                ${photoTag(s.photo, s.t, 'w-full h-full object-cover', 200, 200)}
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="text-xs font-bold text-teal-700 uppercase tracking-wider">${s.e} Bài ${s.b} · Trạm ${stNum} · ${s.t}</div>
+                <p class="text-sm text-ocean-900 mt-1 font-medium leading-relaxed">${s.rule}</p>
+              </div>
+            </div>`;
+        }).join('');
+      }
+      openModal('notebook-modal');
+    }
+
+    /* =========================================================================
+       6. ĐIỀU HƯỚNG & HIỂN THỊ GIAO DIỆN CHÍNH
+       ========================================================================= */
+    function updateHeaderAndNav() {
+      const pct = Math.round((done.size / STATIONS.length) * 100);
+      $('progress-text').textContent = `Hoàn thành ${done.size}/${STATIONS.length} trạm`;
+      $('progress-percent').textContent = `${pct}%`;
+      $('progress-fill').style.width = `${pct}%`;
+      $('notebook-count').textContent = done.size;
+
+      const certBtn = $('btn-cert-shortcut');
+      if (done.size === STATIONS.length) {
+        certBtn.classList.remove('hidden');
+      } else {
+        certBtn.classList.add('hidden');
+      }
+
+      // Render 4 lesson cards
+      $('lessons-bar').innerHTML = LESSON_META.map((lesson, j) => {
+        const list = STATIONS.map((s, i) => (s.b === lesson.id ? i : -1)).filter(i => i >= 0);
+        const doneCount = list.filter(i => done.has(i)).length;
+        const isActive = STATIONS[idx].b === lesson.id;
+        const allDone = doneCount === list.length;
+
+        return `
+          <button onclick="openStation(${lessonStarts[j]})"
+            class="text-left p-3.5 sm:p-4 rounded-2xl border-2 transition-all duration-200 flex flex-col justify-between gap-2 active:scale-[0.98]
+            ${isActive
+              ? 'bg-ocean-900 text-white border-ocean-900 shadow-lg shadow-ocean-900/20'
+              : 'bg-white text-ocean-900 border-slate-200/80 hover:border-teal-400 hover:shadow-md'}">
+            <div class="flex items-center justify-between w-full">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-md
+                ${isActive ? 'bg-mint-400/20 text-mint-400' : 'bg-teal-50 text-teal-700'}">
+                Bài ${lesson.id}
+              </span>
+              <span class="text-lg">${allDone ? '🌟' : lesson.icon}</span>
+            </div>
+            <div class="font-bold text-xs sm:text-sm leading-snug line-clamp-2">${lesson.title}</div>
+            <div class="flex items-center justify-between text-xs ${isActive ? 'text-sky-200' : 'text-slate-500'}">
+              <span>${doneCount}/${list.length} trạm</span>
+              <div class="w-14 h-1.5 rounded-full ${isActive ? 'bg-white/15' : 'bg-slate-100'} overflow-hidden">
+                <div class="h-full rounded-full ${allDone ? 'bg-amber-400' : 'bg-mint-400'}" style="width:${(doneCount / list.length) * 100}%"></div>
+              </div>
+            </div>
+          </button>`;
+      }).join('');
+
+      // Render station pills for active lesson
+      const currentLesson = STATIONS[idx].b;
+      $('stations-nav').innerHTML = STATIONS.map((s, i) => {
+        if (s.b !== currentLesson) return '';
+        const stNum = i - lessonStarts[s.b - 28] + 1;
+        const active = idx === i;
+        const unlocked = isAllowed(i);
+        const isDone = done.has(i);
+
+        return `
+          <button onclick="openStation(${i})" ${unlocked ? '' : 'disabled'}
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all
+            ${active
+              ? 'bg-teal-600 text-white border-teal-600 shadow-md shadow-teal-600/25'
+              : unlocked
+                ? 'bg-white text-ocean-900 border-slate-200 hover:border-teal-400 hover:bg-teal-50/50'
+                : 'bg-slate-100 text-slate-400 border-slate-200 cursor-not-allowed opacity-70'}">
+            <span>${isDone ? '✅' : unlocked ? s.e : '🔒'}</span>
+            <span>Trạm ${stNum}</span>
+          </button>`;
+      }).join('');
+    }
+
+    function openStation(i, forceRedo = false) {
+      if (!isAllowed(i)) return;
+      idx = i;
+      const s = STATIONS[i];
+      const alreadyDone = done.has(i) && !forceRedo;
+
+      if (alreadyDone) {
+        vals = s.controls.map(c => c.goal);
+        touched = true;
+        complete = true;
+      } else {
+        vals = s.controls.map(c => c.start);
+        touched = false;
+        complete = false;
+      }
+      renderStation();
+    }
+
+    function renderStation() {
+      const s = STATIONS[idx];
+      const stNum = idx - lessonStarts[s.b - 28] + 1;
+      updateHeaderAndNav();
+
+      const nextLabel = done.size === STATIONS.length
+        ? 'Nhận chứng nhận 🏆'
+        : STATIONS[idx + 1]?.b === s.b
+          ? 'Trạm tiếp theo →'
+          : 'Chuyển sang bài tiếp theo →';
+
+      $('root').innerHTML = `
+        <section class="bg-white rounded-3xl p-4 sm:p-6 shadow-md border border-teal-900/10 animate-pop">
+          <!-- Mission Banner with Real-World Photo -->
+          <div class="flex flex-col md:flex-row md:items-stretch gap-4 sm:gap-5 bg-gradient-to-r from-mint-50 to-sky-50 border border-teal-200/70 rounded-2xl p-4 sm:p-5 mb-6">
+            <div onclick="openPhotoModal('${s.photo}', '${s.photoCaption.replace(/'/g, "\\'")}')"
+              title="Bấm để phóng to hình ảnh thực tế"
+              class="real-photo-wrap w-full md:w-56 lg:w-64 h-44 md:h-auto rounded-2xl shadow-md border-2 border-white shrink-0 cursor-zoom-in group">
+              ${photoTag(s.photo, s.t, 'w-full h-full object-cover', 640, 400)}
+              <div class="absolute inset-0 bg-gradient-to-t from-ocean-950/75 via-transparent to-transparent"></div>
+              <span class="absolute top-2.5 left-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-ocean-950/75 backdrop-blur-sm text-[11px] font-bold text-mint-400 border border-white/15">
+                📸 Thực tế
+              </span>
+              <span class="absolute bottom-2.5 left-2.5 right-2.5 text-[11px] font-semibold text-white/95 line-clamp-1">
+                ${s.photoCaption}
+              </span>
+            </div>
+            <div class="flex-1 flex flex-col justify-center">
+              <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-teal-700 bg-teal-100/80 px-2.5 py-0.5 rounded-full">
+                  ${s.e} Bài ${s.b} · Trạm ${stNum}
+                </span>
+                ${complete ? '<span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full">✓ Đã hoàn thành</span>' : ''}
+              </div>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-ocean-900">${s.t}</h2>
+              <p class="text-slate-700 text-sm sm:text-base mt-1.5 leading-relaxed">${s.story}</p>
+            </div>
+          </div>
+
+          <!-- Two Columns: Lab Stage & Research Task -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-start">
+
+            <!-- Left Column: Interactive Lab Stage -->
+            <div class="lg:col-span-7 bg-gradient-to-b from-ocean-900 to-ocean-950 text-white rounded-2xl p-4 sm:p-5 shadow-inner border border-ocean-700/60">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase text-mint-400">
+                  <span class="w-2 h-2 rounded-full bg-mint-400 animate-pulse"></span>
+                  BÀN THỰC NGHIỆM TƯƠNG TÁC
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="text-[11px] text-sky-200/80 hidden sm:inline">👆 Chạm hoặc kéo thả trực tiếp</span>
+                  <button onclick="openStation(${idx}, true)" class="text-xs font-semibold text-sky-200 hover:text-white bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-lg transition">
+                    ↺ Làm lại mô hình
+                  </button>
+                </div>
+              </div>
+
+              <!-- Dynamic Interactive Visual Stage -->
+              <div id="visual" class="min-h-[245px] flex flex-col items-center justify-center bg-ocean-950/50 rounded-xl p-3 sm:p-4 border border-white/10 mb-4 overflow-hidden"></div>
+
+              <!-- Tactile Stepper Controls (No Sliders) -->
+              <div class="grid grid-cols-1 ${s.controls.length > 1 ? 'sm:grid-cols-2' : ''} gap-2.5">
+                ${s.controls.map((c, j) => {
+                  const totalSteps = Math.round((c.max - c.min) / c.step);
+                  const hasFastStep = totalSteps >= 15;
+                  return `
+                  <div class="bg-white/5 border border-white/10 rounded-xl p-3 flex flex-col justify-between gap-2">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-xs sm:text-sm font-semibold text-sky-100 leading-tight">${c.label}</span>
+                      <output id="o${j}" class="font-mono font-extrabold text-sm sm:text-base text-mint-400 bg-ocean-950/70 px-2.5 py-0.5 rounded-lg border border-mint-400/25 shrink-0">
+                        ${fmt(vals[j])}
+                      </output>
+                    </div>
+                    <div class="flex items-center justify-center gap-2">
+                      ${hasFastStep ? `
+                        <button aria-label="Giảm nhanh ${c.label}" id="fastminus${j}" onclick="stepControl(${j}, -5)"
+                          class="h-10 px-2.5 rounded-xl bg-white/10 hover:bg-rose-400 hover:text-ocean-950 disabled:opacity-35 font-bold text-xs flex items-center justify-center transition active:scale-90">
+                          −5
+                        </button>` : ''}
+                      <button aria-label="Giảm ${c.label}" id="minus${j}" onclick="stepControl(${j}, -1)"
+                        class="flex-1 h-10 rounded-xl bg-white/10 hover:bg-mint-500 hover:text-ocean-950 disabled:opacity-35 disabled:hover:bg-white/10 disabled:hover:text-white font-extrabold text-xl flex items-center justify-center transition active:scale-90">
+                        −
+                      </button>
+                      <button aria-label="Tăng ${c.label}" id="plus${j}" onclick="stepControl(${j}, 1)"
+                        class="flex-1 h-10 rounded-xl bg-white/10 hover:bg-mint-500 hover:text-ocean-950 disabled:opacity-35 disabled:hover:bg-white/10 disabled:hover:text-white font-extrabold text-xl flex items-center justify-center transition active:scale-90">
+                        +
+                      </button>
+                      ${hasFastStep ? `
+                        <button aria-label="Tăng nhanh ${c.label}" id="fastplus${j}" onclick="stepControl(${j}, 5)"
+                          class="h-10 px-2.5 rounded-xl bg-white/10 hover:bg-mint-400 hover:text-ocean-950 disabled:opacity-35 font-bold text-xs flex items-center justify-center transition active:scale-90">
+                          +5
+                        </button>` : ''}
+                    </div>
+                  </div>`;
+                }).join('')}
+              </div>
+            </div>
+
+            <!-- Right Column: Answer & Knowledge Synthesis -->
+            <div class="lg:col-span-5 flex flex-col gap-4 bg-slate-50/80 rounded-2xl p-4 sm:p-5 border border-slate-200/80">
+              <div>
+                <div class="text-xs font-extrabold uppercase tracking-wider text-ocean-700 mb-1">Nhiệm vụ nghiên cứu</div>
+                <h3 class="text-base sm:text-lg font-bold text-ocean-900 leading-snug">${s.q}</h3>
+              </div>
+
+              <div class="space-y-1.5">
+                <label for="ans" class="text-xs font-bold text-slate-600 uppercase tracking-wide">Kết quả của em</label>
+                <input id="ans" type="text" autocomplete="off"
+                  value="${complete ? s.ans.replace('.', ',') : ''}"
+                  ${complete ? 'disabled' : ''}
+                  placeholder="Nhập số thập phân, phân số hoặc tên..."
+                  onkeydown="if(event.key==='Enter') checkAnswer()"
+                  class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-teal-500 focus:ring-4 focus:ring-teal-500/15 outline-none text-base font-bold text-ocean-900 bg-white disabled:bg-emerald-50 disabled:text-emerald-800 transition" />
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-2.5">
+                <button id="btn-check" onclick="checkAnswer()" ${complete ? 'disabled' : ''}
+                  class="flex-1 px-5 py-3 rounded-xl bg-teal-600 hover:bg-teal-700 disabled:opacity-50 text-white font-extrabold text-sm sm:text-base shadow-md shadow-teal-600/20 transition active:scale-[0.98]">
+                  ✓ Kiểm chứng kết quả
+                </button>
+                <button onclick="toggleHint()"
+                  class="px-4 py-3 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-sm transition active:scale-[0.98]">
+                  💡 Gợi ý
+                </button>
+              </div>
+
+              <!-- Hint Box -->
+              <div id="hint-box" class="hidden bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-sm text-amber-950 animate-pop">
+                <strong class="block text-amber-800 mb-0.5">💡 Gợi ý nhỏ:</strong>
+                <span>${s.hint}</span>
+              </div>
+
+              <!-- Feedback Box -->
+              <div id="feedback" aria-live="polite">
+                ${complete ? renderSuccessBox(s.rule) : ''}
+              </div>
+
+              <!-- Next Station Button -->
+              <button id="btn-next" onclick="goNext()"
+                class="${complete ? '' : 'hidden'} w-full px-5 py-3.5 rounded-xl bg-ocean-900 hover:bg-ocean-800 text-white font-extrabold text-base shadow-lg shadow-ocean-900/20 transition active:scale-[0.98]">
+                ${nextLabel}
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+
+      drawVisual();
+    }
+
+    function renderSuccessBox(rule) {
+      return `
+        <div class="bg-emerald-50 border-2 border-emerald-300 rounded-2xl p-4 animate-pop">
+          <div class="flex items-center gap-2 text-emerald-800 font-extrabold text-base mb-1.5">
+            <span>🎉</span> Hoàn thành trạm xuất sắc!
+          </div>
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">Kiến thức rút ra (đã lưu vào Sổ tay):</div>
+          <p class="text-sm text-emerald-950 font-medium leading-relaxed">${rule}</p>
+        </div>`;
+    }
+
+    function toggleHint() {
+      const box = $('hint-box');
+      box.classList.toggle('hidden');
+      SFX.tick(true);
+    }
+
+    /* =========================================================================
+       7. ĐIỀU KHIỂN THÔNG SỐ & TƯƠNG TÁC TRỰC TIẾP (KÉO THẢ / CHẠM)
+       ========================================================================= */
+    function stepControl(j, dir) {
+      if (complete) return;
+      const c = STATIONS[idx].controls[j];
+      const nextVal = Math.max(c.min, Math.min(c.max, Math.round((vals[j] + dir * c.step) * 1000) / 1000));
+      if (nextVal === vals[j]) return;
+      vals[j] = nextVal;
+      touched = true;
+      SFX.tick(dir > 0);
+      syncControlUI(j);
+      drawVisual(j, dir);
+    }
+
+    function setControlVal(j, targetVal) {
+      if (complete) return;
+      const c = STATIONS[idx].controls[j];
+      const snapped = Math.round((targetVal - c.min) / c.step) * c.step + c.min;
+      const clamped = Math.max(c.min, Math.min(c.max, Math.round(snapped * 1000) / 1000));
+      const dir = clamped > vals[j] ? 1 : (clamped < vals[j] ? -1 : 0);
+      vals[j] = clamped;
+      touched = true;
+      SFX.tick(dir >= 0);
+      syncControlUI(j);
+      drawVisual(j, dir);
+    }
+
+    function syncControlUI(j) {
+      const o = $('o' + j);
+      if (o) o.textContent = fmt(vals[j]);
+    }
+
+    /* Kéo thả trực tiếp (Giỏ trái cây & Cân quả cân) */
+    let draggedPayload = null;
+
+    function onItemDragStart(event, payload) {
+      if (complete) {
+        event.preventDefault();
+        return;
+      }
+      draggedPayload = payload;
+      try {
+        event.dataTransfer.setData('text/plain', JSON.stringify(payload));
+        event.dataTransfer.effectAllowed = 'copy';
+      } catch (e) {}
+    }
+
+    function onDropZoneOver(event, el) {
+      if (complete) return;
+      event.preventDefault();
+      el.classList.add('drag-over');
+    }
+
+    function onDropZoneLeave(el) {
+      el.classList.remove('drag-over');
+    }
+
+    function onFruitBasketDrop(event, basketControlIdx) {
+      event.preventDefault();
+      event.currentTarget.classList.remove('drag-over');
+      if (complete) return;
+      let payload = draggedPayload;
+      try {
+        const raw = event.dataTransfer.getData('text/plain');
+        if (raw) payload = JSON.parse(raw);
+      } catch (e) {}
+      if (payload && payload.type === 'fruit' && payload.ctrlIdx === basketControlIdx) {
+        stepControl(basketControlIdx, 1);
+      } else if (payload && payload.type === 'fruit') {
+        SFX.error();
+      }
+      draggedPayload = null;
+    }
+
+    function onScalePanDrop(event) {
+      event.preventDefault();
+      event.currentTarget.classList.remove('drag-over');
+      if (complete) return;
+      let payload = draggedPayload;
+      try {
+        const raw = event.dataTransfer.getData('text/plain');
+        if (raw) payload = JSON.parse(raw);
+      } catch (e) {}
+      if (payload && payload.type === 'weight') {
+        stepControl(payload.ctrlIdx, 1);
+      }
+      draggedPayload = null;
+    }
+
+    function onTrackClick(event, ctrlIdx) {
+      if (complete) return;
+      const rect = event.currentTarget.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
+      setControlVal(ctrlIdx, Math.round(ratio * 40));
+    }
+
+    /* =========================================================================
+       8. MÔ PHỎNG ĐỒ HỌA TƯƠNG TÁC TRỰC TIẾP CHO 13 TRẠM
+       ========================================================================= */
+    function stepControl(j, dir) {
+      if (complete) return;
+      const c = STATIONS[idx].controls[j];
+      const nextVal = Math.max(c.min, Math.min(c.max, Math.round((vals[j] + dir * c.step) * 1000) / 1000));
+      if (nextVal === vals[j]) return;
+      vals[j] = nextVal;
+      touched = true;
+      SFX.tick(dir > 0);
+      syncControlUI(j);
+      drawVisual(j, dir);
+    }
+
+    function slideControl(j, rawVal) {
+      if (complete) return;
+      const c = STATIONS[idx].controls[j];
+      const num = Math.max(c.min, Math.min(c.max, Math.round(Number(rawVal) * 1000) / 1000));
+      const dir = num > vals[j] ? 1 : (num < vals[j] ? -1 : 0);
+      vals[j] = num;
+      touched = true;
+      if (dir !== 0) SFX.tick(dir > 0);
+      syncControlUI(j);
+      drawVisual(j, dir);
+    }
+
+    function syncControlUI(j) {
+      const o = $('o' + j);
+      const sl = $('slider' + j);
+      if (o) o.textContent = fmt(vals[j]);
+      if (sl) sl.value = vals[j];
+    }
+
+    /* =========================================================================
+       8. MÔ PHỎNG ĐỒ HỌA TƯƠNG TÁC CHO 13 TRẠM
+       ========================================================================= */
+    function renderGlass(level, colorClass = 'liquid-water', label = '', w = 68, h = 124) {
+      const clamped = Math.max(0, Math.min(100, level));
+      return `
+        <div class="flex flex-col items-center">
+          <div class="glass-cup" style="width:${w}px;height:${h}px">
+            <div class="liquid-fill ${colorClass}" style="height:${clamped}%"></div>
+          </div>
+          <span class="text-xs font-bold text-sky-100 mt-1.5">${label}</span>
+        </div>`;
+    }
+
+    function drawVisual(changedIdx = -1, dir = 0) {
+      const s = STATIONS[idx];
+      const [a, b, c] = vals;
+
+      // Update +/- button disabled states
+      s.controls.forEach((ctrl, i) => {
+        const mBtn = $('minus' + i);
+        const pBtn = $('plus' + i);
+        const fmBtn = $('fastminus' + i);
+        const fpBtn = $('fastplus' + i);
+        const atMin = complete || vals[i] <= ctrl.min + 1e-9;
+        const atMax = complete || vals[i] >= ctrl.max - 1e-9;
+        if (mBtn) mBtn.disabled = atMin;
+        if (pBtn) pBtn.disabled = atMax;
+        if (fmBtn) fmBtn.disabled = atMin;
+        if (fpBtn) fpBtn.disabled = atMax;
+      });
+
+      let html = '';
+
+      switch (s.mode) {
+        case 'scale': {
+          const total = a + b / 10 + c / 100;
+          const dip = Math.min(6, total * 2.2);
+          html = `
+            <div class="w-full flex flex-col items-center gap-3">
+              <!-- Khay quả cân kéo thả hoặc chạm để đặt lên cân -->
+              <div class="w-full bg-white/5 border border-white/10 rounded-xl p-2.5 flex flex-wrap items-center justify-center gap-2.5">
+                <span class="text-[11px] font-bold text-sky-200 uppercase tracking-wide mr-1">Chạm/kéo quả cân lên đĩa:</span>
+                <button draggable="${!complete}" ondragstart="onItemDragStart(event, {type:'weight', ctrlIdx:0})" onclick="stepControl(0,1)" ${complete || a >= 3 ? 'disabled' : ''}
+                  class="fruit-token px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 disabled:opacity-40 text-amber-950 font-extrabold text-xs shadow">
+                  ⚖️ +1 kg
+                </button>
+                <button draggable="${!complete}" ondragstart="onItemDragStart(event, {type:'weight', ctrlIdx:1})" onclick="stepControl(1,1)" ${complete || b >= 9 ? 'disabled' : ''}
+                  class="fruit-token px-3 py-1.5 rounded-lg bg-teal-400 hover:bg-teal-300 disabled:opacity-40 text-teal-950 font-extrabold text-xs shadow">
+                  ⚖️ +0,1 kg
+                </button>
+                <button draggable="${!complete}" ondragstart="onItemDragStart(event, {type:'weight', ctrlIdx:2})" onclick="stepControl(2,1)" ${complete || c >= 9 ? 'disabled' : ''}
+                  class="fruit-token px-3 py-1.5 rounded-lg bg-yellow-200 hover:bg-yellow-100 disabled:opacity-40 text-yellow-950 font-extrabold text-xs shadow">
+                  ⚖️ +0,01 kg
+                </button>
+              </div>
+              <div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full">
+                <div class="real-photo-wrap w-24 h-24 sm:w-28 sm:h-28 rounded-2xl border-2 border-amber-300/60 shadow-lg shrink-0">
+                  ${photoTag(s.photo, 'Táo đỏ', 'w-full h-full object-cover', 300, 300)}
+                  <span class="absolute bottom-1 inset-x-1 text-center text-[10px] font-extrabold bg-ocean-950/80 text-amber-300 rounded-md py-0.5">Đơn: 1,25 kg</span>
+                </div>
+                <div class="drop-zone rounded-2xl p-1 flex-1 max-w-md border-2 border-transparent"
+                  ondragover="onDropZoneOver(event, this)" ondragleave="onDropZoneLeave(this)" ondrop="onScalePanDrop(event)">
+                  <svg viewBox="0 0 460 235" class="w-full h-auto">
+                    <rect x="195" y="${150 + dip}" width="70" height="22" rx="4" fill="#64748b"/>
+                    <rect x="115" y="166" width="230" height="58" rx="16" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
+                    <rect x="160" y="179" width="140" height="32" rx="8" fill="#091b2c" stroke="#334155" stroke-width="2"/>
+                    <text x="230" y="201" fill="#45d6ba" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="18">${fmt(total)} kg</text>
+                    <g transform="translate(0, ${dip})">
+                      <rect x="45" y="136" width="370" height="18" rx="9" fill="#94a3b8"/>
+                      <rect x="55" y="136" width="350" height="5" rx="2" fill="#e2e8f0" opacity="0.6"/>
+                      ${repeat(a, i => `
+                        <g class="cursor-pointer" onclick="stepControl(0,-1)">
+                          <title>Bấm để nhấc quả cân 1 kg ra</title>
+                          <rect x="${60 + i * 52}" y="76" width="44" height="60" rx="8" fill="#f59e0b" stroke="#fde68a" stroke-width="1.5"/>
+                          <rect x="${74 + i * 52}" y="68" width="16" height="8" rx="3" fill="#d97706"/>
+                          <text x="${82 + i * 52}" y="112" text-anchor="middle" fill="#451a03" font-weight="800" font-size="12">1 kg</text>
+                        </g>
+                      `)}
+                      ${repeat(b, i => `
+                        <g class="cursor-pointer" onclick="stepControl(1,-1)">
+                          <title>Bấm để nhấc quả cân 0,1 kg ra</title>
+                          <rect x="${222 + (i % 5) * 32}" y="${108 - Math.floor(i / 5) * 31}" width="28" height="28" rx="5" fill="#14b8a6" stroke="#99f6e4" stroke-width="1.2"/>
+                          <text x="${236 + (i % 5) * 32}" y="${126 - Math.floor(i / 5) * 31}" text-anchor="middle" fill="#042f2e" font-weight="800" font-size="9">0,1</text>
+                        </g>
+                      `)}
+                      ${repeat(c, i => `
+                        <g class="cursor-pointer" onclick="stepControl(2,-1)">
+                          <title>Bấm để nhấc quả cân 0,01 kg ra</title>
+                          <circle cx="${72 + i * 36}" cy="50" r="12" fill="#fef08a" stroke="#eab308" stroke-width="1.5"/>
+                          <text x="${72 + i * 36}" y="53" text-anchor="middle" fill="#713f12" font-weight="800" font-size="8">.01</text>
+                        </g>
+                      `)}
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <div class="text-[11px] text-sky-200/80">💡 Mẹo: Bấm trực tiếp vào quả cân đang nằm trên đĩa để nhấc bớt ra.</div>
+            </div>`;
+          break;
+        }
+
+        case 'thermo': {
+          const temp = a / 2;
+          const y = 148 - a * 9;
+          const isCold = temp < 0;
+          const mercuryColor = isCold ? '#38bdf8' : '#fb7185';
+          html = `
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 w-full">
+              <svg viewBox="0 0 210 270" class="w-40 h-auto shrink-0">
+                <rect x="48" y="14" width="66" height="240" rx="33" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="3"/>
+                <rect x="72" y="34" width="18" height="190" rx="9" fill="#cbd5e1"/>
+                <rect x="75" y="${Math.min(220, y)}" width="12" height="${Math.max(8, 226 - y)}" rx="6" fill="${mercuryColor}"/>
+                <circle cx="81" cy="224" r="21" fill="${mercuryColor}" stroke="#fff" stroke-width="2"/>
+                ${repeat(11, i => {
+                  const deg = 4 - i;
+                  const ly = 40 + i * 18;
+                  return `
+                    <line x1="118" y1="${ly}" x2="${deg === 0 ? 136 : 128}" y2="${ly}" stroke="${deg === 0 ? '#fde047' : '#bae6fd'}" stroke-width="${deg === 0 ? 2.5 : 1.5}"/>
+                    <text x="142" y="${ly + 4}" fill="${deg === 0 ? '#fde047' : '#e0f2fe'}" font-size="11" font-weight="${deg === 0 ? '800' : '600'}">${deg}°C</text>`;
+                })}
+              </svg>
+              <div class="text-center bg-white/10 border border-white/15 rounded-2xl p-3.5 w-full max-w-[235px]">
+                <div class="real-photo-wrap h-28 rounded-xl mb-2.5 border border-white/20">
+                  ${photoTag(s.photo, 'Quầy kem', 'w-full h-full object-cover', 320, 200)}
+                  ${isCold ? '<div class="frost-overlay absolute inset-0 flex items-center justify-center text-2xl">❄️</div>' : ''}
+                </div>
+                <div class="text-xs uppercase tracking-wider text-sky-200 font-bold">Bảng điều khiển tủ kem</div>
+                <div class="font-mono text-3xl font-extrabold mt-0.5 ${isCold ? 'text-sky-300' : 'text-rose-300'}">
+                  ${fmt(temp)} °C
+                </div>
+                <div class="grid grid-cols-2 gap-2 mt-2.5">
+                  <button onclick="stepControl(0, -1)" ${complete || a <= -12 ? 'disabled' : ''}
+                    class="interactive-card py-2 px-2 rounded-xl bg-sky-500/30 hover:bg-sky-500/50 border border-sky-300/40 text-sky-100 text-xs font-extrabold disabled:opacity-35">
+                    ❄️ Hạ 0,5°C
+                  </button>
+                  <button onclick="stepControl(0, 1)" ${complete || a >= 8 ? 'disabled' : ''}
+                    class="interactive-card py-2 px-2 rounded-xl bg-rose-500/30 hover:bg-rose-500/50 border border-rose-300/40 text-rose-100 text-xs font-extrabold disabled:opacity-35">
+                    🔥 Tăng 0,5°C
+                  </button>
+                </div>
+              </div>
+            </div>`;
+          break;
+        }
+
+        case 'race': {
+          const anKm = a * 0.05;
+          const binhKm = b * 0.05;
+          const anPct = (a / 40) * 100;
+          const binhPct = (b / 40) * 100;
+          html = `
+            <div class="w-full space-y-4 px-1">
+              <div class="text-[11px] text-sky-200/85 text-center">👆 Chạm trực tiếp vào đường đua để đưa xe An và xe Bình đến đúng vị trí</div>
+              <!-- Lane An -->
+              <div>
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span class="text-amber-300">🚲 Xe An</span>
+                  <span class="font-mono text-mint-400">${fmt(anKm)} km</span>
+                </div>
+                <div onclick="onTrackClick(event, 0)" class="cursor-pointer relative h-12 rounded-xl bg-slate-700/80 hover:bg-slate-700 border-b-4 border-dashed border-sky-200/40 overflow-visible">
+                  <div class="absolute inset-y-0 left-0 bg-amber-400/25 rounded-l-xl transition-all duration-200 pointer-events-none" style="width:${anPct}%"></div>
+                  <span class="absolute top-0.5 text-2xl transition-all duration-200 -translate-x-1/2 select-none pointer-events-none" style="left:${anPct}%">🚲</span>
+                  <span class="absolute right-2 top-2.5 text-lg opacity-60 pointer-events-none">🏁</span>
+                </div>
+              </div>
+              <!-- Lane Bình -->
+              <div>
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span class="text-sky-300">🚴 Xe Bình</span>
+                  <span class="font-mono text-mint-400">${fmt(binhKm)} km</span>
+                </div>
+                <div onclick="onTrackClick(event, 1)" class="cursor-pointer relative h-12 rounded-xl bg-slate-700/80 hover:bg-slate-700 border-b-4 border-dashed border-sky-200/40 overflow-visible">
+                  <div class="absolute inset-y-0 left-0 bg-sky-400/25 rounded-l-xl transition-all duration-200 pointer-events-none" style="width:${binhPct}%"></div>
+                  <span class="absolute top-0.5 text-2xl transition-all duration-200 -translate-x-1/2 select-none pointer-events-none" style="left:${binhPct}%">🚴</span>
+                  <span class="absolute right-2 top-2.5 text-lg opacity-60 pointer-events-none">🏁</span>
+                </div>
+              </div>
+              <div class="flex justify-between text-[11px] font-mono text-sky-200/80 pt-1 border-t border-white/10">
+                <span>0 km</span><span>0,5 km</span><span>1,0 km</span><span>1,5 km</span><span>2,0 km</span>
+              </div>
+            </div>`;
+          break;
+        }
+
+        case 'pour': {
+          const camL = a * 0.05;
+          const taoL = b * 0.05;
+          html = `
+            <div class="text-[11px] text-sky-200/85 mb-2.5">👆 Bấm trực tiếp vào bình Cam hoặc bình Táo để rót thêm 0,05 lít vào bình pha</div>
+            <div class="flex items-end justify-center gap-4 sm:gap-6 flex-wrap w-full">
+              <button onclick="stepControl(0, 1)" ${complete || a >= 20 ? 'disabled' : ''}
+                class="interactive-card flex flex-col items-center gap-1.5 p-2 rounded-2xl bg-white/5 hover:bg-amber-500/15 border border-white/10 hover:border-amber-400/50 disabled:opacity-50">
+                <div class="w-11 h-11 rounded-full overflow-hidden border-2 border-amber-400 shadow">
+                  ${photoTag(s.extraPhotos.orange, 'Cam tươi', 'w-full h-full object-cover', 120, 120)}
+                </div>
+                ${renderGlass(((20 - a) / 20) * 100, 'liquid-orange', `Rót cam (${fmt(camL)} l)`, 64, 102)}
+              </button>
+              <button onclick="stepControl(1, 1)" ${complete || b >= 20 ? 'disabled' : ''}
+                class="interactive-card flex flex-col items-center gap-1.5 p-2 rounded-2xl bg-white/5 hover:bg-emerald-500/15 border border-white/10 hover:border-emerald-400/50 disabled:opacity-50">
+                <div class="w-11 h-11 rounded-full overflow-hidden border-2 border-emerald-400 shadow">
+                  ${photoTag(s.extraPhotos.apple, 'Táo xanh', 'w-full h-full object-cover', 120, 120)}
+                </div>
+                ${renderGlass(((20 - b) / 20) * 100, 'liquid-apple', `Rót táo (${fmt(taoL)} l)`, 64, 102)}
+              </button>
+              <div class="flex flex-col items-center">
+                <div class="glass-cup" style="width:104px;height:175px">
+                  <div class="liquid-fill liquid-orange" style="height:${(a / 40) * 100}%"></div>
+                  <div class="liquid-fill liquid-apple" style="height:${(b / 40) * 100}%; bottom:${(a / 40) * 100}%"></div>
+                  ${[0.5, 1.0, 1.5, 2.0].map(mark => `
+                    <div class="absolute right-0 flex items-center gap-1 pr-1 text-[10px] font-mono text-white/80" style="bottom:${(mark / 2) * 100 - 2}%">
+                      <span>${fmt(mark)}l</span>
+                      <span class="w-2.5 h-[1.5px] bg-white/80 inline-block"></span>
+                    </div>
+                  `).join('')}
+                </div>
+                <span class="text-xs font-extrabold text-mint-400 mt-1.5">Bình pha 2 lít</span>
+              </div>
+            </div>
+            <div class="mt-3 min-h-[22px] text-xs font-semibold text-sky-200 text-center">
+              ${changedIdx >= 0 && dir > 0
+                ? `<span class="inline-block animate-drop text-mint-400">${changedIdx === 0 ? '🍊' : '🍏'} 💧 Vừa rót thêm 0,05 lít vào bình pha</span>`
+                : `Đã rót: Cam ${fmt(camL)} lít · Táo ${fmt(taoL)} lít`}
+            </div>`;
+          break;
+        }
+
+        case 'cash': {
+          html = `
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-5 w-full">
+              <div class="flex flex-col gap-2.5 items-center w-full sm:w-auto">
+                <div class="p-3 rounded-xl bg-emerald-500/20 border-2 border-emerald-400/50 text-center w-full sm:min-w-[195px]">
+                  <div class="text-[11px] uppercase text-emerald-200 font-bold">💵 Đưa tiền (chạm tờ tiền)</div>
+                  <div class="font-mono text-xl font-extrabold text-emerald-300">${fmt(a)} nghìn</div>
+                  <div class="flex justify-center gap-1.5 mt-2">
+                    ${[10, 20, 50].map(bill => `
+                      <button onclick="setControlVal(0, vals[0] + ${bill})" ${complete || a >= 150 ? 'disabled' : ''}
+                        class="interactive-card px-2 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-400 disabled:opacity-35 text-ocean-950 font-extrabold text-[11px]">
+                        +${bill}k
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+                <div class="p-2.5 rounded-xl bg-amber-500/20 border-2 border-amber-400/50 text-center w-full sm:min-w-[195px]">
+                  <div class="real-photo-wrap h-16 rounded-lg mb-1.5 border border-amber-300/40">
+                    ${photoTag(s.extraPhotos.notebook, 'Quyển sổ tay', 'w-full h-full object-cover', 300, 180)}
+                  </div>
+                  <div class="text-[11px] uppercase text-amber-200 font-bold">📓 Giá quyển sổ: <span class="font-mono text-amber-300 text-sm">${fmt(b)}k</span></div>
+                  <div class="flex justify-center gap-1.5 mt-1.5">
+                    <button onclick="setControlVal(1, vals[1] + 10)" ${complete || b >= 50 ? 'disabled' : ''} class="interactive-card px-2 py-1 rounded-lg bg-amber-400 text-ocean-950 font-extrabold text-[11px] disabled:opacity-35">+10k</button>
+                    <button onclick="setControlVal(1, vals[1] + 2)" ${complete || b >= 50 ? 'disabled' : ''} class="interactive-card px-2 py-1 rounded-lg bg-amber-400 text-ocean-950 font-extrabold text-[11px] disabled:opacity-35">+2k</button>
+                    <button onclick="setControlVal(1, vals[1] + 0.5)" ${complete || b >= 50 ? 'disabled' : ''} class="interactive-card px-2 py-1 rounded-lg bg-amber-400 text-ocean-950 font-extrabold text-[11px] disabled:opacity-35">+0,5k</button>
+                  </div>
+                </div>
+              </div>
+              <div class="receipt-paper rounded-xl p-4 w-full max-w-[245px] font-mono text-sm">
+                <div class="text-center font-bold tracking-wider border-b border-dashed border-slate-400 pb-2 mb-2">
+                  ★ TMATH MARKET ★
+                </div>
+                <div class="flex justify-between py-0.5"><span>Khách đưa:</span><b>${fmt(a)}</b></div>
+                <div class="flex justify-between py-0.5"><span>Sổ tay:</span><b>${fmt(b)}</b></div>
+                <div class="text-[11px] text-slate-500 text-right">(Đơn vị: nghìn đồng)</div>
+                <div class="border-t border-dashed border-slate-400 mt-2 pt-2 flex justify-between text-base font-bold text-teal-800">
+                  <span>Tiền thừa:</span>
+                  <span>${complete ? fmt(a - b) : '???'}</span>
+                </div>
+                <div class="mt-2.5 text-center text-[10px] tracking-[3px] text-slate-400">|||| || ||| ||||</div>
+              </div>
+            </div>`;
+          break;
+        }
+
+        case 'bags': {
+          html = `
+            <div class="w-full flex flex-col items-center gap-3">
+              <div class="flex flex-wrap items-center justify-center gap-2">
+                <button onclick="stepControl(0, 1)" ${complete || a >= 8 ? 'disabled' : ''}
+                  class="interactive-card px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 disabled:opacity-40 text-amber-950 font-extrabold text-xs shadow">
+                  🌾 + Xếp thêm 1 túi gạo
+                </button>
+                <div class="flex flex-wrap items-center gap-1 bg-white/5 p-1 rounded-xl border border-white/10">
+                  <span class="text-[11px] text-sky-200 px-1.5 font-semibold">Loại túi:</span>
+                  ${[0.5, 1, 1.25, 1.5, 2].map(w => `
+                    <button onclick="setControlVal(1, ${w})" ${complete ? 'disabled' : ''}
+                      class="px-2 py-1 rounded-lg text-xs font-bold transition ${Math.abs(b - w) < 1e-6 ? 'bg-mint-400 text-ocean-950' : 'bg-white/10 text-sky-100 hover:bg-white/20'}">
+                      ${fmt(w)}kg
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+              <div class="flex flex-wrap justify-center gap-3 min-h-[115px] items-center">
+                ${a > 0
+                  ? repeat(a, i => `
+                    <button onclick="stepControl(0, -1)" ${complete ? 'disabled' : ''} title="Bấm để lấy bớt túi gạo"
+                      class="animate-pop interactive-card bg-amber-100 hover:bg-amber-200 text-amber-950 rounded-2xl rounded-t-3xl px-4 py-3 border-t-[6px] border-amber-600 shadow-lg text-center min-w-[78px]">
+                      <div class="text-2xl">🌾</div>
+                      <div class="font-mono font-extrabold text-sm mt-0.5">${fmt(b)} kg</div>
+                      <div class="text-[10px] text-amber-800 font-semibold">Túi #${i + 1}</div>
+                    </button>
+                  `)
+                  : '<div class="text-sky-200/70 text-sm italic">Bấm nút phía trên để xếp túi gạo lên kệ</div>'}
+              </div>
+              <div class="text-xs text-sky-200 font-semibold">
+                Đang chuẩn bị: <span class="text-mint-400 font-bold">${a} túi</span> × <span class="text-mint-400 font-bold">${fmt(b)} kg</span>
+              </div>
+            </div>`;
+          break;
+        }
+
+        case 'divide': {
+          const fullBottles = Math.min(24, Math.floor((a + 1e-8) / b));
+          const rem = Math.max(0, a - fullBottles * b);
+          html = `
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-3">
+              <span class="text-[11px] text-sky-200 font-semibold">Chọn cỡ chai:</span>
+              ${[0.1, 0.2, 0.3, 0.4, 0.5, 0.6].map(sz => `
+                <button onclick="setControlVal(1, ${sz})" ${complete ? 'disabled' : ''}
+                  class="px-2.5 py-1 rounded-lg text-xs font-extrabold transition ${Math.abs(b - sz) < 1e-6 ? 'bg-mint-400 text-ocean-950 shadow' : 'bg-white/10 text-sky-100 hover:bg-white/20'}">
+                  ${fmt(sz)} l
+                </button>
+              `).join('')}
+            </div>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-5 w-full">
+              <button onclick="stepControl(0, 1)" ${complete || a >= 3 ? 'disabled' : ''} title="Bấm để thêm 0,1 lít nước"
+                class="interactive-card p-2 rounded-2xl bg-white/5 hover:bg-sky-500/15 border border-white/10">
+                ${renderGlass((a / 3) * 100, 'liquid-water', `Bình gốc (${fmt(a)} l)`, 78, 132)}
+              </button>
+              <div class="text-2xl text-mint-400 font-bold">→</div>
+              <div class="flex flex-wrap justify-center gap-2.5 max-w-xs">
+                ${fullBottles === 0 && rem < 1e-7
+                  ? '<span class="text-xs text-sky-200/70 italic">Bấm vào bình gốc hoặc nút + để thêm nước</span>'
+                  : repeat(fullBottles, i => renderGlass(100, 'liquid-water', `#${i + 1} (${fmt(b)}l)`, 42, 74)) +
+                    (rem > 1e-6 && fullBottles < 24 ? renderGlass((rem / b) * 100, 'liquid-orange', 'Dư', 42, 74) : '')}
+              </div>
+            </div>
+            <div class="mt-3 text-xs text-sky-200">
+              Lượng nước: <b class="text-mint-400">${fmt(a)} lít</b> · Dung tích chai: <b class="text-mint-400">${fmt(b)} lít</b>
+            </div>`;
+          break;
+        }
+
+        case 'round':
+        case 'ruler': {
+          const lo = s.mode === 'round' ? 2.7 : 18.0;
+          const hi = s.mode === 'round' ? 2.8 : 19.0;
+          const target = s.mode === 'round' ? 2.746 : 18.46;
+          const unit = s.mode === 'round' ? 'kg' : 'cm';
+          const xPos = n => 32 + ((n - lo) / (hi - lo)) * 356;
+
+          html = `
+            <div class="text-[11px] text-sky-200/85 mb-1">👆 Chạm trực tiếp vào vạch chia trên thước để cắm mốc làm tròn</div>
+            <svg viewBox="0 0 420 175" class="w-full max-w-md h-auto">
+              <!-- Vạch đỏ: số đo thực tế -->
+              <line x1="${xPos(target)}" y1="26" x2="${xPos(target)}" y2="66" stroke="#fb7185" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="${xPos(target)}" cy="66" r="4" fill="#fb7185"/>
+              <rect x="${xPos(target) - 34}" y="4" width="68" height="22" rx="6" fill="#be123c"/>
+              <text x="${xPos(target)}" y="19" fill="#fff" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="11">${fmt(target)}</text>
+
+              <!-- Thân thước với các vạch chia bấm trực tiếp -->
+              <rect x="20" y="66" width="380" height="58" rx="10" fill="#fde68a" stroke="#f59e0b" stroke-width="2"/>
+              ${repeat(11, i => {
+                const tickVal = Math.round((lo + ((hi - lo) * i) / 10) * 1000) / 1000;
+                const tx = 32 + i * 35.6;
+                const major = i % 5 === 0;
+                return `
+                  <g class="cursor-pointer" onclick="setControlVal(0, ${tickVal})">
+                    <rect x="${tx - 16}" y="66" width="32" height="58" fill="transparent"/>
+                    <line x1="${tx}" y1="66" x2="${tx}" y2="${major ? 94 : 84}" stroke="#78350f" stroke-width="${major ? 2.2 : 1.3}"/>
+                    <text x="${tx}" y="112" text-anchor="middle" font-size="9.5" font-weight="700" fill="#78350f">${fmt(tickVal)}</text>
+                  </g>`;
+              })}
+
+              <!-- Vạch xanh: mốc em chọn -->
+              <line x1="${xPos(a)}" y1="124" x2="${xPos(a)}" y2="148" stroke="#45d6ba" stroke-width="4" stroke-linecap="round"/>
+              <polygon points="${xPos(a)},124 ${xPos(a)-6},134 ${xPos(a)+6},134" fill="#45d6ba"/>
+              <rect x="${xPos(a) - 34}" y="148" width="68" height="22" rx="6" fill="#0d9488"/>
+              <text x="${xPos(a)}" y="163" fill="#fff" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="11">${fmt(a)} ${unit}</text>
+            </svg>
+            <div class="flex gap-4 text-xs text-sky-200 mt-1">
+              <span class="inline-flex items-center gap-1.5"><i class="w-3 h-3 rounded-full bg-rose-500 inline-block"></i> Số đo thực tế</span>
+              <span class="inline-flex items-center gap-1.5"><i class="w-3 h-3 rounded-full bg-mint-400 inline-block"></i> Mốc làm tròn em chọn</span>
+            </div>`;
+          break;
+        }
+
+        case 'estimate': {
+          html = `
+            <div class="grid grid-cols-2 gap-4 w-full max-w-md">
+              <div class="bg-white/10 border-2 border-dashed border-amber-300/60 rounded-2xl p-3 text-center">
+                <div class="real-photo-wrap h-24 rounded-xl mb-2 border border-white/20">
+                  ${photoTag(s.extraPhotos.cake, 'Bánh ngọt', 'w-full h-full object-cover', 320, 200)}
+                </div>
+                <div class="text-xs font-bold text-amber-200 uppercase">🍰 Bánh ngọt</div>
+                <div class="text-xs text-sky-200 mt-0.5">Giá gốc: <b>19,6k</b></div>
+                <div class="flex items-center justify-center gap-2 mt-2">
+                  <button onclick="stepControl(0, -1)" ${complete || a <= 15 ? 'disabled' : ''} class="w-8 h-8 rounded-lg bg-white/15 hover:bg-amber-400 hover:text-ocean-950 font-extrabold disabled:opacity-35">−</button>
+                  <span class="font-mono text-xl font-extrabold text-mint-400 min-w-[46px]">${fmt(a)}k</span>
+                  <button onclick="stepControl(0, 1)" ${complete || a >= 25 ? 'disabled' : ''} class="w-8 h-8 rounded-lg bg-white/15 hover:bg-amber-400 hover:text-ocean-950 font-extrabold disabled:opacity-35">+</button>
+                </div>
+              </div>
+              <div class="bg-white/10 border-2 border-dashed border-sky-300/60 rounded-2xl p-3 text-center">
+                <div class="real-photo-wrap h-24 rounded-xl mb-2 border border-white/20">
+                  ${photoTag(s.extraPhotos.milk, 'Sữa tươi', 'w-full h-full object-cover', 320, 200)}
+                </div>
+                <div class="text-xs font-bold text-sky-200 uppercase">🥛 Sữa tươi</div>
+                <div class="text-xs text-sky-200 mt-0.5">Giá gốc: <b>31,2k</b></div>
+                <div class="flex items-center justify-center gap-2 mt-2">
+                  <button onclick="stepControl(1, -1)" ${complete || b <= 25 ? 'disabled' : ''} class="w-8 h-8 rounded-lg bg-white/15 hover:bg-sky-400 hover:text-ocean-950 font-extrabold disabled:opacity-35">−</button>
+                  <span class="font-mono text-xl font-extrabold text-mint-400 min-w-[46px]">${fmt(b)}k</span>
+                  <button onclick="stepControl(1, 1)" ${complete || b >= 35 ? 'disabled' : ''} class="w-8 h-8 rounded-lg bg-white/15 hover:bg-sky-400 hover:text-ocean-950 font-extrabold disabled:opacity-35">+</button>
+                </div>
+              </div>
+            </div>
+            <div class="text-xs text-sky-200/90 mt-3">Đơn vị tính: nghìn đồng (chọn giá làm tròn đến hàng đơn vị)</div>`;
+          break;
+        }
+
+        case 'fruit': {
+          html = `
+            <div class="w-full space-y-3">
+              <!-- Quầy trái cây tươi: Kéo thả hoặc chạm để xếp vào giỏ -->
+              <div class="bg-white/10 border border-white/15 rounded-2xl p-3 flex flex-wrap items-center justify-center gap-3">
+                <div class="w-full text-center text-[11px] font-bold text-mint-400 uppercase tracking-wide">
+                  🛒 Quầy trái cây tươi — Kéo thả hoặc chạm quả để xếp vào giỏ
+                </div>
+                <button draggable="${!complete}"
+                  ondragstart="onItemDragStart(event, {type:'fruit', ctrlIdx:0})"
+                  onclick="stepControl(0, 1)" ${complete || a >= 15 ? 'disabled' : ''}
+                  class="fruit-token flex items-center gap-2.5 px-4 py-2 rounded-xl bg-amber-500/25 hover:bg-amber-500/40 border-2 border-amber-400/70 disabled:opacity-40 shadow-md">
+                  <span class="text-3xl">🍊</span>
+                  <div class="text-left">
+                    <div class="text-xs font-extrabold text-amber-200">+ 1 Quả Cam</div>
+                    <div class="text-[10px] text-amber-100/80">Kéo vào Giỏ Cam</div>
+                  </div>
+                </button>
+                <button draggable="${!complete}"
+                  ondragstart="onItemDragStart(event, {type:'fruit', ctrlIdx:1})"
+                  onclick="stepControl(1, 1)" ${complete || b >= 15 ? 'disabled' : ''}
+                  class="fruit-token flex items-center gap-2.5 px-4 py-2 rounded-xl bg-rose-500/25 hover:bg-rose-500/40 border-2 border-rose-400/70 disabled:opacity-40 shadow-md">
+                  <span class="text-3xl">🍎</span>
+                  <div class="text-left">
+                    <div class="text-xs font-extrabold text-rose-200">+ 1 Quả Táo</div>
+                    <div class="text-[10px] text-rose-100/80">Kéo vào Giỏ Táo</div>
+                  </div>
+                </button>
+              </div>
+
+              <!-- Hai giỏ trái cây (Drop Zones) -->
+              <div class="grid grid-cols-2 gap-3.5 w-full">
+                <!-- Giỏ Cam -->
+                <div ondragover="onDropZoneOver(event, this)" ondragleave="onDropZoneLeave(this)" ondrop="onFruitBasketDrop(event, 0)"
+                  class="drop-zone bg-amber-950/60 border-4 border-amber-600/80 rounded-2xl overflow-hidden flex flex-col justify-between min-h-[185px]">
+                  <div class="h-14 relative overflow-hidden border-b border-amber-700/60">
+                    ${photoTag(s.extraPhotos.orange, 'Cam tươi', 'w-full h-full object-cover opacity-85', 320, 140)}
+                    <span class="absolute bottom-1 left-2 text-xs font-extrabold text-white drop-shadow">🧺 Giỏ Cam</span>
+                  </div>
+                  <div class="flex flex-wrap gap-1.5 justify-center items-center p-2.5 flex-1">
+                    ${a > 0
+                      ? repeat(a, () => `<button onclick="stepControl(0, -1)" ${complete ? 'disabled' : ''} title="Bấm để lấy bớt 1 quả cam" class="animate-pop text-2xl leading-none hover:scale-125 active:scale-90 transition cursor-pointer">🍊</button>`)
+                      : '<span class="text-xs text-amber-200/70 italic text-center">Thả quả cam vào giỏ này</span>'}
+                  </div>
+                  <div class="text-center border-t border-amber-700/60 py-1.5 text-xs font-extrabold text-amber-200 bg-black/25">
+                    Trong giỏ: <span class="text-white font-mono text-sm">${a}</span> quả cam
+                  </div>
+                </div>
+
+                <!-- Giỏ Táo -->
+                <div ondragover="onDropZoneOver(event, this)" ondragleave="onDropZoneLeave(this)" ondrop="onFruitBasketDrop(event, 1)"
+                  class="drop-zone bg-amber-950/60 border-4 border-rose-600/75 rounded-2xl overflow-hidden flex flex-col justify-between min-h-[185px]">
+                  <div class="h-14 relative overflow-hidden border-b border-rose-700/60">
+                    ${photoTag(s.extraPhotos.apple, 'Táo đỏ', 'w-full h-full object-cover opacity-85', 320, 140)}
+                    <span class="absolute bottom-1 left-2 text-xs font-extrabold text-white drop-shadow">🧺 Giỏ Táo</span>
+                  </div>
+                  <div class="flex flex-wrap gap-1.5 justify-center items-center p-2.5 flex-1">
+                    ${b > 0
+                      ? repeat(b, () => `<button onclick="stepControl(1, -1)" ${complete ? 'disabled' : ''} title="Bấm để lấy bớt 1 quả táo" class="animate-pop text-2xl leading-none hover:scale-125 active:scale-90 transition cursor-pointer">🍎</button>`)
+                      : '<span class="text-xs text-rose-200/70 italic text-center">Thả quả táo vào giỏ này</span>'}
+                  </div>
+                  <div class="text-center border-t border-rose-700/60 py-1.5 text-xs font-extrabold text-rose-200 bg-black/25">
+                    Trong giỏ: <span class="text-white font-mono text-sm">${b}</span> quả táo
+                  </div>
+                </div>
+              </div>
+              <div class="text-[11px] text-sky-200/80 text-center">💡 Bấm vào quả cam hoặc quả táo trong giỏ nếu muốn lấy bớt ra.</div>
+            </div>`;
+          break;
+        }
+
+        case 'discount': {
+          const lit = b / 5;
+          html = `
+            <div class="w-full max-w-md flex flex-col items-center gap-3.5">
+              <div class="relative bg-gradient-to-br from-ocean-800 to-ocean-700 border-2 border-dashed border-amber-400 rounded-2xl p-3.5 text-center shadow-lg w-64">
+                <span class="absolute -top-3 -right-3 z-10 bg-rose-500 text-white text-xs font-extrabold px-3 py-1 rounded-full shadow-md">
+                  GIẢM ${b}%
+                </span>
+                <div class="real-photo-wrap h-28 rounded-xl mb-2 border border-white/20">
+                  ${photoTag(s.photo, 'Balô học sinh', 'w-full h-full object-cover', 400, 260)}
+                </div>
+                <div class="text-xs text-sky-200 uppercase font-bold">🎒 Giá niêm yết</div>
+                <div class="font-mono text-2xl font-extrabold text-amber-300">${fmt(a)} nghìn đ</div>
+                <div class="flex justify-center gap-1.5 mt-2">
+                  ${[100, 200, 300].map(p => `
+                    <button onclick="setControlVal(0, ${p})" ${complete ? 'disabled' : ''}
+                      class="px-2 py-0.5 rounded-md text-[11px] font-bold ${a === p ? 'bg-amber-400 text-ocean-950' : 'bg-white/10 text-sky-100 hover:bg-white/20'}">
+                      ${p}k
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+              <div class="w-full">
+                <div class="grid gap-1" style="grid-template-columns: repeat(20, minmax(0, 1fr));">
+                  ${repeat(20, i => {
+                    const pctVal = (i + 1) * 5;
+                    const canClick = pctVal <= 50 && !complete;
+                    return `<button ${canClick ? `onclick="setControlVal(1, ${pctVal})"` : 'disabled'} title="${pctVal}%"
+                      class="h-8 rounded-sm transition-all duration-150 ${i < lit ? 'bg-amber-400 shadow-sm shadow-amber-400/50' : 'bg-white/15'} ${canClick ? 'hover:bg-amber-300 cursor-pointer' : 'cursor-default'}"></button>`;
+                  })}
+                </div>
+                <p class="text-xs text-sky-200 text-center mt-2">
+                  👆 Chạm vào các ô màu (mỗi ô <b>5%</b>) hoặc dùng nút bên dưới · Đang giảm <b>${b}%</b>
+                </p>
+              </div>
+            </div>`;
+          break;
+        }
+
+        case 'budget': {
+          const lit = b / 5;
+          html = `
+            <div class="w-full max-w-md flex flex-col items-center gap-3.5">
+              <div class="grid grid-cols-2 gap-3.5 w-full items-stretch">
+                <div class="bg-white/10 border border-white/15 rounded-2xl p-3 text-center flex flex-col justify-center">
+                  <div class="text-2xl mb-0.5">💰</div>
+                  <div class="text-xs text-sky-200 font-bold uppercase">Ngân sách</div>
+                  <div class="font-mono text-2xl font-extrabold text-amber-300 mt-0.5">${fmt(a)}k</div>
+                  <div class="flex justify-center gap-1 mt-2">
+                    ${[200, 500, 1000].map(val => `
+                      <button onclick="setControlVal(0, ${val})" ${complete ? 'disabled' : ''}
+                        class="px-1.5 py-0.5 rounded text-[10px] font-bold ${a === val ? 'bg-amber-400 text-ocean-950' : 'bg-white/10 text-sky-100 hover:bg-white/20'}">
+                        ${val}k
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+                <div class="bg-mint-500/15 border border-mint-400/40 rounded-2xl p-2.5 text-center">
+                  <div class="real-photo-wrap h-20 rounded-xl mb-1.5 border border-mint-400/30">
+                    ${photoTag(s.photo, 'Ống heo tiết kiệm', 'w-full h-full object-cover', 300, 180)}
+                  </div>
+                  <div class="text-xs text-mint-400 font-bold uppercase">🐷 Tiết kiệm</div>
+                  <div class="font-mono text-xl font-extrabold text-mint-400">${b}%</div>
+                </div>
+              </div>
+              <div class="w-full">
+                <div class="grid gap-1" style="grid-template-columns: repeat(20, minmax(0, 1fr));">
+                  ${repeat(20, i => {
+                    const pctVal = (i + 1) * 5;
+                    return `<button ${complete ? 'disabled' : `onclick="setControlVal(1, ${pctVal})"`} title="Tiết kiệm ${pctVal}%"
+                      class="h-8 rounded-sm transition-all duration-150 ${i < lit ? 'bg-mint-400 shadow-sm shadow-mint-400/50' : 'bg-white/15'} ${complete ? '' : 'hover:bg-mint-300 cursor-pointer'}"></button>`;
+                  })}
+                </div>
+                <p class="text-xs text-sky-200 text-center mt-2">
+                  👆 Chạm trực tiếp vào thanh ô (mỗi ô <b>5%</b>) để chọn tỉ lệ tiết kiệm <b>${b}%</b>
+                </p>
+              </div>
+            </div>`;
+          break;
+        }
+      }
+
+      $('visual').innerHTML = html;
+    }
+
+    /* =========================================================================
+       9. KIỂM CHỨNG KẾT QUẢ & CHUYỂN TRẠM
+       ========================================================================= */
+    function parseNumeric(raw) {
+      const cleaned = raw.trim().replace(/−/g, '-').replace(/,/g, '.');
+      const m = cleaned.match(/^([+-]?\d+(?:\.\d+)?)\s*(?:\/\s*([+-]?\d+(?:\.\d+)?))?$/);
+      if (!m || Number(m[2] || 1) === 0) return NaN;
+      return Number(m[1]) / Number(m[2] || 1);
+    }
+
+    function isAnswerCorrect(input, expected) {
+      const numIn = parseNumeric(input);
+      const numEx = parseNumeric(expected);
+      if (Number.isFinite(numIn) && Number.isFinite(numEx)) {
+        return Math.abs(numIn - numEx) < 1e-8;
+      }
+      return input.trim().toLocaleLowerCase('vi') === expected.toLocaleLowerCase('vi');
+    }
+
+    function checkAnswer() {
+      if (complete) return;
+      const s = STATIONS[idx];
+      const fb = $('feedback');
+      const ansEl = $('ans');
+
+      // Bước 1: Kiểm tra thao tác mô hình
+      const modelOk = touched && s.controls.every((c, j) => Math.abs(vals[j] - c.goal) < 1e-8);
+      if (!modelOk) {
+        SFX.error();
+        fb.innerHTML = `
+          <div class="bg-rose-50 border border-rose-200 rounded-xl p-3.5 text-sm text-rose-800 font-semibold animate-shake">
+            ⚠️ <b>Bàn thực nghiệm chưa đúng yêu cầu!</b> Hãy điều chỉnh các thông số bên trái cho khớp với đề bài trước khi kiểm chứng nhé.
+          </div>`;
+        return;
+      }
+
+      // Bước 2: Kiểm tra đáp án
+      if (!ansEl.value.trim()) {
+        SFX.error();
+        fb.innerHTML = `
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-sm text-amber-900 font-semibold animate-shake">
+            ✏️ Em hãy nhập kết quả vào ô phía trên rồi bấm Kiểm chứng nhé.
+          </div>`;
+        ansEl.focus();
+        return;
+      }
+
+      if (!isAnswerCorrect(ansEl.value, s.ans)) {
+        SFX.error();
+        fb.innerHTML = `
+          <div class="bg-rose-50 border border-rose-200 rounded-xl p-3.5 text-sm text-rose-800 font-semibold animate-shake">
+            ❌ <b>Kết quả chưa chính xác.</b> Mô hình của em đã đúng rồi, hãy quan sát lại mô hình hoặc xem Gợi ý để tính lại nhé!
+          </div>`;
+        ansEl.focus();
+        return;
+      }
+
+      // Thành công!
+      complete = true;
+      done.add(idx);
+      saveProgress();
+      updateHeaderAndNav();
+      drawVisual();
+
+      ansEl.disabled = true;
+      $('btn-check').disabled = true;
+
+      fb.innerHTML = renderSuccessBox(s.rule);
+
+      const nextBtn = $('btn-next');
+      nextBtn.classList.remove('hidden');
+      nextBtn.textContent = done.size === STATIONS.length
+        ? 'Nhận chứng nhận 🏆'
+        : STATIONS[idx + 1]?.b === s.b
+          ? 'Trạm tiếp theo →'
+          : 'Chuyển sang bài tiếp theo →';
+
+      if (done.size === STATIONS.length) {
+        SFX.victory();
+        launchConfetti(140);
+      } else {
+        SFX.success();
+        launchConfetti(55);
+      }
+    }
+
+    function goNext() {
+      if (!complete) return;
+      if (done.size === STATIONS.length) {
+        showCertificate();
+        return;
+      }
+      if (STATIONS[idx + 1]?.b === STATIONS[idx].b) {
+        openStation(idx + 1);
+        return;
+      }
+      const nextTodo = STATIONS.findIndex((_, i) => isAllowed(i) && !done.has(i));
+      if (nextTodo >= 0) openStation(nextTodo);
+    }
+
+    /* =========================================================================
+       10. CHỨNG NHẬN HOÀN THÀNH (CÓ THỂ IN ẤN ĐẸP)
+       ========================================================================= */
+    function showCertificate() {
+      const today = new Date().toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric' });
+      SFX.victory();
+      launchConfetti(120);
+
+      $('root').innerHTML = `
+        <section id="certificate-card" class="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border-4 border-double border-teal-600 max-w-3xl mx-auto text-center animate-pop relative overflow-hidden">
+          <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-amber-100 border-4 border-amber-300 text-5xl mb-4 shadow-inner">
+            🏆
+          </div>
+          <div class="text-xs font-extrabold uppercase tracking-[0.25em] text-teal-700">
+            TMATH STUDIO · CHỨNG NHẬN HOÀN THÀNH
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-ocean-900 mt-2">
+            NHÀ MUA SẮM THÔNG MINH
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Chứng nhận học sinh đã xuất sắc hoàn thành <b>${STATIONS.length}/${STATIONS.length} trạm thực nghiệm</b><br/>
+            Chuyên đề <b>Toán 6 · Chương VII. Số thập phân (Kết nối tri thức)</b>
+          </p>
+
+          <div class="my-6 max-w-md mx-auto">
+            <label for="cert-name" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5 no-print">
+              Nhập họ và tên học sinh để in trên chứng nhận
+            </label>
+            <input id="cert-name" type="text" value=""
+              oninput="saveStudentName(this.value)"
+              placeholder="Nguyễn Văn A..."
+              class="w-full text-center text-2xl sm:text-3xl font-extrabold text-teal-800 border-b-2 border-dashed border-teal-400 focus:border-teal-600 outline-none py-2 bg-transparent" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 max-w-lg mx-auto mt-8 pt-6 border-t border-slate-200 text-xs sm:text-sm text-slate-600">
+            <div>
+              <div class="font-bold text-ocean-900">Ngày hoàn thành</div>
+              <div class="mt-1 font-mono">${today}</div>
+            </div>
+            <div>
+              <div class="font-bold text-ocean-900">Giáo viên hướng dẫn</div>
+              <div class="mt-1 font-semibold text-teal-700">Nguyễn Thị Huyền Trang</div>
+              <div class="text-xs text-slate-400">THCS Tân An Hội</div>
+            </div>
+          </div>
+
+          <div class="mt-8 flex flex-wrap justify-center gap-3 no-print">
+            <button onclick="window.print()" class="px-6 py-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-extrabold text-sm sm:text-base shadow-md shadow-teal-600/20 transition">
+              🖨️ In chứng nhận
+            </button>
+            <button onclick="openNotebook()" class="px-5 py-3 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-sm sm:text-base transition">
+              📘 Xem Sổ tay kiến thức
+            </button>
+            <button onclick="openStation(0)" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-ocean-900 font-bold text-sm sm:text-base transition">
+              ↺ Xem lại hành trình
+            </button>
+          </div>
+        </section>`;
+      $('cert-name').value = studentName;
+    }
+
+    // Khởi chạy ứng dụng
+    openStation(0);
+  </script>
+</body>
+</html>

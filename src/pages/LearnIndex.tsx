@@ -10,6 +10,7 @@ import { SymmetryLabCard, SYMMETRYLAB_CHAPTER, SYMMETRYLAB_SEARCH } from '../com
 import { IntegerStudioCard, INTEGER_STUDIO_CHAPTER, INTEGER_STUDIO_SEARCH } from '../components/IntegerStudioCard';
 import { DataProbabilityLabCard, DATA_LAB_CHAPTER, DATA_LAB_SEARCH } from '../components/DataProbabilityLabCard';
 import { GeometryDrawingLabCard, GEOMETRY_DRAWING_LAB_CHAPTER, GEOMETRY_DRAWING_LAB_SEARCH } from '../components/GeometryDrawingLabCard';
+import { SmartMarketCard, SMART_MARKET_CHAPTER, SMART_MARKET_SEARCH } from '../components/SmartMarketCard';
 import { FractionLabCard, FRACTION_LAB_CHAPTER, FRACTION_LAB_SEARCH } from '../components/FractionLabCard';
 
 const chapterLabs = [
@@ -17,6 +18,7 @@ const chapterLabs = [
   { chapterId: SHAPELAB_CHAPTER, search: SHAPELAB_SEARCH, Card: ShapeLabCard },
   { chapterId: SYMMETRYLAB_CHAPTER, search: SYMMETRYLAB_SEARCH, Card: SymmetryLabCard },
   { chapterId: FRACTION_LAB_CHAPTER, search: FRACTION_LAB_SEARCH, Card: FractionLabCard },
+  { chapterId: SMART_MARKET_CHAPTER, search: SMART_MARKET_SEARCH, Card: SmartMarketCard },
   { chapterId: GEOMETRY_DRAWING_LAB_CHAPTER, search: GEOMETRY_DRAWING_LAB_SEARCH, Card: GeometryDrawingLabCard },
   { chapterId: DATA_LAB_CHAPTER, search: DATA_LAB_SEARCH, Card: DataProbabilityLabCard },
 ];

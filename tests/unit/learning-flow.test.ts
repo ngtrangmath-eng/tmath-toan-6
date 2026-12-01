@@ -48,6 +48,24 @@ async function search(value: string) {
 }
 
 describe('Tìm bài và tiếp tục học', () => {
+  it('đặt Smart Market ở Chương VII, giữ bài học và tìm được không dấu', async () => {
+    const decimal = { ...lesson('b28', 'Số thập phân', 28), chapterId: 'chuong-7' };
+    api.getCurriculum.mockResolvedValue({
+      ...cur,
+      semesters: [cur.semesters[0], { ...cur.semesters[1], chapterIds: ['chuong-7'] }],
+      chapters: [...cur.chapters, { id: 'chuong-7', short: 'VII', title: 'Số thập phân', semesterId: 'hk2', lessonIds: ['b28'] }],
+      lessons: [...cur.lessons, decimal],
+    });
+    await mountLearn();
+    expect(host.querySelector('#chuong-7 .chapter-lab a')?.getAttribute('href')).toMatch(/\/sieu-thi-thong-minh\/$/);
+    expect(host.querySelector('#chuong-7 .lesson-list')?.textContent).toContain('Số thập phân');
+    expect(host.querySelector('#c1 .chapter-lab')).toBeNull();
+    await search('sieu thi thong minh');
+    expect(host.querySelector('#chuong-7 .chapter-lab')?.textContent).toContain('13 trạm');
+    expect(host.querySelector('[role="status"]')?.textContent).toContain('1 hoạt động thực hành');
+    expect(host.textContent).not.toContain('Chưa tìm thấy bài học');
+  });
+
   it('đặt Drawing Lab ở Chương VIII, giữ bài học và tìm được bằng từ khóa không dấu', async () => {
     const geometry = { ...lesson('b32', 'Điểm và đường thẳng', 32), chapterId: 'chuong-8' };
     api.getCurriculum.mockResolvedValue({
