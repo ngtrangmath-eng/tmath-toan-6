@@ -48,6 +48,35 @@ async function search(value: string) {
 }
 
 describe('Tìm bài và tiếp tục học', () => {
+  function includeIntegers() {
+    api.getCurriculum.mockResolvedValue({
+      ...cur,
+      semesters: [{ ...cur.semesters[0], chapterIds: ['c1', 'chuong-3'] }, cur.semesters[1]],
+      chapters: [...cur.chapters, { id: 'chuong-3', short: 'Chương III', title: 'Số nguyên', semesterId: 'hk1', lessonIds: [] }],
+    });
+  }
+
+  it('đặt TMath Studio đúng Chương III và dẫn tới ứng dụng đã đóng gói', async () => {
+    includeIntegers();
+    await mountLearn();
+    expect(host.querySelector('#c1 .chapter-lab')).toBeNull();
+    const link = host.querySelector('#chuong-3 .chapter-lab a');
+    expect(link?.textContent).toBe('Mở TMath Studio');
+    expect(link?.getAttribute('href')).toMatch(/\/studio-so-nguyen\/$/);
+    expect(host.querySelector('#chuong-3')?.textContent).toContain('26 trạm');
+  });
+
+  it('tìm Studio bằng tên và từ khóa tiếng Việt không dấu', async () => {
+    includeIntegers();
+    await mountLearn();
+    for (const term of ['tmath studio', 'thanh pho so nguyen', 'thang may', 'quy tac dau ngoac']) {
+      await search(term);
+      expect(host.querySelector('#chuong-3 .chapter-lab')).not.toBeNull();
+      expect(host.querySelector('[role="status"]')?.textContent).toContain('1 hoạt động thực hành');
+      expect(host.textContent).not.toContain('Chưa tìm thấy bài học');
+    }
+  });
+
   function includeGeometry() {
     api.getCurriculum.mockResolvedValue({
       ...cur,

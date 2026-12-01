@@ -7,8 +7,10 @@ import { useAsync, useAuth, useTitle } from '../lib/hooks';
 import { PageHero } from '../components/PageHero';
 import { ShapeLabCard, SHAPELAB_CHAPTER, SHAPELAB_SEARCH } from '../components/ShapeLabCard';
 import { SymmetryLabCard, SYMMETRYLAB_CHAPTER, SYMMETRYLAB_SEARCH } from '../components/SymmetryLabCard';
+import { IntegerStudioCard, INTEGER_STUDIO_CHAPTER, INTEGER_STUDIO_SEARCH } from '../components/IntegerStudioCard';
 
 const chapterLabs = [
+  { chapterId: INTEGER_STUDIO_CHAPTER, search: INTEGER_STUDIO_SEARCH, Card: IntegerStudioCard },
   { chapterId: SHAPELAB_CHAPTER, search: SHAPELAB_SEARCH, Card: ShapeLabCard },
   { chapterId: SYMMETRYLAB_CHAPTER, search: SYMMETRYLAB_SEARCH, Card: SymmetryLabCard },
 ];
