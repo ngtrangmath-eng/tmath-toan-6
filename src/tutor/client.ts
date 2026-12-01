@@ -4,6 +4,7 @@ import type { FigureSpec } from '../games/engine/types';
 
 export interface TutorMessage { role: 'user' | 'assistant'; text: string; sources?: KnowledgeItem[]; origin?: 'ai' | 'knowledge'; supplemental?: boolean; figure?: FigureSpec; practice?: { answer: string; explanation: string }; }
 export interface TutorStatus { configured: boolean; connected: boolean; }
+const endpoint = (name: string) => `${import.meta.env.BASE_URL}api/tutor/${name}?request=${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 9)}`;
 export async function loadTutorKnowledge() {
   const cur = await api.getCurriculum();
   const [q, a] = await Promise.allSettled([api.listQuestions(), api.listAssessments()]);
@@ -11,15 +12,15 @@ export async function loadTutorKnowledge() {
 }
 export async function tutorStatus(signal?: AbortSignal): Promise<TutorStatus> {
   try {
-    const res = await fetch(`${import.meta.env.BASE_URL}api/tutor/status`, { signal, credentials: 'same-origin' });
+    const res = await fetch(endpoint('status'), { signal, credentials: 'same-origin', cache: 'no-store' });
     if (!res.ok || !res.headers.get('content-type')?.includes('application/json')) return { configured: false, connected: false };
     const data = await res.json();
     return { configured: data.configured === true, connected: false };
   } catch { return { configured: false, connected: false }; }
 }
 export async function askTutor(input: { message: string; mode: TutorMode; lessonId?: string; questionId?: string; history: TutorMessage[]; locked?: boolean }, signal: AbortSignal) {
-  const res = await fetch(`${import.meta.env.BASE_URL}api/tutor/chat`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', signal,
+  const res = await fetch(endpoint('chat'), {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', cache: 'no-store', signal,
     body: JSON.stringify({ ...input, history: input.history.slice(-10).map(m => ({ role: m.role, content: m.text.slice(0, 4000) })) }),
   });
   const data = await res.json().catch(() => null);
