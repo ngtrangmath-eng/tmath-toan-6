@@ -52,6 +52,17 @@ export function Home() {
 
   return (
     <div className="home">
+      {/* ---------- Video giới thiệu ---------- */}
+      <section className="h-section hp-intro hp-intro-top" aria-labelledby="video-gioi-thieu">
+        <div className="hp-intro-copy">
+          <p className="kicker">Làm quen với TMath</p>
+          <h2 id="video-gioi-thieu">Robot T giới thiệu TMath</h2>
+          <p>Video ngắn chào mừng em đến với TMath – nơi em tự học Toán lớp 6 theo từng bài, luyện tập, kiểm tra và chơi trò chơi Toán học.</p>
+          <Link className="btn btn-outline" to="/gioi-thieu"><IconBook size={20} /> Đọc hướng dẫn chi tiết</Link>
+        </div>
+        <IntroVideo />
+      </section>
+
       {/* ---------- Hero: đúng theo ảnh mẫu của cô Trang ---------- */}
       <section className="hero3 hp-hero" aria-labelledby="hero-title">
         <div className="hp-hero-inner">
@@ -102,17 +113,6 @@ export function Home() {
         {user?.role === 'student' && student.loading && <Loading label="Đang tải tiến độ học tập của em…" />}
         {student.error && <ErrorState error={student.error} onRetry={student.reload} />}
         {sd && s && <StudentPanel cur={s.cur} recs={recs} notices={sd.notices} done={done} total={total} noClass={sd.d.user.role === 'student' && !sd.d.user.classId} doneIds={new Set(sd.d.progress.filter((p) => p.status === 'completed' || p.status === 'needs_review').map((p) => p.lessonId))} />}
-
-        {/* ---------- Video giới thiệu ---------- */}
-        <section className="h-section hp-intro" aria-labelledby="video-gioi-thieu">
-          <div className="hp-intro-copy">
-            <p className="kicker">Làm quen với TMath</p>
-            <h2 id="video-gioi-thieu">Robot T giới thiệu TMath</h2>
-            <p>Video ngắn chào mừng em đến với TMath – nơi em tự học Toán lớp 6 theo từng bài, luyện tập, kiểm tra và chơi trò chơi Toán học.</p>
-            <Link className="btn btn-outline" to="/gioi-thieu"><IconBook size={20} /> Đọc hướng dẫn chi tiết</Link>
-          </div>
-          <IntroVideo />
-        </section>
 
         {/* ---------- Học thử ---------- */}
         {!user && <TrialBand />}

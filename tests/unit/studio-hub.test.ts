@@ -64,6 +64,8 @@ describe('TMath Studio từ trang chủ đến từng xưởng', () => {
     expect(hero.nextElementSibling).toBe(spotlight);
     expect(host.querySelectorAll('.hp-features .feature-card')).toHaveLength(6);
     expect(host.querySelector('.intro-video video')).not.toBeNull();
+    expect(host.querySelector('.home')?.firstElementChild).toBe(host.querySelector('.hp-intro-top'));
+    expect(host.querySelectorAll('.intro-video video')).toHaveLength(1);
     expect(host.querySelector('.studio-spotlight')?.textContent).toContain('9 xưởng theo chương');
     expect(host.querySelector('.studio-spotlight a[href="/number-lab/"]')).not.toBeNull();
     await click('.studio-actions a[href="#/studio"]');
