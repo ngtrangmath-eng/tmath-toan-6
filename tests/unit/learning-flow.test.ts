@@ -48,6 +48,24 @@ async function search(value: string) {
 }
 
 describe('Tìm bài và tiếp tục học', () => {
+  it('đặt Number Lab ở Chương I, giữ bài học và tìm được không dấu', async () => {
+    const sets = { ...lesson('b1', 'Tập hợp', 1), chapterId: 'chuong-1' };
+    api.getCurriculum.mockResolvedValue({
+      ...cur,
+      semesters: [{ ...cur.semesters[0], chapterIds: ['c1', 'chuong-1'] }, cur.semesters[1]],
+      chapters: [...cur.chapters, { id: 'chuong-1', short: 'I', title: 'Tập hợp các số tự nhiên', semesterId: 'hk1', lessonIds: ['b1'] }],
+      lessons: [sets, cur.lessons[1]],
+    });
+    await mountLearn();
+    expect(host.querySelector('#chuong-1 .chapter-lab a')?.getAttribute('href')).toMatch(/\/number-lab\/$/);
+    expect(host.querySelector('#chuong-1 .lesson-list')?.textContent).toContain('Tập hợp');
+    expect(host.querySelector('#c1 .chapter-lab')).toBeNull();
+    await search('xuong kham pha so tu nhien');
+    expect(host.querySelector('#chuong-1 .chapter-lab')?.textContent).toContain('21 trạm');
+    expect(host.querySelector('[role="status"]')?.textContent).toContain('1 hoạt động thực hành');
+    expect(host.textContent).not.toContain('Chưa tìm thấy bài học');
+  });
+
   it('đặt Prime Lab ở Chương II, giữ bài học và tìm được không dấu', async () => {
     const divisibility = { ...lesson('b8', 'Quan hệ chia hết và tính chất', 8), chapterId: 'chuong-2' };
     api.getCurriculum.mockResolvedValue({

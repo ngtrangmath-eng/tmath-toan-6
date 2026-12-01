@@ -5,6 +5,7 @@ import type { Lesson, LessonProgress } from '../domain/types';
 import { Empty, ErrorState, Loading } from '../components/States';
 import { useAsync, useAuth, useTitle } from '../lib/hooks';
 import { PageHero } from '../components/PageHero';
+import { NumberLabCard, NUMBER_LAB_CHAPTER, NUMBER_LAB_SEARCH } from '../components/NumberLabCard';
 import { PrimeLabCard, PRIME_LAB_CHAPTER, PRIME_LAB_SEARCH } from '../components/PrimeLabCard';
 import { ShapeLabCard, SHAPELAB_CHAPTER, SHAPELAB_SEARCH } from '../components/ShapeLabCard';
 import { SymmetryLabCard, SYMMETRYLAB_CHAPTER, SYMMETRYLAB_SEARCH } from '../components/SymmetryLabCard';
@@ -15,6 +16,7 @@ import { SmartMarketCard, SMART_MARKET_CHAPTER, SMART_MARKET_SEARCH } from '../c
 import { FractionLabCard, FRACTION_LAB_CHAPTER, FRACTION_LAB_SEARCH } from '../components/FractionLabCard';
 
 const chapterLabs = [
+  { chapterId: NUMBER_LAB_CHAPTER, search: NUMBER_LAB_SEARCH, Card: NumberLabCard },
   { chapterId: PRIME_LAB_CHAPTER, search: PRIME_LAB_SEARCH, Card: PrimeLabCard },
   { chapterId: INTEGER_STUDIO_CHAPTER, search: INTEGER_STUDIO_SEARCH, Card: IntegerStudioCard },
   { chapterId: SHAPELAB_CHAPTER, search: SHAPELAB_SEARCH, Card: ShapeLabCard },
