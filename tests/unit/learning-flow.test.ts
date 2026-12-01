@@ -48,6 +48,24 @@ async function search(value: string) {
 }
 
 describe('Tìm bài và tiếp tục học', () => {
+  it('đặt Prime Lab ở Chương II, giữ bài học và tìm được không dấu', async () => {
+    const divisibility = { ...lesson('b8', 'Quan hệ chia hết và tính chất', 8), chapterId: 'chuong-2' };
+    api.getCurriculum.mockResolvedValue({
+      ...cur,
+      semesters: [{ ...cur.semesters[0], chapterIds: ['c1', 'chuong-2'] }, cur.semesters[1]],
+      chapters: [...cur.chapters, { id: 'chuong-2', short: 'II', title: 'Tính chia hết trong tập hợp các số tự nhiên', semesterId: 'hk1', lessonIds: ['b8'] }],
+      lessons: [...cur.lessons, divisibility],
+    });
+    await mountLearn();
+    expect(host.querySelector('#chuong-2 .chapter-lab a')?.getAttribute('href')).toMatch(/\/prime-lab\/$/);
+    expect(host.querySelector('#chuong-2 .lesson-list')?.textContent).toContain('Quan hệ chia hết');
+    expect(host.querySelector('#c1 .chapter-lab')).toBeNull();
+    await search('xuong kham pha tinh chia het');
+    expect(host.querySelector('#chuong-2 .chapter-lab')?.textContent).toContain('15 trạm');
+    expect(host.querySelector('[role="status"]')?.textContent).toContain('1 hoạt động thực hành');
+    expect(host.textContent).not.toContain('Chưa tìm thấy bài học');
+  });
+
   it('đặt Smart Market ở Chương VII, giữ bài học và tìm được không dấu', async () => {
     const decimal = { ...lesson('b28', 'Số thập phân', 28), chapterId: 'chuong-7' };
     api.getCurriculum.mockResolvedValue({
