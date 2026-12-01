@@ -1,0 +1,5 @@
+{
+  "schema": "./tutor-schema.ts",
+  "out": "../drizzle",
+  "dialect": "sqlite"
+}

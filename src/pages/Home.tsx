@@ -93,7 +93,7 @@ export function Home() {
         <Feature to="/luyen-tap" art={<img src={icLuyenTap} alt="" width={180} height={114} />} tone="orange" title="Luyện tập" tagline="Rèn luyện và củng cố kỹ năng" />
         <Feature to="/kiem-tra" art={<img src={icKiemTra} alt="" width={180} height={114} />} tone="violet" title="Kiểm tra" tagline="Đánh giá kết quả học tập" />
         <Feature to="/tro-choi" art={<img src={icTroChoi} alt="" width={180} height={114} />} tone="indigo" title="Trò chơi" tagline="Học Toán qua trò chơi thú vị" />
-        <Feature to={`/tu-hoc/${TRIAL_LESSON_ID}?muc=trong-tam`} art={<img src={icGiaSu} alt="" width={180} height={114} />} tone="cyan" title="Gia sư AI" tagline="Đồng hành giải Toán và hỗ trợ học tập" />
+        <Feature to="/gia-su" art={<img src={icGiaSu} alt="" width={180} height={114} />} tone="cyan" title="Gia sư AI" tagline="Hiểu từng bước – Học theo cách của em" />
         <Feature to="/ho-so" art={<img src={icHoSo} alt="" width={180} height={114} />} tone="green" title="Hồ sơ cá nhân" tagline="Theo dõi tiến độ và kết quả học tập" />
       </nav>
 

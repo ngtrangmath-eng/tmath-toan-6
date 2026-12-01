@@ -93,6 +93,7 @@ export function Layout() {
           </div>
           <nav className="footer-links" aria-label="Liên kết chân trang">
             <Link to="/studio">TMath Studio</Link>
+            <Link to="/gia-su">TMATH AI TUTOR</Link>
             <Link to="/hoc-thu">Học thử miễn phí</Link>
             <Link to="/dang-ky?co-ma-lop=1">Tham gia bằng mã lớp</Link>
             <Link to="/gioi-thieu">Giới thiệu</Link>

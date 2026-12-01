@@ -77,7 +77,7 @@ function Session({ src }: { src: Source }) {
   const q = questions[i];
   const st = state[q.id] ?? { response: null, checked: false, hints: 0 };
   const set = (patch: Partial<QState>) => setState((s) => ({ ...s, [q.id]: { ...st, ...patch } }));
-  useTutorContext(finished ? null : { question: q, answered: st.checked });
+  useTutorContext(finished ? null : { question: q, answered: st.checked, studentWork: typeof st.response === 'string' || typeof st.response === 'number' ? String(st.response) : undefined });
 
   const grade = useMemo(() => (st.checked ? gradeAnswer(q, st.response) : null), [q, st.checked, st.response]);
   const answeredCount = questions.filter((x) => state[x.id]?.checked).length;

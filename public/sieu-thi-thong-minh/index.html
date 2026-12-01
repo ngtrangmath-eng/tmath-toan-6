@@ -1906,5 +1906,7 @@
     // Khởi chạy ứng dụng
     openStation(0);
   </script>
+<script data-tmath-tutor-entry>(()=>{const p=new URLSearchParams(location.search);const b=Number(p.get('bai')),t=Number(p.get('tram')||1)-1;const start=STATIONS.findIndex(s=>s.b===b);if(start>=0&&Number.isInteger(t)&&t>=0&&STATIONS[start+t]?.b===b)openStation(isAllowed(start+t)?start+t:start);})();</script>
+
 </body>
 </html>
