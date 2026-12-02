@@ -252,6 +252,8 @@ export const CONFIDENCE_LABELS: Record<Confidence, string> = {
 export type LessonSectionKey = 'muc-tieu' | 'trong-tam' | 'vi-du' | 'mo-rong' | 'tong-ket' | 'tu-danh-gia' | 'kiem-tra-nhanh';
 
 export interface LessonProgress {
+  /** Những ngày đã học bài này (YYYY-MM-DD, giờ Việt Nam). Giữ lịch sử khi mở lại bài. */
+  studyDates?: string[];
   userId: string;
   lessonId: string;
   status: ProgressStatus;

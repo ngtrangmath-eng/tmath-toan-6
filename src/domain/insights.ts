@@ -1,5 +1,6 @@
 // Gợi ý học tập, huy hiệu và chỉ báo tự học – tính từ dữ liệu thật của học sinh.
 import type { Attempt, Curriculum, GameSession, Goal, Journal, LessonProgress, TutorEvent } from './types';
+import { learningPath } from './learning-journey';
 
 export interface StudentData {
   progress: LessonProgress[];
@@ -117,28 +118,14 @@ export function recommend(data: StudentData, cur: Curriculum, questionLesson: (q
       to: '/luyen-tap/lam?cau-sai=1',
     });
 
-  const inProgress = data.progress
-    .filter((p) => p.status === 'in_progress')
-    .sort((a, b) => b.lastOpenedAt.localeCompare(a.lastOpenedAt))[0];
-  if (inProgress)
+  const path = learningPath(cur, data.progress);
+  if (path.next)
     recs.push({
-      id: 'continue-' + inProgress.lessonId,
-      kind: 'continue',
-      title: `Học tiếp bài “${title(inProgress.lessonId)}”`,
-      reason: 'Em đang học dở bài này.',
-      to: `/tu-hoc/${inProgress.lessonId}?muc=${inProgress.lastSection}`,
-    });
-
-  const done = new Set(data.progress.filter((p) => p.status === 'completed').map((p) => p.lessonId));
-  const ordered = cur.chapters.flatMap((c) => c.lessonIds).filter((id) => cur.lessons.find((l) => l.id === id)?.status === 'published');
-  const next = ordered.find((id) => !done.has(id) && id !== inProgress?.lessonId);
-  if (next && done.size > 0)
-    recs.push({
-      id: 'next-' + next,
-      kind: 'next',
-      title: `Bắt đầu bài “${title(next)}”`,
-      reason: 'Em đã hoàn thành các bài trước đó.',
-      to: `/tu-hoc/${next}`,
+      id: 'path-' + path.next.lesson.id,
+      kind: path.next.progress ? 'continue' : 'next',
+      title: `${path.action}: “${path.next.lesson.title}”`,
+      reason: `Bước ${path.nextIndex + 1}/${path.total} trong lộ trình theo thứ tự bài học.`,
+      to: path.nextTo,
     });
 
   const ws = weekStart();

@@ -23,6 +23,7 @@ import { canGuess, checkGuess } from '../games/engine/cipher';
 import { computePoints, isGuessCorrect } from '../domain/keywords';
 import { applySelfGrade, capResponse, gradeAnswer, isShortAnswerCorrect, maxPoints, seededShuffle, summarize } from '../domain/grading';
 import { fixedMistakes, localDate, weekStart, type StudentData } from '../domain/insights';
+import { studyDate } from '../domain/learning-journey';
 import type {
   Assessment, Attempt, AttemptAnswer, AuditLog, ClassRoom, Curriculum, GameSession, Goal, Journal, Lesson, LessonOverride,
   LessonProgress, Notice, PracticeSet, PublicQuestion, Question, QuickQuiz, TeacherMessage, TutorEvent, User, Role,
@@ -728,7 +729,9 @@ export class LocalApi implements TMathApi {
       this.db.progress.push(p);
     }
     const wasCompleted = p.status === 'completed';
+    const studyDates = [...new Set([...(p.studyDates ?? []), studyDate(p.lastOpenedAt), studyDate()])].filter(Boolean).sort();
     Object.assign(p, patch, { updatedAt: now(), lastOpenedAt: now() });
+    p.studyDates = studyDates;
     if (patch.viewedSections) p.viewedSections = [...new Set(patch.viewedSections)];
     // Hoàn thành khi đã xem các mục bắt buộc và tự đánh giá. "Mở rộng kiến thức" là tự chọn.
     const required: LessonProgress['viewedSections'] = ['muc-tieu', 'trong-tam', 'vi-du', 'tong-ket'];

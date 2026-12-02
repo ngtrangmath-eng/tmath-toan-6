@@ -13,6 +13,7 @@ import { TRIAL_LESSON_ID, TRIAL_PRACTICE_SET, recordTrialLesson } from '../lib/t
 import { RobotTAssistant, type RobotMood } from '../components/RobotT';
 import { QuickQuizSection } from './QuickQuiz';
 import { LessonOpeningVideo } from '../components/LessonOpeningVideo';
+import { studyDate } from '../domain/learning-journey';
 
 const SECTIONS: { key: LessonSectionKey; label: string; optional?: boolean }[] = [
   { key: 'muc-tieu', label: 'Mục tiêu bài học' },
@@ -90,7 +91,7 @@ function LessonView({ lesson, initial, quizId, nQuestions }: { lesson: Lesson; i
     const viewed = new Set(progress?.viewedSections ?? []);
     const isReview = !reviewed.current && (progress?.status === 'completed' || progress?.status === 'needs_review');
     reviewed.current = true;
-    if (viewed.has(current) && progress?.lastSection === current && !isReview) return;
+    if (viewed.has(current) && progress?.lastSection === current && !isReview && studyDate(progress.lastOpenedAt) === studyDate()) return;
     viewed.add(current);
     api.saveMyProgress(lesson.id, { viewedSections: [...viewed], lastSection: current, ...(isReview ? { reviewCount: (progress?.reviewCount ?? 0) + 1 } : {}) })
       .then(setProgress)

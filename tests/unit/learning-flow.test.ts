@@ -283,7 +283,7 @@ describe('Tìm bài và tiếp tục học', () => {
     api.getSession.mockResolvedValue({ id: 'hs1', displayName: 'Học sinh', role: 'student' } as User);
     api.listMyProgress.mockResolvedValue([{ lessonId: 'b1', status: 'in_progress', lastSection: 'vi-du', lastOpenedAt: '2026-11-08T02:00:00Z' } as LessonProgress]);
     await mountLearn(true);
-    expect(host.querySelector('.learn-continue a')?.getAttribute('href')).toBe('/tu-hoc/b1');
+    expect(host.querySelector('.learning-path .journey-next a')?.getAttribute('href')).toBe('/tu-hoc/b1?muc=vi-du');
     await act(async () => {
       const select = host.querySelector<HTMLSelectElement>('#loc-tien-do')!;
       select.value = 'not_started';

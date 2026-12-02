@@ -8,6 +8,7 @@ import { RobotTImage } from '../components/RobotT';
 import { IconCheck, IconClipboard } from '../components/Icons';
 import { copyText } from '../lib/clipboard';
 import { GRADES } from '../domain/types';
+import { readLoginMemory, saveLoginMemory } from '../lib/login-memory';
 
 /** Cột minh họa bên cạnh biểu mẫu đăng nhập/đăng ký (ẩn trên điện thoại). */
 function AuthAside({ title, points }: { title: string; points: string[] }) {
@@ -29,7 +30,8 @@ export function Login() {
   const { user, refresh } = useAuth();
   const [params] = useSearchParams();
   const nav = useNavigate();
-  const [u, setU] = useState('');
+  const [u, setU] = useState(() => readLoginMemory().username);
+  const [remember, setRemember] = useState(() => readLoginMemory().remember);
   const [p, setP] = useState('');
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
@@ -48,6 +50,7 @@ export function Login() {
           setBusy(true);
           try {
             const me = await api.login(u, p);
+            saveLoginMemory(me.username, remember);
             await refresh();
             nav(safeNext(params.get('tiep'), isStaff(me) && api.mode === 'local' ? '/quan-tri' : '/'), { replace: true });
           } catch (x) {
@@ -59,11 +62,13 @@ export function Login() {
       >
         <h1>Đăng nhập</h1>
         {err && <div className="alert alert-error" role="alert">{err}</div>}
-        <div className="field"><label htmlFor="l-user">Tên đăng nhập</label><input id="l-user" type="text" autoComplete="username" autoCapitalize="none" value={u} onChange={(e) => setU(e.target.value)} required /></div>
-        <div className="field"><label htmlFor="l-pass">Mật khẩu</label><input id="l-pass" type="password" autoComplete="current-password" value={p} onChange={(e) => setP(e.target.value)} required /></div>
+        <div className="field"><label htmlFor="l-user">Tên đăng nhập</label><input id="l-user" name="username" type="text" autoComplete="username" autoCapitalize="none" value={u} onChange={(e) => setU(e.target.value)} required /></div>
+        <div className="field"><label htmlFor="l-pass">Mật khẩu</label><input id="l-pass" name="password" type="password" autoComplete="current-password" value={p} onChange={(e) => setP(e.target.value)} required /></div>
+        <label className="check"><input type="checkbox" checked={remember} onChange={(e) => { setRemember(e.target.checked); if (!e.target.checked) saveLoginMemory('', false); }} /><span>Ghi nhớ tên đăng nhập trên thiết bị này</span></label>
+        <p className="small muted">Phiên đăng nhập được giữ để lần sau em học tiếp. Dùng máy chung, em bấm Đăng xuất khi học xong.</p>
         <button className="btn" style={{ width: '100%' }} disabled={busy}>{busy ? 'Đang đăng nhập…' : 'Đăng nhập'}</button>
         <div className="auth-links">
-          <Link to="/dang-ky">Chưa có tài khoản? Đăng ký bằng mã lớp</Link>
+          <Link to="/dang-ky">Chưa có tài khoản? Tạo tài khoản học sinh</Link>
           <Link to="/quen-mat-khau">Quên mật khẩu</Link>
         </div>
         {setup.data && (
@@ -113,6 +118,7 @@ export function Register() {
               displayName: f.displayName, username: f.username, password: f.password, grade,
               guardianConsent: consent, joinCode: withCode ? f.joinCode : '', website: f.website,
             });
+            saveLoginMemory(r.user.username, readLoginMemory().remember);
             let imported = '';
             if (hasTrial && importTrial) {
               try {

@@ -14,6 +14,7 @@ import { DataProbabilityLabCard, DATA_LAB_CHAPTER, DATA_LAB_SEARCH } from '../co
 import { GeometryDrawingLabCard, GEOMETRY_DRAWING_LAB_CHAPTER, GEOMETRY_DRAWING_LAB_SEARCH } from '../components/GeometryDrawingLabCard';
 import { SmartMarketCard, SMART_MARKET_CHAPTER, SMART_MARKET_SEARCH } from '../components/SmartMarketCard';
 import { FractionLabCard, FRACTION_LAB_CHAPTER, FRACTION_LAB_SEARCH } from '../components/FractionLabCard';
+import { LearningPathCard } from '../components/LearningJourney';
 
 const chapterLabs = [
   { chapterId: NUMBER_LAB_CHAPTER, search: NUMBER_LAB_SEARCH, Card: NumberLabCard },
@@ -67,8 +68,6 @@ export function LearnIndex() {
   };
   const count = cur.lessons.filter(matches).length;
   const clearFilters = () => { setQ(''); setStatus(''); };
-  const continuing = progress.filter((p) => p.status === 'in_progress' && cur.lessons.some((l) => l.id === p.lessonId))
-    .sort((a, b) => b.lastOpenedAt.localeCompare(a.lastOpenedAt))[0];
 
   return (
     <div className="page">
@@ -90,10 +89,7 @@ export function LearnIndex() {
         </div>
         <Link className="btn btn-secondary" to="/studio">Khám phá TMath Studio</Link>
       </PageHero>
-      {user && continuing && <div className="panel learn-continue">
-        <div><h2>Tiếp tục bài đang học</h2><p>{cur.lessons.find((l) => l.id === continuing.lessonId)?.title}</p></div>
-        <Link className="btn" to={`/tu-hoc/${continuing.lessonId}`}>Học tiếp →</Link>
-      </div>}
+      {user?.role === 'student' && <LearningPathCard cur={cur} progress={progress} expanded />}
       {filtered && <div className="learn-results">
         <p className="small muted" role="status">Tìm thấy {count} bài học{visibleLabs.length ? ` và ${visibleLabs.length} hoạt động thực hành` : ''} phù hợp.</p>
         <button className="btn btn-ghost btn-sm" onClick={clearFilters}>Xóa bộ lọc</button>

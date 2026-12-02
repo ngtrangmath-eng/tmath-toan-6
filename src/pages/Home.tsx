@@ -11,6 +11,8 @@ import { RobotTAssistant, RobotTImage } from '../components/RobotT';
 import { IntroVideo } from '../components/IntroVideo';
 import { StudioSpotlight } from '../components/StudioSpotlight';
 import { ClassroomGallery } from '../components/ClassroomGallery';
+import { LearningPathCard, StudyStreakCard } from '../components/LearningJourney';
+import { learningPath } from '../domain/learning-journey';
 import heroScene from '../assets/home/hero-scene-932.webp';
 import icTuHoc from '../assets/home/icon-tu-hoc.webp';
 import icLuyenTap from '../assets/home/icon-luyen-tap.webp';
@@ -47,6 +49,7 @@ export function Home() {
   if (!ready) return <Loading />;
   const s = stats.data;
   const sd = student.data;
+  const journey = sd && s ? learningPath(s.cur, sd.d.progress) : null;
   const recs = sd && s ? recommend(sd.d, s.cur, (id) => sd.qs.find((q) => q.id === id)?.lessonId ?? null) : [];
   const total = s ? s.cur.lessons.filter((l) => l.status === 'published').length : 0;
   const done = sd ? sd.d.progress.filter((p) => p.status === 'completed' || p.status === 'needs_review').length : 0;
@@ -78,7 +81,7 @@ export function Home() {
             <p className="hero3-lead hp-lead">Cùng TMath khám phá kiến thức, rèn luyện kỹ năng,<br className="hp-br" /> kiểm tra đánh giá và chinh phục môn Toán mỗi ngày!</p>
             <div className="hero2-actions">
               {/* Khu vực giáo viên chỉ có ở bản chạy trên máy; bản máy chủ Google: giáo viên dùng ứng dụng TMath Giáo viên. */}
-              <Link className="btn btn-cta btn-lg" to={isStaff(user) ? (api.mode === 'local' ? '/quan-tri' : '/tu-hoc') : user ? recs.find((r) => r.kind === 'continue')?.to ?? '/tu-hoc' : '/hoc-thu'}><IconPlay size={26} /> {isStaff(user) ? (api.mode === 'local' ? 'Khu vực giáo viên' : 'Xem học liệu') : 'Bắt đầu học ngay'}</Link>
+              <Link className="btn btn-cta btn-lg" to={isStaff(user) ? (api.mode === 'local' ? '/quan-tri' : '/tu-hoc') : user ? journey?.nextTo ?? '/tu-hoc' : '/hoc-thu'}><IconPlay size={26} /> {isStaff(user) ? (api.mode === 'local' ? 'Khu vực giáo viên' : 'Xem học liệu') : user ? 'Tiếp tục lộ trình' : 'Bắt đầu học ngay'}</Link>
               <Link className="btn btn-outline btn-lg" to="/gioi-thieu"><IconBook size={24} /> Xem hướng dẫn</Link>
             </div>
           </div>
@@ -113,6 +116,7 @@ export function Home() {
         {stats.error && <ErrorState error={stats.error} onRetry={stats.reload} />}
         {user?.role === 'student' && student.loading && <Loading label="Đang tải tiến độ học tập của em…" />}
         {student.error && <ErrorState error={student.error} onRetry={student.reload} />}
+        {sd && s && <div className="learning-dashboard"><LearningPathCard cur={s.cur} progress={sd.d.progress} /><StudyStreakCard data={sd.d} /></div>}
         {sd && s && <StudentPanel cur={s.cur} recs={recs} notices={sd.notices} done={done} total={total} noClass={sd.d.user.role === 'student' && !sd.d.user.classId} doneIds={new Set(sd.d.progress.filter((p) => p.status === 'completed' || p.status === 'needs_review').map((p) => p.lessonId))} />}
 
         {/* ---------- Học thử ---------- */}

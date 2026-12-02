@@ -13,6 +13,7 @@ import { AvatarPicker } from '../components/Avatars';
 import { RecoveryBox } from './Auth';
 import { IconLock, IconStar } from '../components/Icons';
 import { RobotTAssistant } from '../components/RobotT';
+import { LearningPathCard, StudyStreakCard } from '../components/LearningJourney';
 import { gameInfo } from '../games/catalog';
 import { accuracy } from '../games/engine/rules';
 import { GAME_LEVEL_LABELS, OUTCOME_LABELS, type GameRun } from '../games/engine/types';
@@ -87,7 +88,7 @@ export function ProfileView({ d, cur, qs, onChange, readOnly }: ViewProps) {
         {visible.map(([k, label]) => <button key={k} role="tab" aria-selected={tab === k} onClick={() => select(k)}>{label}</button>)}
       </div>
       <div role="tabpanel">
-        {tab === 'tong-quan' && <Overview d={d} cur={cur} qLesson={qLesson} readOnly={readOnly} />}
+        {tab === 'tong-quan' && <><div className="learning-dashboard"><LearningPathCard cur={cur} progress={d.progress} /><StudyStreakCard data={d} /></div><Overview d={d} cur={cur} qLesson={qLesson} readOnly={readOnly} /></>}
         {tab === 'tien-do' && <ProgressTab d={d} cur={cur} />}
         {tab === 'ket-qua' && <Results d={d} qLesson={qLesson} title={title} />}
         {tab === 'nhat-ky' && <Journals d={d} cur={cur} onChange={onChange} readOnly={readOnly} preset={params.get('bai')} title={title} />}
