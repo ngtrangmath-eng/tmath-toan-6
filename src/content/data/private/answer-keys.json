@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "answer-keys",
- "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedAt": "2026-12-02T08:42:36+00:00",
  "updatedBy": "tmath-admin",
  "data": {
   "t6-c1-on-tap-c1": {
@@ -5113,6 +5113,938 @@
      "8"
     ]
    }
+  },
+  "thi-thu-hk1-2026-de-01-c1": {
+   "version": 1,
+   "answer": 1,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Các số tự nhiên nhỏ hơn $4$ là $0;1;2;3$. Vậy $A=\\{0;1;2;3\\}$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c2": {
+   "version": 1,
+   "answer": 3,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tích gồm ba thừa số bằng $5$ được viết dưới dạng lũy thừa là $5^3$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c3": {
+   "version": 1,
+   "answer": 0,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Số chia hết cho cả $2$ và $5$ có chữ số tận cùng là $0$. Vậy số cần tìm là $120$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c4": {
+   "version": 1,
+   "answer": 2,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Chọn mực nước biển làm mốc $0$. Tàu ngầm ở dưới mực nước biển $25$ m nên vị trí của tàu ngầm được biểu thị bằng số nguyên $-25$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c5": {
+   "version": 1,
+   "answer": 1,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Ta có $-7<-4<0<2$. Vậy thứ tự tăng dần là $-7;-4;0;2$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c6": {
+   "version": 1,
+   "answer": 3,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hình 4 là hình lục giác đều vì có sáu cạnh bằng nhau và sáu góc bằng nhau."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c7": {
+   "version": 1,
+   "answer": 0,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hình 1 là hình bình hành không phải hình chữ nhật hay hình thoi nên không có trục đối xứng."
+    },
+    {
+     "t": "p",
+     "text": "Hình thang cân, hình tròn và tam giác đều đều có trục đối xứng."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c8": {
+   "version": 1,
+   "answer": 2,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Khi quay Hình 3 một nửa vòng quanh điểm chính giữa, hình nhận được trùng khít với hình ban đầu."
+    },
+    {
+     "t": "p",
+     "text": "Vậy Hình 3 có tâm đối xứng."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c9": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "math",
+        "tex": "(-85)+36=-(85-36)=-49."
+       }
+      ],
+      [
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n25\\cdot(-12)+(-8)\\cdot25\n&=25\\cdot[(-12)+(-8)]\\\\\n&=25\\cdot(-20)\\\\\n&=-500.\n\\end{aligned}"
+       }
+      ],
+      [
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n2^2-2^3+2^4-2^5\n&=4-8+16-32\\\\\n&=-20.\n\\end{aligned}"
+       }
+      ]
+     ]
+    }
+   ],
+   "rubric": [
+    {
+     "text": "a) Cộng hai số nguyên khác dấu và tìm được kết quả $-49$.",
+     "points": 1
+    },
+    {
+     "text": "b) Đặt thừa số chung $25$ và tính được $-500$.",
+     "points": 0.75
+    },
+    {
+     "text": "c) Tính các lũy thừa, thực hiện đúng thứ tự và được $-20$.",
+     "points": 0.5
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c10": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\nx+15&=-20\\\\\nx&=-20-15\\\\\nx&=-35.\n\\end{aligned}"
+       },
+       {
+        "t": "p",
+        "text": "Vậy $x=-35$."
+       }
+      ],
+      [
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n2\\cdot(x-5)&=-2^3-4\\\\\n2\\cdot(x-5)&=-8-4\\\\\n2\\cdot(x-5)&=-12\\\\\nx-5&=-6\\\\\nx&=-1.\n\\end{aligned}"
+       },
+       {
+        "t": "p",
+        "text": "Vậy $x=-1$."
+       }
+      ]
+     ]
+    }
+   ],
+   "rubric": [
+    {
+     "text": "a) Chuyển vế đúng và kết luận $x=-35$.",
+     "points": 0.75
+    },
+    {
+     "text": "b) Tính $-2^3-4=-12$, giải và kết luận $x=-1$.",
+     "points": 0.5
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c11": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Gọi $x$ là số quyển vở học sinh của trường đã quyên góp được."
+    },
+    {
+     "t": "p",
+     "text": "Theo đề bài, ta có"
+    },
+    {
+     "t": "math",
+     "tex": "x\\in\\mathbb{N}^*,\\quad100\\le x\\le200."
+    },
+    {
+     "t": "p",
+     "text": "Vì $x$ chia hết cho $8$, $12$ và $15$ nên"
+    },
+    {
+     "t": "math",
+     "tex": "x\\in\\mathrm{BC}(8;12;15)."
+    },
+    {
+     "t": "p",
+     "text": "Ta có"
+    },
+    {
+     "t": "math",
+     "tex": "8=2^3;\\quad12=2^2\\cdot3;\\quad15=3\\cdot5."
+    },
+    {
+     "t": "p",
+     "text": "Do đó"
+    },
+    {
+     "t": "math",
+     "tex": "\\mathrm{BCNN}(8;12;15)\n=2^3\\cdot3\\cdot5=120."
+    },
+    {
+     "t": "p",
+     "text": "Suy ra"
+    },
+    {
+     "t": "math",
+     "tex": "x\\in\\mathrm{B}(120)\n=\\{0;120;240;360;\\ldots\\}."
+    },
+    {
+     "t": "p",
+     "text": "Vì $100\\le x\\le200$ nên $x=120$."
+    },
+    {
+     "t": "p",
+     "text": "Vậy học sinh của trường đã quyên góp được $120$ quyển vở."
+    }
+   ],
+   "rubric": [
+    {
+     "text": "Lập điều kiện chia hết và tìm được $\\mathrm{BCNN}(8;12;15)=120$.",
+     "points": 0.5
+    },
+    {
+     "text": "Chọn đúng bội trong khoảng đã cho và kết luận $120$ quyển vở.",
+     "points": 0.5
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c12": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Số tiền mua $10$ quyển vở là"
+       },
+       {
+        "t": "math",
+        "tex": "10\\cdot7\\,000=70\\,000\\text{ (đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "Số tiền mua $5$ cây bút bi là"
+       },
+       {
+        "t": "math",
+        "tex": "5\\cdot4\\,000=20\\,000\\text{ (đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "Số tiền Minh phải trả sau khi được giảm giá là"
+       },
+       {
+        "t": "math",
+        "tex": "70\\,000+20\\,000+35\\,000-10\\,000\n=115\\,000\\text{ (đồng)}."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Số tiền Minh còn lại là"
+       },
+       {
+        "t": "math",
+        "tex": "160\\,000-115\\,000=45\\,000\\text{ (đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "Ta có"
+       },
+       {
+        "t": "math",
+        "tex": "45\\,000=7\\,000\\cdot6+3\\,000."
+       },
+       {
+        "t": "p",
+        "text": "Vậy Minh có thể mua thêm nhiều nhất $6$ quyển vở và còn dư $3\\,000$ đồng."
+       }
+      ]
+     ]
+    }
+   ],
+   "rubric": [
+    {
+     "text": "a) Tính tiền hàng và tiền sau giảm giá: $115\\,000$ đồng.",
+     "points": 0.75
+    },
+    {
+     "text": "b) Còn $45\\,000$ đồng, mua thêm tối đa $6$ quyển và dư $3\\,000$ đồng.",
+     "points": 0.75
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-01-c13": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Độ dài cạnh nằm ngang phía trong của hình chữ L là"
+       },
+       {
+        "t": "math",
+        "tex": "12-6=6\\text{ (m)}."
+       },
+       {
+        "t": "p",
+        "text": "Độ dài cạnh thẳng đứng phía trong của hình chữ L là"
+       },
+       {
+        "t": "math",
+        "tex": "8-4=4\\text{ (m)}."
+       },
+       {
+        "t": "p",
+        "text": "Chu vi khu vực sân trường là"
+       },
+       {
+        "t": "math",
+        "tex": "12+4+6+4+6+8=40\\text{ (m)}."
+       },
+       {
+        "t": "p",
+        "text": "Chia khu vực sân trường thành hai hình chữ nhật như hình sau:"
+       },
+       {
+        "t": "figure",
+        "id": "thi-thu-hk1-2026-de-01-h5"
+       },
+       {
+        "t": "p",
+        "text": "Diện tích hình chữ nhật thứ nhất là"
+       },
+       {
+        "t": "math",
+        "tex": "6\\cdot8=48\\text{ (m}^2\\text{)}."
+       },
+       {
+        "t": "p",
+        "text": "Diện tích hình chữ nhật thứ hai là"
+       },
+       {
+        "t": "math",
+        "tex": "6\\cdot4=24\\text{ (m}^2\\text{)}."
+       },
+       {
+        "t": "p",
+        "text": "Diện tích khu vực sân trường là"
+       },
+       {
+        "t": "math",
+        "tex": "48+24=72\\text{ (m}^2\\text{)}."
+       },
+       {
+        "t": "p",
+        "text": "Vậy khu vực sân trường có chu vi $40$ m và diện tích $72$ m$^2$."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Đổi $72$ m$^2=720\\,000$ cm$^2$."
+       },
+       {
+        "t": "p",
+        "text": "\\textbf{Phương án A:}"
+       },
+       {
+        "t": "p",
+        "text": "Số viên gạch cần dùng là"
+       },
+       {
+        "t": "math",
+        "tex": "720\\,000:1\\,600=450\\text{ (viên)}."
+       },
+       {
+        "t": "p",
+        "text": "Tổng chi phí mua gạch và vận chuyển là"
+       },
+       {
+        "t": "math",
+        "tex": "450\\cdot16\\,000+200\\,000\n=7\\,400\\,000\\text{ (đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "\\textbf{Phương án B:}"
+       },
+       {
+        "t": "p",
+        "text": "Số viên gạch cần dùng là"
+       },
+       {
+        "t": "math",
+        "tex": "720\\,000:2\\,500=288\\text{ (viên)}."
+       },
+       {
+        "t": "p",
+        "text": "Tổng chi phí mua gạch là"
+       },
+       {
+        "t": "math",
+        "tex": "288\\cdot24\\,000\n=6\\,912\\,000\\text{ (đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "Ta có"
+       },
+       {
+        "t": "math",
+        "tex": "6\\,912\\,000<7\\,000\\,000<7\\,400\\,000."
+       },
+       {
+        "t": "p",
+        "text": "Phương án A vượt ngân sách"
+       },
+       {
+        "t": "math",
+        "tex": "7\\,400\\,000-7\\,000\\,000\n=400\\,000\\text{ (đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "Phương án B còn dư"
+       },
+       {
+        "t": "math",
+        "tex": "7\\,000\\,000-6\\,912\\,000\n=88\\,000\\text{ (đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "Vậy nhà trường nên chọn \\textbf{phương án B} để lát đủ khu vực sân trường mà không vượt quá ngân sách."
+       }
+      ]
+     ]
+    }
+   ],
+   "rubric": [
+    {
+     "text": "a) Tính các cạnh còn thiếu là $6$ m và $4$ m.",
+     "points": 0.25
+    },
+    {
+     "text": "a) Tính chu vi $40$ m.",
+     "points": 0.25
+    },
+    {
+     "text": "a) Tính diện tích $72$ m$^2$.",
+     "points": 0.5
+    },
+    {
+     "text": "b) Phương án A cần $450$ viên, tổng chi phí $7\\,400\\,000$ đồng.",
+     "points": 0.5
+    },
+    {
+     "text": "b) Phương án B cần $288$ viên, chi phí $6\\,912\\,000$ đồng; chọn B, dư $88\\,000$ đồng.",
+     "points": 0.5
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c1": {
+   "version": 1,
+   "answer": 1,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Các phần tử của tập hợp $B$ là $3;6;9;12$. Do đó $6\\in B$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c2": {
+   "version": 1,
+   "answer": 3,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Ta có $4^3=4\\cdot4\\cdot4=64$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c3": {
+   "version": 1,
+   "answer": 0,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Vì $36=9\\cdot4$ nên $36$ chia hết cho $9$. Vậy $9$ là ước của $36$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c4": {
+   "version": 1,
+   "answer": 2,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số $-2027$ và $2027$ là hai số đối nhau. Vậy số đối của $-2027$ là $2027$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c5": {
+   "version": 1,
+   "answer": 1,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Trong hai số nguyên âm, số có số đối nhỏ hơn là số lớn hơn. Vì $4<9$ nên $-4>-9$."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c6": {
+   "version": 1,
+   "answer": 3,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hình 4 là tứ giác có bốn cạnh bằng nhau. Do đó Hình 4 là hình thoi."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c7": {
+   "version": 1,
+   "answer": 0,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hình 1 có một đường thẳng đứng chia hình thành hai phần đối xứng với nhau. Vậy Hình 1 có trục đối xứng."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c8": {
+   "version": 1,
+   "answer": 2,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hình 3 là hình chữ nhật, có tâm đối xứng là giao điểm của hai đường chéo."
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c9": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n(-135)+89\n&=-(135-89)\\\\\n&=-46.\n\\end{aligned}"
+       }
+      ],
+      [
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n42\\cdot(-35)+(-65)\\cdot42\n&=42\\cdot[(-35)+(-65)]\\\\\n&=42\\cdot(-100)\\\\\n&=-4200.\n\\end{aligned}"
+       }
+      ],
+      [
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n&3^2-3^3+3^4-3^5+3^6-3^7\\\\\n&=(3^2-3^3)+(3^4-3^5)+(3^6-3^7)\\\\\n&=3^2(1-3)+3^4(1-3)+3^6(1-3)\\\\\n&=(-2)\\cdot(3^2+3^4+3^6)\\\\\n&=(-2)\\cdot(9+81+729)\\\\\n&=(-2)\\cdot819\\\\\n&=-1638.\n\\end{aligned}"
+       }
+      ]
+     ]
+    }
+   ],
+   "rubric": [
+    {
+     "text": "a) Cộng đúng và tìm được kết quả $-46$.",
+     "points": 1
+    },
+    {
+     "text": "b) Đặt thừa số chung $42$ và tính được $-4200$.",
+     "points": 0.75
+    },
+    {
+     "text": "c) Tính hoặc nhóm các lũy thừa đúng, được $-1638$.",
+     "points": 0.5
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c10": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\nx+19&=-27\\\\\nx&=-27-19\\\\\nx&=-46.\n\\end{aligned}"
+       },
+       {
+        "t": "p",
+        "text": "Vậy $x=-46$."
+       }
+      ],
+      [
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n4\\cdot(x-8)&=-2^5-4\\\\\n4\\cdot(x-8)&=-32-4\\\\\n4\\cdot(x-8)&=-36\\\\\nx-8&=(-36):4\\\\\nx-8&=-9\\\\\nx&=-9+8\\\\\nx&=-1.\n\\end{aligned}"
+       },
+       {
+        "t": "p",
+        "text": "Vậy $x=-1$."
+       }
+      ]
+     ]
+    }
+   ],
+   "rubric": [
+    {
+     "text": "a) Chuyển vế đúng và kết luận $x=-46$.",
+     "points": 0.75
+    },
+    {
+     "text": "b) Tính $-2^5-4=-36$, giải và kết luận $x=-1$.",
+     "points": 0.5
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c11": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Gọi $x$ là số quyển vở mà các bạn học sinh đã quyên góp được ($x\\in\\mathbb{N}^*$, $300\\le x\\le500$)."
+    },
+    {
+     "t": "p",
+     "text": "Theo đề bài, $x$ chia hết cho cả $16$, $20$ và $24$."
+    },
+    {
+     "t": "p",
+     "text": "Do đó $x\\in\\mathrm{BC}(16;20;24)$."
+    },
+    {
+     "t": "p",
+     "text": "Ta có"
+    },
+    {
+     "t": "math",
+     "tex": "\\begin{aligned}\n16&=2^4,\\\\\n20&=2^2\\cdot5,\\\\\n24&=2^3\\cdot3.\n\\end{aligned}"
+    },
+    {
+     "t": "p",
+     "text": "Suy ra"
+    },
+    {
+     "t": "math",
+     "tex": "\\mathrm{BCNN}(16;20;24)\n=2^4\\cdot3\\cdot5=240."
+    },
+    {
+     "t": "p",
+     "text": "Do đó"
+    },
+    {
+     "t": "math",
+     "tex": "x\\in\\mathrm{B}(240)\n=\\{0;240;480;720;\\ldots\\}."
+    },
+    {
+     "t": "p",
+     "text": "Vì $300\\le x\\le500$ nên $x=480$."
+    },
+    {
+     "t": "p",
+     "text": "Vậy các bạn học sinh đã quyên góp được $480$ quyển vở."
+    }
+   ],
+   "rubric": [
+    {
+     "text": "Lập điều kiện chia hết và tìm được $\\mathrm{BCNN}(16;20;24)=240$.",
+     "points": 0.5
+    },
+    {
+     "text": "Chọn bội trong khoảng đã cho và kết luận $480$ quyển vở.",
+     "points": 0.5
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c12": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tổng số tiền mua vở, bút bi và hộp bút trước khi giảm giá là"
+       },
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n&14\\cdot9\\,000+7\\cdot6\\,000+48\\,000\\\\\n&=126\\,000+42\\,000+48\\,000\\\\\n&=216\\,000\\ \\text{(đồng)}.\n\\end{aligned}"
+       },
+       {
+        "t": "p",
+        "text": "Số tiền Minh phải trả sau khi được giảm giá là"
+       },
+       {
+        "t": "math",
+        "tex": "216\\,000-20\\,000=196\\,000\\ \\text{(đồng)}."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Số tiền Minh còn lại là"
+       },
+       {
+        "t": "math",
+        "tex": "250\\,000-196\\,000=54\\,000\\ \\text{(đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "Số quyển vở Minh có thể mua thêm nhiều nhất là"
+       },
+       {
+        "t": "math",
+        "tex": "54\\,000:9\\,000=6\\ \\text{(quyển)}."
+       },
+       {
+        "t": "p",
+        "text": "Vậy Minh có thể mua thêm nhiều nhất $6$ quyển vở."
+       }
+      ]
+     ]
+    }
+   ],
+   "rubric": [
+    {
+     "text": "a) Tính tiền hàng $216\\,000$ đồng, sau giảm giá còn $196\\,000$ đồng.",
+     "points": 0.75
+    },
+    {
+     "text": "b) Còn $54\\,000$ đồng, mua thêm tối đa $6$ quyển vở.",
+     "points": 0.75
+    }
+   ]
+  },
+  "thi-thu-hk1-2026-de-02-c13": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Chu vi khu vườn hình chữ nhật là"
+       },
+       {
+        "t": "math",
+        "tex": "(14+9)\\cdot2=46\\ \\text{(m)}."
+       },
+       {
+        "t": "p",
+        "text": "Diện tích khu vườn hình chữ nhật là"
+       },
+       {
+        "t": "math",
+        "tex": "14\\cdot9=126\\ \\text{(m}^2\\text{)}."
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Chiều dài bồn hoa là"
+       },
+       {
+        "t": "math",
+        "tex": "14-2\\cdot1=12\\ \\text{(m)}."
+       },
+       {
+        "t": "p",
+        "text": "Chiều rộng bồn hoa là"
+       },
+       {
+        "t": "math",
+        "tex": "9-2\\cdot1=7\\ \\text{(m)}."
+       },
+       {
+        "t": "p",
+        "text": "Diện tích bồn hoa là"
+       },
+       {
+        "t": "math",
+        "tex": "12\\cdot7=84\\ \\text{(m}^2\\text{)}."
+       },
+       {
+        "t": "p",
+        "text": "Diện tích lối đi cần lát gạch là"
+       },
+       {
+        "t": "math",
+        "tex": "126-84=42\\ \\text{(m}^2\\text{)}."
+       },
+       {
+        "t": "p",
+        "text": "Đổi $42$ m$^2=420\\,000$ cm$^2$."
+       },
+       {
+        "t": "p",
+        "text": "\\textbf{Phương án A:}"
+       },
+       {
+        "t": "p",
+        "text": "Ta có"
+       },
+       {
+        "t": "math",
+        "tex": "420\\,000=262\\cdot1\\,600+800."
+       },
+       {
+        "t": "p",
+        "text": "Do đó số viên gạch cần mua ít nhất là $263$ viên (có cắt gạch để lát phần còn thiếu)."
+       },
+       {
+        "t": "p",
+        "text": "Tổng chi phí mua gạch và vận chuyển là"
+       },
+       {
+        "t": "math",
+        "tex": "\\begin{aligned}\n263\\cdot19\\,000+250\\,000\n&=4\\,997\\,000+250\\,000\\\\\n&=5\\,247\\,000\\ \\text{(đồng)}.\n\\end{aligned}"
+       },
+       {
+        "t": "p",
+        "text": "\\textbf{Phương án B:}"
+       },
+       {
+        "t": "p",
+        "text": "Số viên gạch cần mua là"
+       },
+       {
+        "t": "math",
+        "tex": "420\\,000:2\\,500=168\\ \\text{(viên)}."
+       },
+       {
+        "t": "p",
+        "text": "Tổng chi phí mua gạch là"
+       },
+       {
+        "t": "math",
+        "tex": "168\\cdot32\\,000\n=5\\,376\\,000\\ \\text{(đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "So sánh với ngân sách:"
+       },
+       {
+        "t": "math",
+        "tex": "5\\,247\\,000<5\\,376\\,000<5\\,400\\,000."
+       },
+       {
+        "t": "p",
+        "text": "Cả hai phương án đều không vượt quá ngân sách. Tuy nhiên, phương án A tiết kiệm hơn phương án B:"
+       },
+       {
+        "t": "math",
+        "tex": "5\\,376\\,000-5\\,247\\,000\n=129\\,000\\ \\text{(đồng)}."
+       },
+       {
+        "t": "p",
+        "text": "Vậy xét theo chi phí tính được và giả thiết có thể tận dụng phần gạch cắt, nhà trường nên chọn phương án A vì lát đủ diện tích lối đi, không vượt quá ngân sách và tiết kiệm chi phí hơn."
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Lưu ý khi tự chấm: theo yêu cầu không vượt ngân sách, cả A và B đều đáp ứng. Nếu ưu tiên tổng chi phí thấp hơn và tận dụng được gạch cắt thì nên chọn A. Chấp nhận phương án B khi bài làm tính đúng chi phí và giải thích phù hợp yêu cầu ngân sách."
+    }
+   ],
+   "rubric": [
+    {
+     "text": "a) Tính chu vi khu vườn $46$ m.",
+     "points": 0.5
+    },
+    {
+     "text": "a) Tính diện tích khu vườn $126$ m$^2$.",
+     "points": 0.5
+    },
+    {
+     "text": "b) Tính bồn hoa $12\\times7=84$ m$^2$, lối đi $42$ m$^2$.",
+     "points": 0.25
+    },
+    {
+     "text": "b) Phương án A cần ít nhất $263$ viên, chi phí $5\\,247\\,000$ đồng nếu tận dụng gạch cắt.",
+     "points": 0.25
+    },
+    {
+     "text": "b) Phương án B cần $168$ viên, chi phí $5\\,376\\,000$ đồng.",
+     "points": 0.25
+    },
+    {
+     "text": "b) Cả hai phương án trong ngân sách; A tiết kiệm hơn $129\\,000$ đồng. Chấp nhận chọn B nếu giải thích đúng yêu cầu ngân sách.",
+     "points": 0.25
+    }
+   ]
   }
  }
 }

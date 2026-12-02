@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "assets",
- "updatedAt": "2026-11-29T17:04:24+07:00",
+ "updatedAt": "2026-12-02T08:42:36+00:00",
  "updatedBy": "tmath-admin",
  "data": [
   {
@@ -899,6 +899,96 @@
    "mime": "image/svg+xml",
    "sha1": "4b46b7869c8294ca2e9d6a0e98591d062eb393a0",
    "driveId": null
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-01-h1-svg",
+   "kind": "figure-svg",
+   "file": "thi-thu-hk1-2026-de-01-h1-svg.svg",
+   "mime": "image/svg+xml",
+   "sha1": "daed38a8498a17d02131029b66d67625988c9f2b",
+   "driveId": null,
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "inUse": true
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-01-h2-svg",
+   "kind": "figure-svg",
+   "file": "thi-thu-hk1-2026-de-01-h2-svg.svg",
+   "mime": "image/svg+xml",
+   "sha1": "2f718b9dfab31632ab7922885f9d51dea4ea343e",
+   "driveId": null,
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "inUse": true
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-01-h3-svg",
+   "kind": "figure-svg",
+   "file": "thi-thu-hk1-2026-de-01-h3-svg.svg",
+   "mime": "image/svg+xml",
+   "sha1": "79b5ca9a4c07a6dc7ac0b0bd8c81bcb7e5916c07",
+   "driveId": null,
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "inUse": true
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-01-h4-svg",
+   "kind": "figure-svg",
+   "file": "thi-thu-hk1-2026-de-01-h4-svg.svg",
+   "mime": "image/svg+xml",
+   "sha1": "53bc5e0a3b92800c01ca7c49805a1d59ceb4840d",
+   "driveId": null,
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "inUse": true
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-01-h5-svg",
+   "kind": "figure-svg",
+   "file": "thi-thu-hk1-2026-de-01-h5-svg.svg",
+   "mime": "image/svg+xml",
+   "sha1": "f4016672071ac29f001b77b918cd0259ef026e62",
+   "driveId": null,
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "inUse": true
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-02-h1-svg",
+   "kind": "figure-svg",
+   "file": "thi-thu-hk1-2026-de-02-h1-svg.svg",
+   "mime": "image/svg+xml",
+   "sha1": "4c754be6af9673de8ce4234df78b3cea6e23ae6d",
+   "driveId": null,
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "inUse": true
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-02-h2-svg",
+   "kind": "figure-svg",
+   "file": "thi-thu-hk1-2026-de-02-h2-svg.svg",
+   "mime": "image/svg+xml",
+   "sha1": "4d41b320c6d52c55f8c2bd8adc0e439a89949a8d",
+   "driveId": null,
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "inUse": true
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-02-h3-svg",
+   "kind": "figure-svg",
+   "file": "thi-thu-hk1-2026-de-02-h3-svg.svg",
+   "mime": "image/svg+xml",
+   "sha1": "8f9d8900e417397847f700569781666818bdc865",
+   "driveId": null,
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "inUse": true
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-02-h4-svg",
+   "kind": "figure-svg",
+   "file": "thi-thu-hk1-2026-de-02-h4-svg.svg",
+   "mime": "image/svg+xml",
+   "sha1": "457c0430e2f41dfa00eb83a00b1629de851ad6eb",
+   "driveId": null,
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "inUse": true
   }
  ]
 }

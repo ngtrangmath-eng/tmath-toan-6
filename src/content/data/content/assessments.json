@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "assessments",
- "updatedAt": "2026-10-30T20:28:10+07:00",
+ "updatedAt": "2026-12-02T08:42:36+00:00",
  "updatedBy": "tmath-admin",
  "data": [
   {
@@ -117,6 +117,88 @@
    "mode": "tu-luyen",
    "status": "published",
    "shuffle": false
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-01",
+   "type": "cuoi-ki",
+   "title": "Thi thử cuối học kì I – Đề 01",
+   "variant": "thi-thu-hk1-2026",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "questionIds": [
+    "thi-thu-hk1-2026-de-01-c1",
+    "thi-thu-hk1-2026-de-01-c2",
+    "thi-thu-hk1-2026-de-01-c3",
+    "thi-thu-hk1-2026-de-01-c4",
+    "thi-thu-hk1-2026-de-01-c5",
+    "thi-thu-hk1-2026-de-01-c6",
+    "thi-thu-hk1-2026-de-01-c7",
+    "thi-thu-hk1-2026-de-01-c8",
+    "thi-thu-hk1-2026-de-01-c9",
+    "thi-thu-hk1-2026-de-01-c10",
+    "thi-thu-hk1-2026-de-01-c11",
+    "thi-thu-hk1-2026-de-01-c12",
+    "thi-thu-hk1-2026-de-01-c13"
+   ],
+   "durationMinutes": 90,
+   "mode": "tu-luyen",
+   "status": "published",
+   "shuffle": false,
+   "points": {
+    "thi-thu-hk1-2026-de-01-c1": 0.25,
+    "thi-thu-hk1-2026-de-01-c2": 0.25,
+    "thi-thu-hk1-2026-de-01-c3": 0.25,
+    "thi-thu-hk1-2026-de-01-c4": 0.25,
+    "thi-thu-hk1-2026-de-01-c5": 0.25,
+    "thi-thu-hk1-2026-de-01-c6": 0.25,
+    "thi-thu-hk1-2026-de-01-c7": 0.25,
+    "thi-thu-hk1-2026-de-01-c8": 0.25,
+    "thi-thu-hk1-2026-de-01-c9": 2.25,
+    "thi-thu-hk1-2026-de-01-c10": 1.25,
+    "thi-thu-hk1-2026-de-01-c11": 1,
+    "thi-thu-hk1-2026-de-01-c12": 1.5,
+    "thi-thu-hk1-2026-de-01-c13": 2
+   }
+  },
+  {
+   "id": "thi-thu-hk1-2026-de-02",
+   "type": "cuoi-ki",
+   "title": "Thi thử cuối học kì I – Đề 02",
+   "variant": "thi-thu-hk1-2026",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "questionIds": [
+    "thi-thu-hk1-2026-de-02-c1",
+    "thi-thu-hk1-2026-de-02-c2",
+    "thi-thu-hk1-2026-de-02-c3",
+    "thi-thu-hk1-2026-de-02-c4",
+    "thi-thu-hk1-2026-de-02-c5",
+    "thi-thu-hk1-2026-de-02-c6",
+    "thi-thu-hk1-2026-de-02-c7",
+    "thi-thu-hk1-2026-de-02-c8",
+    "thi-thu-hk1-2026-de-02-c9",
+    "thi-thu-hk1-2026-de-02-c10",
+    "thi-thu-hk1-2026-de-02-c11",
+    "thi-thu-hk1-2026-de-02-c12",
+    "thi-thu-hk1-2026-de-02-c13"
+   ],
+   "durationMinutes": 90,
+   "mode": "tu-luyen",
+   "status": "published",
+   "shuffle": false,
+   "points": {
+    "thi-thu-hk1-2026-de-02-c1": 0.25,
+    "thi-thu-hk1-2026-de-02-c2": 0.25,
+    "thi-thu-hk1-2026-de-02-c3": 0.25,
+    "thi-thu-hk1-2026-de-02-c4": 0.25,
+    "thi-thu-hk1-2026-de-02-c5": 0.25,
+    "thi-thu-hk1-2026-de-02-c6": 0.25,
+    "thi-thu-hk1-2026-de-02-c7": 0.25,
+    "thi-thu-hk1-2026-de-02-c8": 0.25,
+    "thi-thu-hk1-2026-de-02-c9": 2.25,
+    "thi-thu-hk1-2026-de-02-c10": 1.25,
+    "thi-thu-hk1-2026-de-02-c11": 1,
+    "thi-thu-hk1-2026-de-02-c12": 1.5,
+    "thi-thu-hk1-2026-de-02-c13": 2
+   }
   }
  ]
 }

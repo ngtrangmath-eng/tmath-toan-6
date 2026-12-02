@@ -4,6 +4,7 @@ import { ASSESSMENT_TYPE_LABELS, type Assessment, type AssessmentType } from '..
 import { ErrorState, Loading } from '../components/States';
 import { useAsync, useAuth, useTitle } from '../lib/hooks';
 import { PageHero } from '../components/PageHero';
+import { isMockExam } from '../domain/mock-exams';
 
 const GROUPS: { type: AssessmentType; desc: string }[] = [
   { type: 'kiem-tra-ngan', desc: 'Kiểm tra nhanh cuối mỗi bài: 4 câu (2 trắc nghiệm, 2 tự luận), 10 điểm, không tính giờ, lưu nháp được. Cũng mở được ở cuối bài trong thẻ Tự học.' },
@@ -20,6 +21,7 @@ export function TestsIndex() {
   if (data.loading) return <Loading />;
   if (data.error || !data.data) return <ErrorState error={data.error} onRetry={data.reload} />;
   const { list, attempts } = data.data;
+  const mockExams = list.filter(isMockExam);
   const history = attempts.filter((a) => a.activityType === 'assessment' && a.status === 'submitted');
 
   return (
@@ -28,8 +30,19 @@ export function TestsIndex() {
         lead={<>Các đề ở đây là đề <strong>tự luyện và ôn tập</strong>, giúp em tự đánh giá. Kết quả không phải điểm kiểm tra chính thức của nhà trường. Trong khi làm bài, đáp án và Gia sư được khóa; sau khi nộp em xem lại từng câu.</>}>
         {!user && <p className="alert alert-info small" style={{ margin: 0 }}>Em cần <Link to="/dang-nhap?tiep=/kiem-tra">đăng nhập</Link> để làm bài kiểm tra và lưu kết quả.</p>}
       </PageHero>
+      {mockExams.length > 0 && (
+        <section className="test-group mock-exams" aria-labelledby="thi-thu-hk1">
+          <p className="kicker">Thi thử Toán 6</p>
+          <h2 id="thi-thu-hk1">Thi thử cuối học kì I</h2>
+          <p>Chọn một đề để thi thử trong 90 phút. Mỗi đề gồm 8 câu trắc nghiệm và 5 bài tự luận, tổng 10 điểm. Sau khi nộp, em xem đáp án, lời giải và hướng dẫn chấm từng ý.</p>
+          <div className="cols">
+            {mockExams.map((a) => <TestCard key={a.id} a={a} attempts={attempts.filter((x) => x.activityId === a.id)} />)}
+          </div>
+        </section>
+      )}
       {GROUPS.map((g) => {
-        const items = list.filter((a) => a.type === g.type);
+        const items = list.filter((a) => a.type === g.type && !isMockExam(a));
+        if (!items.length && g.type === 'cuoi-ki' && mockExams.length) return null;
         if (!items.length && g.type === 'tu-luyen') return null;
         return (
           <section key={g.type} className="test-group">
@@ -72,18 +85,21 @@ export function TestsIndex() {
 }
 
 function TestCard({ a, attempts }: { a: Assessment; attempts: { id: string; status: string; score: number; maxScore: number }[] }) {
+  const mock = isMockExam(a);
   const inProgress = attempts.find((x) => x.status === 'in_progress');
   const done = attempts.filter((x) => x.status === 'submitted');
   const last = done[0];
   return (
     <div className="panel test-card">
+      {mock && <span className="tag tag-violet">Thi thử · Học kì I</span>}
       <h3>{a.title}</h3>
       <p className="small muted">
         {a.kind === 'quick' ? '4 câu · 2 trắc nghiệm, 2 tự luận · 10 điểm' : `${a.questionIds.length} câu · ${a.durationMinutes ? `${a.durationMinutes} phút` : 'Không giới hạn thời gian'}`}
       </p>
+      {mock && <p className="small">Trắc nghiệm tự chấm: 2 điểm. Tự luận: 8 điểm, đối chiếu lời giải sau khi nộp.</p>}
       {last && <p className="small">Lần gần nhất: <strong>{last.score}/{last.maxScore}</strong> ({done.length} lượt)</p>}
       <div className="btn-row">
-        <Link className="btn btn-secondary btn-sm" to={a.kind === 'quick' ? `/kiem-tra-nhanh/${a.lessonId}` : `/kiem-tra/${a.id}`}>{inProgress ? 'Làm tiếp' : done.length ? 'Làm lại' : 'Bắt đầu'}</Link>
+        <Link className={`btn ${mock ? '' : 'btn-secondary'} btn-sm`} to={a.kind === 'quick' ? `/kiem-tra-nhanh/${a.lessonId}` : `/kiem-tra/${a.id}`}>{inProgress ? 'Làm tiếp' : done.length ? (mock ? 'Thi thử lại' : 'Làm lại') : mock ? 'Thi thử' : 'Bắt đầu'}</Link>
         {last && <Link className="btn btn-ghost btn-sm" to={a.kind === 'quick' ? `/kiem-tra-nhanh/ket-qua/${last.id}` : `/kiem-tra/ket-qua/${last.id}`}>Xem kết quả</Link>}
       </div>
     </div>

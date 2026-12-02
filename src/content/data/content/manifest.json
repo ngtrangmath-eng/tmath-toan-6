@@ -1,16 +1,16 @@
 {
  "schema": 3,
  "kind": "manifest",
- "updatedAt": "2026-12-01T15:43:06+07:00",
+ "updatedAt": "2026-12-02T15:42:36+07:00",
  "updatedBy": "tmath-admin",
  "data": {
-  "contentVersion": 7,
-  "digest": "23e6efd5c77716710a56de949bf755bfbf671359",
-  "builtAt": "2026-12-01T15:43:06+07:00",
+  "contentVersion": 9,
+  "digest": "11772f6c2c0bf1908d91b64f08665dbdf37bfb4b",
+  "builtAt": "2026-12-02T15:42:36+07:00",
   "files": {
    "content/assessments.json": {
-    "sha1": "eaf96169b2179b1d2228a7c30a0fb9ce2ef96a06",
-    "size": 2580
+    "sha1": "ce4d9155e87ccde87aaa74529bdadaf681f3e92d",
+    "size": 5177
    },
    "content/assets/svg-gk1-a-h1.svg": {
     "sha1": "dda7e3d97deecba5c07bb648d13e87fea7057740",
@@ -444,17 +444,53 @@
     "sha1": "2929c7ad8a8d63511935b0b8cbf6a4c0f73a3b1e",
     "size": 8507
    },
+   "content/assets/thi-thu-hk1-2026-de-01-h1-svg.svg": {
+    "sha1": "daed38a8498a17d02131029b66d67625988c9f2b",
+    "size": 1402
+   },
+   "content/assets/thi-thu-hk1-2026-de-01-h2-svg.svg": {
+    "sha1": "2f718b9dfab31632ab7922885f9d51dea4ea343e",
+    "size": 1283
+   },
+   "content/assets/thi-thu-hk1-2026-de-01-h3-svg.svg": {
+    "sha1": "79b5ca9a4c07a6dc7ac0b0bd8c81bcb7e5916c07",
+    "size": 1570
+   },
+   "content/assets/thi-thu-hk1-2026-de-01-h4-svg.svg": {
+    "sha1": "53bc5e0a3b92800c01ca7c49805a1d59ceb4840d",
+    "size": 1537
+   },
+   "content/assets/thi-thu-hk1-2026-de-01-h5-svg.svg": {
+    "sha1": "f4016672071ac29f001b77b918cd0259ef026e62",
+    "size": 1779
+   },
+   "content/assets/thi-thu-hk1-2026-de-02-h1-svg.svg": {
+    "sha1": "4c754be6af9673de8ce4234df78b3cea6e23ae6d",
+    "size": 1337
+   },
+   "content/assets/thi-thu-hk1-2026-de-02-h2-svg.svg": {
+    "sha1": "4d41b320c6d52c55f8c2bd8adc0e439a89949a8d",
+    "size": 1419
+   },
+   "content/assets/thi-thu-hk1-2026-de-02-h3-svg.svg": {
+    "sha1": "8f9d8900e417397847f700569781666818bdc865",
+    "size": 1438
+   },
+   "content/assets/thi-thu-hk1-2026-de-02-h4-svg.svg": {
+    "sha1": "457c0430e2f41dfa00eb83a00b1629de851ad6eb",
+    "size": 1598
+   },
    "content/assets.json": {
-    "sha1": "cfb6d5ca9fd98bd61e31aee33669e7dd9febf041",
-    "size": 22517
+    "sha1": "ca631427cac227fe582fab4a53cd8dee06555e28",
+    "size": 25295
    },
    "content/curriculum.json": {
     "sha1": "5e05bdf3b0b6d4e18cf276c08eb1069962aedb80",
     "size": 11292
    },
    "content/figures.json": {
-    "sha1": "52317f7c0461f1ba38e39bc9526918d30f5b8d65",
-    "size": 118154
+    "sha1": "63f4f6ae63e5d2744b83401b307a62776412114f",
+    "size": 127923
    },
    "content/games.json": {
     "sha1": "fc927bda25aeb9967007a007b9e21964c8ba86d3",
@@ -629,8 +665,8 @@
     "size": 1820
    },
    "content/questions.json": {
-    "sha1": "31f75dabdada9ffaf7f24628bc0eaee2c96af6ca",
-    "size": 125997
+    "sha1": "31fae7016b32fa24d85ad7d92f6a88c49310de47",
+    "size": 152943
    },
    "content/quick-quizzes.json": {
     "sha1": "8dc5c1ebbcd21a4402425a6744621497730f135b",

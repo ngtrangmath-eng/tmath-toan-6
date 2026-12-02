@@ -8,6 +8,8 @@ import { ErrorState, Loading } from '../components/States';
 import { useTutorContext } from '../components/Tutor';
 import { errorText, useAsync, useAuth, useTitle, useToast } from '../lib/hooks';
 import { RobotTAssistant } from '../components/RobotT';
+import { MathText } from '../components/MathText';
+import { scaledRubric } from '../domain/quickquiz';
 
 export function TestResult() {
   const { attemptId = '' } = useParams();
@@ -27,6 +29,7 @@ export function TestResult() {
   const isOwner = owner.id === user?.id;
   const objective = at.answers.filter((x) => x.correct !== null || x.selfGrade);
   const wrong = at.answers.filter((x) => x.correct === false);
+  const pendingPoints = at.answers.filter((x) => x.correct === null && !x.selfGrade).reduce((sum, x) => sum + x.max, 0);
 
   async function grade(qid: string, g: 'dung' | 'mot-phan' | 'chua-dung') {
     try { setAttempt(await api.selfGrade(at.id, qid, g)); }
@@ -45,8 +48,10 @@ export function TestResult() {
       )}
       <div className="panel result-summary">
         <div>
+          {at.pendingSelfGrade > 0 && <p className="small">Điểm đã chấm</p>}
           <p className="result-score"><strong>{at.score}</strong> / {at.maxScore} điểm</p>
           <p className="small muted">Kết quả tự luyện · nộp lúc {new Date(at.submittedAt!).toLocaleString('vi-VN')}</p>
+          {at.pendingSelfGrade > 0 && <p className="small">Chưa gồm {pendingPoints.toLocaleString('vi-VN')} điểm tự luận đang chờ đối chiếu và tự chấm.</p>}
         </div>
         <ul className="small">
           <li>{objective.filter((x) => x.correct).length} câu đúng, {wrong.length} câu chưa đúng</li>
@@ -65,6 +70,7 @@ export function TestResult() {
           const ans = at.answers.find((x) => x.questionId === q.id);
           return (
             <div key={q.id} className="review-item">
+              {q.part && q.part !== questions[k - 1]?.part && <h2 className="part-title">{q.part}</h2>}
               <QuestionView q={q} index={k} value={ans?.response ?? null} reveal={q.type === 'essay' ? null : q} />
               <div className={`feedback ${ans?.correct === true ? 'ok' : ans?.correct === false ? 'bad' : 'neutral'}`}>
                 <h4>
@@ -75,6 +81,15 @@ export function TestResult() {
                 <details open={q.type === 'essay' || ans?.correct === false} className="solution">
                   <summary>Lời giải</summary>
                   <div className="content"><Blocks blocks={q.solution} /></div>
+                  {q.type === 'essay' && q.rubric && q.rubric.length > 0 && (
+                    <div className="table-wrap essay-rubric">
+                      <h5>Hướng dẫn chấm từng ý</h5>
+                      <table className="data">
+                        <thead><tr><th>Yêu cầu cần đạt</th><th>Điểm</th></tr></thead>
+                        <tbody>{scaledRubric(q, ans?.max ?? q.points ?? 1).map((item, i) => <tr key={i}><td><MathText text={item.text} /></td><td>{item.points.toLocaleString('vi-VN')}</td></tr>)}</tbody>
+                      </table>
+                    </div>
+                  )}
                 </details>
                 {q.type === 'essay' && isOwner && (
                   <div style={{ marginTop: 10 }}>
@@ -84,6 +99,7 @@ export function TestResult() {
                         <button key={g} className={`btn btn-sm ${ans?.selfGrade === g ? '' : 'btn-secondary'}`} aria-pressed={ans?.selfGrade === g} onClick={() => grade(q.id, g)}>{t}</button>
                       ))}
                     </div>
+                    {q.rubric && q.rubric.length > 0 && <p className="small muted">Tự chấm tham khảo: “Đúng một phần” tạm tính 50% điểm của câu. Em dùng hướng dẫn từng ý ở trên để đối chiếu bài làm và trao đổi với giáo viên.</p>}
                   </div>
                 )}
                 {isOwner && <button className="link-btn small" style={{ marginTop: 8 }} onClick={() => setFocusQ(q)}>Hỏi Gia sư về câu này</button>}

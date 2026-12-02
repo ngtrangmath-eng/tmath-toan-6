@@ -7,6 +7,7 @@ import { Empty, ErrorState, Loading } from '../components/States';
 import { useTutorContext } from '../components/Tutor';
 import { errorText, useAsync, useAuth, useTitle, useToast } from '../lib/hooks';
 import { RobotTAssistant } from '../components/RobotT';
+import { isMockExam } from '../domain/mock-exams';
 
 type Responses = Record<string, AttemptAnswer['response']>;
 
@@ -42,16 +43,19 @@ export function TestTake() {
 }
 
 function Intro({ a, resuming, onStart, busy }: { a: Assessment; resuming: boolean; onStart: () => void; busy: boolean }) {
+  const mock = isMockExam(a);
   return (
     <div className="page page-narrow">
       <Link to="/kiem-tra" className="small">← Danh sách đề</Link>
       <h1>{a.title}</h1>
+      {mock && <p className="tag tag-violet">Thi thử cuối học kì I · Thang điểm 10</p>}
       <RobotTAssistant className="result-robot" mood="huong-dan" still title="Trước khi bắt đầu">
         Em đọc hướng dẫn bên dưới. Khi em bấm “Bắt đầu”, mình sẽ tạm ẩn để em tập trung làm bài.
       </RobotTAssistant>
       <div className="panel">
         <ul className="test-facts">
           <li><strong>{a.questionIds.length}</strong> câu hỏi</li>
+          {mock && <li>8 câu trắc nghiệm × 0,25 điểm và 5 bài tự luận với tổng 8 điểm.</li>}
           <li>{a.durationMinutes ? <>Thời gian: <strong>{a.durationMinutes} phút</strong>. Hết giờ bài được nộp tự động.</> : 'Không giới hạn thời gian.'}</li>
           <li>Đây là đề <strong>tự luyện</strong>, không phải điểm kiểm tra chính thức.</li>
         </ul>
@@ -60,8 +64,9 @@ function Intro({ a, resuming, onStart, busy }: { a: Assessment; resuming: boolea
           <li>Trong khi làm bài, em không xem được đáp án và Gia sư tạm nghỉ.</li>
           <li>Bài làm được lưu tự động. Nếu mất mạng hay lỡ đóng trang, em mở lại đề để làm tiếp.</li>
           <li>Câu tự luận: em trình bày bài làm ngay trong ô trả lời. Bảng kí hiệu Toán (giống MathType) giúp em viết phân số, lũy thừa, căn, kí hiệu tập hợp, hình học… Sau khi nộp, em tự chấm theo lời giải.</li>
+          {mock && <li>Giữ nguyên thứ tự như đề của giáo viên. Mỗi ý a), b), c) có ô làm bài riêng. Sau khi nộp, trắc nghiệm được chấm tự động; tự luận có đáp án và hướng dẫn chấm từng ý để em đối chiếu.</li>}
         </ul>
-        <button className="btn" onClick={onStart} disabled={busy} aria-busy={busy}>{busy ? 'Đang mở đề…' : resuming ? 'Làm tiếp bài đang dở' : 'Bắt đầu làm bài'}</button>
+        <button className="btn" onClick={onStart} disabled={busy} aria-busy={busy}>{busy ? 'Đang mở đề…' : resuming ? 'Làm tiếp bài đang dở' : mock ? 'Bắt đầu thi thử' : 'Bắt đầu làm bài'}</button>
       </div>
     </div>
   );
@@ -114,9 +119,9 @@ function Working({ a, attempt, questions }: { a: Assessment; attempt: Attempt; q
   useEffect(() => {
     if (left === null) return;
     if (left <= 0) { void submit(true); return; }
-    const t = setTimeout(() => setLeft((l) => (l === null ? null : l - 1)), 1000);
+    const t = setTimeout(() => setLeft(Math.max(0, Math.ceil((new Date(attempt.deadlineAt!).getTime() - Date.now()) / 1000))), 1000);
     return () => clearTimeout(t);
-  }, [left, submit]);
+  }, [left, submit, attempt.deadlineAt]);
 
   // Cảnh báo khi rời trang lúc đang làm bài
   useEffect(() => {

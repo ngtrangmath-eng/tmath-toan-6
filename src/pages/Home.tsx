@@ -10,6 +10,7 @@ import {
 import { RobotTAssistant, RobotTImage } from '../components/RobotT';
 import { IntroVideo } from '../components/IntroVideo';
 import { StudioSpotlight } from '../components/StudioSpotlight';
+import { ClassroomGallery } from '../components/ClassroomGallery';
 import heroScene from '../assets/home/hero-scene-932.webp';
 import icTuHoc from '../assets/home/icon-tu-hoc.webp';
 import icLuyenTap from '../assets/home/icon-luyen-tap.webp';
@@ -141,6 +142,8 @@ export function Home() {
             ))}
           </ul>
         </section>
+
+        <ClassroomGallery />
 
         {!user && (
           <section className="cta-band">

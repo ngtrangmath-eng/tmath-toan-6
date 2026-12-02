@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "questions",
- "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedAt": "2026-12-02T08:42:36+00:00",
  "updatedBy": "tmath-admin",
  "data": [
   {
@@ -5715,6 +5715,1128 @@
    "status": "draft",
    "gameEligible": false,
    "finalLabel": "Độ dài $OB$ (cm)"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho tập hợp $A=\\{x\\in\\mathbb{N}\\mid x<4\\}$. Tập hợp $A$ được viết bằng cách liệt kê các phần tử là"
+    }
+   ],
+   "options": [
+    "$A=\\{1;2;3;4\\}$",
+    "$A=\\{0;1;2;3\\}$",
+    "$A=\\{0;1;2;3;4\\}$",
+    "$A=\\{1;2;3\\}$"
+   ],
+   "id": "thi-thu-hk1-2026-de-01-c1",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 1,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 1,
+   "lessonId": "t6-c1-b1",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "f8c8747562df8aef799aa71a1b832dc3a2cde669"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Tích $5\\cdot5\\cdot5$ được viết dưới dạng lũy thừa là"
+    }
+   ],
+   "options": [
+    "$3^5$",
+    "$5^2$",
+    "$15^3$",
+    "$5^3$"
+   ],
+   "id": "thi-thu-hk1-2026-de-01-c2",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 2,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 1,
+   "lessonId": "t6-c1-b6",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "d4545cd238862141ba6c803e1867dca57c5a7a0b"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các số sau đây, số nào chia hết cho cả $2$ và $5$?"
+    }
+   ],
+   "options": [
+    "$120$",
+    "$125$",
+    "$132$",
+    "$105$"
+   ],
+   "id": "thi-thu-hk1-2026-de-01-c3",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 3,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": "t6-c2-b9",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "224acb72b81971b52ad40899f719ede042bb3a13"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Một tàu ngầm đang ở độ sâu $25$ m so với mực nước biển. Số nguyên biểu thị vị trí của tàu ngầm so với mực nước biển là"
+    }
+   ],
+   "options": [
+    "$25$",
+    "$0$",
+    "$-25$",
+    "$-52$"
+   ],
+   "id": "thi-thu-hk1-2026-de-01-c4",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 4,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "dd1f378090958b22407ca85612a51077b5c80c2a"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Các số nguyên $-4;2;0;-7$ được sắp xếp theo thứ tự tăng dần là"
+    }
+   ],
+   "options": [
+    "$2;0;-4;-7$",
+    "$-7;-4;0;2$",
+    "$-4;-7;0;2$",
+    "$0;2;-4;-7$"
+   ],
+   "id": "thi-thu-hk1-2026-de-01-c5",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 5,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "e9832597d3410606582e5eb0b08f84024e37ffbf"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các hình dưới đây, hình nào là hình lục giác đều?"
+    },
+    {
+     "t": "figure",
+     "id": "thi-thu-hk1-2026-de-01-h1"
+    }
+   ],
+   "options": [
+    "Hình 1",
+    "Hình 2",
+    "Hình 3",
+    "Hình 4"
+   ],
+   "id": "thi-thu-hk1-2026-de-01-c6",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 6,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": "t6-c4-b18",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "8c4f8c1451e5b3e3f1e64bec5f1832ec2dda63b0"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các hình dưới đây, hình nào không có trục đối xứng?"
+    },
+    {
+     "t": "figure",
+     "id": "thi-thu-hk1-2026-de-01-h2"
+    }
+   ],
+   "options": [
+    "Hình 1",
+    "Hình 2",
+    "Hình 3",
+    "Hình 4"
+   ],
+   "id": "thi-thu-hk1-2026-de-01-c7",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 7,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "f8089549ba144389bff97b7fac44c86837610b04"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các hình dưới đây, hình nào có tâm đối xứng?"
+    },
+    {
+     "t": "figure",
+     "id": "thi-thu-hk1-2026-de-01-h3"
+    }
+   ],
+   "options": [
+    "Hình 1",
+    "Hình 2",
+    "Hình 3",
+    "Hình 4"
+   ],
+   "id": "thi-thu-hk1-2026-de-01-c8",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 8,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "a2b474074657d11a569449c7763b54e7620a47f6"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(2,25 điểm)} Thực hiện phép tính (tính hợp lý nếu có thể):"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$(-85)+36$. \\textit{(1,0 điểm)}"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$25\\cdot(-12)+(-8)\\cdot25$. \\textit{(0,75 điểm)}"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$2^2-2^3+2^4-2^5$. \\textit{(0,5 điểm)}"
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 2.25,
+   "id": "thi-thu-hk1-2026-de-01-c9",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 9,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "difficulty": "co-ban",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "cced2a937d1d3845d81c0c0d1657f1170d2de09a"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(1,25 điểm)} Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$x+15=-20$. \\textit{(0,75 điểm)}"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$2\\cdot(x-5)=-2^3-4$. \\textit{(0,5 điểm)}"
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 1.25,
+   "id": "thi-thu-hk1-2026-de-01-c10",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 10,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "difficulty": "co-ban",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "30d09afa16aa2ada80589fd81a688ad240696efa"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(1,0 điểm)} Hưởng ứng chương trình “Xuân yêu thương”, học sinh của một trường THCS đã quyên góp được một số quyển vở để tặng các bạn có hoàn cảnh khó khăn."
+    },
+    {
+     "t": "p",
+     "text": "Biết rằng khi đóng số vở thành từng phần gồm $8$ quyển, $12$ quyển hoặc $15$ quyển thì đều vừa đủ. Số vở quyên góp được trong khoảng từ $100$ đến $200$ quyển."
+    },
+    {
+     "t": "p",
+     "text": "Tính số quyển vở mà học sinh của trường đã quyên góp được."
+    }
+   ],
+   "points": 1,
+   "id": "thi-thu-hk1-2026-de-01-c11",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 11,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": "t6-c2-b12",
+   "difficulty": "van-dung",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "2c52bcbb1dc942731610351fe7d6f07a7d108e64"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(1,5 điểm)} Nhân dịp cuối năm, một nhà sách thực hiện chương trình khuyến mãi. Giá bán một số dụng cụ học tập được cho trong bảng sau:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "text": "\\textbf{Sản phẩm}"
+       },
+       {
+        "text": "\\textbf{Đơn giá}"
+       }
+      ],
+      [
+       {
+        "text": "Vở"
+       },
+       {
+        "text": "$7\\,000$ đồng/quyển"
+       }
+      ],
+      [
+       {
+        "text": "Bút bi"
+       },
+       {
+        "text": "$4\\,000$ đồng/cây"
+       }
+      ],
+      [
+       {
+        "text": "Hộp bút"
+       },
+       {
+        "text": "$35\\,000$ đồng/hộp"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Bạn Minh mang theo $160\\,000$ đồng để mua $10$ quyển vở, $5$ cây bút bi và $1$ hộp bút."
+    },
+    {
+     "t": "p",
+     "text": "Khi thanh toán, Minh được giảm trực tiếp $10\\,000$ đồng trên tổng hóa đơn."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính số tiền Minh phải trả sau khi được giảm giá. \\textit{(0,75 điểm)}"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Với số tiền còn lại, Minh có thể mua thêm nhiều nhất bao nhiêu quyển vở theo đơn giá trong bảng trên? \\textit{(0,75 điểm)}"
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 1.5,
+   "id": "thi-thu-hk1-2026-de-01-c12",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 12,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 1,
+   "lessonId": "t6-c1-b5",
+   "difficulty": "van-dung",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "38ceebf2d38981506be690191baeef7c9b071bc5"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(2,0 điểm)} Nhằm tạo không gian vui chơi cho học sinh, nhà trường dự định lát gạch một khu vực sân trường có dạng hình chữ L với các kích thước như hình vẽ dưới đây."
+    },
+    {
+     "t": "figure",
+     "id": "thi-thu-hk1-2026-de-01-h4"
+    },
+    {
+     "t": "p",
+     "text": "\\textit{Hình minh họa khu vực sân trường}"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính chu vi và diện tích khu vực sân trường. \\textit{(1,0 điểm)}"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Để lát gạch toàn bộ khu vực sân trên, nhà trường đang cân nhắc hai phương án sau: \\textit{(1,0 điểm)}"
+       },
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "\\textbf{Nội dung}"
+          },
+          {
+           "text": "\\textbf{Phương án A}"
+          },
+          {
+           "text": "\\textbf{Phương án B}"
+          }
+         ],
+         [
+          {
+           "text": "Diện tích mỗi viên gạch"
+          },
+          {
+           "text": "$1\\,600$ cm$^2$"
+          },
+          {
+           "text": "$2\\,500$ cm$^2$"
+          }
+         ],
+         [
+          {
+           "text": "Giá mỗi viên gạch"
+          },
+          {
+           "text": "$16\\,000$ đồng"
+          },
+          {
+           "text": "$24\\,000$ đồng"
+          }
+         ],
+         [
+          {
+           "text": "Chi phí vận chuyển"
+          },
+          {
+           "text": "$200\\,000$ đồng"
+          },
+          {
+           "text": "Miễn phí"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Biết rằng nhà trường có ngân sách $7\\,000\\,000$ đồng để mua gạch và chi trả chi phí vận chuyển."
+       },
+       {
+        "t": "p",
+        "text": "Bỏ qua diện tích các khe giữa những viên gạch và giả sử không có hao hụt gạch khi thi công."
+       },
+       {
+        "t": "p",
+        "text": "Hỏi nhà trường nên chọn phương án nào để lát đủ khu vực sân mà không vượt quá ngân sách? Giải thích."
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 2,
+   "id": "thi-thu-hk1-2026-de-01-c13",
+   "source": "de-cuoi-hoc-ki-1-toan-6-de-01_20261202_145843.tex",
+   "position": 13,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": "t6-c4-b20",
+   "difficulty": "van-dung",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "67fe0f362daa8cd4cc9d769509bd205219aef92d"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Cho tập hợp $B=\\{3;6;9;12\\}$. Khẳng định nào sau đây đúng?"
+    }
+   ],
+   "options": [
+    "$4\\in B$",
+    "$6\\in B$",
+    "$9\\notin B$",
+    "$12\\notin B$"
+   ],
+   "id": "thi-thu-hk1-2026-de-02-c1",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 1,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 1,
+   "lessonId": "t6-c1-b1",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "b34cb049f1a62a545baa22bbfd1a7d14f18f525c"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Giá trị của $4^3$ bằng"
+    }
+   ],
+   "options": [
+    "$12$",
+    "$16$",
+    "$81$",
+    "$64$"
+   ],
+   "id": "thi-thu-hk1-2026-de-02-c2",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 2,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 1,
+   "lessonId": "t6-c1-b6",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "9388f2daa5fc16b3e0277c5b260cd8ee359c48b1"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số nào sau đây là ước của $36$?"
+    }
+   ],
+   "options": [
+    "$9$",
+    "$5$",
+    "$7$",
+    "$8$"
+   ],
+   "id": "thi-thu-hk1-2026-de-02-c3",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 3,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": "t6-c2-b8",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "118ee5f7abd53b3668323062678f3ad41c8678f1"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Số đối của số nguyên $-2027$ là"
+    }
+   ],
+   "options": [
+    "$-2027$",
+    "$0$",
+    "$2027$",
+    "$2026$"
+   ],
+   "id": "thi-thu-hk1-2026-de-02-c4",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 4,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "e3ee0500166a5dc588d0a7c397019be3a446965e"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Khẳng định nào sau đây đúng?"
+    }
+   ],
+   "options": [
+    "$-15>-6$",
+    "$-4>-9$",
+    "$-8>0$",
+    "$3<-5$"
+   ],
+   "id": "thi-thu-hk1-2026-de-02-c5",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 5,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": "t6-c3-b13",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "4e3f28fe459efcfe3eb26f983f950ba46b9b25b2"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các hình dưới đây, hình nào là hình thoi?"
+    },
+    {
+     "t": "figure",
+     "id": "thi-thu-hk1-2026-de-02-h1"
+    }
+   ],
+   "options": [
+    "Hình 1",
+    "Hình 2",
+    "Hình 3",
+    "Hình 4"
+   ],
+   "id": "thi-thu-hk1-2026-de-02-c6",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 6,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": "t6-c4-b19",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "d1833e2e35f69fded8f990e29e22268c9e7cc438"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các hình dưới đây, hình nào có trục đối xứng?"
+    },
+    {
+     "t": "figure",
+     "id": "thi-thu-hk1-2026-de-02-h2"
+    }
+   ],
+   "options": [
+    "Hình 1",
+    "Hình 2",
+    "Hình 3",
+    "Hình 4"
+   ],
+   "id": "thi-thu-hk1-2026-de-02-c7",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 7,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 5,
+   "lessonId": "t6-c5-b21",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "fc251b5741716b2ef113a6d696e97281539ee455"
+  },
+  {
+   "type": "single",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Trong các hình dưới đây, hình nào có tâm đối xứng?"
+    },
+    {
+     "t": "figure",
+     "id": "thi-thu-hk1-2026-de-02-h3"
+    }
+   ],
+   "options": [
+    "Hình 1",
+    "Hình 2",
+    "Hình 3",
+    "Hình 4"
+   ],
+   "id": "thi-thu-hk1-2026-de-02-c8",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 8,
+   "part": "Phần I. Trắc nghiệm (2 điểm)",
+   "tag": null,
+   "chapter": 5,
+   "lessonId": "t6-c5-b22",
+   "difficulty": "co-ban",
+   "points": 0.25,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "2b20407965ebbac90babb854ba38dda73c3d82a5"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(2,25 điểm)} Thực hiện phép tính (tính hợp lí nếu có thể):"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$(-135)+89$. (1,0 điểm)"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$42\\cdot(-35)+(-65)\\cdot42$. (0,75 điểm)"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$3^2-3^3+3^4-3^5+3^6-3^7$. (0,5 điểm)"
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 2.25,
+   "id": "thi-thu-hk1-2026-de-02-c9",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 9,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "difficulty": "co-ban",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "02e7fdef06527021f2cc1b7917cc9794aea495f6"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(1,25 điểm)} Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "$x+19=-27$. (0,75 điểm)"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "$4\\cdot(x-8)=-2^5-4$. (0,5 điểm)"
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 1.25,
+   "id": "thi-thu-hk1-2026-de-02-c10",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 10,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": "t6-c3-b14",
+   "difficulty": "co-ban",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "425e6b8b099eacabb856b3fa85a78febaf6e0f14"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(1,0 điểm)} Trong chương trình “Trao yêu thương”, các bạn học sinh quyên góp được một số quyển vở để tặng học sinh có hoàn cảnh khó khăn. Biết rằng khi đóng thành từng phần gồm $16$ quyển, $20$ quyển hoặc $24$ quyển thì đều vừa đủ. Số vở quyên góp được trong khoảng từ $300$ đến $500$ quyển. Tính số quyển vở mà các bạn học sinh đã quyên góp được."
+    }
+   ],
+   "points": 1,
+   "id": "thi-thu-hk1-2026-de-02-c11",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 11,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": "t6-c2-b12",
+   "difficulty": "van-dung",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "f051bc3c50b423f710a4fc0c6590057a44a99a9a"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(1,5 điểm)} Nhân dịp cuối năm, một cửa hàng thực hiện chương trình khuyến mãi như sau:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       {
+        "text": "\\textbf{Vở}"
+       },
+       {
+        "text": "\\textbf{Bút bi}"
+       },
+       {
+        "text": "\\textbf{Hộp bút}"
+       }
+      ],
+      [
+       {
+        "text": "$9\\,000$ đồng/quyển"
+       },
+       {
+        "text": "$6\\,000$ đồng/cây"
+       },
+       {
+        "text": "$48\\,000$ đồng/hộp"
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Bạn Minh mang theo $250\\,000$ đồng để mua $14$ quyển vở, $7$ cây bút bi và $1$ hộp bút. Khi thanh toán, Minh được giảm trực tiếp $20\\,000$ đồng trên tổng hóa đơn."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính số tiền Minh phải trả sau khi được giảm giá. (0,75 điểm)"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Với số tiền còn lại, Minh có thể mua thêm nhiều nhất bao nhiêu quyển vở theo giá niêm yết? (0,75 điểm)"
+       }
+      ]
+     ]
+    }
+   ],
+   "points": 1.5,
+   "id": "thi-thu-hk1-2026-de-02-c12",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 12,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 1,
+   "lessonId": "t6-c1-b5",
+   "difficulty": "van-dung",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "a2b6977010da676d447e461d130e36ba03e4f2fd"
+  },
+  {
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "\\textbf{(2,0 điểm)} Nhà trường dự định xây dựng một khu vườn xanh hình chữ nhật có chiều dài $14$ m và chiều rộng $9$ m. Bên trong khu vườn có một bồn hoa hình chữ nhật, cách đều các cạnh của khu vườn $1$ m. Phần diện tích còn lại được dùng làm lối đi."
+    },
+    {
+     "t": "figure",
+     "id": "thi-thu-hk1-2026-de-02-h4"
+    },
+    {
+     "t": "p",
+     "text": "Hình minh họa khu vườn xanh của nhà trường."
+    },
+    {
+     "t": "list",
+     "lettered": true,
+     "items": [
+      [
+       {
+        "t": "p",
+        "text": "Tính chu vi và diện tích khu vườn. (1,0 điểm)"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "text": "Để lát toàn bộ lối đi, nhà trường đang cân nhắc hai phương án: (1,0 điểm)"
+       },
+       {
+        "t": "table",
+        "rows": [
+         [
+          {
+           "text": "\\textbf{Nội dung}"
+          },
+          {
+           "text": "\\textbf{Phương án A}"
+          },
+          {
+           "text": "\\textbf{Phương án B}"
+          }
+         ],
+         [
+          {
+           "text": "Diện tích mỗi viên gạch"
+          },
+          {
+           "text": "$1\\,600$ cm$^2$"
+          },
+          {
+           "text": "$2\\,500$ cm$^2$"
+          }
+         ],
+         [
+          {
+           "text": "Giá mỗi viên gạch"
+          },
+          {
+           "text": "$19\\,000$ đồng"
+          },
+          {
+           "text": "$32\\,000$ đồng"
+          }
+         ],
+         [
+          {
+           "text": "Chi phí vận chuyển"
+          },
+          {
+           "text": "$250\\,000$ đồng"
+          },
+          {
+           "text": "Miễn phí"
+          }
+         ]
+        ]
+       },
+       {
+        "t": "p",
+        "text": "Biết rằng nhà trường có ngân sách $5\\,400\\,000$ đồng và bỏ qua diện tích các khe giữa những viên gạch."
+       },
+       {
+        "t": "p",
+        "text": "Hỏi nhà trường nên chọn phương án nào để lát đủ lối đi mà không vượt quá ngân sách? Giải thích."
+       }
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Để thống nhất cách tính số gạch, giả sử được cắt và tận dụng các phần gạch còn lại, không tính hao hụt khi thi công."
+    }
+   ],
+   "points": 2,
+   "id": "thi-thu-hk1-2026-de-02-c13",
+   "source": "toan-6-cuoi-hoc-ki-1-de-01_20261202_145152.tex",
+   "position": 13,
+   "part": "Phần II. Tự luận (8 điểm)",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": "t6-c4-b20",
+   "difficulty": "van-dung",
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex",
+   "hints": [],
+   "texHash": "3e1961adf35bee0b0a71a76c21b4411169c7822d"
   }
  ]
 }
