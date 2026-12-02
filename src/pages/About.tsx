@@ -7,6 +7,7 @@ export function About() {
   return (
     <div className="page page-narrow content">
       <h1>Giới thiệu TMath</h1>
+      <p><strong>Giáo viên thực hiện:</strong> Nguyễn Thị Huyền Trang · <strong>Đơn vị:</strong> THCS Tân An Hội.</p>
       <p>
         TMath là website hỗ trợ học sinh lớp 6 tự học môn Toán theo Chương trình GDPT 2018, bám nội dung sách
         <em> Kết nối tri thức với cuộc sống</em>. Website phục vụ sáng kiến

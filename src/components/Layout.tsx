@@ -100,6 +100,7 @@ export function Layout() {
             <Link to="/gioi-thieu#thu-nghiem">Quyền riêng tư</Link>
           </nav>
         </div>
+        <p className="footer-note">GV Nguyễn Thị Huyền Trang · THCS Tân An Hội</p>
         <p className="footer-note">
           Toán 6 – bộ sách Kết nối tri thức với cuộc sống ·{' '}
           {api.mode === 'remote'
