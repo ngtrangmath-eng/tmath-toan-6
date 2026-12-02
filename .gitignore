@@ -1,5 +1,6 @@
 node_modules/
 dist/
+dist-github/
 dist-gas/
 dist-site/
 dist-xem-truoc/

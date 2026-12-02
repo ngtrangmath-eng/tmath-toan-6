@@ -11,6 +11,7 @@ export async function loadTutorKnowledge() {
   return buildTutorKnowledge(cur, q.status === 'fulfilled' ? q.value : [], a.status === 'fulfilled' ? a.value : []);
 }
 export async function tutorStatus(signal?: AbortSignal): Promise<TutorStatus> {
+  if (import.meta.env.VITE_TMATH_STATIC_HOST === 'github-pages') return { configured: false, connected: false };
   try {
     const res = await fetch(endpoint('status'), { signal, credentials: 'same-origin', cache: 'no-store' });
     if (!res.ok || !res.headers.get('content-type')?.includes('application/json')) return { configured: false, connected: false };
