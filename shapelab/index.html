@@ -1,0 +1,3166 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TMath ShapeLab – Xưởng sáng tạo hình học</title>
+  <!-- Tải Tailwind CSS và phông chữ Be Vietnam Pro / Inter tối ưu cho tiếng Việt -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(15, 45, 82, 0.10)',
+            card: '0 4px 16px -4px rgba(15, 45, 82, 0.08)',
+            glow: '0 0 0 4px rgba(37, 99, 235, 0.16)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Nền lưới chấm hình học tinh tế */
+    body {
+      background-color: #f4f8fc;
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: #0f2942;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Hiệu ứng chuyển cảnh mượt mà */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-in {
+      animation: fadeSlideUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px); }
+      40% { transform: translateX(6px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+    .animate-shake {
+      animation: shake 0.35s ease-in-out;
+    }
+
+    @keyframes pulseRing {
+      0%, 100% { stroke-opacity: 1; stroke-width: 3.5; }
+      50% { stroke-opacity: 0.45; stroke-width: 6; }
+    }
+    .hint-pulse {
+      animation: pulseRing 1.1s ease-in-out infinite;
+    }
+
+    /* Kiểu dáng riêng cho bàn ghép hình và bảng vẽ SVG */
+    .board {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .piece {
+      cursor: grab;
+      transition: filter 0.15s ease;
+    }
+    .piece:hover {
+      filter: drop-shadow(0 4px 6px rgba(15, 41, 66, 0.18));
+    }
+    .piece:active {
+      cursor: grabbing;
+    }
+    .piece.selected polygon {
+      stroke: #0f2942;
+      stroke-width: 3;
+      stroke-dasharray: 6 3;
+    }
+    .piece.dragging {
+      filter: drop-shadow(0 10px 14px rgba(15, 41, 66, 0.28));
+    }
+    .target {
+      fill: #dbeafe;
+      fill-opacity: 0.65;
+      stroke: #60a5fa;
+      stroke-width: 2;
+      stroke-dasharray: 6 4;
+      transition: opacity 0.25s ease;
+    }
+    .target.done {
+      opacity: 0.25;
+    }
+
+    /* Thanh trượt (range slider) hiện đại cho Cấp độ 6 */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #2563eb;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.4);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+    }
+
+    /* Canvas pháo giấy chúc mừng */
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 60;
+    }
+
+    /* Nền lưới kỹ thuật cho khung hình minh họa */
+    .blueprint-bg {
+      background-color: #f8fbff;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.14) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+  </style>
+
+  <style>
+    .tmath-return-nav { margin-bottom: 14px; font: 600 14px/1.5 "Be Vietnam Pro", system-ui, sans-serif; }
+    .tmath-return-nav a { display: inline-flex; align-items: center; min-height: 44px; gap: 8px; padding: 8px 12px; color: #1d4ed8; background: #fff; border: 1px solid #bfdbfe; border-radius: 12px; text-decoration: none; }
+    .tmath-return-nav a:hover { background: #eff6ff; }
+    .tmath-return-nav a:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-blue-200 selection:text-blue-900">
+  <!-- Canvas hiệu ứng pháo giấy khi hoàn thành thử thách -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- Vùng hiển thị thông báo nổi (Toast) -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-xs w-full px-4 sm:px-0"></div>
+
+  <!-- Hộp thoại xác nhận đặt lại tiến độ (Thay thế confirm()) -->
+  <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-100 animate-in">
+      <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mb-4">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+      </div>
+      <h3 id="resetModalTitle" class="text-xl font-bold text-slate-800">Đặt lại tiến độ học tập?</h3>
+      <p class="text-slate-600 text-sm mt-2 leading-relaxed">Toàn bộ điểm khám phá và danh sách các nhiệm vụ đã hoàn thành trên trình duyệt này sẽ bị xóa. Hành động này không thể hoàn tác.</p>
+      <div class="flex justify-end gap-3 mt-6">
+        <button id="cancelReset" class="px-4 py-2.5 rounded-xl font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">Hủy bỏ</button>
+        <button id="confirmReset" class="px-4 py-2.5 rounded-xl font-semibold text-white bg-rose-600 hover:bg-rose-700 shadow-sm transition">Xóa tiến độ</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-7">
+    <nav class="tmath-return-nav" aria-label="Quay lại bài học"><a href="../#/tu-hoc?chuong=chuong-4">← Chương IV · Một số hình phẳng trong thực tiễn</a></nav>
+    <!-- HEADER CHÍNH -->
+    <header class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-blue-900 to-teal-700 text-white p-5 sm:p-8 shadow-soft">
+      <!-- Họa tiết hình học nền -->
+      <svg class="absolute -right-8 -top-10 w-64 h-64 text-white/10 pointer-events-none" viewBox="0 0 200 200" fill="currentColor">
+        <polygon points="100,10 185,55 185,145 100,190 15,145 15,55"/>
+      </svg>
+      <svg class="absolute right-44 -bottom-12 w-40 h-40 text-teal-300/10 pointer-events-none" viewBox="0 0 100 100" fill="currentColor">
+        <polygon points="50,5 95,90 5,90"/>
+      </svg>
+
+      <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-xs font-bold tracking-wider uppercase text-sky-100 mb-3">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            TMath • Toán 6 • Chương IV
+          </div>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight flex items-center gap-3">
+            ShapeLab
+            <span class="hidden sm:inline-block text-sm font-semibold px-2.5 py-1 rounded-lg bg-sky-400/20 text-sky-200 border border-sky-300/20">v2.1</span>
+          </h1>
+          <p class="text-sky-100/90 mt-1.5 text-sm sm:text-base max-w-xl">
+            Xưởng sáng tạo hình học tương tác – Khám phá, dựng hình bằng Thước & Compa, lắp ghép và ứng dụng 7 hình phẳng qua trải nghiệm thực tế.
+          </p>
+        </div>
+
+        <!-- Bảng điểm & Điều khiển nhanh -->
+        <div class="flex flex-wrap sm:flex-nowrap items-stretch gap-3">
+          <div class="flex-1 sm:flex-none bg-white/12 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-3 min-w-[195px]">
+            <div class="flex items-center justify-between gap-2 text-xs text-sky-100 font-medium">
+              <span>Điểm khám phá</span>
+              <span id="rankBadge" class="px-2 py-0.5 rounded-full bg-amber-400/25 text-amber-200 font-bold text-[11px]">Tập sự</span>
+            </div>
+            <div class="flex items-baseline gap-2 mt-1">
+              <b id="score" class="text-2xl sm:text-3xl font-extrabold tracking-tight">0</b>
+              <span class="text-xs text-sky-200 font-medium">điểm</span>
+            </div>
+            <div class="mt-2">
+              <div class="flex justify-between text-[11px] text-sky-100/90 mb-1">
+                <span id="completed">0/37 nhiệm vụ</span>
+                <span id="percentText">0%</span>
+              </div>
+              <div class="h-1.5 w-full bg-white/20 rounded-full overflow-hidden">
+                <div id="overallBar" class="h-full bg-gradient-to-r from-emerald-400 to-teal-300 rounded-full transition-all duration-500" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex sm:flex-col gap-2">
+            <button id="soundToggle" title="Bật/Tắt hiệu ứng âm thanh" class="flex-1 sm:flex-none flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 text-white text-xs font-semibold transition">
+              <span id="soundIcon">🔊</span>
+              <span class="hidden sm:inline" id="soundLabel">Âm thanh</span>
+            </button>
+            <button id="resetBtn" title="Đặt lại tiến độ" class="flex-1 sm:flex-none flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-rose-500/80 border border-white/20 text-white text-xs font-semibold transition">
+              <span>↺</span>
+              <span class="hidden sm:inline">Đặt lại</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- THANH ĐIỀU HƯỚNG 6 CẤP ĐỘ -->
+    <nav id="nav" aria-label="Cấp độ học tập" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 my-5"></nav>
+
+    <!-- KHU VỰC NỘI DUNG CHÍNH -->
+    <div id="view" class="min-h-[420px]"></div>
+
+    <!-- CHÂN TRANG -->
+    <footer class="mt-8 mb-4 text-center text-xs sm:text-sm text-slate-500 flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+      <span><strong>TMath ShapeLab</strong> · 7 hình phẳng · 6 cấp độ trải nghiệm</span>
+      <span class="hidden sm:inline text-slate-300">•</span>
+      <span>Tiến độ được tự động lưu trên trình duyệt này</span>
+    </footer>
+  </main>
+
+  <script>
+    'use strict';
+
+    /* =========================================================================
+       1. HỆ THỐNG ÂM THANH (WEB AUDIO API) & HIỆU ỨNG PHÁO GIẤY
+       ========================================================================= */
+    const SFX = (() => {
+      let ctx = null;
+      let enabled = true;
+      try {
+        const s = localStorage.getItem('tmath-shapelab-sound');
+        if (s === 'off') enabled = false;
+      } catch (e) {}
+
+      function getCtx() {
+        if (!ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) ctx = new AudioCtx();
+        }
+        if (ctx && ctx.state === 'suspended') ctx.resume();
+        return ctx;
+      }
+
+      function tone(freq, duration = 0.12, type = 'sine', vol = 0.1, delay = 0) {
+        if (!enabled) return;
+        try {
+          const c = getCtx();
+          if (!c) return;
+          const osc = c.createOscillator();
+          const gain = c.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, c.currentTime + delay);
+          gain.gain.setValueAtTime(0.0001, c.currentTime + delay);
+          gain.gain.exponentialRampToValueAtTime(vol, c.currentTime + delay + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + delay + duration);
+          osc.connect(gain);
+          gain.connect(c.destination);
+          osc.start(c.currentTime + delay);
+          osc.stop(c.currentTime + delay + duration + 0.02);
+        } catch (e) {}
+      }
+
+      return {
+        isEnabled: () => enabled,
+        toggle: () => {
+          enabled = !enabled;
+          try { localStorage.setItem('tmath-shapelab-sound', enabled ? 'on' : 'off'); } catch (e) {}
+          if (enabled) tone(523.25, 0.08, 'sine', 0.08);
+          return enabled;
+        },
+        click: () => tone(440, 0.05, 'triangle', 0.04),
+        snap: () => { tone(587.33, 0.08, 'sine', 0.09); tone(880, 0.12, 'sine', 0.09, 0.05); },
+        good: () => { tone(523.25, 0.1, 'sine', 0.09); tone(659.25, 0.12, 'sine', 0.09, 0.08); tone(783.99, 0.18, 'sine', 0.09, 0.16); },
+        bad: () => { tone(240, 0.12, 'sawtooth', 0.05); tone(195, 0.18, 'sawtooth', 0.05, 0.09); },
+        fanfare: () => {
+          [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, 0.22, 'triangle', 0.1, i * 0.09));
+        }
+      };
+    })();
+
+    // Hiệu ứng pháo giấy chúc mừng
+    function launchConfetti() {
+      const canvas = document.getElementById('confettiCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const colors = ['#2563eb', '#10b981', '#f59e0b', '#ec4899', '#8b5cf6', '#06b6d4'];
+      const particles = Array.from({ length: 75 }, () => ({
+        x: canvas.width * (0.25 + Math.random() * 0.5),
+        y: canvas.height * 0.35 + (Math.random() - 0.5) * 60,
+        vx: (Math.random() - 0.5) * 11,
+        vy: -Math.random() * 10 - 3,
+        size: Math.random() * 7 + 4,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.25,
+        life: 1
+      }));
+
+      let frame = 0;
+      function tick() {
+        frame++;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        let alive = false;
+        for (const p of particles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.26;
+          p.vx *= 0.99;
+          p.rot += p.vrot;
+          p.life -= 0.012;
+          if (p.life > 0 && p.y < canvas.height + 20) {
+            alive = true;
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, p.life);
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot);
+            ctx.fillStyle = p.color;
+            ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+            ctx.restore();
+          }
+        }
+        if (alive && frame < 140) requestAnimationFrame(tick);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    // Hệ thống thông báo nổi (Toast)
+    function showToast(msg, type = 'info') {
+      const container = document.getElementById('toastContainer');
+      const el = document.createElement('div');
+      const styles = {
+        success: 'bg-emerald-600 text-white border-emerald-500',
+        info: 'bg-slate-800 text-white border-slate-700',
+        warn: 'bg-amber-500 text-white border-amber-400'
+      }[type] || 'bg-slate-800 text-white';
+
+      el.className = `pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-2xl shadow-lg border text-sm font-semibold animate-in ${styles}`;
+      el.innerHTML = `<span>${type === 'success' ? '✨' : type === 'warn' ? '💡' : 'ℹ️'}</span><span>${msg}</span>`;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(8px)';
+        el.style.transition = 'all 0.25s ease';
+        setTimeout(() => el.remove(), 260);
+      }, 2600);
+    }
+
+    /* =========================================================================
+       2. DỮ LIỆU HÌNH HỌC & TRẠNG THÁI ỨNG DỤNG
+       ========================================================================= */
+    const NS = 'http://www.w3.org/2000/svg';
+    const h = Math.sqrt(3);
+
+    const SH = {
+      tri: {
+        n: 'Tam giác đều', c: '#f59e0b',
+        p: [[-30, 10 * h], [30, 10 * h], [0, -20 * h]],
+        facts: '3 cạnh bằng nhau; 3 góc bằng nhau, mỗi góc 60°.',
+        bullets: ['3 cạnh có độ dài bằng nhau', '3 góc bằng nhau và đều bằng 60°', 'Có 3 trục đối xứng'],
+        d: 'Không có đường chéo.'
+      },
+      sq: {
+        n: 'Hình vuông', c: '#3b82f6',
+        p: [[-30, -30], [30, -30], [30, 30], [-30, 30]],
+        facts: '4 cạnh bằng nhau; 4 góc vuông.',
+        bullets: ['4 cạnh bằng nhau', '4 góc vuông (90°)', 'Các cạnh đối song song'],
+        d: 'Hai đường chéo bằng nhau, vuông góc và cắt nhau tại trung điểm mỗi đường.'
+      },
+      hex: {
+        n: 'Lục giác đều', c: '#10b981',
+        p: Array.from({ length: 6 }, (_, i) => [30 * Math.cos(i * Math.PI / 3), 30 * Math.sin(i * Math.PI / 3)]),
+        facts: '6 cạnh bằng nhau; 6 góc bằng nhau, mỗi góc 120°.',
+        bullets: ['6 cạnh bằng nhau', '6 góc bằng nhau, mỗi góc 120°', 'Ghép được từ 6 tam giác đều'],
+        d: 'Có 9 đường chéo (3 đường chéo chính cắt nhau tại tâm); chia được thành 6 tam giác đều bằng nhau.'
+      },
+      rect: {
+        n: 'Hình chữ nhật', c: '#8b5cf6',
+        p: [[-40, -25], [40, -25], [40, 25], [-40, 25]],
+        facts: '4 góc vuông; các cạnh đối bằng nhau và song song.',
+        bullets: ['4 góc vuông (90°)', 'Các cạnh đối song song và bằng nhau', 'Có 2 trục đối xứng'],
+        d: 'Hai đường chéo bằng nhau và cắt nhau tại trung điểm mỗi đường.'
+      },
+      rho: {
+        n: 'Hình thoi', c: '#ec4899',
+        p: [[0, -40], [30, 0], [0, 40], [-30, 0]],
+        facts: '4 cạnh bằng nhau; các cạnh đối song song.',
+        bullets: ['4 cạnh bằng nhau', 'Các cạnh đối song song', 'Các góc đối bằng nhau'],
+        d: 'Hai đường chéo vuông góc và cắt nhau tại trung điểm mỗi đường.'
+      },
+      para: {
+        n: 'Hình bình hành', c: '#0ea5e9',
+        p: [[-20, -25], [45, -25], [20, 25], [-45, 25]],
+        facts: 'Các cạnh đối song song và bằng nhau; các góc đối bằng nhau.',
+        bullets: ['Các cạnh đối song song và bằng nhau', 'Các góc đối bằng nhau', 'Có tâm đối xứng'],
+        d: 'Hai đường chéo cắt nhau tại trung điểm mỗi đường.'
+      },
+      trap: {
+        n: 'Hình thang cân', c: '#ea580c',
+        p: [[-24, -25], [24, -25], [44, 25], [-44, 25]],
+        facts: 'Hai cạnh đáy song song; hai cạnh bên bằng nhau; hai góc kề một đáy bằng nhau.',
+        bullets: ['Hai cạnh đáy song song', 'Hai cạnh bên bằng nhau', 'Hai góc kề một đáy bằng nhau'],
+        d: 'Hai đường chéo bằng nhau.'
+      }
+    };
+
+    const keys = Object.keys(SH);
+
+    const levelMeta = [
+      { name: 'Nhà thám hiểm', sub: 'Nhận biết hình', icon: '🧭', prefix: ['r'], total: 7, req: 7 },
+      { name: 'Phòng thí nghiệm', sub: 'Khám phá tính chất', icon: '🔬', prefix: ['u'], total: 7, req: 7 },
+      { name: 'Họa sĩ hình học', sub: 'Thước & Compa', icon: '✏️', prefix: ['d_'], total: 11, req: 3 },
+      { name: 'Kỹ sư lắp ghép', sub: 'Tương tác & sáng tạo', icon: '🧩', prefix: ['p', 'free'], total: 4, req: 3 },
+      { name: 'Nhà toán học', sub: 'Chu vi & Diện tích', icon: '📐', prefix: ['m'], total: 7, req: 7 },
+      { name: 'Kiến trúc sư', sub: 'Dự án STEM', icon: '🏛️', prefix: ['garden'], total: 1, req: 1 }
+    ];
+    const TOTAL_TASKS = levelMeta.reduce((acc, m) => acc + m.total, 0);
+
+    // Đọc tiến độ đã lưu
+    let saved = { done: {}, points: 0 };
+    try {
+      const s = JSON.parse(localStorage.getItem('tmath-shapelab-v1'));
+      if (s && s.done && typeof s.points === 'number') saved = s;
+    } catch (e) {}
+
+    // Trạng thái chung
+    let level = 0;
+    let qi = 0;
+    let chosen = 'tri';
+    let showD = false;
+    let labRot = 0;
+    // Trạng thái Cấp độ 3 – Họa sĩ hình học (Thước & Compa thực tế)
+    let drawSubMode = 'sketch'; // 'sketch' | 'guide'
+    let drawShape = 'tri';
+    let drawStep = 0;
+    let drawTimer = null;
+    let sketchColor = '#2563eb';
+    let sketchSnap = true;
+    let sketchGhost = 'none';
+    let sketchItems = [];
+    let sketchTask = 'tri_eq';
+    let sketchTargetLen = 5;
+    let hoverSnapPt = null;
+
+    // Trạng thái dụng cụ thật đặt trực tiếp trên bảng vẽ (1 cm = 25 px)
+    let rulerState = { visible: true, x: 200, y: 250, angle: 0, lenCm: 10 };
+    let compassState = { visible: false, cx: 200, cy: 250, rPx: 125, angle: -Math.PI / 3 };
+    let activeAction = null; // { mode: 'draw-line' | 'draw-ruler' | 'ruler-move' | 'ruler-rotate' | 'compass-pin' | 'compass-resize' | 'compass-draw', ... }
+    let sketchPreview = null;
+
+    // Trạng thái Cấp độ 4 – Kỹ sư lắp ghép
+    let puzzle = 0;
+    let free = false;
+    let pieces = [];
+    let selected = null;
+    let drag = null;
+    let rotatingPiece = null;
+    let spinTimer = null;
+    let board = null;
+    let uid = 0;
+    let solved = false;
+    let hintsLeft = Infinity;
+    let activeHint = null;
+
+    // Trạng thái Cấp độ 6 – Kiến trúc sư (Phối cảnh / Kỹ thuật)
+    let gardenView = 'visual'; // 'visual' | 'blueprint'
+
+    const $ = s => document.querySelector(s);
+    const pts = p => p.map(a => a.join(',')).join(' ');
+    const fmt = x => Number(x.toFixed(2)).toLocaleString('vi-VN');
+
+    function isLevelPassed(idx) {
+      if (idx < 0 || idx >= levelMeta.length) return false;
+      return countLevelDone(idx) >= levelMeta[idx].req;
+    }
+
+    function isLevelUnlocked(idx) {
+      if (idx === 0) return true;
+      for (let i = 0; i < idx; i++) {
+        if (!isLevelPassed(i)) return false;
+      }
+      return true;
+    }
+
+    function award(id, points = 10) {
+      const unlockedBefore = levelMeta.map((_, i) => isLevelUnlocked(i));
+      if (!saved.done[id]) {
+        saved.done[id] = true;
+        saved.points += points;
+        try { localStorage.setItem('tmath-shapelab-v1', JSON.stringify(saved)); } catch (e) {}
+        showToast(`+${points} điểm khám phá!`, 'success');
+      }
+      levelMeta.forEach((m, i) => {
+        if (!unlockedBefore[i] && isLevelUnlocked(i)) {
+          setTimeout(() => {
+            showToast(`🔓 Đã mở khóa Cấp độ ${i + 1}: ${m.name}!`, 'success');
+          }, 450);
+        }
+      });
+      updateScore();
+    }
+
+    function countLevelDone(idx) {
+      const m = levelMeta[idx];
+      return Object.keys(saved.done).filter(k =>
+        m.prefix.some(pre => pre === 'free' ? k === 'free' : pre === 'garden' ? k === 'garden' : k.startsWith(pre))
+      ).length;
+    }
+
+    function updateScore() {
+      const doneCount = Object.keys(saved.done).length;
+      const pct = Math.min(100, Math.round((doneCount / TOTAL_TASKS) * 100));
+      $('#score').textContent = saved.points;
+      $('#completed').textContent = `${doneCount}/${TOTAL_TASKS} nhiệm vụ`;
+      $('#percentText').textContent = `${pct}%`;
+      $('#overallBar').style.width = `${pct}%`;
+
+      let rank = 'Tập sự';
+      if (saved.points >= 260) rank = 'Bậc thầy';
+      else if (saved.points >= 160) rank = 'Chuyên gia';
+      else if (saved.points >= 70) rank = 'Khám phá';
+      $('#rankBadge').textContent = rank;
+
+      // Cập nhật nút âm thanh
+      const on = SFX.isEnabled();
+      $('#soundIcon').textContent = on ? '🔊' : '🔇';
+      $('#soundLabel').textContent = on ? 'Âm thanh' : 'Đã tắt';
+    }
+
+    function svgShape(k, diag = false, rot = 0) {
+      const s = SH[k];
+      const v = s.p;
+      let d = '';
+      if (diag && v.length === 4) {
+        d = `<path d="M${v[0].join(' ')}L${v[2].join(' ')} M${v[1].join(' ')}L${v[3].join(' ')}" fill="none" stroke="#0f2942" stroke-dasharray="4 3" stroke-width="1.8"/>`;
+      }
+      if (diag && k === 'hex') {
+        d = v.map(p => `<line x1="0" y1="0" x2="${p[0]}" y2="${p[1]}" stroke="#0f2942" stroke-dasharray="3 2" stroke-width="1.4"/>`).join('');
+      }
+      return `<svg viewBox="-56 -52 112 104" class="w-full h-full block" role="img" aria-label="Hình minh họa ${s.n}"><g transform="rotate(${rot})"><polygon points="${pts(v)}" fill="${s.c}" fill-opacity="0.88" stroke="#0f2942" stroke-width="1.6" stroke-linejoin="round"/>${d}</g></svg>`;
+    }
+
+    function head(n, title, desc) {
+      const tags = ['', 'Nhận biết', 'Thông hiểu', 'Dựng hình', 'Lắp ghép', 'Vận dụng', 'Vận dụng cao'];
+      return `
+        <div class="mb-5">
+          <div class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100 mb-2">
+            Cấp độ ${n} · ${tags[n] || ''}
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">${title}</h2>
+          <p class="text-slate-500 text-sm sm:text-base mt-1">${desc}</p>
+        </div>
+      `;
+    }
+
+    function setFeedback(html, good) {
+      const el = $('#feedback');
+      if (!el) return;
+      el.innerHTML = html;
+      el.classList.remove('animate-shake');
+      if (good === true) {
+        el.className = 'mt-4 p-3.5 rounded-2xl text-sm font-semibold border flex items-start gap-2.5 bg-emerald-50 border-emerald-200 text-emerald-900 animate-in';
+      } else if (good === false) {
+        el.className = 'mt-4 p-3.5 rounded-2xl text-sm font-semibold border flex items-start gap-2.5 bg-amber-50 border-amber-200 text-amber-900 animate-shake';
+      } else {
+        el.className = 'mt-4 p-3.5 rounded-2xl text-sm font-medium border flex items-start gap-2.5 bg-sky-50 border-sky-200 text-sky-900';
+      }
+    }
+
+    function setLevel(i) {
+      if (!isLevelUnlocked(i)) {
+        SFX.bad();
+        const prevIdx = i - 1;
+        const prev = levelMeta[prevIdx];
+        const done = countLevelDone(prevIdx);
+        showToast(`🔒 Hãy hoàn thành Cấp độ ${prevIdx + 1} (${done}/${prev.req} nhiệm vụ) để mở khóa Cấp độ ${i + 1}!`, 'warn');
+        return;
+      }
+      if (drawTimer) { clearInterval(drawTimer); drawTimer = null; }
+      level = i;
+      qi = 0;
+      SFX.click();
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderNav() {
+      $('#nav').innerHTML = levelMeta.map((m, i) => {
+        const done = countLevelDone(i);
+        const passed = isLevelPassed(i);
+        const unlocked = isLevelUnlocked(i);
+        const active = level === i;
+        return `
+          <button data-level="${i}" ${!unlocked ? 'aria-disabled="true"' : ''} title="${unlocked ? `Cấp độ ${i + 1}: ${m.name}` : `Hoàn thành Cấp độ ${i} để mở khóa`}" class="group text-left p-3 rounded-2xl border-2 transition-all duration-200 flex flex-col justify-between min-h-[82px] ${
+            !unlocked
+              ? 'bg-slate-100/90 border-slate-200 text-slate-400 cursor-not-allowed opacity-75'
+              : active
+                ? 'bg-blue-600 border-blue-600 text-white shadow-lg shadow-blue-600/20 -translate-y-0.5'
+                : 'bg-white border-slate-200/80 text-slate-800 hover:border-blue-400 hover:bg-blue-50/40 shadow-xs'
+          }">
+            <div class="flex items-center justify-between w-full gap-1">
+              <span class="text-lg leading-none ${!unlocked ? 'grayscale opacity-70' : ''}">${unlocked ? m.icon : '🔒'}</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${
+                !unlocked
+                  ? 'bg-slate-200/80 text-slate-500'
+                  : active
+                    ? 'bg-white/20 text-white'
+                    : passed
+                      ? 'bg-emerald-100 text-emerald-700'
+                      : 'bg-slate-100 text-slate-500'
+              }">${!unlocked ? 'Khóa' : passed ? `✓ ${done}/${m.total}` : `${done}/${m.req}`}</span>
+            </div>
+            <div class="mt-2">
+              <div class="text-[11px] font-semibold ${active ? 'text-blue-100' : 'text-slate-400'}">Cấp độ ${i + 1}</div>
+              <div class="font-extrabold text-xs sm:text-sm leading-tight truncate">${m.name}</div>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      $('#nav').querySelectorAll('button').forEach(b => {
+        b.onclick = () => setLevel(+b.dataset.level);
+      });
+    }
+
+    function render() {
+      if (!isLevelUnlocked(level)) level = 0;
+      renderNav();
+      if (level === 0) recognize();
+      else if (level === 1) lab();
+      else if (level === 2) drawHelper();
+      else if (level === 3) build(true);
+      else if (level === 4) math();
+      else if (level === 5) architect();
+      updateScore();
+    }
+
+    /* =========================================================================
+       3. CẤP ĐỘ 1 (NHẬN BIẾT) & CẤP ĐỘ 2 (PHÒNG THÍ NGHIỆM)
+       ========================================================================= */
+    const recognition = [
+      ['tri', 25], ['sq', 45], ['hex', 15], ['rect', -25], ['rho', 15], ['para', 0], ['trap', 180]
+    ].map(([k, r]) => ({
+      k, r,
+      q: 'Hình minh họa dưới đây có tên gọi là gì?',
+      opts: [k, ...keys.filter(x => x !== k).slice(0, 3)].sort((a, b) => keys.indexOf(a) - keys.indexOf(b)),
+      ans: k,
+      why: SH[k].facts
+    }));
+
+    const understanding = [
+      { k: 'sq', q: 'Hình nào có 4 cạnh bằng nhau và 4 góc vuông?', opts: ['Hình vuông', 'Hình bình hành bất kỳ', 'Hình thang cân bất kỳ'], ans: 'Hình vuông', why: SH.sq.facts },
+      { k: 'rho', q: 'Hai đường chéo hình thoi có tính chất nào luôn đúng?', opts: ['Bằng nhau', 'Vuông góc', 'Song song'], ans: 'Vuông góc', why: SH.rho.d },
+      { k: 'hex', q: 'Cần bao nhiêu tam giác đều bằng nhau để ghép hình lục giác đều như minh họa?', opts: ['4', '5', '6', '8'], ans: '6', why: SH.hex.d },
+      { k: 'rect', q: 'Hai đường chéo hình chữ nhật luôn như thế nào?', opts: ['Bằng nhau', 'Vuông góc', 'Không cắt nhau'], ans: 'Bằng nhau', why: SH.rect.d },
+      { k: 'trap', q: 'Hai cạnh bên của hình thang cân có tính chất gì?', opts: ['Song song', 'Bằng nhau', 'Luôn vuông góc'], ans: 'Bằng nhau', why: SH.trap.facts },
+      { k: 'para', q: 'Các cạnh đối của hình bình hành luôn thế nào?', opts: ['Song song và bằng nhau', 'Vuông góc', 'Khác độ dài'], ans: 'Song song và bằng nhau', why: SH.para.facts },
+      { k: 'tri', q: 'Mỗi góc của tam giác đều bằng bao nhiêu?', opts: ['45°', '60°', '90°'], ans: '60°', why: SH.tri.facts }
+    ];
+
+    function quizHTML(q, arr, prefix, shapeHTML) {
+      const letters = ['A', 'B', 'C', 'D'];
+      const pct = Math.round((qi / arr.length) * 100);
+      return `
+        <div class="flex items-center justify-between gap-3 mb-2">
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Câu ${qi + 1} / ${arr.length}</span>
+          <span class="text-xs font-semibold text-slate-400">${pct}% chặng hiện tại</span>
+        </div>
+        <div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden mb-5">
+          <div class="h-full bg-gradient-to-r from-blue-500 to-teal-400 rounded-full transition-all duration-300" style="width:${pct}%"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+          <div class="md:col-span-5">
+            <div class="blueprint-bg rounded-2xl border-2 border-slate-200/80 p-4 h-56 flex items-center justify-center shadow-inner">
+              ${shapeHTML}
+            </div>
+          </div>
+          <div class="md:col-span-7">
+            <h3 class="text-lg sm:text-xl font-extrabold text-slate-800 mb-4">${q.q}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              ${q.opts.map((x, i) => `
+                <button data-answer="${i}" class="group flex items-center gap-3 text-left p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-blue-500 hover:bg-blue-50/50 transition font-semibold text-slate-800">
+                  <span class="w-8 h-8 rounded-xl bg-slate-100 group-hover:bg-blue-600 group-hover:text-white text-slate-600 font-extrabold text-xs flex items-center justify-center shrink-0 transition">${letters[i]}</span>
+                  <span class="text-sm sm:text-base">${prefix === 'r' ? SH[x].n : x}</span>
+                </button>
+              `).join('')}
+            </div>
+            <div id="feedback" class="mt-4 p-3.5 rounded-2xl text-sm font-medium border bg-sky-50 border-sky-200 text-sky-900" aria-live="polite">
+              Chọn một đáp án đúng ở trên.
+            </div>
+            <div class="mt-4 flex justify-end">
+              <button id="next" disabled class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-sm disabled:opacity-40 disabled:cursor-not-allowed transition">
+                ${qi === arr.length - 1 ? 'Hoàn thành chặng ✓' : 'Câu tiếp theo →'}
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function wireQuiz(q, arr, prefix, redraw) {
+      $('#view').querySelectorAll('[data-answer]').forEach(b => {
+        b.onclick = () => {
+          const idx = +b.dataset.answer;
+          const x = q.opts[idx];
+          if (x === q.ans) {
+            SFX.good();
+            award(prefix + qi, 10);
+            b.className = 'flex items-center gap-3 text-left p-3.5 rounded-2xl border-2 border-emerald-500 bg-emerald-50 font-bold text-emerald-900';
+            setFeedback(`<span>🎉</span><span><strong>Chính xác!</strong> ${q.why}</span>`, true);
+            $('#next').disabled = false;
+            $('#view').querySelectorAll('[data-answer]').forEach(a => a.disabled = true);
+            renderNav();
+          } else {
+            SFX.bad();
+            b.className = 'flex items-center gap-3 text-left p-3.5 rounded-2xl border-2 border-amber-400 bg-amber-50 font-semibold text-amber-900';
+            setFeedback('<span>🤔</span><span>Chưa đúng rồi. Hãy quan sát kỹ các cạnh và góc rồi thử lại nhé!</span>', false);
+          }
+        };
+      });
+
+      $('#next').onclick = () => {
+        SFX.click();
+        if (qi < arr.length - 1) {
+          qi++;
+          redraw();
+        } else {
+          qi = 0;
+          SFX.fanfare();
+          launchConfetti();
+          $('#view').innerHTML = `
+            <section class="bg-white rounded-3xl border border-slate-200/80 p-8 text-center shadow-soft animate-in">
+              <div class="w-16 h-16 mx-auto rounded-3xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mb-4">🏆</div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Hoàn thành thử thách!</h2>
+              <p class="text-slate-600 mt-2 max-w-md mx-auto">Bạn đã vượt qua toàn bộ câu hỏi của cấp độ này. Sẵn sàng tiến tới chặng tiếp theo chưa?</p>
+              <div class="flex flex-wrap justify-center gap-3 mt-6">
+                <button id="again" class="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">↺ Luyện lại</button>
+                <button id="advance" class="px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-sm transition">Cấp độ tiếp theo →</button>
+              </div>
+            </section>
+          `;
+          $('#again').onclick = () => { SFX.click(); redraw(); };
+          $('#advance').onclick = () => setLevel(Math.min(levelMeta.length - 1, level + 1));
+        }
+      };
+    }
+
+    function recognize() {
+      const q = recognition[qi];
+      $('#view').innerHTML = `
+        <section class="bg-white rounded-3xl border border-slate-200/80 p-5 sm:p-7 shadow-soft animate-in">
+          ${head(1, 'Nhà thám hiểm hình học', 'Quan sát các hình phẳng ở nhiều góc xoay khác nhau và gọi đúng tên của chúng.')}
+          ${quizHTML(q, recognition, 'r', svgShape(q.k, false, q.r))}
+        </section>
+      `;
+      wireQuiz(q, recognition, 'r', recognize);
+    }
+
+    function lab() {
+      const q = understanding[qi];
+      const cur = SH[chosen];
+      $('#view').innerHTML = `
+        <section class="bg-white rounded-3xl border border-slate-200/80 p-5 sm:p-7 shadow-soft mb-5 animate-in">
+          ${head(2, 'Phòng thí nghiệm hình học', 'Chọn từng hình để xoay quan sát, bật đường chéo / đường chia và ghi nhớ các đặc điểm quan trọng.')}
+          <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-7 gap-2 mb-5">
+            ${keys.map(k => `
+              <button data-shape="${k}" class="flex flex-col items-center p-2.5 rounded-2xl border-2 transition ${
+                chosen === k
+                  ? 'border-blue-600 bg-blue-50/70 shadow-sm -translate-y-0.5'
+                  : 'border-slate-200/80 bg-white hover:border-blue-300'
+              }">
+                <div class="w-14 h-12">${svgShape(k)}</div>
+                <span class="text-xs font-bold mt-1.5 text-center ${chosen === k ? 'text-blue-700' : 'text-slate-700'}">${SH[k].n}</span>
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+            <div class="md:col-span-5">
+              <div class="blueprint-bg rounded-2xl border-2 border-slate-200/80 p-4 h-56 flex items-center justify-center shadow-inner">
+                ${svgShape(chosen, showD, labRot)}
+              </div>
+              <div class="flex flex-wrap justify-center gap-2 mt-3">
+                <button id="diag" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition ${showD ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-slate-700 border-slate-200 hover:border-blue-400'}">
+                  ${showD ? '👁 Ẩn đường phụ' : '✨ Hiện đường chéo / đường chia'}
+                </button>
+                <button id="rotLab" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-blue-400 transition">
+                  ↻ Xoay 45° (${labRot}°)
+                </button>
+              </div>
+            </div>
+            <div class="md:col-span-7">
+              <h3 class="text-2xl font-extrabold text-slate-900 mb-3">${cur.n}</h3>
+              <ul class="space-y-2 mb-4">
+                ${cur.bullets.map(b => `
+                  <li class="flex items-start gap-2.5 text-sm sm:text-base text-slate-700">
+                    <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                    <span>${b}</span>
+                  </li>
+                `).join('')}
+              </ul>
+              <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 text-sm text-slate-700">
+                <span class="font-bold text-slate-900">Đường chéo / Phân chia:</span> ${cur.d}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="bg-white rounded-3xl border border-slate-200/80 p-5 sm:p-7 shadow-soft animate-in">
+          <h3 class="text-xl font-extrabold text-slate-900 mb-4">Thử thách thông hiểu</h3>
+          ${quizHTML(q, understanding, 'u', svgShape(q.k, true))}
+        </section>
+      `;
+
+      $('#view').querySelectorAll('[data-shape]').forEach(b => {
+        b.onclick = () => { SFX.click(); chosen = b.dataset.shape; labRot = 0; lab(); };
+      });
+      $('#diag').onclick = () => { SFX.click(); showD = !showD; lab(); };
+      $('#rotLab').onclick = () => { SFX.click(); labRot = (labRot + 45) % 360; lab(); };
+      wireQuiz(q, understanding, 'u', lab);
+    }
+
+    /* =========================================================================
+       4. CẤP ĐỘ 3: HỌA SĨ HÌNH HỌC – HỖ TRỢ VẼ HÌNH (THƯỚC THẲNG & COMPA)
+       ========================================================================= */
+    function svgRuler(x, y, len, angle = 0) {
+      let ticks = '';
+      for (let t = 0; t <= len; t += 10) {
+        const major = t % 20 === 0;
+        ticks += `<line x1="${t}" y1="0" x2="${t}" y2="${major ? 10 : 6}" stroke="#92400e" stroke-width="${major ? 1.2 : 0.8}"/>`;
+        if (major) ticks += `<text x="${t}" y="20" text-anchor="middle" font-size="8" font-weight="700" fill="#78350f">${t / 20}</text>`;
+      }
+      return `
+        <g transform="translate(${x} ${y}) rotate(${angle})" opacity="0.86">
+          <rect x="-8" y="0" width="${len + 16}" height="25" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+          ${ticks}
+        </g>
+      `;
+    }
+
+    function svgSetSquare(x, y, size = 78, flipX = 1, flipY = 1) {
+      return `
+        <g transform="translate(${x} ${y}) scale(${flipX} ${flipY})" opacity="0.72">
+          <polygon points="0,0 ${size},0 0,${-size}" fill="#bae6fd" stroke="#0284c7" stroke-width="1.6" stroke-linejoin="round"/>
+          <polygon points="14,-14 ${size * 0.56},-14 14,${-size * 0.56}" fill="#f8fbff" stroke="#0284c7" stroke-width="1"/>
+          <rect x="0" y="-11" width="11" height="11" fill="none" stroke="#0369a1" stroke-width="1.4"/>
+        </g>
+      `;
+    }
+
+    // Hình ảnh chiếc Compa 2 chân trực quan (mũi kim đặt tại cx, cy; đầu chì đặt tại px, py)
+    function svgCompass(cx, cy, px, py) {
+      const dx = px - cx, dy = py - cy;
+      const dist = Math.hypot(dx, dy);
+      if (dist < 6) return '';
+      const mx = (cx + px) / 2, my = (cy + py) / 2;
+      const nx = -dy / dist, ny = dx / dist;
+      const legH = Math.max(48, Math.min(95, dist * 0.82));
+      const sign = ny < 0 ? 1 : -1;
+      const topX = mx + nx * legH * sign;
+      const topY = my + ny * legH * sign;
+      const handleX = topX + nx * 16 * sign;
+      const handleY = topY + ny * 16 * sign;
+      return `
+        <g pointer-events="none" opacity="0.92">
+          <line x1="${topX}" y1="${topY}" x2="${handleX}" y2="${handleY}" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+          <line x1="${topX}" y1="${topY}" x2="${cx}" y2="${cy}" stroke="#475569" stroke-width="4.5" stroke-linecap="round"/>
+          <circle cx="${cx}" cy="${cy}" r="3.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+          <line x1="${topX}" y1="${topY}" x2="${px}" y2="${py}" stroke="#2563eb" stroke-width="4.5" stroke-linecap="round"/>
+          <circle cx="${px}" cy="${py}" r="3.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+          <circle cx="${topX}" cy="${topY}" r="6.5" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+          <circle cx="${topX}" cy="${topY}" r="2.2" fill="#334155"/>
+        </g>
+      `;
+    }
+
+    function svgPoint(x, y, label, dx = 0, dy = -10) {
+      return `<circle cx="${x}" cy="${y}" r="4.2" fill="#0f2942" stroke="#ffffff" stroke-width="1.5"/><text x="${x + dx}" y="${y + dy}" text-anchor="middle" font-size="13" font-weight="800" fill="#0f2942">${label}</text>`;
+    }
+
+    // Dữ liệu hướng dẫn vẽ từng bước cho cả 7 hình phẳng
+    const drawGuides = {
+      tri: {
+        tools: 'Thước thẳng có chia vạch cm và Compa',
+        summary: 'Vẽ tam giác đều ABC cạnh 6 cm bằng thước và compa.',
+        steps: [
+          {
+            t: 'Bước 1: Vẽ đoạn thẳng AB dài 6 cm',
+            d: 'Đặt thước thẳng nằm ngang, đánh dấu hai điểm A và B cách nhau đúng 6 cm rồi nối lại.',
+            svg: () => `
+              ${svgRuler(220, 245, 120, 0)}
+              <line x1="220" y1="240" x2="340" y2="240" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+              <text x="280" y="230" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8">6 cm</text>
+              ${svgPoint(220, 240, 'A', -12, 4)}${svgPoint(340, 240, 'B', 14, 4)}
+            `
+          },
+          {
+            t: 'Bước 2: Quay cung tròn tâm A bán kính 6 cm',
+            d: 'Mở khẩu độ compa đúng bằng độ dài AB (6 cm). Đặt mũi nhọn tại A, quay một cung tròn phía trên đoạn AB.',
+            svg: () => `
+              <line x1="220" y1="240" x2="340" y2="240" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+              <path d="M 248 123 A 120 120 0 0 1 325 182" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 4"/>
+              <line x1="220" y1="240" x2="280" y2="136.1" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="4 3"/>
+              <text x="234" y="180" font-size="11" font-weight="700" fill="#b45309">R = 6 cm</text>
+              ${svgCompass(220, 240, 280, 136.1)}
+              ${svgPoint(220, 240, 'A', -12, 4)}${svgPoint(340, 240, 'B', 14, 4)}
+            `
+          },
+          {
+            t: 'Bước 3: Quay cung tròn tâm B tìm đỉnh C',
+            d: 'Giữ nguyên độ mở compa 6 cm, đặt mũi nhọn tại B quay cung tròn cắt cung tròn thứ nhất tại điểm C.',
+            svg: () => `
+              <line x1="220" y1="240" x2="340" y2="240" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+              <path d="M 248 123 A 120 120 0 0 1 325 182" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="6 4"/>
+              <path d="M 235 182 A 120 120 0 0 1 312 123" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="6 4"/>
+              <line x1="340" y1="240" x2="280" y2="136.1" stroke="#10b981" stroke-width="1.4" stroke-dasharray="4 3"/>
+              ${svgCompass(340, 240, 280, 136.1)}
+              ${svgPoint(220, 240, 'A', -12, 4)}${svgPoint(340, 240, 'B', 14, 4)}${svgPoint(280, 136.1, 'C', 0, -12)}
+            `
+          },
+          {
+            t: 'Bước 4: Nối AC và BC hoàn thiện tam giác đều',
+            d: 'Dùng thước thẳng nối C với A và C với B. Ta được tam giác đều ABC có 3 cạnh bằng 6 cm và 3 góc 60°.',
+            svg: () => `
+              <polygon points="220,240 340,240 280,136.1" fill="#fef3c7" fill-opacity="0.7" stroke="#d97706" stroke-width="3" stroke-linejoin="round"/>
+              <text x="280" y="258" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">6 cm</text>
+              <text x="235" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">6 cm</text>
+              <text x="325" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">6 cm</text>
+              ${svgPoint(220, 240, 'A', -14, 5)}${svgPoint(340, 240, 'B', 14, 5)}${svgPoint(280, 136.1, 'C', 0, -12)}
+            `
+          }
+        ]
+      },
+      sq: {
+        tools: 'Thước thẳng có chia vạch cm và Êke',
+        summary: 'Vẽ hình vuông ABCD cạnh 5 cm bằng thước và êke.',
+        steps: [
+          {
+            t: 'Bước 1: Vẽ cạnh đáy AB dài 5 cm',
+            d: 'Dùng thước thẳng vẽ đoạn AB dài 5 cm nằm ngang.',
+            svg: () => `
+              ${svgRuler(220, 235, 100, 0)}
+              <line x1="220" y1="230" x2="320" y2="230" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+              ${svgPoint(220, 230, 'A', -12, 4)}${svgPoint(320, 230, 'B', 12, 4)}
+            `
+          },
+          {
+            t: 'Bước 2: Dựng hai đường vuông góc tại A và B',
+            d: 'Đặt êke tại A và B, vẽ hai tia vuông góc với AB hướng lên trên.',
+            svg: () => `
+              <line x1="220" y1="230" x2="320" y2="230" stroke="#2563eb" stroke-width="3"/>
+              <line x1="220" y1="230" x2="220" y2="110" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4"/>
+              <line x1="320" y1="230" x2="320" y2="110" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4"/>
+              ${svgSetSquare(220, 230, 72, 1, 1)}
+              ${svgPoint(220, 230, 'A', -12, 4)}${svgPoint(320, 230, 'B', 12, 4)}
+            `
+          },
+          {
+            t: 'Bước 3: Lấy AD = BC = 5 cm rồi nối C với D',
+            d: 'Trên hai tia vuông góc, đo đúng 5 cm để xác định D và C, sau đó nối CD để hoàn thiện hình vuông.',
+            svg: () => `
+              <polygon points="220,230 320,230 320,130 220,130" fill="#dbeafe" fill-opacity="0.7" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+              <rect x="220" y="218" width="12" height="12" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+              <rect x="308" y="218" width="12" height="12" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+              <text x="270" y="248" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">5 cm</text>
+              <text x="200" y="184" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">5 cm</text>
+              ${svgPoint(220, 230, 'A', -12, 5)}${svgPoint(320, 230, 'B', 14, 5)}${svgPoint(320, 130, 'C', 14, -4)}${svgPoint(220, 130, 'D', -12, -4)}
+            `
+          }
+        ]
+      },
+      rect: {
+        tools: 'Thước thẳng và Êke',
+        summary: 'Vẽ hình chữ nhật ABCD dài 7 cm, rộng 4 cm.',
+        steps: [
+          {
+            t: 'Bước 1: Vẽ chiều dài AB = 7 cm',
+            d: 'Dùng thước thẳng vẽ đoạn AB dài 7 cm.',
+            svg: () => `
+              ${svgRuler(200, 230, 140, 0)}
+              <line x1="200" y1="225" x2="340" y2="225" stroke="#7c3aed" stroke-width="3.2" stroke-linecap="round"/>
+              ${svgPoint(200, 225, 'A', -12, 4)}${svgPoint(340, 225, 'B', 14, 4)}
+            `
+          },
+          {
+            t: 'Bước 2: Dựng hai cạnh vuông góc AD = BC = 4 cm',
+            d: 'Dùng êke vẽ hai cạnh vuông góc tại A và B, mỗi cạnh dài đúng 4 cm.',
+            svg: () => `
+              <line x1="200" y1="225" x2="340" y2="225" stroke="#7c3aed" stroke-width="3"/>
+              <line x1="200" y1="225" x2="200" y2="145" stroke="#7c3aed" stroke-width="3"/>
+              <line x1="340" y1="225" x2="340" y2="145" stroke="#7c3aed" stroke-width="3"/>
+              ${svgSetSquare(200, 225, 65, 1, 1)}
+              ${svgPoint(200, 225, 'A', -12, 4)}${svgPoint(340, 225, 'B', 14, 4)}${svgPoint(340, 145, 'C', 14, -4)}${svgPoint(200, 145, 'D', -12, -4)}
+            `
+          },
+          {
+            t: 'Bước 3: Nối C với D hoàn thiện hình chữ nhật',
+            d: 'Nối D với C ta thu được hình chữ nhật ABCD có 4 góc vuông và các cạnh đối bằng nhau.',
+            svg: () => `
+              <polygon points="200,225 340,225 340,145 200,145" fill="#ede9fe" fill-opacity="0.75" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round"/>
+              <rect x="200" y="213" width="12" height="12" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+              <text x="270" y="244" text-anchor="middle" font-size="12" font-weight="700" fill="#5b21b6">7 cm</text>
+              <text x="178" y="190" text-anchor="middle" font-size="12" font-weight="700" fill="#5b21b6">4 cm</text>
+              ${svgPoint(200, 225, 'A', -12, 4)}${svgPoint(340, 225, 'B', 14, 4)}${svgPoint(340, 145, 'C', 14, -4)}${svgPoint(200, 145, 'D', -12, -4)}
+            `
+          }
+        ]
+      },
+      hex: {
+        tools: 'Compa và Thước thẳng',
+        summary: 'Vẽ lục giác đều bằng cách chia đường tròn thành 6 phần bằng nhau với cùng bán kính R.',
+        steps: [
+          {
+            t: 'Bước 1: Vẽ đường tròn tâm O bán kính R',
+            d: 'Dùng compa quay một đường tròn tâm O với bán kính R bằng độ dài cạnh mong muốn.',
+            svg: () => `
+              <circle cx="280" cy="155" r="85" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+              ${svgCompass(280, 155, 365, 155)}
+              ${svgPoint(280, 155, 'O', -12, 16)}
+            `
+          },
+          {
+            t: 'Bước 2: Giữ nguyên bán kính R, chia 6 đỉnh liên tiếp',
+            d: 'Chọn đỉnh A bất kỳ trên đường tròn, giữ nguyên độ mở compa R rồi lần lượt đánh dấu 6 điểm liên tiếp quanh đường tròn.',
+            svg: () => {
+              const vs = Array.from({ length: 6 }, (_, i) => [280 + 85 * Math.cos(i * Math.PI / 3), 155 + 85 * Math.sin(i * Math.PI / 3)]);
+              return `
+                <circle cx="280" cy="155" r="85" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4"/>
+                ${vs.map((p, i) => svgPoint(p[0], p[1], 'ABCDEF'[i], Math.cos(i * Math.PI / 3) * 16, Math.sin(i * Math.PI / 3) * 16 + 4)).join('')}
+                ${svgPoint(280, 155, 'O', 0, -10)}
+              `;
+            }
+          },
+          {
+            t: 'Bước 3: Nối 6 đỉnh liên tiếp tạo lục giác đều',
+            d: 'Dùng thước thẳng nối các đỉnh A–B–C–D–E–F–A ta thu được lục giác đều hoàn chỉnh.',
+            svg: () => {
+              const vs = Array.from({ length: 6 }, (_, i) => [280 + 85 * Math.cos(i * Math.PI / 3), 155 + 85 * Math.sin(i * Math.PI / 3)]);
+              return `
+                <polygon points="${pts(vs)}" fill="#d1fae5" fill-opacity="0.75" stroke="#059669" stroke-width="3" stroke-linejoin="round"/>
+                ${vs.map((p, i) => `<line x1="280" y1="155" x2="${p[0]}" y2="${p[1]}" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 3"/>`).join('')}
+                ${vs.map((p, i) => svgPoint(p[0], p[1], 'ABCDEF'[i], Math.cos(i * Math.PI / 3) * 16, Math.sin(i * Math.PI / 3) * 16 + 4)).join('')}
+              `;
+            }
+          }
+        ]
+      },
+      rho: {
+        tools: 'Thước thẳng và Compa',
+        summary: 'Vẽ hình thoi ABCD cạnh 4 cm bằng thước và compa.',
+        steps: [
+          {
+            t: 'Bước 1: Vẽ hai cạnh kề AB = AD = 4 cm',
+            d: 'Dùng thước vẽ hai đoạn AB và AD cùng dài 4 cm tạo với nhau một góc nghiêng bất kỳ.',
+            svg: () => `
+              <line x1="210" y1="220" x2="310" y2="220" stroke="#db2777" stroke-width="3.2" stroke-linecap="round"/>
+              <line x1="210" y1="220" x2="260" y2="133.4" stroke="#db2777" stroke-width="3.2" stroke-linecap="round"/>
+              ${svgPoint(210, 220, 'A', -14, 5)}${svgPoint(310, 220, 'B', 14, 5)}${svgPoint(260, 133.4, 'D', -12, -10)}
+            `
+          },
+          {
+            t: 'Bước 2: Quay hai cung tròn tâm B và D cùng bán kính 4 cm',
+            d: 'Mở compa bằng đúng độ dài cạnh 4 cm, quay cung tròn tâm B và tâm D cắt nhau tại điểm C.',
+            svg: () => `
+              <line x1="210" y1="220" x2="310" y2="220" stroke="#db2777" stroke-width="3"/>
+              <line x1="210" y1="220" x2="260" y2="133.4" stroke="#db2777" stroke-width="3"/>
+              <path d="M 335 125 A 100 100 0 0 1 388 165" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 4"/>
+              <path d="M 340 165 A 100 100 0 0 1 358 118" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="5 4"/>
+              ${svgCompass(310, 220, 360, 133.4)}
+              ${svgPoint(210, 220, 'A', -14, 5)}${svgPoint(310, 220, 'B', 14, 5)}${svgPoint(260, 133.4, 'D', -12, -10)}${svgPoint(360, 133.4, 'C', 14, -8)}
+            `
+          },
+          {
+            t: 'Bước 3: Nối BC và DC hoàn thiện hình thoi',
+            d: 'Nối C với B và D ta được hình thoi ABCD có 4 cạnh đều bằng 4 cm.',
+            svg: () => `
+              <polygon points="210,220 310,220 360,133.4 260,133.4" fill="#fce7f3" fill-opacity="0.75" stroke="#db2777" stroke-width="3" stroke-linejoin="round"/>
+              <line x1="210" y1="220" x2="360" y2="133.4" stroke="#9d174d" stroke-width="1.3" stroke-dasharray="4 3"/>
+              <line x1="310" y1="220" x2="260" y2="133.4" stroke="#9d174d" stroke-width="1.3" stroke-dasharray="4 3"/>
+              ${svgPoint(210, 220, 'A', -14, 5)}${svgPoint(310, 220, 'B', 14, 5)}${svgPoint(360, 133.4, 'C', 14, -8)}${svgPoint(260, 133.4, 'D', -12, -10)}
+            `
+          }
+        ]
+      },
+      para: {
+        tools: 'Thước thẳng và Compa',
+        summary: 'Vẽ hình bình hành ABCD có cạnh đáy 6 cm và cạnh bên 4 cm.',
+        steps: [
+          {
+            t: 'Bước 1: Vẽ cạnh đáy AB = 6 cm và cạnh bên AD = 4 cm',
+            d: 'Dùng thước vẽ đoạn AB = 6 cm và đoạn AD = 4 cm nghiêng một góc nhọn.',
+            svg: () => `
+              <line x1="190" y1="220" x2="310" y2="220" stroke="#0284c7" stroke-width="3.2"/>
+              <line x1="190" y1="220" x2="230" y2="150" stroke="#0284c7" stroke-width="3.2"/>
+              ${svgPoint(190, 220, 'A', -14, 5)}${svgPoint(310, 220, 'B', 14, 5)}${svgPoint(230, 150, 'D', -12, -10)}
+            `
+          },
+          {
+            t: 'Bước 2: Dùng compa xác định đỉnh C',
+            d: 'Quay cung tròn tâm D bán kính 6 cm và cung tròn tâm B bán kính 4 cm cắt nhau tại C.',
+            svg: () => `
+              <line x1="190" y1="220" x2="310" y2="220" stroke="#0284c7" stroke-width="3"/>
+              <line x1="190" y1="220" x2="230" y2="150" stroke="#0284c7" stroke-width="3"/>
+              <path d="M 332 135 A 120 120 0 0 1 352 175" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 4"/>
+              <path d="M 330 142 A 80 80 0 0 1 372 162" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="5 4"/>
+              ${svgCompass(230, 150, 350, 150)}
+              ${svgPoint(190, 220, 'A', -14, 5)}${svgPoint(310, 220, 'B', 14, 5)}${svgPoint(230, 150, 'D', -12, -10)}${svgPoint(350, 150, 'C', 14, -8)}
+            `
+          },
+          {
+            t: 'Bước 3: Nối BC và DC hoàn thiện hình bình hành',
+            d: 'Nối C với B và D. Các cạnh đối song song và bằng nhau.',
+            svg: () => `
+              <polygon points="190,220 310,220 350,150 230,150" fill="#e0f2fe" fill-opacity="0.75" stroke="#0284c7" stroke-width="3" stroke-linejoin="round"/>
+              ${svgPoint(190, 220, 'A', -14, 5)}${svgPoint(310, 220, 'B', 14, 5)}${svgPoint(350, 150, 'C', 14, -8)}${svgPoint(230, 150, 'D', -12, -10)}
+            `
+          }
+        ]
+      },
+      trap: {
+        tools: 'Thước thẳng và Êke',
+        summary: 'Vẽ hình thang cân ABCD có đáy lớn 8 cm, đáy nhỏ 4 cm, chiều cao 4 cm.',
+        steps: [
+          {
+            t: 'Bước 1: Vẽ đáy lớn AB = 8 cm và xác định trung điểm M',
+            d: 'Vẽ đoạn AB = 8 cm, đánh dấu trung điểm M cách A đúng 4 cm.',
+            svg: () => `
+              ${svgRuler(200, 235, 160, 0)}
+              <line x1="200" y1="230" x2="360" y2="230" stroke="#ea580c" stroke-width="3.2"/>
+              ${svgPoint(200, 230, 'A', -14, 5)}${svgPoint(280, 230, 'M', 0, -10)}${svgPoint(360, 230, 'B', 14, 5)}
+            `
+          },
+          {
+            t: 'Bước 2: Dựng trục đối xứng và đáy nhỏ CD = 4 cm',
+            d: 'Từ M dựng đoạn vuông góc MN = 4 cm, rồi vẽ đáy nhỏ CD = 4 cm song song với AB nhận N làm trung điểm.',
+            svg: () => `
+              <line x1="200" y1="230" x2="360" y2="230" stroke="#ea580c" stroke-width="3"/>
+              <line x1="280" y1="230" x2="280" y2="150" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5 4"/>
+              <line x1="240" y1="150" x2="320" y2="150" stroke="#ea580c" stroke-width="3"/>
+              ${svgSetSquare(280, 230, 62, 1, 1)}
+              ${svgPoint(200, 230, 'A', -14, 5)}${svgPoint(360, 230, 'B', 14, 5)}${svgPoint(320, 150, 'C', 14, -6)}${svgPoint(240, 150, 'D', -14, -6)}
+            `
+          },
+          {
+            t: 'Bước 3: Nối hai cạnh bên AD và BC',
+            d: 'Nối A với D và B với C ta được hình thang cân ABCD đối xứng qua trục MN.',
+            svg: () => `
+              <polygon points="200,230 360,230 320,150 240,150" fill="#ffedd5" fill-opacity="0.78" stroke="#ea580c" stroke-width="3" stroke-linejoin="round"/>
+              <line x1="280" y1="230" x2="280" y2="150" stroke="#9a3412" stroke-width="1.3" stroke-dasharray="4 3"/>
+              ${svgPoint(200, 230, 'A', -14, 5)}${svgPoint(360, 230, 'B', 14, 5)}${svgPoint(320, 150, 'C', 14, -6)}${svgPoint(240, 150, 'D', -14, -6)}
+            `
+          }
+        ]
+      }
+    };
+
+    // Khuôn mẫu mờ cho bảng tập vẽ (tọa độ khớp lưới 25px = 1 cm trên viewBox 600x350)
+    const ghostTemplates = {
+      tri: '225,250 350,250 287.5,141.7',
+      sq: '250,125 350,125 350,225 250,225',
+      rect: '225,150 375,150 375,225 225,225',
+      hex: '375,175 337.5,240 262.5,240 225,175 262.5,110 337.5,110',
+      rho: '225,225 325,225 375,138.4 275,138.4',
+      para: '200,225 350,225 400,150 250,150',
+      trap: '200,225 400,225 350,125 250,125'
+    };
+
+    // Danh sách các nhiệm vụ thực hành vẽ hình có số đo bằng Thước & Compa
+    function getSketchTasks() {
+      const L = sketchTargetLen;
+      return {
+        tri_eq: {
+          title: `Vẽ tam giác đều cạnh ${L} cm`,
+          badge: `Tam giác đều • ${L} cm`,
+          prompt: `Dùng <strong>Thước thẳng</strong> vẽ cạnh đáy dài <strong>${L} cm</strong>, sau đó dùng <strong>Compa</strong> (R = ${L} cm) quay 2 đường tròn từ hai đầu mút để tìm đỉnh thứ ba (chấm cam giao điểm) rồi nối kín tam giác.`,
+          defaultR: L
+        },
+        sq: {
+          title: 'Vẽ hình vuông cạnh 4 cm',
+          badge: 'Hình vuông • 4 cm',
+          prompt: 'Dùng <strong>Thước thẳng</strong> vẽ 4 cạnh liên tiếp khép kín theo lưới ô vuông sao cho mỗi cạnh dài đúng <strong>4 cm</strong> và 4 góc đều vuông.',
+          defaultR: 4
+        },
+        rect: {
+          title: 'Vẽ hình chữ nhật 6 cm × 3 cm',
+          badge: 'HCN • 6 × 3 cm',
+          prompt: 'Dùng <strong>Thước thẳng</strong> vẽ hình chữ nhật khép kín có chiều dài <strong>6 cm</strong> và chiều rộng <strong>3 cm</strong> (4 góc vuông).',
+          defaultR: 3
+        },
+        rho: {
+          title: 'Vẽ hình thoi cạnh 4 cm',
+          badge: 'Hình thoi • 4 cm',
+          prompt: 'Dùng <strong>Thước thẳng</strong> vẽ 2 cạnh kề nhau cùng dài <strong>4 cm</strong> (tạo góc nghiêng), rồi dùng <strong>Compa</strong> (R = 4 cm) tìm đỉnh thứ 4 và nối kín hình thoi.',
+          defaultR: 4
+        },
+        free: {
+          title: 'Vẽ tự do bằng Thước & Compa',
+          badge: 'Sáng tạo tự do',
+          prompt: 'Tự do sử dụng <strong>Thước thẳng chia vạch cm</strong> và <strong>Compa</strong> để dựng các hình phẳng yêu thích trên bảng ô vuông.',
+          defaultR: 5
+        }
+      };
+    }
+
+    function drawHelper(keepTimer = false) {
+      if (!keepTimer && drawTimer) { clearInterval(drawTimer); drawTimer = null; }
+      const guide = drawGuides[drawShape];
+      const stepObj = guide.steps[drawStep];
+      const tasks = getSketchTasks();
+      const curTask = tasks[sketchTask] || tasks.tri_eq;
+      const doneL3 = countLevelDone(2);
+      const reqL3 = levelMeta[2].req;
+      const unlockedL4 = isLevelUnlocked(3);
+
+      $('#view').innerHTML = `
+        <section class="bg-white rounded-3xl border border-slate-200/80 p-5 sm:p-7 shadow-soft animate-in">
+          ${head(3, 'Họa sĩ hình học – Thực hành Thước & Compa', 'Thực hành vẽ hình có số đo bằng Thước thẳng và Compa ảo tương tác, hoặc xem hướng dẫn từng bước chuẩn Toán 6.')}
+
+          <div class="mb-4 px-4 py-2.5 rounded-2xl border flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm ${unlockedL4 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-slate-50 border-slate-200 text-slate-700'}">
+            <span>${unlockedL4 ? `🔓 <strong>Đã vượt qua Cấp độ 3!</strong> (${doneL3}/${levelMeta[2].total} nhiệm vụ)` : `🎯 Hoàn thành ít nhất <strong>${reqL3} nhiệm vụ</strong> (thực hành vẽ hoặc xem hết hướng dẫn) để mở khóa Cấp độ 4: <strong>${doneL3}/${reqL3}</strong>`}</span>
+            ${unlockedL4 ? '<button id="goNextFromL3" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-xs transition">Sang Cấp độ 4 →</button>' : ''}
+          </div>
+
+          <!-- Bộ chuyển 2 chế độ -->
+          <div class="inline-flex p-1 rounded-2xl bg-slate-100 border border-slate-200/80 mb-5">
+            <button id="subSketch" class="px-4 py-2 rounded-xl text-sm font-bold transition ${drawSubMode === 'sketch' ? 'bg-white text-blue-600 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">🧭 Thực hành Thước & Compa</button>
+            <button id="subGuide" class="px-4 py-2 rounded-xl text-sm font-bold transition ${drawSubMode === 'guide' ? 'bg-white text-blue-600 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">📐 Hướng dẫn từng bước</button>
+          </div>
+
+          ${drawSubMode === 'guide' ? `
+            <!-- Chọn 1 trong 7 hình phẳng -->
+            <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-7 gap-2 mb-5">
+              ${keys.map(k => {
+                const done = !!saved.done['d_' + k];
+                return `
+                  <button data-drawshape="${k}" class="relative flex flex-col items-center p-2 rounded-2xl border-2 transition ${
+                    drawShape === k ? 'border-blue-600 bg-blue-50/70 shadow-sm -translate-y-0.5' : 'border-slate-200/80 bg-white hover:border-blue-300'
+                  }">
+                    ${done ? '<span class="absolute top-1.5 right-1.5 text-[10px] font-bold text-emerald-600 bg-emerald-50 px-1.5 rounded-full">✓</span>' : ''}
+                    <div class="w-12 h-11">${svgShape(k)}</div>
+                    <span class="text-[11px] font-bold mt-1 text-center ${drawShape === k ? 'text-blue-700' : 'text-slate-700'}">${SH[k].n}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <div class="lg:col-span-7">
+                <div class="rounded-2xl border-2 border-slate-200 blueprint-bg overflow-hidden shadow-inner">
+                  <svg id="guideSvg" viewBox="0 0 560 300" class="w-full h-auto block" role="img" aria-label="Minh họa cách vẽ ${SH[drawShape].n}">
+                    ${stepObj.svg()}
+                  </svg>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mt-3.5 p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+                  <div class="flex flex-wrap gap-2">
+                    <button id="prevStep" ${drawStep === 0 ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-blue-500 text-sm font-bold disabled:opacity-40 transition">◀ Trước</button>
+                    <button id="nextStep" ${drawStep === guide.steps.length - 1 ? 'disabled' : ''} class="px-4 py-2 rounded-xl bg-blue-600 text-white hover:bg-blue-700 text-sm font-bold disabled:opacity-40 shadow-sm transition">Bước tiếp ▶</button>
+                  </div>
+                  <div class="flex flex-wrap gap-2">
+                    <button id="autoPlay" class="px-3.5 py-2 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 text-sm font-bold transition">▶ Tự động phát</button>
+                    <button id="practiceThis" class="px-3.5 py-2 rounded-xl bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 text-sm font-bold transition">✏️ Thử tự vẽ</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5 space-y-3">
+                <div class="p-3.5 rounded-2xl bg-blue-50/70 border border-blue-200/80">
+                  <div class="text-xs font-extrabold uppercase tracking-wider text-blue-600 mb-1">Dụng cụ cần chuẩn bị</div>
+                  <div class="text-sm font-bold text-slate-800">🧰 ${guide.tools}</div>
+                  <div class="text-xs text-slate-600 mt-1">${guide.summary}</div>
+                </div>
+
+                <div class="space-y-2">
+                  ${guide.steps.map((st, idx) => `
+                    <button data-step="${idx}" class="w-full text-left p-3 rounded-2xl border-2 transition ${
+                      idx === drawStep
+                        ? 'border-blue-500 bg-blue-50/50 shadow-xs'
+                        : idx < drawStep
+                          ? 'border-emerald-200 bg-emerald-50/40'
+                          : 'border-slate-200/80 bg-white hover:border-slate-300'
+                    }">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-extrabold ${idx === drawStep ? 'text-blue-700' : idx < drawStep ? 'text-emerald-700' : 'text-slate-500'}">${st.t}</span>
+                        ${idx <= drawStep ? '<span class="text-xs font-bold text-emerald-600">●</span>' : ''}
+                      </div>
+                      <p class="text-xs text-slate-600 mt-1 leading-relaxed">${st.d}</p>
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+          ` : `
+            <!-- CHỌN NHIỆM VỤ VẼ HÌNH CÓ SỐ ĐO -->
+            <div class="mb-4">
+              <div class="flex flex-wrap items-center gap-2 mb-3">
+                ${Object.entries(tasks).map(([tid, tObj]) => {
+                  const isDone = tid !== 'free' && !!saved.done['d_task_' + tid];
+                  return `
+                    <button data-task="${tid}" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition flex items-center gap-1.5 ${
+                      sketchTask === tid
+                        ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
+                        : 'bg-white text-slate-700 border-slate-200 hover:border-blue-400'
+                    }">
+                      <span>${tObj.badge}</span>
+                      ${isDone ? `<span class="${sketchTask === tid ? 'text-emerald-200' : 'text-emerald-600'}">✓</span>` : ''}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+
+              <!-- Đề bài nhiệm vụ & chọn số đo cạnh tam giác đều -->
+              <div class="p-4 rounded-2xl bg-gradient-to-r from-blue-50 to-sky-50 border border-blue-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <div class="text-xs font-extrabold uppercase tracking-wider text-blue-600 mb-0.5">🎯 Nhiệm vụ thực hành</div>
+                  <div class="font-extrabold text-slate-900 text-base">${curTask.title}</div>
+                  <p class="text-xs sm:text-sm text-slate-700 mt-1 leading-relaxed">${curTask.prompt}</p>
+                </div>
+                ${sketchTask === 'tri_eq' ? `
+                  <div class="shrink-0 bg-white/90 p-2.5 rounded-xl border border-blue-200">
+                    <div class="text-[11px] font-bold text-slate-500 mb-1.5 text-center">Độ dài cạnh tam giác:</div>
+                    <div class="flex gap-1.5">
+                      ${[4, 5, 6].map(cm => `
+                        <button data-trilen="${cm}" class="px-3 py-1.5 rounded-lg text-xs font-extrabold border transition ${sketchTargetLen === cm ? 'bg-blue-600 text-white border-blue-600' : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-blue-400'}">${cm} cm</button>
+                      `).join('')}
+                    </div>
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+
+            <!-- THANH CÔNG CỤ DỤNG CỤ THỰC TẾ (THƯỚC & COMPA) -->
+            <div class="flex flex-wrap items-center justify-between gap-2.5 mb-3 p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <div class="flex flex-wrap items-center gap-2">
+                <button id="toggleRuler" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition flex items-center gap-1.5 ${rulerState.visible ? 'bg-amber-500 text-white border-amber-500 shadow-sm' : 'bg-white text-slate-700 border-slate-200 hover:border-amber-400'}">
+                  <span>📏 Thước thẳng</span>
+                  <span class="text-[10px] px-1.5 py-0.5 rounded-md ${rulerState.visible ? 'bg-white/25' : 'bg-slate-100'}">${rulerState.visible ? 'Đang bật' : 'Tắt'}</span>
+                </button>
+                <button id="toggleCompass" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition flex items-center gap-1.5 ${compassState.visible ? 'bg-blue-600 text-white border-blue-600 shadow-sm' : 'bg-white text-slate-700 border-slate-200 hover:border-blue-400'}">
+                  <span>🧭 Compa</span>
+                  <span class="text-[10px] px-1.5 py-0.5 rounded-md ${compassState.visible ? 'bg-white/25' : 'bg-slate-100'}">${compassState.visible ? 'Đang bật' : 'Tắt'}</span>
+                </button>
+
+                ${rulerState.visible ? `
+                  <div class="flex items-center gap-1 bg-amber-50 border border-amber-200 px-2 py-1.5 rounded-xl">
+                    <span class="text-[11px] font-bold text-amber-900 mr-0.5">Góc thước:</span>
+                    ${[0, 60, 90, 120].map(deg => `
+                      <button data-rulerdeg="${deg}" class="px-2 py-0.5 rounded-lg text-[11px] font-extrabold transition ${Math.round(((rulerState.angle % 360) + 360) % 360) === deg ? 'bg-amber-500 text-white' : 'bg-white text-amber-900 border border-amber-200 hover:bg-amber-100'}">${deg}°</button>
+                    `).join('')}
+                  </div>
+                ` : ''}
+
+                ${compassState.visible ? `
+                  <div class="flex items-center gap-1.5 bg-blue-50 border border-blue-200 px-2.5 py-1.5 rounded-xl">
+                    <span class="text-[11px] font-bold text-blue-900">Bán kính R:</span>
+                    <button id="rMinus" class="w-6 h-6 rounded-lg bg-white border border-blue-300 font-extrabold text-blue-800 hover:bg-blue-100 leading-none">−</button>
+                    <span id="rVal" class="text-xs font-extrabold text-blue-900 min-w-[40px] text-center">${(compassState.rPx / 25).toFixed(1)} cm</span>
+                    <button id="rPlus" class="w-6 h-6 rounded-lg bg-white border border-blue-300 font-extrabold text-blue-800 hover:bg-blue-100 leading-none">+</button>
+                    <button id="compassFull" title="Quay tròn 360° nhanh" class="ml-1 px-2 py-1 rounded-lg bg-blue-600 text-white text-[11px] font-bold hover:bg-blue-700 transition">↻ Quay vòng</button>
+                  </div>
+                ` : ''}
+
+                <button id="toggleSnap" class="px-3 py-2 rounded-xl text-xs font-bold border transition ${sketchSnap ? 'bg-emerald-50 text-emerald-700 border-emerald-300' : 'bg-white text-slate-500 border-slate-200'}">🧲 Hút điểm: ${sketchSnap ? 'Bật' : 'Tắt'}</button>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <select id="ghostSelect" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-slate-200 text-slate-700">
+                  <option value="none" ${sketchGhost === 'none' ? 'selected' : ''}>👻 Mẫu mờ: Không</option>
+                  ${keys.map(k => `<option value="${k}" ${sketchGhost === k ? 'selected' : ''}>👻 Mẫu: ${SH[k].n}</option>`).join('')}
+                </select>
+                <div class="flex items-center gap-1 bg-white px-2 py-1.5 rounded-xl border border-slate-200">
+                  ${['#2563eb', '#dc2626', '#059669', '#0f172a'].map(col => `
+                    <button data-color="${col}" class="w-5 h-5 rounded-full border-2 transition ${sketchColor === col ? 'border-slate-900 scale-110' : 'border-transparent'}" style="background:${col}" aria-label="Chọn màu bút"></button>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+
+            <!-- HƯỚNG DẪN THAO TÁC NHANH -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-3 text-xs">
+              <div class="px-3 py-2 rounded-xl bg-amber-50/70 border border-amber-200/80 text-amber-950">
+                <strong>📏 Dùng Thước:</strong> Kéo <em>thân thước</em> để dời (vạch 0 tự hút đỉnh) · Kéo <em>nút xanh</em> để xoay · <strong>Kéo dọc mép trên thước</strong> để kẻ nét chì chuẩn cm.
+              </div>
+              <div class="px-3 py-2 rounded-xl bg-blue-50/70 border border-blue-200/80 text-blue-950">
+                <strong>🧭 Dùng Compa:</strong> Kéo <em>mũi kim đỏ</em> đặt tâm · Kéo <em>núm xanh</em> chỉnh độ mở R · <strong>Kéo xoay đầu chì cam</strong> để vạch cung tròn!
+              </div>
+            </div>
+
+            <!-- BẢNG VẼ TƯƠNG TÁC -->
+            <div class="rounded-2xl overflow-hidden border-2 border-slate-200 bg-white shadow-inner">
+              <svg id="sketchBoard" class="board w-full h-auto block" viewBox="0 0 600 350" role="group" aria-label="Bảng thực hành vẽ hình bằng Thước và Compa"></svg>
+            </div>
+
+            <!-- THANH KIỂM TRA & HÀNH ĐỘNG -->
+            <div class="flex flex-wrap items-center justify-between gap-2.5 mt-3.5">
+              <div class="flex flex-wrap gap-2">
+                ${sketchTask !== 'free' ? `<button id="sketchCheck" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-xs sm:text-sm font-bold text-white shadow-sm transition">✓ Kiểm tra bài vẽ</button>` : ''}
+                <button id="sketchUndo" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-xs sm:text-sm font-bold text-slate-700 transition">↩ Hoàn tác</button>
+                <button id="sketchClear" class="px-3.5 py-2 rounded-xl bg-rose-50 border border-rose-200 hover:bg-rose-100 text-xs sm:text-sm font-bold text-rose-600 transition">🗑 Xóa bảng</button>
+              </div>
+              <button id="sketchExport" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-xs sm:text-sm font-bold text-white shadow-sm transition">⬇ Lưu bài vẽ SVG</button>
+            </div>
+
+            <div id="feedback" class="mt-4 p-3.5 rounded-2xl text-sm font-medium border bg-sky-50 border-sky-200 text-sky-900" aria-live="polite">
+              💡 <strong>Bắt đầu vẽ:</strong> Bật <strong>Thước thẳng</strong>, đặt vạch 0 vào điểm bất kỳ rồi kéo dọc theo mép thước để vẽ đoạn thẳng đúng số đo. Sau đó bật <strong>Compa</strong> để vạch 2 cung tròn tìm đỉnh giao nhau!
+            </div>
+          `}
+        </section>
+      `;
+
+      $('#subGuide').onclick = () => { SFX.click(); drawSubMode = 'guide'; drawHelper(); };
+      $('#subSketch').onclick = () => { SFX.click(); drawSubMode = 'sketch'; drawHelper(); };
+      if ($('#goNextFromL3')) $('#goNextFromL3').onclick = () => setLevel(3);
+
+      if (drawSubMode === 'guide') {
+        $('#view').querySelectorAll('[data-drawshape]').forEach(b => {
+          b.onclick = () => { SFX.click(); drawShape = b.dataset.drawshape; drawStep = 0; drawHelper(); };
+        });
+        $('#view').querySelectorAll('[data-step]').forEach(b => {
+          b.onclick = () => {
+            SFX.click();
+            drawStep = +b.dataset.step;
+            if (drawStep === guide.steps.length - 1) { award('d_' + drawShape, 10); renderNav(); }
+            drawHelper();
+          };
+        });
+        $('#prevStep').onclick = () => { SFX.click(); drawStep = Math.max(0, drawStep - 1); drawHelper(); };
+        $('#nextStep').onclick = () => {
+          SFX.click();
+          drawStep = Math.min(guide.steps.length - 1, drawStep + 1);
+          if (drawStep === guide.steps.length - 1) {
+            SFX.good();
+            award('d_' + drawShape, 10);
+            renderNav();
+          }
+          drawHelper();
+        };
+        $('#practiceThis').onclick = () => {
+          SFX.click();
+          drawSubMode = 'sketch';
+          sketchGhost = drawShape;
+          drawHelper();
+        };
+        $('#autoPlay').onclick = () => {
+          SFX.click();
+          if (drawTimer) { clearInterval(drawTimer); drawTimer = null; drawHelper(); return; }
+          drawStep = 0;
+          drawHelper(true);
+          drawTimer = setInterval(() => {
+            if (drawStep < guide.steps.length - 1) {
+              drawStep++;
+              drawHelper(true);
+            } else {
+              clearInterval(drawTimer);
+              drawTimer = null;
+              SFX.good();
+              award('d_' + drawShape, 10);
+              renderNav();
+            }
+          }, 1600);
+        };
+      } else {
+        wireSketchpad();
+      }
+    }
+
+    // Kiểm tra một góc có nằm trên cung tròn hay không
+    function angleOnArc(ang, arc) {
+      if (arc.full) return true;
+      const norm = a => ((a % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2);
+      const sweep = arc.sweep;
+      const start = norm(arc.a1);
+      const t = norm(ang);
+      if (sweep >= 0) {
+        const diff = norm(t - start);
+        return diff <= sweep + 0.14;
+      } else {
+        const diff = norm(start - t);
+        return diff <= Math.abs(sweep) + 0.14;
+      }
+    }
+
+    // Tính giao điểm của hai cung tròn / đường tròn compa (bắt đỉnh tam giác đều / hình thoi)
+    function circleIntersections(c1, c2) {
+      const r1 = c1.r;
+      const r2 = c2.r;
+      const d = Math.hypot(c2.cx - c1.cx, c2.cy - c1.cy);
+      if (d < 1 || d > r1 + r2 + 0.5 || d < Math.abs(r1 - r2) - 0.5) return [];
+      const a = (r1 * r1 - r2 * r2 + d * d) / (2 * d);
+      const h2 = Math.max(0, r1 * r1 - a * a);
+      const hh = Math.sqrt(h2);
+      const xm = c1.cx + a * (c2.cx - c1.cx) / d;
+      const ym = c1.cy + a * (c2.cy - c1.cy) / d;
+      const rx = -(c2.cy - c1.cy) * (hh / d);
+      const ry = (c2.cx - c1.cx) * (hh / d);
+      const candidates = [{ x: xm + rx, y: ym + ry }];
+      if (hh > 0.5) candidates.push({ x: xm - rx, y: ym - ry });
+      return candidates.filter(pt => {
+        const a1 = Math.atan2(pt.y - c1.cy, pt.x - c1.cx);
+        const a2 = Math.atan2(pt.y - c2.cy, pt.x - c2.cx);
+        return angleOnArc(a1, c1) && angleOnArc(a2, c2);
+      });
+    }
+
+    // Tạo đường dẫn SVG cho cung tròn compa
+    function arcPathD(arc) {
+      const a2 = arc.a1 + arc.sweep;
+      const x1 = arc.cx + arc.r * Math.cos(arc.a1);
+      const y1 = arc.cy + arc.r * Math.sin(arc.a1);
+      const x2 = arc.cx + arc.r * Math.cos(a2);
+      const y2 = arc.cy + arc.r * Math.sin(a2);
+      const largeArc = Math.abs(arc.sweep) > Math.PI ? 1 : 0;
+      const sweepFlag = arc.sweep >= 0 ? 1 : 0;
+      return `M ${x1} ${y1} A ${arc.r} ${arc.r} 0 ${largeArc} ${sweepFlag} ${x2} ${y2}`;
+    }
+
+    // Chấm điểm tự động bài vẽ theo số đo
+    function evaluateSketchTask(gridStep) {
+      const lines = sketchItems.filter(it => it.type === 'line' && Math.hypot(it.x2 - it.x1, it.y2 - it.y1) > 8);
+      if (!lines.length) {
+        return { ok: false, msg: 'Chưa có đoạn thẳng nào trên bảng vẽ. Hãy dùng công cụ <strong>Thước thẳng & Bút</strong> để vẽ các cạnh!' };
+      }
+
+      const nodes = [];
+      const getNodeIdx = (x, y) => {
+        const idx = nodes.findIndex(n => Math.hypot(n.x - x, n.y - y) <= 7);
+        if (idx >= 0) return idx;
+        nodes.push({ x, y });
+        return nodes.length - 1;
+      };
+
+      const edges = lines.map(l => {
+        const u = getNodeIdx(l.x1, l.y1);
+        const v = getNodeIdx(l.x2, l.y2);
+        const lenCm = Math.hypot(l.x2 - l.x1, l.y2 - l.y1) / gridStep;
+        return { u, v, lenCm };
+      }).filter(e => e.u !== e.v);
+
+      const deg = Array(nodes.length).fill(0);
+      edges.forEach(e => { deg[e.u]++; deg[e.v]++; });
+
+      const isRightAngle = (u, v1, v2) => {
+        const a = { x: nodes[v1].x - nodes[u].x, y: nodes[v1].y - nodes[u].y };
+        const b = { x: nodes[v2].x - nodes[u].x, y: nodes[v2].y - nodes[u].y };
+        const cos = Math.abs(a.x * b.x + a.y * b.y) / (Math.hypot(a.x, a.y) * Math.hypot(b.x, b.y) || 1);
+        return cos < 0.08;
+      };
+
+      if (sketchTask === 'tri_eq') {
+        const L = sketchTargetLen;
+        if (edges.length < 3) return { ok: false, msg: `Cần vẽ đủ <strong>3 cạnh</strong> tạo thành tam giác đều cạnh ${L} cm (hiện mới có ${edges.length} đoạn).` };
+        for (let i = 0; i < edges.length; i++) {
+          for (let j = i + 1; j < edges.length; j++) {
+            for (let k = j + 1; k < edges.length; k++) {
+              const tri = [edges[i], edges[j], edges[k]];
+              const verts = new Set([tri[0].u, tri[0].v, tri[1].u, tri[1].v, tri[2].u, tri[2].v]);
+              if (verts.size === 3) {
+                const lens = tri.map(e => e.lenCm);
+                if (lens.every(len => Math.abs(len - L) <= 0.2)) {
+                  return { ok: true, msg: `Xuất sắc! Em đã dựng chính xác <strong>tam giác đều cạnh ${L} cm</strong> (${lens.map(x => x.toFixed(1) + ' cm').join(' · ')}) bằng Thước và Compa!` };
+                }
+                return { ok: false, msg: `Em đã vẽ được tam giác khép kín nhưng số đo các cạnh đang là <strong>${lens.map(x => x.toFixed(1) + ' cm').join(', ')}</strong> (yêu cầu cả 3 cạnh đều bằng <strong>${L} cm</strong>).` };
+              }
+            }
+          }
+        }
+        return { ok: false, msg: 'Các đoạn thẳng chưa nối khép kín thành 3 đỉnh của tam giác. Hãy kéo đầu bút chạm vào chấm sáng màu cam (giao điểm 2 cung compa) nhé!' };
+      }
+
+      if (edges.length < 4) return { ok: false, msg: `Cần vẽ đủ <strong>4 cạnh</strong> nối khép kín thành tứ giác (hiện có ${edges.length} đoạn).` };
+      const quadNodes = nodes.map((_, i) => i).filter(i => deg[i] >= 2);
+      if (quadNodes.length < 4) return { ok: false, msg: 'Các đoạn thẳng chưa nối khép kín thành 4 đỉnh của tứ giác.' };
+
+      const adj = Array.from({ length: nodes.length }, () => []);
+      edges.forEach(e => {
+        adj[e.u].push({ to: e.v, len: e.lenCm });
+        adj[e.v].push({ to: e.u, len: e.lenCm });
+      });
+
+      for (let a = 0; a < nodes.length; a++) {
+        for (const e1 of adj[a]) {
+          for (const e2 of adj[e1.to]) {
+            if (e2.to === a) continue;
+            for (const e3 of adj[e2.to]) {
+              if (e3.to === a || e3.to === e1.to) continue;
+              const e4 = adj[e3.to].find(x => x.to === a);
+              if (e4) {
+                const lens = [e1.len, e2.len, e3.len, e4.len];
+                const right1 = isRightAngle(a, e1.to, e3.to);
+                const right2 = isRightAngle(e1.to, a, e2.to);
+                if (sketchTask === 'sq') {
+                  if (lens.every(x => Math.abs(x - 4) <= 0.2) && right1 && right2) {
+                    return { ok: true, msg: 'Tuyệt vời! Em đã vẽ chính xác <strong>hình vuông cạnh 4 cm</strong> với 4 góc vuông.' };
+                  }
+                  return { ok: false, msg: `Tứ giác hiện có các cạnh ${lens.map(x => x.toFixed(1)).join(', ')} cm. Hãy kiểm tra để cả 4 cạnh đều bằng <strong>4 cm</strong> và 4 góc đều vuông nhé!` };
+                }
+                if (sketchTask === 'rect') {
+                  const sorted = [...lens].sort((x, y) => x - y);
+                  const sidesOk = Math.abs(sorted[0] - 3) <= 0.2 && Math.abs(sorted[1] - 3) <= 0.2 && Math.abs(sorted[2] - 6) <= 0.2 && Math.abs(sorted[3] - 6) <= 0.2;
+                  if (sidesOk && right1 && right2) {
+                    return { ok: true, msg: 'Chính xác! Em đã vẽ đúng <strong>hình chữ nhật dài 6 cm, rộng 3 cm</strong> với 4 góc vuông.' };
+                  }
+                  return { ok: false, msg: `Tứ giác hiện có các cạnh ${lens.map(x => x.toFixed(1)).join(', ')} cm. Yêu cầu hình chữ nhật có 2 cạnh <strong>6 cm</strong>, 2 cạnh <strong>3 cm</strong> và 4 góc vuông.` };
+                }
+                if (sketchTask === 'rho') {
+                  if (lens.every(x => Math.abs(x - 4) <= 0.2)) {
+                    return { ok: true, msg: 'Xuất sắc! Em đã dựng đúng <strong>hình thoi có 4 cạnh bằng 4 cm</strong> bằng Thước và Compa!' };
+                  }
+                  return { ok: false, msg: `Các cạnh tứ giác hiện là ${lens.map(x => x.toFixed(1)).join(', ')} cm. Hãy đảm bảo cả 4 cạnh đều dài <strong>4 cm</strong>!` };
+                }
+              }
+            }
+          }
+        }
+      }
+      return { ok: false, msg: 'Các đoạn thẳng chưa nối khép kín thành một hình hoàn chỉnh. Hãy kiểm tra lại các đỉnh nối!' };
+    }
+
+    function wireSketchpad() {
+      const svg = $('#sketchBoard');
+      const gridStep = 25; // 25px = 1 cm
+
+      const getSpecialPoints = () => {
+        const ptsList = [];
+        const arcs = sketchItems.filter(it => it.type === 'arc');
+        sketchItems.forEach(it => {
+          if (it.type === 'line') {
+            ptsList.push({ x: it.x1, y: it.y1, kind: 'endpoint' });
+            ptsList.push({ x: it.x2, y: it.y2, kind: 'endpoint' });
+          } else if (it.type === 'arc') {
+            ptsList.push({ x: it.cx, y: it.cy, kind: 'endpoint' });
+          }
+        });
+        for (let i = 0; i < arcs.length; i++) {
+          for (let j = i + 1; j < arcs.length; j++) {
+            circleIntersections(arcs[i], arcs[j]).forEach(pt => {
+              if (pt.x >= 0 && pt.x <= 600 && pt.y >= 0 && pt.y <= 350) {
+                ptsList.push({ x: pt.x, y: pt.y, kind: 'intersect' });
+              }
+            });
+          }
+        }
+        return ptsList;
+      };
+
+      const rawPt = e => {
+        const pt = svg.createSVGPoint();
+        pt.x = e.clientX;
+        pt.y = e.clientY;
+        const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+        return { x: Math.max(0, Math.min(600, p.x)), y: Math.max(0, Math.min(350, p.y)) };
+      };
+
+      const snapPoint = (x, y, allowGrid = true) => {
+        if (!sketchSnap) return { x, y, snapped: null };
+        const specials = getSpecialPoints();
+        let best = null, bestD = 13;
+        for (const sp of specials) {
+          const d = Math.hypot(sp.x - x, sp.y - y);
+          if (d < bestD) { bestD = d; best = sp; }
+        }
+        if (best) return { x: best.x, y: best.y, snapped: best };
+        if (allowGrid) {
+          return { x: Math.round(x / gridStep) * gridStep, y: Math.round(y / gridStep) * gridStep, snapped: null };
+        }
+        return { x, y, snapped: null };
+      };
+
+      // Chiếu điểm lên mép trên của cây thước thẳng
+      const projectOnRuler = (px, py) => {
+        const rad = rulerState.angle * Math.PI / 180;
+        const ux = Math.cos(rad), uy = Math.sin(rad);
+        const dx = px - rulerState.x, dy = py - rulerState.y;
+        const lenPx = rulerState.lenCm * gridStep;
+        let t = dx * ux + dy * uy;
+        const perp = Math.abs(-dx * uy + dy * ux);
+        t = Math.max(0, Math.min(lenPx, t));
+        // Hút vào các vạch 0.5 cm hoặc điểm đặc biệt nằm dọc mép thước
+        if (sketchSnap) {
+          const specials = getSpecialPoints();
+          let hitSpecial = false;
+          for (const sp of specials) {
+            const sx = sp.x - rulerState.x, sy = sp.y - rulerState.y;
+            const st = sx * ux + sy * uy;
+            const spPerp = Math.abs(-sx * uy + sy * ux);
+            if (spPerp <= 8 && st >= -4 && st <= lenPx + 4 && Math.abs(st - t) <= 10) {
+              t = Math.max(0, Math.min(lenPx, st));
+              hitSpecial = true;
+              break;
+            }
+          }
+          if (!hitSpecial) {
+            t = Math.round(t / (gridStep / 2)) * (gridStep / 2);
+          }
+        }
+        return { x: rulerState.x + ux * t, y: rulerState.y + uy * t, t, cm: t / gridStep, perp };
+      };
+
+      // Vẽ cây thước thẳng tương tác thực tế
+      const renderInteractiveRuler = () => {
+        if (!rulerState.visible) return '';
+        const lenPx = rulerState.lenCm * gridStep;
+        let ticks = '';
+        for (let t = 0; t <= lenPx; t += gridStep / 2) {
+          const isCm = Math.abs(t % gridStep) < 0.1;
+          ticks += `<line x1="${t}" y1="0" x2="${t}" y2="${isCm ? 13 : 7}" stroke="#78350f" stroke-width="${isCm ? 1.4 : 0.9}" pointer-events="none"/>`;
+          if (isCm) {
+            ticks += `<text x="${t}" y="25" text-anchor="middle" font-size="9.5" font-weight="800" fill="#78350f" pointer-events="none">${Math.round(t / gridStep)}</text>`;
+          }
+        }
+        return `
+          <g transform="translate(${rulerState.x} ${rulerState.y}) rotate(${rulerState.angle})">
+            <!-- Thân thước kéo để di chuyển -->
+            <rect data-part="ruler-body" x="-14" y="0" width="${lenPx + 28}" height="38" rx="5" fill="#fef3c7" fill-opacity="0.90" stroke="#d97706" stroke-width="1.8" style="cursor:move;filter:drop-shadow(0 4px 6px rgba(15,23,42,0.14))"/>
+            <!-- Vạch chia cm -->
+            ${ticks}
+            <!-- Nhãn cm -->
+            <text x="${lenPx + 6}" y="33" text-anchor="end" font-size="8" font-weight="800" fill="#b45309" pointer-events="none">cm</text>
+            <!-- Chấm đánh dấu vạch 0 -->
+            <circle cx="0" cy="0" r="3.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2" pointer-events="none"/>
+            <!-- Dải mép trên thước: nhấn kéo dọc đây để kẻ nét chì chuẩn xác -->
+            <rect data-part="ruler-edge" x="-4" y="-9" width="${lenPx + 8}" height="15" rx="4" fill="#3b82f6" fill-opacity="0.08" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4 3" style="cursor:crosshair"/>
+            <!-- Tay cầm xoay thước ở đầu phải -->
+            <g data-part="ruler-rotate" transform="translate(${lenPx + 26} 19)" style="cursor:grab">
+              <line x1="-12" y1="0" x2="0" y2="0" stroke="#2563eb" stroke-width="2" pointer-events="none"/>
+              <circle r="11" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+              <text y="4" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff" pointer-events="none">↻</text>
+            </g>
+          </g>
+        `;
+      };
+
+      // Vẽ chiếc Compa 2 chân tương tác thực tế
+      const renderInteractiveCompass = () => {
+        if (!compassState.visible) return '';
+        const { cx, cy, rPx, angle } = compassState;
+        const px = cx + rPx * Math.cos(angle);
+        const py = cy + rPx * Math.sin(angle);
+        const dx = px - cx, dy = py - cy;
+        const dist = Math.max(12, Math.hypot(dx, dy));
+        const mx = (cx + px) / 2, my = (cy + py) / 2;
+        const nx = -dy / dist, ny = dx / dist;
+        const legH = Math.max(56, Math.min(105, dist * 0.85));
+        const sign = ny < 0 ? 1 : -1;
+        const topX = mx + nx * legH * sign;
+        const topY = my + ny * legH * sign;
+        const handleX = topX + nx * 18 * sign;
+        const handleY = topY + ny * 18 * sign;
+        // Vị trí núm chỉnh bán kính (trên chân chì, cách đầu chì 32%)
+        const rx = px + (topX - px) * 0.34;
+        const ry = py + (topY - py) * 0.34;
+        const rCm = (rPx / gridStep).toFixed(1);
+
+        return `
+          <g style="filter:drop-shadow(0 4px 6px rgba(15,23,42,0.16))">
+            <!-- Đường bán kính nét mờ giúp dễ nhìn khẩu độ -->
+            <line x1="${cx}" y1="${cy}" x2="${px}" y2="${py}" stroke="#3b82f6" stroke-width="1.3" stroke-dasharray="4 3" opacity="0.6" pointer-events="none"/>
+            <!-- Nhãn bán kính R -->
+            <rect x="${mx - 28}" y="${my - 10}" width="56" height="17" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1" pointer-events="none"/>
+            <text x="${mx}" y="${my + 2}" text-anchor="middle" font-size="10" font-weight="800" fill="#1d4ed8" pointer-events="none">R = ${rCm} cm</text>
+
+            <!-- Hai chân Compa -->
+            <line x1="${topX}" y1="${topY}" x2="${handleX}" y2="${handleY}" stroke="#334155" stroke-width="5.5" stroke-linecap="round" pointer-events="none"/>
+            <line x1="${topX}" y1="${topY}" x2="${cx}" y2="${cy}" stroke="#475569" stroke-width="5" stroke-linecap="round" pointer-events="none"/>
+            <line x1="${topX}" y1="${topY}" x2="${px}" y2="${py}" stroke="#2563eb" stroke-width="5" stroke-linecap="round" pointer-events="none"/>
+            <!-- Khớp nối đỉnh -->
+            <circle cx="${topX}" cy="${topY}" r="7" fill="#e2e8f0" stroke="#334155" stroke-width="2" pointer-events="none"/>
+            <circle cx="${topX}" cy="${topY}" r="2.5" fill="#334155" pointer-events="none"/>
+
+            <!-- 1. CHÂN KIM ĐỎ: kéo để dời tâm Compa -->
+            <g data-part="compass-pin" transform="translate(${cx} ${cy})" style="cursor:move">
+              <circle r="13" fill="#dc2626" fill-opacity="0.16" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <circle r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+            </g>
+
+            <!-- 2. NÚM XANH: kéo để mở / khép bán kính R -->
+            <g data-part="compass-resize" transform="translate(${rx} ${ry})" style="cursor:ew-resize">
+              <circle r="10" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+              <text y="3.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff" pointer-events="none">↔</text>
+            </g>
+
+            <!-- 3. ĐẦU CHÌ CAM: nhấn giữ và xoay để vạch cung tròn -->
+            <g data-part="compass-draw" transform="translate(${px} ${py})" style="cursor:crosshair">
+              <circle r="14" fill="#f59e0b" fill-opacity="0.22" stroke="#d97706" stroke-width="1.8"/>
+              <circle r="5.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1.3"/>
+            </g>
+          </g>
+        `;
+      };
+
+      const renderSketch = () => {
+        const ghostHTML = sketchGhost !== 'none' && ghostTemplates[sketchGhost]
+          ? `<polygon points="${ghostTemplates[sketchGhost]}" fill="${SH[sketchGhost].c}" fill-opacity="0.10" stroke="${SH[sketchGhost].c}" stroke-width="2.2" stroke-dasharray="8 6"/>`
+          : '';
+
+        const renderItem = (it, isPreview = false) => {
+          if (it.type === 'line') {
+            const distCm = (Math.hypot(it.x2 - it.x1, it.y2 - it.y1) / gridStep).toFixed(1);
+            const mx = (it.x1 + it.x2) / 2;
+            const my = (it.y1 + it.y2) / 2 - 12;
+            return `
+              <g ${isPreview ? 'opacity="0.92"' : ''} pointer-events="none">
+                <line x1="${it.x1}" y1="${it.y1}" x2="${it.x2}" y2="${it.y2}" stroke="${it.color}" stroke-width="3.2" stroke-linecap="round"/>
+                <circle cx="${it.x1}" cy="${it.y1}" r="3.8" fill="${it.color}"/>
+                <circle cx="${it.x2}" cy="${it.y2}" r="3.8" fill="${it.color}"/>
+                ${Number(distCm) > 0 ? `<rect x="${mx - 24}" y="${my - 10}" width="48" height="16" rx="7" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/><text x="${mx}" y="${my + 1.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#1e293b">${distCm} cm</text>` : ''}
+              </g>
+            `;
+          } else if (it.type === 'arc') {
+            const shape = it.full
+              ? `<circle cx="${it.cx}" cy="${it.cy}" r="${it.r}" fill="none" stroke="${isPreview ? '#f59e0b' : it.color}" stroke-width="${isPreview ? 2.4 : 1.9}" stroke-dasharray="6 4"/>`
+              : `<path d="${arcPathD(it)}" fill="none" stroke="${isPreview ? '#f59e0b' : it.color}" stroke-width="${isPreview ? 2.4 : 1.9}" stroke-dasharray="6 4" stroke-linecap="round"/>`;
+            return `
+              <g pointer-events="none">
+                ${shape}
+                <circle cx="${it.cx}" cy="${it.cy}" r="3" fill="#dc2626" opacity="0.7"/>
+              </g>
+            `;
+          }
+          return '';
+        };
+
+        const intersections = getSpecialPoints().filter(sp => sp.kind === 'intersect');
+
+        svg.innerHTML = `
+          <defs>
+            <pattern id="sketchGrid" width="${gridStep}" height="${gridStep}" patternUnits="userSpaceOnUse">
+              <path d="M ${gridStep} 0 L 0 0 0 ${gridStep}" fill="none" stroke="#dbeafe" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="600" height="350" fill="#fcfdff"/>
+          <rect width="600" height="350" fill="url(#sketchGrid)"/>
+          <text x="12" y="18" font-size="10" font-weight="700" fill="#94a3b8">Tỉ lệ bảng: 1 ô lưới = 1 cm</text>
+          ${ghostHTML}
+          ${sketchItems.map(it => renderItem(it, false)).join('')}
+          ${sketchPreview ? renderItem(sketchPreview, true) : ''}
+          ${intersections.map(pt => `
+            <g pointer-events="none">
+              <circle cx="${pt.x}" cy="${pt.y}" r="7.5" fill="#f59e0b" fill-opacity="0.28"/>
+              <circle cx="${pt.x}" cy="${pt.y}" r="3.8" fill="#f59e0b" stroke="#ffffff" stroke-width="1.4"/>
+            </g>
+          `).join('')}
+          ${renderInteractiveRuler()}
+          ${renderInteractiveCompass()}
+          ${hoverSnapPt ? `<circle cx="${hoverSnapPt.x}" cy="${hoverSnapPt.y}" r="8" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="3 2" pointer-events="none"/>` : ''}
+        `;
+      };
+
+      renderSketch();
+
+      svg.addEventListener('pointerdown', e => {
+        svg.setPointerCapture(e.pointerId);
+        const partEl = e.target.closest('[data-part]');
+        const part = partEl ? partEl.dataset.part : null;
+        const rp = rawPt(e);
+
+        if (part === 'ruler-body') {
+          activeAction = { mode: 'ruler-move', dx: rp.x - rulerState.x, dy: rp.y - rulerState.y };
+          return;
+        }
+        if (part === 'ruler-rotate') {
+          activeAction = { mode: 'ruler-rotate' };
+          return;
+        }
+        if (part === 'ruler-edge') {
+          const proj = projectOnRuler(rp.x, rp.y);
+          activeAction = { mode: 'draw-ruler', x1: proj.x, y1: proj.y };
+          sketchPreview = { type: 'line', color: sketchColor, x1: proj.x, y1: proj.y, x2: proj.x, y2: proj.y };
+          renderSketch();
+          return;
+        }
+        if (part === 'compass-pin') {
+          activeAction = { mode: 'compass-pin', dx: rp.x - compassState.cx, dy: rp.y - compassState.cy };
+          return;
+        }
+        if (part === 'compass-resize') {
+          activeAction = { mode: 'compass-resize' };
+          return;
+        }
+        if (part === 'compass-draw') {
+          const startAng = Math.atan2(rp.y - compassState.cy, rp.x - compassState.cx);
+          compassState.angle = startAng;
+          activeAction = { mode: 'compass-draw', startAng, prevAng: startAng, sweep: 0 };
+          sketchPreview = { type: 'arc', color: '#d97706', cx: compassState.cx, cy: compassState.cy, r: compassState.rPx, a1: startAng, sweep: 0, full: false };
+          renderSketch();
+          return;
+        }
+
+        // Nhấn trên vùng giấy: nếu gần mép thước đang bật thì tự động kẻ theo mép thước!
+        if (rulerState.visible) {
+          const proj = projectOnRuler(rp.x, rp.y);
+          if (proj.perp <= 15) {
+            activeAction = { mode: 'draw-ruler', x1: proj.x, y1: proj.y };
+            sketchPreview = { type: 'line', color: sketchColor, x1: proj.x, y1: proj.y, x2: proj.x, y2: proj.y };
+            renderSketch();
+            return;
+          }
+        }
+
+        // Kẻ đoạn thẳng tự do bằng bút chì
+        const sp = snapPoint(rp.x, rp.y, true);
+        activeAction = { mode: 'draw-line', x1: sp.x, y1: sp.y };
+        sketchPreview = { type: 'line', color: sketchColor, x1: sp.x, y1: sp.y, x2: sp.x, y2: sp.y };
+        renderSketch();
+      });
+
+      svg.addEventListener('pointermove', e => {
+        const rp = rawPt(e);
+        if (!activeAction) {
+          const sp = snapPoint(rp.x, rp.y, false);
+          if ((sp.snapped && (!hoverSnapPt || hoverSnapPt.x !== sp.snapped.x || hoverSnapPt.y !== sp.snapped.y)) || (!sp.snapped && hoverSnapPt)) {
+            hoverSnapPt = sp.snapped;
+            renderSketch();
+          }
+          return;
+        }
+
+        if (activeAction.mode === 'ruler-move') {
+          const nx = Math.max(20, Math.min(560, rp.x - activeAction.dx));
+          const ny = Math.max(20, Math.min(330, rp.y - activeAction.dy));
+          const sp = snapPoint(nx, ny, true);
+          rulerState.x = sp.x;
+          rulerState.y = sp.y;
+          renderSketch();
+        } else if (activeAction.mode === 'ruler-rotate') {
+          let deg = Math.atan2(rp.y - rulerState.y, rp.x - rulerState.x) * 180 / Math.PI;
+          if (sketchSnap) {
+            // Hút góc đẹp mỗi 15° (0°, 30°, 45°, 60°, 90°, 120°...)
+            const snappedDeg = Math.round(deg / 15) * 15;
+            if (Math.abs(deg - snappedDeg) < 4.5) deg = snappedDeg;
+          }
+          rulerState.angle = deg;
+          renderSketch();
+        } else if (activeAction.mode === 'draw-ruler') {
+          const proj = projectOnRuler(rp.x, rp.y);
+          sketchPreview = { type: 'line', color: sketchColor, x1: activeAction.x1, y1: activeAction.y1, x2: proj.x, y2: proj.y };
+          renderSketch();
+        } else if (activeAction.mode === 'draw-line') {
+          const sp = snapPoint(rp.x, rp.y, true);
+          hoverSnapPt = sp.snapped;
+          sketchPreview = { type: 'line', color: sketchColor, x1: activeAction.x1, y1: activeAction.y1, x2: sp.x, y2: sp.y };
+          renderSketch();
+        } else if (activeAction.mode === 'compass-pin') {
+          const nx = Math.max(20, Math.min(580, rp.x - activeAction.dx));
+          const ny = Math.max(20, Math.min(330, rp.y - activeAction.dy));
+          const sp = snapPoint(nx, ny, true);
+          compassState.cx = sp.x;
+          compassState.cy = sp.y;
+          renderSketch();
+        } else if (activeAction.mode === 'compass-resize') {
+          const sp = snapPoint(rp.x, rp.y, false);
+          let r = Math.hypot(sp.x - compassState.cx, sp.y - compassState.cy);
+          if (sketchSnap && !sp.snapped) {
+            r = Math.round(r / (gridStep / 2)) * (gridStep / 2);
+          }
+          compassState.rPx = Math.max(gridStep, Math.min(gridStep * 8, r));
+          compassState.angle = Math.atan2(sp.y - compassState.cy, sp.x - compassState.cx);
+          if ($('#rVal')) $('#rVal').textContent = `${(compassState.rPx / gridStep).toFixed(1)} cm`;
+          renderSketch();
+        } else if (activeAction.mode === 'compass-draw') {
+          const curAng = Math.atan2(rp.y - compassState.cy, rp.x - compassState.cx);
+          const delta = Math.atan2(Math.sin(curAng - activeAction.prevAng), Math.cos(curAng - activeAction.prevAng));
+          activeAction.sweep += delta;
+          activeAction.prevAng = curAng;
+          compassState.angle = curAng;
+          const isFull = Math.abs(activeAction.sweep) >= Math.PI * 2 - 0.12;
+          sketchPreview = {
+            type: 'arc',
+            color: '#d97706',
+            cx: compassState.cx,
+            cy: compassState.cy,
+            r: compassState.rPx,
+            a1: activeAction.startAng,
+            sweep: isFull ? Math.PI * 2 : activeAction.sweep,
+            full: isFull
+          };
+          renderSketch();
+        }
+      });
+
+      const finishAction = () => {
+        if (!activeAction) return;
+        if (sketchPreview) {
+          if (sketchPreview.type === 'line' && Math.hypot(sketchPreview.x2 - sketchPreview.x1, sketchPreview.y2 - sketchPreview.y1) > 4) {
+            sketchItems.push({ ...sketchPreview });
+            SFX.click();
+          } else if (sketchPreview.type === 'arc' && Math.abs(sketchPreview.sweep) > 0.12) {
+            sketchItems.push({ ...sketchPreview });
+            SFX.click();
+          }
+        }
+        activeAction = null;
+        sketchPreview = null;
+        renderSketch();
+      };
+
+      svg.addEventListener('pointerup', finishAction);
+      svg.addEventListener('pointercancel', () => { activeAction = null; sketchPreview = null; hoverSnapPt = null; renderSketch(); });
+
+      $('#view').querySelectorAll('[data-task]').forEach(b => {
+        b.onclick = () => {
+          SFX.click();
+          sketchTask = b.dataset.task;
+          const tObj = getSketchTasks()[sketchTask];
+          if (tObj) compassState.rPx = tObj.defaultR * gridStep;
+          sketchItems = [];
+          drawHelper();
+        };
+      });
+
+      $('#view').querySelectorAll('[data-trilen]').forEach(b => {
+        b.onclick = () => {
+          SFX.click();
+          sketchTargetLen = +b.dataset.trilen;
+          compassState.rPx = sketchTargetLen * gridStep;
+          sketchItems = [];
+          drawHelper();
+        };
+      });
+
+      $('#toggleRuler').onclick = () => { SFX.click(); rulerState.visible = !rulerState.visible; drawHelper(); };
+      $('#toggleCompass').onclick = () => { SFX.click(); compassState.visible = !compassState.visible; drawHelper(); };
+      $('#toggleSnap').onclick = () => { SFX.click(); sketchSnap = !sketchSnap; drawHelper(); };
+      $('#ghostSelect').onchange = e => { SFX.click(); sketchGhost = e.target.value; renderSketch(); };
+      $('#view').querySelectorAll('[data-color]').forEach(b => {
+        b.onclick = () => { SFX.click(); sketchColor = b.dataset.color; drawHelper(); };
+      });
+      $('#view').querySelectorAll('[data-rulerdeg]').forEach(b => {
+        b.onclick = () => { SFX.click(); rulerState.angle = +b.dataset.rulerdeg; drawHelper(); };
+      });
+
+      if (compassState.visible) {
+        $('#rMinus').onclick = () => {
+          SFX.click();
+          compassState.rPx = Math.max(gridStep, compassState.rPx - gridStep / 2);
+          $('#rVal').textContent = `${(compassState.rPx / gridStep).toFixed(1)} cm`;
+          renderSketch();
+        };
+        $('#rPlus').onclick = () => {
+          SFX.click();
+          compassState.rPx = Math.min(gridStep * 8, compassState.rPx + gridStep / 2);
+          $('#rVal').textContent = `${(compassState.rPx / gridStep).toFixed(1)} cm`;
+          renderSketch();
+        };
+        $('#compassFull').onclick = () => {
+          SFX.snap();
+          sketchItems.push({ type: 'arc', color: '#d97706', cx: compassState.cx, cy: compassState.cy, r: compassState.rPx, a1: 0, sweep: Math.PI * 2, full: true });
+          renderSketch();
+        };
+      }
+
+      if ($('#sketchCheck')) {
+        $('#sketchCheck').onclick = () => {
+          const res = evaluateSketchTask(gridStep);
+          if (res.ok) {
+            SFX.fanfare();
+            launchConfetti();
+            award('d_task_' + sketchTask, 15);
+            renderNav();
+            setFeedback(`<span>🏆</span><span>${res.msg}</span>`, true);
+          } else {
+            SFX.bad();
+            setFeedback(`<span>🤔</span><span>${res.msg}</span>`, false);
+          }
+        };
+      }
+
+      $('#sketchUndo').onclick = () => {
+        if (!sketchItems.length) return;
+        SFX.click();
+        sketchItems.pop();
+        renderSketch();
+      };
+      $('#sketchClear').onclick = () => {
+        SFX.click();
+        sketchItems = [];
+        renderSketch();
+      };
+      $('#sketchExport').onclick = () => {
+        if (!sketchItems.length) {
+          showToast('Hãy vẽ ít nhất một nét trước khi lưu!', 'warn');
+          return;
+        }
+        const copy = svg.cloneNode(true);
+        copy.setAttribute('xmlns', NS);
+        const blob = new Blob([new XMLSerializer().serializeToString(copy)], { type: 'image/svg+xml' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'TMath-ShapeLab-tap-ve.svg';
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+        showToast('Đã lưu bài vẽ SVG!', 'success');
+      };
+    }
+
+    /* =========================================================================
+       5. CẤP ĐỘ 4: KỸ SƯ LẮP GHÉP & XƯỞNG SÁNG TẠO TỰ DO
+       ========================================================================= */
+    const puzzles = [
+      {
+        diff: 'Dễ',
+        badgeColor: 'emerald',
+        n: 'Ngôi nhà sắc màu',
+        showDivisions: true,
+        maxHints: Infinity,
+        points: 15,
+        hint: 'Mức Dễ (4 hình · chia sẵn khung): Ghép tam giác đều làm mái, hình vuông làm thân và hai hình chữ nhật làm cánh phụ hai bên.',
+        targets: [
+          ['sq', 195, 180, 0],
+          ['tri', 195, 150 - 10 * h, 0],
+          ['rect', 140, 170, 90],
+          ['rect', 250, 170, 90]
+        ]
+      },
+      {
+        diff: 'Vừa',
+        badgeColor: 'amber',
+        n: 'Tên lửa không gian',
+        showDivisions: false,
+        maxHints: 2,
+        points: 20,
+        hint: 'Mức Vừa (5 hình · không chia khung · tối đa 2 gợi ý): Tự tìm cách sắp xếp 2 hình vuông và 3 tam giác đều để lấp kín bóng hình tên lửa.',
+        targets: [
+          ['tri', 195, 105 - 10 * h, 0],
+          ['sq', 195, 135, 0],
+          ['sq', 195, 195, 0],
+          ['tri', 165 - 10 * h, 195, 270],
+          ['tri', 225 + 10 * h, 195, 90]
+        ]
+      },
+      {
+        diff: 'Khó',
+        badgeColor: 'rose',
+        n: 'Robot hình học',
+        showDivisions: false,
+        maxHints: 1,
+        points: 25,
+        hint: 'Mức Khó (6 hình · không chia khung · chỉ có 1 gợi ý): Tự xoay và lắp ghép 3 tam giác đều, 1 hình vuông, 1 hình chữ nhật và 1 hình thang cân thành chú Robot hoàn chỉnh.',
+        targets: [
+          ['tri', 195, 85 - 10 * h, 0],
+          ['sq', 195, 115, 0],
+          ['rect', 195, 185, 90],
+          ['tri', 170 - 10 * h, 185, 270],
+          ['tri', 220 + 10 * h, 185, 90],
+          ['trap', 195, 250, 0]
+        ]
+      }
+    ];
+
+    function newPiece(k, x, y, a = 0, idx = -1) {
+      return { id: ++uid, k, x, y, a, idx, locked: false };
+    }
+
+    function setup() {
+      selected = null;
+      drag = null;
+      rotatingPiece = null;
+      solved = false;
+      activeHint = null;
+      uid = 0;
+      if (free) {
+        pieces = [];
+        hintsLeft = Infinity;
+        return;
+      }
+      const p = puzzles[puzzle];
+      hintsLeft = p.maxHints;
+      const rowStep = p.targets.length <= 4 ? 112 : 90;
+      const startY = p.targets.length <= 4 ? 95 : 78;
+      pieces = p.targets.map((t, i) => {
+        const initAngle = puzzle === 0
+          ? (i % 2 ? 60 : 0)
+          : puzzle === 1
+            ? [0, 0, 0, 60, 120][i]
+            : [60, 45, 0, 0, 180, 180][i];
+        return newPiece(t[0], 450 + (i % 2) * 90, startY + Math.floor(i / 2) * rowStep, initAngle, i);
+      });
+    }
+
+    function build(init) {
+      if (init) setup();
+      const p = puzzles[puzzle];
+      const hintBtnLabel = p.maxHints === Infinity
+        ? '💡 Gợi ý vị trí'
+        : `💡 Gợi ý (còn ${hintsLeft}/${p.maxHints})`;
+      const doneL4 = countLevelDone(3);
+      const reqL4 = levelMeta[3].req;
+      const unlockedL5 = isLevelUnlocked(4);
+
+      $('#view').innerHTML = `
+        <section class="bg-white rounded-3xl border border-slate-200/80 p-5 sm:p-7 shadow-soft animate-in">
+          ${head(4, 'Kỹ sư lắp ghép', 'Kéo hình vào khung và xoay đúng hướng. Chinh phục 3 mức độ từ Dễ (chia sẵn khung) đến Vừa & Khó (không chia khung, giới hạn gợi ý).')}
+
+          <div class="mb-4 px-4 py-2.5 rounded-2xl border flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm ${unlockedL5 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-slate-50 border-slate-200 text-slate-700'}">
+            <span>${unlockedL5 ? `🔓 <strong>Đã vượt qua Cấp độ 4!</strong> (${doneL4}/${levelMeta[3].total} nhiệm vụ)` : `🎯 Hoàn thành ít nhất <strong>${reqL4} thử thách</strong> lắp ghép để mở khóa Cấp độ 5: <strong>${doneL4}/${reqL4}</strong>`}</span>
+            ${unlockedL5 ? '<button id="goNextFromL4" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-xs transition">Sang Cấp độ 5 →</button>' : ''}
+          </div>
+
+          <div class="inline-flex p-1 rounded-2xl bg-slate-100 border border-slate-200/80 mb-4">
+            <button id="modeP" class="px-4 py-2 rounded-xl text-sm font-bold transition ${!free ? 'bg-white text-blue-600 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">🧩 Thử thách ghép hình</button>
+            <button id="modeF" class="px-4 py-2 rounded-xl text-sm font-bold transition ${free ? 'bg-white text-blue-600 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">🎨 Xưởng sáng tạo tự do</button>
+          </div>
+
+          ${free ? `
+            <p class="text-sm text-slate-600 mb-3">Chọn hình để thêm vào bản vẽ. Hãy thiết kế một sản phẩm bằng ít nhất <strong>3 loại hình khác nhau</strong>.</p>
+            <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-7 gap-2 mb-4">
+              ${keys.map(k => `
+                <button data-add="${k}" class="flex flex-col items-center p-2 rounded-2xl border border-slate-200 bg-white hover:border-blue-500 hover:bg-blue-50/50 transition">
+                  <div class="w-12 h-10">${svgShape(k)}</div>
+                  <span class="text-[11px] font-bold text-slate-700 mt-1 text-center">+ ${SH[k].n}</span>
+                </button>
+              `).join('')}
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-3">
+              ${puzzles.map((v, i) => {
+                const active = i === puzzle;
+                const done = !!saved.done['p' + i];
+                const diffStyle = v.badgeColor === 'emerald'
+                  ? (active ? 'bg-emerald-500 text-white' : 'bg-emerald-100 text-emerald-700')
+                  : v.badgeColor === 'amber'
+                    ? (active ? 'bg-amber-500 text-white' : 'bg-amber-100 text-amber-700')
+                    : (active ? 'bg-rose-500 text-white' : 'bg-rose-100 text-rose-700');
+                return `
+                  <button data-puzzle="${i}" class="text-left p-3 rounded-2xl border-2 transition ${
+                    active
+                      ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
+                      : 'bg-white text-slate-700 border-slate-200 hover:border-blue-400'
+                  }">
+                    <div class="flex items-center justify-between gap-2 mb-1">
+                      <span class="text-[11px] font-extrabold px-2 py-0.5 rounded-full ${diffStyle}">Cấp độ ${v.diff}</span>
+                      <span class="text-[11px] font-bold ${active ? 'text-blue-100' : 'text-slate-400'}">${v.targets.length} hình ${done ? '· ✓' : ''}</span>
+                    </div>
+                    <div class="font-extrabold text-sm">${v.n}</div>
+                    <div class="text-[11px] mt-0.5 ${active ? 'text-blue-100' : 'text-slate-500'}">
+                      ${v.showDivisions ? 'Chia sẵn khung · Gợi ý tự do' : `Không chia khung · ${v.maxHints} gợi ý`}
+                    </div>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+            <p class="text-sm text-slate-600 mb-3">${p.hint}</p>
+          `}
+
+          <div class="rounded-2xl overflow-hidden border-2 border-slate-200 bg-white shadow-inner">
+            <svg id="board" class="board w-full h-auto block" viewBox="0 0 620 330" role="group" aria-label="Bàn ghép hình tương tác"></svg>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2.5 mt-3.5 p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="rotLeft" title="Nhấn để xoay -15° hoặc nhấn giữ để xoay liên tục" class="px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold shadow-sm select-none transition">↺ Xoay trái</button>
+              <button id="rotRight" title="Nhấn để xoay +15° hoặc nhấn giữ để xoay liên tục" class="px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold shadow-sm select-none transition">↻ Xoay phải</button>
+              <button id="rotate" class="px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-blue-500 text-xs sm:text-sm font-bold transition">↻ +60°</button>
+              <button id="rotate90" class="px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-blue-500 text-xs sm:text-sm font-bold transition">↻ +90°</button>
+              <div class="flex items-center gap-2 bg-white px-3 py-1.5 rounded-xl border border-slate-200">
+                <label for="angleSlider" class="text-xs font-bold text-slate-600 whitespace-nowrap">Góc:</label>
+                <input id="angleSlider" type="range" min="0" max="345" step="15" value="0" disabled class="w-24 sm:w-28">
+                <span id="angleReadout" class="text-xs font-extrabold text-blue-700 min-w-[34px] text-right">0°</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              ${free
+                ? '<button id="delete" class="px-3.5 py-2 rounded-xl bg-rose-50 text-rose-600 border border-rose-200 hover:bg-rose-100 text-xs sm:text-sm font-bold transition">🗑 Xóa hình</button><button id="export" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm transition">⬇ Lưu SVG</button>'
+                : `<button id="hint" ${hintsLeft <= 0 ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 disabled:opacity-45 disabled:cursor-not-allowed text-xs sm:text-sm font-bold transition">${hintBtnLabel}</button>`
+              }
+              <button id="restart" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs sm:text-sm font-bold transition">↺ Làm lại</button>
+            </div>
+          </div>
+
+          <div id="feedback" class="mt-4 p-3.5 rounded-2xl text-sm font-medium border bg-sky-50 border-sky-200 text-sky-900" aria-live="polite">
+            ${free
+              ? 'Thêm các hình ở trên để bắt đầu sáng tạo. Chọn hình rồi kéo nút <strong>↻</strong> trên hình, nhấn giữ <strong>Xoay trái / phải</strong> hoặc kéo thanh góc để tự xoay.'
+              : p.showDivisions
+                ? 'Chọn hình, kéo vào khung nét đứt và tự xoay bằng nút <strong>↻</strong> trên hình, nút <strong>Xoay trái / phải</strong> hoặc thanh kéo góc.'
+                : `Khu vực màu xanh là bóng hình tổng thể (không chia sẵn ranh giới). Chọn hình và tự xoay cho khớp bóng. Bạn có <strong>${p.maxHints} lượt gợi ý</strong> cho cấp độ ${p.diff}.`
+            }
+          </div>
+        </section>
+      `;
+
+      board = $('#board');
+      drawBoard(activeHint);
+
+      if ($('#goNextFromL4')) $('#goNextFromL4').onclick = () => setLevel(4);
+      $('#modeP').onclick = () => { SFX.click(); free = false; build(true); };
+      $('#modeF').onclick = () => { SFX.click(); free = true; build(true); };
+      $('#view').querySelectorAll('[data-puzzle]').forEach(b => {
+        b.onclick = () => { SFX.click(); puzzle = +b.dataset.puzzle; build(true); };
+      });
+      $('#view').querySelectorAll('[data-add]').forEach(b => {
+        b.onclick = () => {
+          SFX.click();
+          const piece = newPiece(b.dataset.add, 300 + (pieces.length % 3) * 18, 150 + (pieces.length % 4) * 15);
+          pieces.push(piece);
+          selected = piece.id;
+          drawBoard();
+          freeStatus();
+        };
+      });
+
+      // Hỗ trợ nhấn hoặc nhấn giữ nút Xoay trái / Xoay phải để học sinh tự xoay mượt
+      const bindSpinBtn = (btnId, stepDeg) => {
+        const btn = $(btnId);
+        if (!btn) return;
+        const stopSpin = () => {
+          if (spinTimer) {
+            clearInterval(spinTimer);
+            spinTimer = null;
+            const p = pieces.find(x => x.id === selected && !x.locked && !x.animating);
+            if (p) { snap(p); drawBoard(); }
+          }
+        };
+        btn.addEventListener('pointerdown', e => {
+          e.preventDefault();
+          const p = pieces.find(x => x.id === selected && !x.locked && !x.animating);
+          if (!p) {
+            setFeedback('<span>ℹ️</span><span>Hãy chạm chọn một hình chưa được cố định trước khi xoay.</span>');
+            return;
+          }
+          rotate(stepDeg, false);
+          if (spinTimer) clearInterval(spinTimer);
+          spinTimer = setInterval(() => rotate(stepDeg, false), 110);
+        });
+        btn.addEventListener('pointerup', stopSpin);
+        btn.addEventListener('pointerleave', stopSpin);
+        btn.addEventListener('pointercancel', stopSpin);
+      };
+      bindSpinBtn('#rotLeft', -15);
+      bindSpinBtn('#rotRight', 15);
+
+      $('#rotate').onclick = () => rotate(60);
+      $('#rotate90').onclick = () => rotate(90);
+
+      const angleSlider = $('#angleSlider');
+      angleSlider.oninput = () => {
+        const p = pieces.find(x => x.id === selected && !x.locked && !x.animating);
+        if (!p) return;
+        p.a = (+angleSlider.value + 360) % 360;
+        drawBoard();
+      };
+      angleSlider.onchange = () => {
+        const p = pieces.find(x => x.id === selected && !x.locked && !x.animating);
+        if (!p) return;
+        SFX.click();
+        snap(p);
+        drawBoard();
+      };
+
+      $('#restart').onclick = () => { SFX.click(); build(true); };
+
+      if (free) {
+        $('#delete').onclick = () => {
+          if (selected === null) return;
+          SFX.click();
+          pieces = pieces.filter(x => x.id !== selected);
+          selected = null;
+          drawBoard();
+          freeStatus();
+        };
+        $('#export').onclick = exportSVG;
+      } else {
+        $('#hint').onclick = () => {
+          if (hintsLeft <= 0) {
+            SFX.bad();
+            setFeedback('<span>⚠️</span><span>Bạn đã dùng hết số lượt gợi ý cho cấp độ này. Hãy tự quan sát bóng hình và xoay thử nhé!</span>', false);
+            return;
+          }
+          const piece = pieces.find(x => x.id === selected && !x.locked) || pieces.find(x => !x.locked);
+          if (!piece) return;
+          const t = p.targets.find((tg, i) => tg[0] === piece.k && !pieces.some(o => o.locked && o.slot === i));
+          if (!t) return;
+
+          SFX.click();
+          selected = piece.id;
+          activeHint = t;
+          if (p.maxHints !== Infinity) {
+            hintsLeft = Math.max(0, hintsLeft - 1);
+            const hBtn = $('#hint');
+            if (hBtn) {
+              hBtn.textContent = `💡 Gợi ý (còn ${hintsLeft}/${p.maxHints})`;
+              if (hintsLeft <= 0) hBtn.disabled = true;
+            }
+          }
+          const leftMsg = p.maxHints === Infinity ? '' : ` (Còn <strong>${hintsLeft}/${p.maxHints}</strong> lượt gợi ý).`;
+          setFeedback(`<span>💡</span><span>Hãy đưa <strong>${SH[piece.k].n.toLowerCase()}</strong> đến khung nhấp nháy màu cam (${Math.round(t[1]) < 170 ? 'bên trái' : Math.round(t[1]) > 220 ? 'bên phải' : 'ở giữa'}) và xoay cho khớp.${leftMsg}</span>`);
+          drawBoard(activeHint);
+        };
+      }
+
+      board.addEventListener('pointerdown', down);
+      board.addEventListener('pointermove', move);
+      board.addEventListener('pointerup', up);
+      board.addEventListener('pointercancel', () => { drag = null; rotatingPiece = null; });
+      board.addEventListener('keydown', e => {
+        const piece = pieces.find(x => x.id === selected && !x.locked);
+        if (!piece) return;
+        if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Enter'].includes(e.key)) {
+          e.preventDefault();
+          if (e.key === 'Enter') snap(piece);
+          else {
+            piece.x += e.key === 'ArrowRight' ? 5 : e.key === 'ArrowLeft' ? -5 : 0;
+            piece.y += e.key === 'ArrowDown' ? 5 : e.key === 'ArrowUp' ? -5 : 0;
+          }
+          drawBoard(activeHint);
+        }
+      });
+    }
+
+    function drawBoard(hint = activeHint) {
+      const p = puzzles[puzzle];
+      const target = free ? [] : p.targets;
+      const lockedCount = pieces.filter(x => x.locked).length;
+
+      let targetsHTML = '';
+      if (!free) {
+        if (p.showDivisions) {
+          // Cấp độ Dễ: hiển thị rõ từng khu vực chia sẵn
+          targetsHTML = target.map((t, i) => `
+            <g transform="translate(${t[1]} ${t[2]}) rotate(${t[3]})">
+              <polygon class="target ${pieces.some(pc => pc.locked && pc.slot === i) ? 'done' : ''} ${hint === t ? 'hint-pulse' : ''}" points="${pts(SH[t[0]].p)}" ${hint === t ? 'style="stroke:#f59e0b;fill:#fef3c7"' : ''}/>
+            </g>
+          `).join('');
+        } else {
+          // Cấp độ Vừa & Khó: khu vực bóng hình tổng thể không chia ranh giới bên trong
+          targetsHTML = `
+            <g pointer-events="none">
+              ${target.map(t => `
+                <g transform="translate(${t[1]} ${t[2]}) rotate(${t[3]})">
+                  <polygon points="${pts(SH[t[0]].p)}" fill="#93c5fd" stroke="#3b82f6" stroke-width="5" stroke-linejoin="round"/>
+                </g>
+              `).join('')}
+              ${target.map(t => `
+                <g transform="translate(${t[1]} ${t[2]}) rotate(${t[3]})">
+                  <polygon points="${pts(SH[t[0]].p)}" fill="#dbeafe" stroke="none"/>
+                </g>
+              `).join('')}
+            </g>
+            ${hint ? `
+              <g transform="translate(${hint[1]} ${hint[2]}) rotate(${hint[3]})" pointer-events="none">
+                <polygon class="hint-pulse" points="${pts(SH[hint[0]].p)}" fill="#fef3c7" fill-opacity="0.72" stroke="#f59e0b" stroke-width="3" stroke-dasharray="6 4" stroke-linejoin="round"/>
+              </g>
+            ` : ''}
+          `;
+        }
+      }
+
+      board.innerHTML = `
+        <defs>
+          <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+            <path d="M20 0H0V20" fill="none" stroke="#e2eef7" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="620" height="330" fill="#f8fbff"/>
+        <rect width="620" height="330" fill="url(#grid)"/>
+        ${free ? '' : `
+          <rect x="8" y="8" width="370" height="314" rx="14" fill="#eff6ff" fill-opacity="0.7" stroke="#bfdbfe" stroke-width="1.5"/>
+          <text x="24" y="29" fill="#475569" font-size="11.5" font-weight="800">KHU VỰC LẮP GHÉP · ${p.diff.toUpperCase()} (${lockedCount}/${pieces.length})</text>
+          <text x="401" y="29" fill="#475569" font-size="11.5" font-weight="800">KHO HÌNH</text>
+        `}
+        ${targetsHTML}
+        ${pieces.map(pc => `
+          <g class="piece ${pc.id === selected ? 'selected' : ''} ${drag && drag.id === pc.id ? 'dragging' : ''}" data-id="${pc.id}" tabindex="0" role="button" aria-label="${SH[pc.k].n}" transform="translate(${pc.x} ${pc.y}) rotate(${pc.a})">
+            <polygon points="${pts(SH[pc.k].p)}" fill="${SH[pc.k].c}" stroke="${pc.locked ? '#059669' : '#ffffff'}" stroke-width="2" stroke-linejoin="round"/>
+            ${pc.locked ? '<circle r="9.5" fill="#ffffff"/><text y="4" text-anchor="middle" font-size="11" font-weight="800" fill="#059669">✓</text>' : ''}
+            ${pc.id === selected && !pc.locked && !pc.animating ? `
+              <g data-rotate-id="${pc.id}" transform="translate(0 -56)" style="cursor:grab">
+                <line x1="0" y1="22" x2="0" y2="10" stroke="#2563eb" stroke-width="2" pointer-events="none"/>
+                <circle r="11" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+                <text y="4" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff" pointer-events="none">↻</text>
+              </g>
+            ` : ''}
+          </g>
+        `).join('')}
+        ${rotatingPiece ? (() => {
+          const rp = pieces.find(x => x.id === rotatingPiece.id);
+          if (!rp) return '';
+          return `
+            <g pointer-events="none" transform="translate(${rp.x} ${rp.y - 68})">
+              <rect x="-22" y="-12" width="44" height="18" rx="9" fill="#0f2942" fill-opacity="0.88"/>
+              <text y="0.5" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ffffff">${Math.round(((rp.a % 360) + 360) % 360)}°</text>
+            </g>
+          `;
+        })() : ''}
+      `;
+      board.querySelectorAll('.piece').forEach(g => {
+        g.onfocus = () => { selected = +g.dataset.id; syncAngleUI(); };
+      });
+      syncAngleUI();
+    }
+
+    function syncAngleUI() {
+      const slider = $('#angleSlider');
+      const readout = $('#angleReadout');
+      if (!slider || !readout) return;
+      const p = pieces.find(x => x.id === selected && !x.locked);
+      if (p) {
+        const deg = Math.round(((p.a % 360) + 360) % 360);
+        slider.disabled = false;
+        slider.value = Math.round(deg / 15) * 15 % 360;
+        readout.textContent = `${deg}°`;
+      } else {
+        slider.disabled = true;
+        slider.value = 0;
+        readout.textContent = '0°';
+      }
+    }
+
+    function shortestAngleDiff(from, to, sym = 360) {
+      let d = (((to - from) % sym) + sym) % sym;
+      if (d > sym / 2) d -= sym;
+      return d;
+    }
+
+    function coords(e) {
+      const pt = board.createSVGPoint();
+      pt.x = e.clientX;
+      pt.y = e.clientY;
+      return pt.matrixTransform(board.getScreenCTM().inverse());
+    }
+
+    function down(e) {
+      const rotHandle = e.target.closest('[data-rotate-id]');
+      const v = coords(e);
+      if (rotHandle) {
+        const p = pieces.find(x => x.id === +rotHandle.dataset.rotateId);
+        if (!p || p.locked || p.animating) return;
+        selected = p.id;
+        rotatingPiece = { id: p.id };
+        board.setPointerCapture(e.pointerId);
+        drawBoard();
+        return;
+      }
+
+      const g = e.target.closest('[data-id]');
+      if (g) {
+        const idx = pieces.findIndex(x => x.id === +g.dataset.id);
+        const p = pieces[idx];
+        if (!p || p.locked || p.animating) return;
+        // Đưa mảnh đang kéo lên lớp trên cùng
+        pieces.splice(idx, 1);
+        pieces.push(p);
+        selected = p.id;
+        drag = { id: p.id, dx: v.x - p.x, dy: v.y - p.y };
+        board.setPointerCapture(e.pointerId);
+        drawBoard();
+      } else if (selected !== null) {
+        const p = pieces.find(x => x.id === selected && !x.locked && !x.animating);
+        if (p) {
+          p.x = v.x;
+          p.y = v.y;
+          snap(p);
+          drawBoard();
+        }
+      }
+    }
+
+    function move(e) {
+      if (rotatingPiece) {
+        const p = pieces.find(x => x.id === rotatingPiece.id);
+        const v = coords(e);
+        if (!p) return;
+        let deg = Math.atan2(v.y - p.y, v.x - p.x) * 180 / Math.PI + 90;
+        deg = ((deg % 360) + 360) % 360;
+        // Tự động hút nhẹ theo bội số 15° để học sinh dễ canh góc chuẩn (30°, 60°, 90°, 120°...)
+        p.a = (Math.round(deg / 15) * 15) % 360;
+        drawBoard();
+        return;
+      }
+      if (!drag) return;
+      const p = pieces.find(x => x.id === drag.id);
+      const v = coords(e);
+      if (!p) return;
+      p.x = Math.max(45, Math.min(575, v.x - drag.dx));
+      p.y = Math.max(45, Math.min(285, v.y - drag.dy));
+      drawBoard();
+    }
+
+    function up() {
+      if (rotatingPiece) {
+        const p = pieces.find(x => x.id === rotatingPiece.id);
+        rotatingPiece = null;
+        if (p) {
+          snap(p);
+          drawBoard();
+        }
+        return;
+      }
+      if (!drag) return;
+      const p = pieces.find(x => x.id === drag.id);
+      drag = null;
+      if (p) {
+        snap(p);
+        drawBoard();
+      }
+    }
+
+    function rotate(n, checkSnap = true) {
+      const p = pieces.find(x => x.id === selected && !x.locked && !x.animating);
+      if (!p) {
+        setFeedback('<span>ℹ️</span><span>Hãy chọn một hình chưa được cố định để xoay.</span>');
+        return;
+      }
+      SFX.click();
+      p.a = (p.a + n + 360) % 360;
+      if (checkSnap) snap(p);
+      drawBoard();
+    }
+
+    function checkPuzzleComplete(curPuzzle) {
+      if (pieces.every(x => x.locked) && !solved) {
+        solved = true;
+        activeHint = null;
+        SFX.fanfare();
+        launchConfetti();
+        award('p' + puzzle, curPuzzle.points || 20);
+        renderNav();
+        setFeedback(`<span>🏆</span><span><strong>Tuyệt vời!</strong> Bạn đã hoàn thành mức <strong>${curPuzzle.diff}</strong> – "${curPuzzle.n}"!</span>`, true);
+      }
+    }
+
+    function snap(p) {
+      if (free) { freeStatus(); return; }
+      const symmetry = { tri: 120, sq: 90, hex: 60, rect: 180, rho: 180, para: 180, trap: 360 }[p.k];
+      const curPuzzle = puzzles[puzzle];
+      const ts = curPuzzle.targets;
+      const near = ts.findIndex((t, i) =>
+        t[0] === p.k &&
+        !pieces.some(o => (o.locked || o.animating) && o.slot === i) &&
+        Math.hypot(p.x - t[1], p.y - t[2]) < 28 &&
+        Math.abs(shortestAngleDiff(p.a, t[3], symmetry)) < 10
+      );
+      if (near >= 0) {
+        const t = ts[near];
+        const startX = p.x, startY = p.y, startA = p.a;
+        const diffA = shortestAngleDiff(startA, t[3], symmetry);
+        const targetA = startA + diffA;
+        if (activeHint === t) activeHint = null;
+        selected = null;
+        p.slot = near;
+
+        if (Math.abs(diffA) > 1 || Math.hypot(t[1] - startX, t[2] - startY) > 2) {
+          p.animating = true;
+          const startTime = performance.now();
+          const duration = 160;
+          const step = now => {
+            if (!pieces.includes(p)) return;
+            const k = Math.min(1, (now - startTime) / duration);
+            const ease = 1 - Math.pow(1 - k, 3);
+            p.x = startX + (t[1] - startX) * ease;
+            p.y = startY + (t[2] - startY) * ease;
+            p.a = startA + (targetA - startA) * ease;
+            if (k < 1) {
+              drawBoard();
+              requestAnimationFrame(step);
+            } else {
+              Object.assign(p, { x: t[1], y: t[2], a: t[3], locked: true, animating: false });
+              SFX.snap();
+              setFeedback('<span>✅</span><span>Khớp rồi! Tiếp tục ghép các hình còn lại nhé.</span>', true);
+              drawBoard();
+              checkPuzzleComplete(curPuzzle);
+            }
+          };
+          requestAnimationFrame(step);
+        } else {
+          Object.assign(p, { x: t[1], y: t[2], a: t[3], locked: true, animating: false });
+          SFX.snap();
+          setFeedback('<span>✅</span><span>Khớp rồi! Tiếp tục ghép các hình còn lại nhé.</span>', true);
+          checkPuzzleComplete(curPuzzle);
+        }
+      } else if (p.x < 380) {
+        setFeedback('<span>🔄</span><span>Chưa khớp lắm. Hãy điều chỉnh vị trí hoặc xoay hình cho đúng hướng.</span>', false);
+      }
+    }
+
+    function freeStatus() {
+      const count = new Set(pieces.map(p => p.k)).size;
+      setFeedback(
+        `<span>🎨</span><span>Bản vẽ hiện có <strong>${pieces.length} hình</strong>, thuộc <strong>${count} loại</strong>. ${count >= 3 ? 'Đã đạt yêu cầu ít nhất 3 loại hình; bạn có thể lưu bản vẽ SVG!' : 'Hãy sử dụng ít nhất 3 loại hình khác nhau.'}</span>`,
+        count >= 3 ? true : undefined
+      );
+    }
+
+    function exportSVG() {
+      if (!pieces.length) {
+        setFeedback('<span>⚠️</span><span>Chưa có hình nào trên bản vẽ để lưu.</span>', false);
+        return;
+      }
+      const copy = board.cloneNode(true);
+      copy.setAttribute('xmlns', NS);
+      copy.querySelectorAll('.piece').forEach(g => g.removeAttribute('class'));
+      const blob = new Blob([new XMLSerializer().serializeToString(copy)], { type: 'image/svg+xml' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'TMath-ShapeLab-ban-ve.svg';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      showToast('Đã tải xuống bản vẽ SVG!', 'success');
+      if (new Set(pieces.map(p => p.k)).size >= 3) {
+        award('free', 20);
+        renderNav();
+      }
+    }
+
+    /* =========================================================================
+       6. CẤP ĐỘ 5: NHÀ TOÁN HỌC THỰC HÀNH
+       ========================================================================= */
+    const problems = [
+      { k: 'sq', q: 'Một viên gạch hình vuông có cạnh 40 cm. Tính diện tích viên gạch (cm²).', a: 1600, f: 'S = a · a = 40 · 40 = 1 600 cm².', hint: 'Diện tích hình vuông bằng cạnh nhân cạnh.', unit: 'cm²', labels: ['40 cm'] },
+      { k: 'rect', q: 'Vườn rau hình chữ nhật dài 12 m, rộng 7 m. Cần bao nhiêu mét hàng rào để bao quanh toàn bộ vườn?', a: 38, f: 'P = 2 · (12 + 7) = 38 m.', hint: 'Cộng chiều dài và chiều rộng rồi nhân 2.', unit: 'm', labels: ['12 m', '7 m'] },
+      { k: 'rho', q: 'Một tấm biển hình thoi có hai đường chéo dài 60 cm và 40 cm. Tính diện tích tấm biển (cm²).', a: 1200, f: 'S = 60 · 40 : 2 = 1 200 cm².', hint: 'Lấy tích hai đường chéo chia 2.', unit: 'cm²', labels: ['d₁ = 60 cm', 'd₂ = 40 cm'] },
+      { k: 'para', q: 'Bồn hoa hình bình hành có cạnh đáy 8 m, chiều cao tương ứng 3 m. Tính diện tích bồn hoa (m²).', a: 24, f: 'S = 8 · 3 = 24 m².', hint: 'Diện tích bằng cạnh đáy nhân chiều cao tương ứng.', unit: 'm²', labels: ['Đáy 8 m', 'Cao 3 m'] },
+      { k: 'trap', q: 'Bồn cây hình thang cân có hai đáy dài 6 m và 10 m, chiều cao 4 m. Tính diện tích bồn cây (m²).', a: 32, f: 'S = (6 + 10) · 4 : 2 = 32 m².', hint: 'Tổng hai đáy nhân chiều cao rồi chia 2.', unit: 'm²', labels: ['Đáy nhỏ 6 m', 'Đáy lớn 10 m', 'Cao 4 m'] },
+      { k: 'rho', q: 'Khung trang trí hình thoi có mỗi cạnh 25 cm. Cần bao nhiêu cm dây để viền khung?', a: 100, f: 'P = 4 · 25 = 100 cm.', hint: 'Hình thoi có bốn cạnh bằng nhau.', unit: 'cm', labels: ['Cạnh 25 cm'] },
+      { k: 'rect', q: 'Một nền lớp học hình chữ nhật dài 8 m, rộng 6 m. Mỗi viên gạch hình vuông có cạnh 0,5 m. Cần bao nhiêu viên để lát kín nền, không tính hao hụt?', a: 192, f: 'S nền = 48 m²; S gạch = 0,25 m²; số viên = 48 : 0,25 = 192.', hint: 'Tính diện tích nền và diện tích một viên gạch, sau đó lấy thương.', unit: 'viên', labels: ['8 m', '6 m'] }
+    ];
+
+    function math() {
+      const q = problems[qi];
+      const pct = Math.round((qi / problems.length) * 100);
+      $('#view').innerHTML = `
+        <section class="bg-white rounded-3xl border border-slate-200/80 p-5 sm:p-7 shadow-soft animate-in">
+          ${head(5, 'Nhà toán học thực hành', 'Vận dụng công thức tính chu vi, diện tích các tứ giác để giải quyết tình huống thực tiễn.')}
+          <div class="flex items-center justify-between gap-3 mb-2">
+            <span class="inline-flex items-center text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Bài ${qi + 1} / ${problems.length}</span>
+            <span class="text-xs font-semibold text-slate-400">${pct}%</span>
+          </div>
+          <div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden mb-5">
+            <div class="h-full bg-gradient-to-r from-blue-500 to-teal-400 rounded-full transition-all duration-300" style="width:${pct}%"></div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+            <div class="md:col-span-5">
+              <div class="blueprint-bg rounded-2xl border-2 border-slate-200/80 p-4 h-56 flex items-center justify-center shadow-inner">
+                ${svgShape(q.k, q.k === 'rho')}
+              </div>
+              <p class="text-xs font-semibold text-slate-500 text-center mt-2">${q.labels.join(' · ')} (hình minh họa không theo tỉ lệ)</p>
+            </div>
+            <div class="md:col-span-7">
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-800 leading-snug mb-4">${q.q}</h3>
+              <label for="num" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Nhập kết quả của em</label>
+              <div class="flex items-stretch max-w-xs rounded-2xl border-2 border-slate-200 focus-within:border-blue-500 overflow-hidden bg-white">
+                <input id="num" type="number" step="any" inputmode="decimal" placeholder="Nhập số..." class="w-full px-4 py-3 text-base font-bold text-slate-900 outline-none">
+                <span class="px-4 flex items-center bg-slate-100 text-slate-600 font-bold text-sm border-l border-slate-200">${q.unit}</span>
+              </div>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <button id="check" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-sm transition">✓ Kiểm tra</button>
+                <button id="hint" class="px-4 py-2.5 rounded-xl bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 font-bold text-sm transition">💡 Gợi ý</button>
+                <button id="next" disabled class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm disabled:opacity-40 disabled:cursor-not-allowed transition ml-auto">
+                  ${qi === problems.length - 1 ? 'Sang dự án STEM →' : 'Bài tiếp theo →'}
+                </button>
+              </div>
+              <div id="feedback" class="mt-4 p-3.5 rounded-2xl text-sm font-medium border bg-sky-50 border-sky-200 text-sky-900" aria-live="polite">
+                Hãy tính nháp cẩn thận trước khi bấm Kiểm tra.
+              </div>
+            </div>
+          </div>
+
+          <details class="mt-6 rounded-2xl border border-slate-200 bg-slate-50/70 p-4">
+            <summary class="font-extrabold text-sm text-slate-800 cursor-pointer select-none">📚 Mở kho công thức tính Chu vi & Diện tích</summary>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 mt-3 text-xs sm:text-sm">
+              <div class="p-3 rounded-xl bg-white border border-slate-200"><strong>Hình vuông:</strong><br>P = 4a · S = a²</div>
+              <div class="p-3 rounded-xl bg-white border border-slate-200"><strong>Hình chữ nhật:</strong><br>P = 2(a + b) · S = a·b</div>
+              <div class="p-3 rounded-xl bg-white border border-slate-200"><strong>Hình thoi:</strong><br>P = 4a · S = (d₁·d₂) : 2</div>
+              <div class="p-3 rounded-xl bg-white border border-slate-200"><strong>Hình bình hành:</strong><br>P = 2(a + b) · S = a·h</div>
+              <div class="p-3 rounded-xl bg-white border border-slate-200 sm:col-span-2"><strong>Hình thang cân:</strong><br>P = a + b + 2c · S = (a + b)·h : 2</div>
+            </div>
+          </details>
+        </section>
+      `;
+
+      $('#check').onclick = () => {
+        const n = $('#num');
+        if (n.value.trim() === '') {
+          SFX.bad();
+          setFeedback('<span>⚠️</span><span>Hãy nhập một con số trước khi kiểm tra nhé.</span>', false);
+          return;
+        }
+        if (Math.abs(Number(n.value) - q.a) < 0.00001) {
+          SFX.good();
+          award('m' + qi, 10);
+          renderNav();
+          setFeedback(`<span>🎉</span><span><strong>Chính xác!</strong> ${q.f}</span>`, true);
+          $('#next').disabled = false;
+        } else {
+          SFX.bad();
+          setFeedback('<span>🤔</span><span>Chưa đúng rồi. Hãy kiểm tra lại công thức và đơn vị đo nhé!</span>', false);
+        }
+      };
+
+      $('#hint').onclick = () => {
+        SFX.click();
+        setFeedback(`<span>💡</span><span><strong>Gợi ý:</strong> ${q.hint}</span>`);
+      };
+      $('#num').onkeydown = e => { if (e.key === 'Enter') $('#check').click(); };
+      $('#next').onclick = () => {
+        SFX.click();
+        if (qi < problems.length - 1) { qi++; math(); }
+        else setLevel(5);
+      };
+    }
+
+    /* =========================================================================
+       7. CẤP ĐỘ 6: KIẾN TRÚC SƯ TƯƠNG LAI – DỰ ÁN STEM (PHỐI CẢNH & KỸ THUẬT)
+       ========================================================================= */
+    function architect() {
+      $('#view').innerHTML = `
+        <section class="bg-white rounded-3xl border border-slate-200/80 p-5 sm:p-7 shadow-soft animate-in">
+          ${head(6, 'Kiến trúc sư tương lai', 'Dự án STEM: Thiết kế khu vườn xanh 12 m × 10 m cho trường học đáp ứng đủ 3 tiêu chí về diện tích và ngân sách.')}
+
+          <!-- 3 thẻ tiêu chí STEM -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
+            <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200">
+              <div class="text-xs font-extrabold uppercase text-emerald-700">Tiêu chí 1 · Mảng xanh</div>
+              <div class="text-sm font-bold text-emerald-950 mt-1">Tổng diện tích trồng cây ≥ 32 m²</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-sky-50 border border-sky-200">
+              <div class="text-xs font-extrabold uppercase text-sky-700">Tiêu chí 2 · Không gian mở</div>
+              <div class="text-sm font-bold text-sky-950 mt-1">Khu sinh hoạt chung ≥ 65 m²</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200">
+              <div class="text-xs font-extrabold uppercase text-amber-700">Tiêu chí 3 · Ngân sách</div>
+              <div class="text-sm font-bold text-amber-950 mt-1">Chi phí ≤ 2 800 000 đ (70 000 đ/m²)</div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- Sơ đồ khu vườn trực quan -->
+            <div class="lg:col-span-7">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Mặt bằng khu vườn (12 m × 10 m = 120 m²)</span>
+                <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200">
+                  <button id="viewVisual" class="px-3 py-1 rounded-lg text-xs font-bold transition ${gardenView === 'visual' ? 'bg-white text-emerald-700 shadow-xs' : 'text-slate-600'}">🌿 Phối cảnh</button>
+                  <button id="viewBlue" class="px-3 py-1 rounded-lg text-xs font-bold transition ${gardenView === 'blueprint' ? 'bg-white text-blue-700 shadow-xs' : 'text-slate-600'}">📐 Kỹ thuật</button>
+                </div>
+              </div>
+              <div class="rounded-2xl overflow-hidden border-2 border-slate-200 bg-slate-50 shadow-inner">
+                <svg id="garden" class="w-full h-auto block" viewBox="-35 -30 430 375" role="img" aria-label="Sơ đồ khu vườn theo tỉ lệ"></svg>
+              </div>
+              <div class="flex flex-wrap gap-3 mt-2.5 text-xs font-semibold text-slate-600">
+                <span class="inline-flex items-center gap-1.5"><i class="w-3 h-3 rounded-sm inline-block bg-pink-400"></i>Bồn hoa vuông</span>
+                <span class="inline-flex items-center gap-1.5"><i class="w-3 h-3 rounded-sm inline-block bg-emerald-500"></i>Bồn rau chữ nhật</span>
+                <span class="inline-flex items-center gap-1.5"><i class="w-3 h-3 rounded-sm inline-block bg-amber-400"></i>Bồn hoa hình thang cân</span>
+              </div>
+            </div>
+
+            <!-- Thanh trượt điều chỉnh kích thước + 3 thẻ minh họa tách riêng -->
+            <div class="lg:col-span-5 space-y-4">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-3">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Điều chỉnh kích thước các bồn cây</div>
+                ${[
+                  ['a', 'Cạnh bồn vuông (a)', 2, 4, 3],
+                  ['b', 'Chiều dài bồn rau (b)', 3, 5, 4],
+                  ['c', 'Chiều rộng bồn rau (c)', 2, 4, 3],
+                  ['d', 'Đáy lớn bồn thang (d)', 4, 6, 5],
+                  ['e', 'Đáy nhỏ bồn thang (e)', 2, 4, 3],
+                  ['f', 'Chiều cao bồn thang (h)', 2, 3, 2]
+                ].map(([id, n, min, max, v]) => `
+                  <div>
+                    <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                      <label for="${id}">${n}</label>
+                      <span class="text-blue-700"><span id="v${id}">${v}</span> m</span>
+                    </div>
+                    <input id="${id}" type="range" min="${min}" max="${max}" value="${v}" step="1" class="w-full">
+                  </div>
+                `).join('')}
+              </div>
+
+              <!-- 3 Thẻ minh họa tách riêng từng bồn cây -->
+              <div id="bedCards" class="grid grid-cols-3 gap-2"></div>
+            </div>
+          </div>
+
+          <!-- Khu vực tính toán và kiểm tra phương án -->
+          <div class="mt-6 pt-6 border-t border-slate-200">
+            <h3 class="text-lg font-extrabold text-slate-900">Nhiệm vụ của kiến trúc sư</h3>
+            <p class="text-sm text-slate-600 mt-1 mb-4">Tự tính tổng diện tích 3 bồn cây và tổng chi phí trồng cây theo kích thước đang chọn, sau đó nhập vào hai ô dưới đây để kiểm tra.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-xl">
+              <div>
+                <label for="area" class="block text-xs font-bold uppercase text-slate-500 mb-1">Tổng diện tích trồng cây (m²)</label>
+                <input id="area" type="number" step="any" placeholder="VD: 36" class="w-full px-4 py-2.5 rounded-xl border-2 border-slate-200 focus:border-blue-500 outline-none font-bold">
+              </div>
+              <div>
+                <label for="cost" class="block text-xs font-bold uppercase text-slate-500 mb-1">Tổng chi phí (đồng)</label>
+                <input id="cost" type="number" step="any" placeholder="VD: 2520000" class="w-full px-4 py-2.5 rounded-xl border-2 border-slate-200 focus:border-blue-500 outline-none font-bold">
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2 mt-4">
+              <button id="check" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-sm transition">✓ Kiểm tra phương án</button>
+              <button id="hint" class="px-4 py-2.5 rounded-xl bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 font-bold text-sm transition">💡 Gợi ý công thức</button>
+            </div>
+
+            <div id="feedback" class="mt-4 p-3.5 rounded-2xl text-sm font-medium border bg-sky-50 border-sky-200 text-sky-900" aria-live="polite">
+              Thử thay đổi các thanh trượt kích thước và tìm phương án đạt cả 3 tiêu chí.
+            </div>
+
+            <div class="mt-5">
+              <label for="reason" class="block text-sm font-bold text-slate-800 mb-1.5">Giải thích phương án thiết kế của em</label>
+              <textarea id="reason" rows="3" placeholder="Em chọn kích thước này vì..." class="w-full p-3.5 rounded-2xl border-2 border-slate-200 focus:border-blue-500 outline-none text-sm"></textarea>
+              <div class="mt-3">
+                <button id="saveDesign" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition">⬇ Lưu hồ sơ phương án (.txt)</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+
+      const vals = () => ['a', 'b', 'c', 'd', 'e', 'f'].map(id => +$('#' + id).value);
+      const calc = () => {
+        const [a, b, c, d, e, f] = vals();
+        const area = a * a + b * c + ((d + e) * f) / 2;
+        return { a, b, c, d, e, f, area, cost: area * 70000, rest: 120 - area };
+      };
+
+      function redraw() {
+        const { a, b, c, d, e, f } = calc();
+        vals().forEach((v, i) => { $('#v' + 'abcdef'[i]).textContent = v; });
+
+        const s = 30;
+        const xSq = 30, ySq = 30;
+        const xRect = (12 - b - 1) * s, yRect = 30;
+        const trapTopY = (9 - f) * s;
+        const trapPts = `${180 - (e * s) / 2},${trapTopY} ${180 + (e * s) / 2},${trapTopY} ${180 + (d * s) / 2},270 ${180 - (d * s) / 2},270`;
+
+        if (gardenView === 'visual') {
+          // Sinh hoa cho bồn vuông và luống rau cho bồn chữ nhật
+          let flowersSq = '';
+          for (let i = 0; i < a; i++) {
+            for (let j = 0; j < a; j++) {
+              const fx = xSq + (i + 0.5) * s, fy = ySq + (j + 0.5) * s;
+              flowersSq += `<circle cx="${fx}" cy="${fy}" r="5.5" fill="#fbcfe8"/><circle cx="${fx}" cy="${fy}" r="2.5" fill="#f59e0b"/>`;
+            }
+          }
+          let rowsVeg = '';
+          for (let r = 0; r < c; r++) {
+            const ry = yRect + (r + 0.5) * s;
+            rowsVeg += `<line x1="${xRect + 8}" y1="${ry}" x2="${xRect + b * s - 8}" y2="${ry}" stroke="#065f46" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 7" opacity="0.65"/>`;
+          }
+          let flowersTrap = '';
+          const nTrap = Math.max(3, Math.round((d + e) / 2));
+          for (let k = 0; k < nTrap; k++) {
+            const fx = 180 - ((e * s) / 2) + ((k + 0.5) * (e * s)) / nTrap;
+            const fy = trapTopY + (f * s) * 0.55;
+            flowersTrap += `<circle cx="${fx}" cy="${fy}" r="5" fill="#fef08a"/><circle cx="${fx}" cy="${fy}" r="2.2" fill="#ea580c"/>`;
+          }
+
+          $('#garden').innerHTML = `
+            <!-- Nền cỏ xanh & lưới nhẹ -->
+            <rect x="0" y="0" width="360" height="300" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="3"/>
+            <!-- Hàng rào gỗ quanh vườn -->
+            <rect x="0" y="0" width="360" height="300" rx="8" fill="none" stroke="#92400e" stroke-width="4" stroke-dasharray="14 6"/>
+            <!-- Cổng vào phía trên -->
+            <rect x="150" y="-4" width="60" height="9" rx="3" fill="#fef3c7" stroke="#92400e" stroke-width="1.6"/>
+            <text x="180" y="-12" text-anchor="middle" font-size="11" font-weight="800" fill="#166534">12 m · CỔNG VÀO</text>
+            <text x="-14" y="150" transform="rotate(-90 -14 150)" text-anchor="middle" font-size="11" font-weight="800" fill="#166534">10 m</text>
+            <!-- Lối đi lát đá -->
+            ${[18, 42, 66, 90, 114, 138, 162].map(py => `<rect x="168" y="${py}" width="24" height="14" rx="5" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>`).join('')}
+            <!-- Ghế đá công viên & cây xanh trang trí -->
+            <rect x="118" y="156" width="32" height="10" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+            <rect x="210" y="156" width="32" height="10" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+            <circle cx="24" cy="276" r="14" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+            <circle cx="336" cy="276" r="14" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+            <!-- Bồn hoa vuông -->
+            <rect x="${xSq}" y="${ySq}" width="${a * s}" height="${a * s}" rx="5" fill="#f472b6" stroke="#9d174d" stroke-width="2"/>
+            ${flowersSq}
+            <!-- Bồn rau chữ nhật -->
+            <rect x="${xRect}" y="${yRect}" width="${b * s}" height="${c * s}" rx="5" fill="#34d399" stroke="#065f46" stroke-width="2"/>
+            ${rowsVeg}
+            <!-- Bồn hoa hình thang cân -->
+            <polygon points="${trapPts}" fill="#fbbf24" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+            ${flowersTrap}
+            <!-- Nhãn kích thước -->
+            <g font-size="11" font-weight="800" fill="#0f172a" text-anchor="middle">
+              <rect x="${xSq + (a * s) / 2 - 24}" y="${ySq + a * s + 4}" width="48" height="16" rx="6" fill="#ffffff" fill-opacity="0.9"/>
+              <text x="${xSq + (a * s) / 2}" y="${ySq + a * s + 15}">${a} × ${a} m</text>
+              <rect x="${xRect + (b * s) / 2 - 24}" y="${yRect + c * s + 4}" width="48" height="16" rx="6" fill="#ffffff" fill-opacity="0.9"/>
+              <text x="${xRect + (b * s) / 2}" y="${yRect + c * s + 15}">${b} × ${c} m</text>
+              <rect x="130" y="274" width="100" height="16" rx="6" fill="#ffffff" fill-opacity="0.9"/>
+              <text x="180" y="285">${d}m · ${e}m · h=${f}m</text>
+            </g>
+            <!-- La bàn hướng Bắc -->
+            <g transform="translate(340 20)">
+              <circle r="11" fill="#ffffff" fill-opacity="0.85" stroke="#64748b" stroke-width="1"/>
+              <text y="3.5" text-anchor="middle" font-size="9" font-weight="800" fill="#dc2626">N</text>
+            </g>
+          `;
+        } else {
+          // Chế độ Bản vẽ kỹ thuật
+          $('#garden').innerHTML = `
+            <defs>
+              <pattern id="gGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+                <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+              </pattern>
+            </defs>
+            <rect x="0" y="0" width="360" height="300" fill="#f8fbff"/>
+            <rect x="0" y="0" width="360" height="300" fill="url(#gGrid)" stroke="#1e3a8a" stroke-width="2.2"/>
+            <text x="180" y="-10" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e3a8a">12 m (1 ô = 1 m)</text>
+            <text x="-12" y="150" transform="rotate(-90 -12 150)" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e3a8a">10 m</text>
+            <rect x="${xSq}" y="${ySq}" width="${a * s}" height="${a * s}" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+            <rect x="${xSq}" y="${ySq}" width="9" height="9" fill="none" stroke="#db2777" stroke-width="1.2"/>
+            <rect x="${xRect}" y="${yRect}" width="${b * s}" height="${c * s}" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+            <rect x="${xRect}" y="${yRect}" width="9" height="9" fill="none" stroke="#059669" stroke-width="1.2"/>
+            <polygon points="${trapPts}" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+            <line x1="180" y1="${trapTopY}" x2="180" y2="270" stroke="#92400e" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <rect x="180" y="261" width="9" height="9" fill="none" stroke="#92400e" stroke-width="1.2"/>
+            <g font-size="11.5" font-weight="800" fill="#0f172a" text-anchor="middle">
+              <text x="${xSq + (a * s) / 2}" y="${ySq + (a * s) / 2 + 4}">a = ${a} m</text>
+              <text x="${xRect + (b * s) / 2}" y="${yRect + (c * s) / 2 + 4}">${b} × ${c} m</text>
+              <text x="180" y="${trapTopY - 5}" font-size="10.5" fill="#92400e">e = ${e} m</text>
+              <text x="180" y="286" font-size="10.5" fill="#92400e">d = ${d} m</text>
+              <text x="200" y="${trapTopY + (f * s) / 2 + 4}" font-size="10.5" fill="#92400e">h = ${f} m</text>
+            </g>
+          `;
+        }
+
+        // Cập nhật 3 thẻ minh họa tách riêng từng bồn
+        $('#bedCards').innerHTML = `
+          <div class="p-2.5 rounded-2xl bg-pink-50/70 border border-pink-200 text-center">
+            <div class="w-10 h-10 mx-auto">${svgShape('sq')}</div>
+            <div class="text-[11px] font-extrabold text-pink-800 mt-1">Bồn vuông</div>
+            <div class="text-[11px] font-semibold text-slate-600">${a} × ${a} m</div>
+          </div>
+          <div class="p-2.5 rounded-2xl bg-emerald-50/70 border border-emerald-200 text-center">
+            <div class="w-10 h-10 mx-auto">${svgShape('rect')}</div>
+            <div class="text-[11px] font-extrabold text-emerald-800 mt-1">Bồn rau</div>
+            <div class="text-[11px] font-semibold text-slate-600">${b} × ${c} m</div>
+          </div>
+          <div class="p-2.5 rounded-2xl bg-amber-50/70 border border-amber-200 text-center">
+            <div class="w-10 h-10 mx-auto">${svgShape('trap')}</div>
+            <div class="text-[11px] font-extrabold text-amber-800 mt-1">Bồn thang</div>
+            <div class="text-[11px] font-semibold text-slate-600">${d}; ${e}; h=${f}</div>
+          </div>
+        `;
+      }
+
+      redraw();
+      ['a', 'b', 'c', 'd', 'e', 'f'].forEach(id => {
+        $('#' + id).oninput = () => {
+          redraw();
+          setFeedback('<span>📐</span><span>Kích thước đã thay đổi. Hãy tính lại tổng diện tích và chi phí rồi bấm Kiểm tra!</span>');
+        };
+      });
+
+      $('#viewVisual').onclick = () => { SFX.click(); gardenView = 'visual'; architect(); };
+      $('#viewBlue').onclick = () => { SFX.click(); gardenView = 'blueprint'; architect(); };
+
+      $('#hint').onclick = () => {
+        SFX.click();
+        setFeedback('<span>💡</span><span><strong>Công thức:</strong> Tổng diện tích = a² + b·c + (d + e)·h : 2. Tổng chi phí = Tổng diện tích × 70 000 đồng.</span>');
+      };
+
+      $('#check').onclick = () => {
+        const { area, cost, rest } = calc();
+        const areaVal = $('#area').value.trim();
+        const costVal = $('#cost').value.trim();
+        const mathOK = areaVal !== '' && costVal !== '' && Math.abs(+areaVal - area) < 0.00001 && Math.abs(+costVal - cost) < 0.01;
+        if (!mathOK) {
+          SFX.bad();
+          setFeedback('<span>🤔</span><span>Kết quả tính toán chưa chính xác hoặc còn thiếu. Hãy kiểm tra lại diện tích từng bồn và nhân đơn giá 70 000 đ/m² nhé!</span>', false);
+          return;
+        }
+        const ok = area >= 32 && rest >= 65 && cost <= 2800000;
+        if (ok) {
+          SFX.fanfare();
+          launchConfetti();
+          award('garden', 30);
+          renderNav();
+          setFeedback(`<span>🏆</span><span><strong>Xuất sắc!</strong> Trồng cây: <strong>${fmt(area)} m²</strong>; sinh hoạt: <strong>${fmt(rest)} m²</strong>; chi phí: <strong>${fmt(cost)} đ</strong>. Phương án đạt trọn vẹn cả 3 tiêu chí STEM!</span>`, true);
+        } else {
+          SFX.bad();
+          const issues = [];
+          if (area < 32) issues.push('diện tích trồng cây chưa đủ 32 m²');
+          if (rest < 65) issues.push('khu sinh hoạt nhỏ hơn 65 m²');
+          if (cost > 2800000) issues.push('vượt ngân sách 2 800 000 đ');
+          setFeedback(`<span>⚠️</span><span>Tính toán đúng (${fmt(area)} m²; ${fmt(cost)} đ) nhưng chưa đạt tiêu chí vì ${issues.join(', ')}. Hãy điều chỉnh lại kích thước!</span>`, false);
+        }
+      };
+
+      $('#saveDesign').onclick = () => {
+        const v = calc();
+        const content = `TMATH SHAPELAB – HỒ SƠ THIẾT KẾ KHU VƯỜN\n` +
+          `Cạnh bồn hoa vuông: ${v.a} m\n` +
+          `Bồn rau chữ nhật: ${v.b} × ${v.c} m\n` +
+          `Bồn hoa hình thang cân: đáy lớn ${v.d} m, đáy nhỏ ${v.e} m, chiều cao ${v.f} m\n` +
+          `Tổng diện tích trồng cây: ${fmt(v.area)} m²\n` +
+          `Diện tích khu sinh hoạt chung: ${fmt(v.rest)} m²\n` +
+          `Tổng chi phí: ${fmt(v.cost)} đồng\n` +
+          `Đạt cả 3 tiêu chí STEM: ${v.area >= 32 && v.rest >= 65 && v.cost <= 2800000 ? 'Có' : 'Chưa'}\n` +
+          `Giải thích của học sinh: ${$('#reason').value}`;
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([content], { type: 'text/plain;charset=utf-8' }));
+        a.download = 'TMath-ShapeLab-phuong-an.txt';
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+        showToast('Đã lưu hồ sơ thiết kế (.txt)!', 'success');
+      };
+    }
+
+    /* =========================================================================
+       8. KHỞI TẠO SỰ KIỆN TOÀN CỤC (ÂM THANH & HỘP THOẠI ĐẶT LẠI)
+       ========================================================================= */
+    $('#soundToggle').onclick = () => {
+      SFX.toggle();
+      updateScore();
+    };
+
+    const resetModal = $('#resetModal');
+    $('#resetBtn').onclick = () => {
+      SFX.click();
+      resetModal.classList.remove('hidden');
+      resetModal.classList.add('flex');
+    };
+    $('#cancelReset').onclick = () => {
+      SFX.click();
+      resetModal.classList.add('hidden');
+      resetModal.classList.remove('flex');
+    };
+    $('#confirmReset').onclick = () => {
+      saved = { done: {}, points: 0 };
+      try { localStorage.removeItem('tmath-shapelab-v1'); } catch (e) {}
+      level = 0;
+      qi = 0;
+      resetModal.classList.add('hidden');
+      resetModal.classList.remove('flex');
+      showToast('Đã đặt lại toàn bộ tiến độ học tập.', 'info');
+      render();
+    };
+
+    // Khởi chạy ứng dụng
+    render();
+  </script>
+</body>
+</html>

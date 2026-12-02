@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TMath Studio – Chương III: Thành phố Số nguyên (Pastel)</title>
+  <!-- Font Quicksand & Inter tạo cảm giác mềm mại, thân thiện cho phong cách Pastel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Quicksand:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Quicksand', 'Inter', 'sans-serif']
+          },
+          colors: {
+            ink: { 800: '#263849', 600: '#4b6175', 400: '#7a90a4' }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: linear-gradient(155deg, #FFF8F5 0%, #F4FBF8 48%, #F4F6FE 100%);
+      color: #263849;
+    }
+    h1, h2, h3 { font-family: 'Quicksand', 'Inter', sans-serif; }
+
+    /* Ẩn thanh cuộn ngang cho dãy trạm trên di động */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Hoạt ảnh mượt mà */
+    @keyframes popIn {
+      0% { transform: scale(0.92); opacity: 0; }
+      70% { transform: scale(1.03); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      75% { transform: translateX(5px); }
+    }
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes confettiFall {
+      0% { transform: translateY(-16px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(150px) rotate(360deg); opacity: 0; }
+    }
+    .anim-pop { animation: popIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .anim-shake { animation: shake 0.3s ease-in-out; }
+    .anim-float { animation: floatSoft 2.8s ease-in-out infinite; }
+    .svg-smooth { transition: all 0.45s cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+    /* Hiệu ứng thẻ bị triệt tiêu */
+    .token-dim {
+      opacity: 0.28;
+      transform: scale(0.86);
+      text-decoration: line-through;
+      filter: grayscale(0.5);
+    }
+
+    /* Chế độ in chứng nhận */
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #1e293b !important; }
+      .print-cert { box-shadow: none !important; border: 3px double #6ee7b7 !important; }
+    }
+  </style>
+<style>
+    .tmath-return-nav { max-width:72rem; width:100%; margin:0 auto; padding:12px 16px 0; font:600 14px/1.5 Inter,system-ui,sans-serif; }
+    .tmath-return-nav a { display:inline-flex; align-items:center; min-height:44px; padding:8px 12px; color:#263849; background:#fff; border:1px solid #b8dcd2; border-radius:14px; text-decoration:none; }
+    .tmath-return-nav a:hover { background:#e3f8ef; }
+    .tmath-return-nav a:focus-visible { outline:3px solid #0f766e; outline-offset:3px; }
+    #result { min-width:0; width:100%; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col overflow-x-hidden selection:bg-teal-100 selection:text-teal-900">
+  <nav class="tmath-return-nav no-print" aria-label="Quay về TMath"><a href="../#/tu-hoc?chuong=chuong-3">TMath · Chương III: Số nguyên</a></nav>
+
+  <!-- ================= HEADER PASTEL ================= -->
+  <header class="bg-gradient-to-r from-[#E2F7EE] via-[#E6F4FE] to-[#F3EAFF] border-b border-white/80 shadow-xs no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div>
+        <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-widest uppercase text-teal-700 bg-white/80 border border-teal-200/80 px-3 py-1 rounded-full shadow-2xs">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          TMATH STUDIO · LAB 03
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-ink-800 tracking-tight mt-1.5">
+          Chương III – Thành phố Số nguyên
+        </h1>
+        <p class="text-ink-600 text-xs sm:text-sm mt-0.5 font-medium">
+          Toán 6 · 26 trạm trải nghiệm trực quan · Bài 13–17 · GV Nguyễn Thị Huyền Trang (THCS Tân An Hội)
+        </p>
+      </div>
+
+      <!-- Công cụ nhanh -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <button id="btn-sound" onclick="toggleSound()"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-2xl bg-white/85 hover:bg-white border border-slate-200/80 shadow-2xs transition text-lg"
+          title="Bật/tắt âm thanh" aria-label="Bật tắt âm thanh">🔊</button>
+        <button onclick="openResetModal()"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-white/85 hover:bg-rose-50 hover:border-rose-200 hover:text-rose-700 border border-slate-200/80 text-ink-800 text-xs sm:text-sm font-bold shadow-2xs transition">
+          <span>↺</span><span>Bắt đầu lại</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= THANH TIẾN ĐỘ & BẢN ĐỒ 5 BÀI HỌC ================= -->
+  <section class="max-w-6xl w-full mx-auto px-3 sm:px-6 pt-4 no-print">
+    <div class="bg-white/90 backdrop-blur-md border border-slate-200/70 rounded-3xl p-4 shadow-xs">
+      <!-- Tiến độ tổng 26 trạm -->
+      <div class="flex items-center justify-between gap-2 text-xs sm:text-sm mb-2">
+        <div class="flex items-center gap-2 font-bold text-ink-800">
+          <span>🗺️ Tiến độ toàn chương:</span>
+          <span id="progress-text" class="text-teal-700">0/26 trạm</span>
+        </div>
+        <span id="progress-pct" class="text-xs font-extrabold text-teal-800 bg-[#DFF7EE] border border-teal-200 px-2.5 py-0.5 rounded-full">0%</span>
+      </div>
+      <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden mb-4 border border-slate-200/60">
+        <div id="progress-fill" class="h-full bg-gradient-to-r from-[#7DD3FC] via-[#6EE7B7] to-[#C4B5FD] transition-all duration-500 rounded-full" style="width:0%"></div>
+      </div>
+
+      <!-- Bản đồ 5 bài học (mỗi bài 1 sắc pastel riêng) -->
+      <div id="lesson-map" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5" aria-label="Bản đồ 5 bài học"></div>
+
+      <!-- Dãy trạm thuộc bài đang chọn -->
+      <div class="mt-3 pt-3 border-t border-slate-100 flex items-center gap-2 flex-wrap">
+        <span class="text-xs font-bold text-ink-400 uppercase tracking-wider mr-1">Trạm trong bài:</span>
+        <nav id="station-map" aria-label="Bản đồ trạm trong bài" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5"></nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NỘI DUNG TRẠM HIỆN TẠI ================= -->
+  <main id="root" class="max-w-6xl w-full mx-auto px-3 sm:px-6 py-4 flex-1"></main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-white/80 border-t border-slate-200/70 py-4 text-center text-xs sm:text-sm text-ink-400 no-print">
+    <div class="max-w-6xl mx-auto px-4">
+      <strong class="text-ink-600">TMATH STUDIO</strong> · Thao tác trực quan trước, rút ra kết luận sau · Tiến độ tự động lưu trên thiết bị này
+    </div>
+  </footer>
+
+  <!-- ================= MODAL XÁC NHẬN ĐẶT LẠI (KHÔNG DÙNG confirm()) ================= -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/35 backdrop-blur-xs p-4 no-print" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-xl border border-rose-100 anim-pop">
+      <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center text-2xl mb-3">🌸</div>
+      <h3 id="modal-title" class="text-lg font-extrabold text-ink-800">Bắt đầu lại hành trình?</h3>
+      <p class="text-sm text-ink-600 mt-1.5 leading-relaxed">
+        Tiến độ 26 trạm trên thiết bị này sẽ được đặt lại về Trạm 1 (Bài 13). Em có muốn tiếp tục không?
+      </p>
+      <div class="mt-5 flex items-center justify-end gap-2.5">
+        <button onclick="closeResetModal()" class="px-4 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-ink-800 font-semibold text-sm transition">
+          Hủy bỏ
+        </button>
+        <button onclick="confirmResetAll()" class="px-4 py-2.5 rounded-2xl bg-rose-400 hover:bg-rose-500 text-white font-bold text-sm shadow-xs transition">
+          Xóa & Bắt đầu lại
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= THÔNG BÁO NỔI (TOAST) ================= -->
+  <div id="toast-box" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none max-w-[90vw] no-print"></div>
+
+  <script>
+    /* =========================================================================
+     * 1. CẤU HÌNH 5 BÀI HỌC (MỖI BÀI 1 TÔNG PASTEL) & DỮ LIỆU 26 TRẠM
+     * ========================================================================= */
+    const LESSON_META = {
+      13: { title: 'Tập hợp các số nguyên', bg: 'bg-[#E3F8EF]', border: 'border-[#99E2C4]', activeBg: 'bg-[#52B788]', text: 'text-[#1B5E43]', bar: 'bg-[#40B382]', emoji: '🏙️' },
+      14: { title: 'Phép cộng và phép trừ số nguyên', bg: 'bg-[#E4F3FE]', border: 'border-[#9DD3FB]', activeBg: 'bg-[#4DA3E8]', text: 'text-[#1A4E7A]', bar: 'bg-[#3898E3]', emoji: '🌊' },
+      15: { title: 'Quy tắc dấu ngoặc', bg: 'bg-[#FFF0E2]', border: 'border-[#FBC899]', activeBg: 'bg-[#F09250]', text: 'text-[#7C3A12]', bar: 'bg-[#EB8742]', emoji: '📦' },
+      16: { title: 'Phép nhân số nguyên', bg: 'bg-[#F3EBFF]', border: 'border-[#D1B8FB]', activeBg: 'bg-[#946FE6]', text: 'text-[#4C2A85]', bar: 'bg-[#8B62E0]', emoji: '⚙️' },
+      17: { title: 'Phép chia hết. Ước và bội', bg: 'bg-[#FFEAF0]', border: 'border-[#F9B4C8]', activeBg: 'bg-[#E56B91]', text: 'text-[#7E2242]', bar: 'bg-[#DF5C86]', emoji: '🔑' }
+    };
+
+    const STATIONS = [
+      // --- BÀI 13 (3 trạm) ---
+      { b: 13, t: 'Thang máy thành phố', icon: '🏢', story: 'Em là nhân viên giao hàng. Tầng trệt được biểu diễn bằng 0, tầng hầm B3 bằng số nguyên âm. Hãy đưa thang máy đến tầng hầm B3.', task: 'Điều khiển thang máy đến B3, rồi nhập số nguyên biểu diễn tầng đó.', kind: 'lift', goal: -3, ans: ['-3'], placeholder: 'Ví dụ: -3', hint: 'Tầng hầm nằm dưới tầng 0 nên mang dấu âm.', rule: 'Số nguyên âm biểu diễn vị trí dưới mốc 0.' },
+      { b: 13, t: 'Trạm khí tượng', icon: '🌡️', story: 'Hai điểm đo nhiệt độ A và B lần lượt là −4°C và 2°C. Em cần đặt hai cảm biến lên trục số.', task: 'Di chuyển A tới −4 và B tới 2. Nhập dấu so sánh A với B (<, > hoặc =).', kind: 'axis2', goal: [-4, 2], ans: ['<'], quickBtns: ['<', '>', '='], placeholder: 'Chọn <, > hoặc =', hint: 'Điểm nằm bên trái biểu diễn số nhỏ hơn.', rule: 'Trên trục số, số bên trái nhỏ hơn số bên phải.' },
+      { b: 13, t: 'Cổng kiểm soát số', icon: '🚦', story: 'Cổng thành phố chỉ cho phép các số nguyên lớn hơn −3 và nhỏ hơn 2 đi qua (−3 < x < 2).', task: 'Chạm chọn tất cả số được qua cổng, rồi nhập chúng theo thứ tự tăng dần (cách nhau bằng dấu phẩy hoặc dấu cách).', kind: 'pick', pickTheme: 'gate', values: [-4, -3, -2, -1, 0, 1, 2, 3], goal: [-2, -1, 0, 1], ans: ['-2,-1,0,1'], placeholder: 'Ví dụ: -2, -1, 0, 1', hint: 'Không chọn hai đầu mút −3 và 2.', rule: 'Tập hợp số nguyên gồm số nguyên âm, 0 và số nguyên dương.' },
+
+      // --- BÀI 14 (7 trạm) ---
+      { b: 14, t: 'Kho thẻ năng lượng', icon: '🔋', story: 'Robot T nhận 5 đơn vị năng lượng và mất 3 đơn vị. Mỗi thẻ +1 ghép với một thẻ −1 sẽ triệt tiêu.', task: 'Ghép hết các cặp đối nhau. Nhập tổng 5 + (−3).', kind: 'tokens', tokenTheme: 'energy', p: 5, n: 3, ans: ['2'], placeholder: 'Nhập tổng năng lượng', hint: 'Một cặp +1 và −1 có tổng bằng 0.', rule: 'Hai số đối nhau có tổng bằng 0; cộng khác dấu bằng cách triệt tiêu các cặp đối nhau.' },
+      { b: 14, t: 'Tàu ngầm thám hiểm', icon: '🌊', story: 'Tàu ngầm ở độ cao −2 m so với mặt nước, sau đó lặn sâu thêm 4 m nữa.', task: 'Điều khiển tàu lặn xuống đúng 4 đơn vị từ vị trí ban đầu. Nhập độ cao cuối cùng.', kind: 'sub', start: -2, goal: -6, ans: ['-6'], placeholder: 'Ví dụ: -6', hint: 'Lặn xuống tương ứng với dịch sang phía số nhỏ hơn.', rule: 'Cộng hai số nguyên âm cho kết quả là số nguyên âm.' },
+      { b: 14, t: 'Trạm nhiệt độ', icon: '❄️', story: 'Buổi sáng nhiệt độ −3°C, buổi trưa 4°C. Em cần xác định mức tăng nhiệt độ.', task: 'Đưa cảm biến từ −3°C lên 4°C, rồi nhập số đơn vị tăng: 4 − (−3).', kind: 'temp', start: -3, goal: 4, ans: ['7'], placeholder: 'Nhập mức tăng', hint: 'Đếm số bước từ −3 đến 4 (từ −3 đến 0 là 3, thêm 4 nữa).', rule: 'Muốn trừ một số nguyên, ta cộng với số đối của nó.' },
+      { b: 14, t: 'Ví điện tử', icon: '💳', story: 'Ví có 10 nghìn đồng. Ba giao dịch lần lượt là +7, −10, +3 (nghìn đồng).', task: 'Chạm từng giao dịch để thực hiện tất cả. Nhập số dư cuối cùng.', kind: 'sum', sumTheme: 'wallet', start: 10, values: [7, -10, 3], ans: ['10'], placeholder: 'Nhập số dư cuối', hint: 'Có thể nhóm 10 và −10 trước để triệt tiêu về 0.', rule: 'Phép cộng có tính giao hoán và kết hợp, giúp tính hợp lí.' },
+      { b: 14, t: 'Trạm sạc đôi', icon: '☀️', story: 'Hai tấm pin năng lượng mặt trời cung cấp lần lượt +4 và +3 đơn vị năng lượng.', task: 'Kích hoạt cả hai tấm pin rồi nhập tổng năng lượng thu được.', kind: 'sum', sumTheme: 'solar', start: 0, values: [4, 3], ans: ['7'], placeholder: 'Nhập tổng năng lượng', hint: 'Cộng hai lượng năng lượng nhận vào.', rule: 'Cộng hai số nguyên dương như cộng hai số tự nhiên.' },
+      { b: 14, t: 'Kho hàng cân bằng', icon: '📦', story: 'Kho ghi nhận 4 kiện nhập (+4) và 4 kiện xuất (−4).', task: 'Ghép hết các cặp thẻ nhập – xuất và nhập mức thay đổi số kiện.', kind: 'tokens', tokenTheme: 'warehouse', p: 4, n: 4, ans: ['0'], placeholder: 'Nhập mức thay đổi', hint: 'Mỗi cặp (+1) và (−1) có tổng bằng 0.', rule: 'Hai số nguyên đối nhau có tổng bằng 0.' },
+      { b: 14, t: 'Khoản nợ bí mật', icon: '🏦', story: 'Số dư ban đầu là −4 nghìn đồng. Sau một giao dịch nạp tiền, số dư đạt 3 nghìn đồng.', task: 'Di chuyển thanh số dư từ −4 tới 3. Nhập giá trị giao dịch chưa biết.', kind: 'debt', start: -4, goal: 3, ans: ['7'], placeholder: 'Nhập giá trị giao dịch', hint: 'Tìm x sao cho −4 + x = 3 (đếm số bước tăng từ −4 đến 3).', rule: 'Số hạng chưa biết bằng tổng trừ số hạng đã biết: 3 − (−4) = 7.' },
+
+      // --- BÀI 15 (5 trạm) ---
+      { b: 15, t: 'Kho đơn hàng', icon: '📦', story: 'Kho có 12 kiện. Một đơn nhập gồm thêm 8 kiện và trả lại 5 kiện: 12 + (8 − 5).', task: 'Chọn dấu cho từng số hạng khi mở ngoặc. Nhập giá trị biểu thức.', kind: 'signs', expr: '12 + (8 − 5)', opBefore: '+', base: 12, terms: [8, 5], goal: [1, -1], ans: ['15'], placeholder: 'Nhập kết quả', hint: 'Dấu cộng trước ngoặc: giữ nguyên dấu các số hạng.', rule: 'Bỏ ngoặc có dấu cộng đứng trước, giữ nguyên dấu các số hạng.' },
+      { b: 15, t: 'Hủy giao dịch', icon: '↩️', story: 'Tài khoản có 20 điểm. Hệ thống hủy một giao dịch gồm tăng 7 điểm và giảm 3 điểm: 20 − (7 − 3).', task: 'Đổi dấu từng số hạng bị hủy rồi nhập số điểm còn lại.', kind: 'signs', expr: '20 − (7 − 3)', opBefore: '−', base: 20, terms: [7, 3], goal: [-1, 1], ans: ['16'], placeholder: 'Nhập số điểm còn lại', hint: 'Hủy giao dịch nghĩa là đảo chiều từng thay đổi (+7 thành −7, −3 thành +3).', rule: 'Bỏ ngoặc có dấu trừ đứng trước, đổi dấu tất cả số hạng trong ngoặc.' },
+      { b: 15, t: 'Đóng gói hóa đơn', icon: '🧾', story: 'Hóa đơn ghi 30 − 12 + 2. Em muốn nhóm hai thay đổi cuối vào ngoặc sau dấu trừ: 30 − ( … ).', task: 'Chọn dấu của 12 và 2 bên trong ngoặc, rồi nhập giá trị biểu thức.', kind: 'signs', expr: '30 − 12 + 2 = 30 − ( ?12  ?2 )', opBefore: '−', base: 30, terms: [12, 2], goal: [1, -1], ans: ['20'], placeholder: 'Nhập giá trị biểu thức', hint: 'Khi đặt ngoặc sau dấu trừ, đổi dấu các số hạng được nhóm.', rule: 'Đặt ngoặc sau dấu trừ phải đổi dấu các số hạng trong ngoặc.' },
+      { b: 15, t: 'Gộp đơn nhập kho', icon: '🛍️', story: 'Kho ghi 20 + 6 − 4. Em gộp hai thay đổi cuối vào một ngoặc sau dấu cộng: 20 + ( … ).', task: 'Chọn dấu của 6 và 4 trong ngoặc rồi nhập giá trị biểu thức.', kind: 'signs', expr: '20 + 6 − 4 = 20 + ( ?6  ?4 )', opBefore: '+', base: 20, terms: [6, 4], goal: [1, -1], ans: ['22'], placeholder: 'Nhập giá trị biểu thức', hint: 'Đặt ngoặc sau dấu cộng giữ nguyên dấu các số hạng.', rule: 'Đặt ngoặc sau dấu cộng không đổi dấu các số hạng.' },
+      { b: 15, t: 'Hóa đơn tính nhanh', icon: '🧮', story: 'Hóa đơn ban đầu là 25 nghìn, kèm các khoản điều chỉnh −13, +13, −5.', task: 'Kích hoạt tất cả các khoản điều chỉnh rồi nhập kết quả cuối cùng.', kind: 'sum', sumTheme: 'invoice', start: 25, values: [-13, 13, -5], ans: ['20'], placeholder: 'Nhập kết quả cuối', hint: 'Ghép −13 và +13 thành một nhóm có tổng bằng 0.', rule: 'Có thể nhóm các số đối nhau để tính hợp lí.' },
+
+      // --- BÀI 16 (5 trạm) ---
+      { b: 16, t: 'Kho lạnh', icon: '🧊', story: 'Mỗi giờ kho lạnh giảm 3°C. Sau 4 giờ, mức thay đổi nhiệt độ là bao nhiêu?', task: 'Bật đủ 4 chu kỳ làm lạnh. Nhập mức thay đổi nhiệt độ.', kind: 'repeat', repeatTheme: 'cold', step: -3, count: 4, ans: ['-12'], placeholder: 'Ví dụ: -12', hint: 'Cộng −3 bốn lần: 4 · (−3).', rule: 'Tích của hai số nguyên khác dấu là số nguyên âm.' },
+      { b: 16, t: 'Máy khám phá quy luật', icon: '⚙️', story: 'Robot kiểm tra bảng nhân với −3. Khi thừa số thứ hai giảm 1 đơn vị, tích tăng thêm 3.', task: 'Lần lượt mở các hàng từ 2 đến −2. Dự đoán và nhập tích (−3) · (−2).', kind: 'pattern', ans: ['6'], placeholder: 'Nhập tích (−3)·(−2)', hint: 'Từ tích 0, tiếp tục tăng 3 ở mỗi bước.', rule: 'Tích của hai số nguyên âm là số nguyên dương.' },
+      { b: 16, t: 'Dây chuyền đảo chiều', icon: '🔄', story: 'Ba bộ điều khiển mang hệ số −2, −3, −1. Mỗi hệ số âm đảo chiều băng chuyền.', task: 'Bật lần lượt cả ba bộ điều khiển. Nhập tích của ba hệ số.', kind: 'product', values: [-2, -3, -1], ans: ['-6'], placeholder: 'Nhập kết quả tích', hint: 'Có ba thừa số âm (số lẻ) nên chiều cuối là chiều âm.', rule: 'Tích khác 0 có số thừa số âm lẻ thì âm; chẵn thì dương.' },
+      { b: 16, t: 'Xưởng đóng kiện', icon: '🏭', story: 'Ba tổ cùng thay đổi kho: mỗi tổ nhập 5 kiện, xuất 2 kiện. Mô hình là 3 · (5 − 2).', task: 'Kích hoạt cả 3 tổ. Nhập tổng thay đổi số kiện của kho.', kind: 'repeat', repeatTheme: 'factory', step: 3, count: 3, detailLabel: '+5 − 2 = +3', ans: ['9'], placeholder: 'Nhập tổng thay đổi', hint: 'Có thể tính 3 · 5 − 3 · 2 = 15 − 6.', rule: 'Phép nhân có tính chất phân phối đối với phép cộng và phép trừ.' },
+      { b: 16, t: 'Dây chuyền ngừng hoạt động', icon: '🛑', story: 'Ba bộ điều khiển có hệ số −2, 0, 4. Một hệ số bằng 0 sẽ làm cả dây chuyền dừng lại.', task: 'Bật đủ ba bộ điều khiển rồi nhập tích (−2) · 0 · 4.', kind: 'product', values: [-2, 0, 4], ans: ['0'], placeholder: 'Nhập kết quả tích', hint: 'Mọi số nguyên nhân với 0 đều cho kết quả bằng 0.', rule: 'Tích có một thừa số bằng 0 thì bằng 0.' },
+
+      // --- BÀI 17 (6 trạm) ---
+      { b: 17, t: 'Trạm chia sẻ chi phí', icon: '🤝', story: 'Bốn nhóm cùng chịu khoản chi 24 nghìn đồng (biểu diễn −24). Mỗi nhóm chịu phần bằng nhau.', task: 'Chia khoản chi vào đủ bốn nhóm. Nhập số nguyên biểu diễn phần của mỗi nhóm.', kind: 'divide', total: -24, groups: 4, ans: ['-6'], placeholder: 'Ví dụ: -6', hint: 'Tìm q sao cho 4 · q = −24.', rule: 'Nếu a = b · q với b ≠ 0 và q ∈ ℤ thì a chia hết cho b.' },
+      { b: 17, t: 'Máy kiểm tra thương', icon: '⚖️', story: 'Cân thăng bằng cần tìm q để (−4) · q = 20. Em hãy điều chỉnh q để hai đĩa cân bằng nhau.', task: 'Điều chỉnh q đến khi cân thăng bằng rồi nhập q.', kind: 'quotient', factor: -4, total: 20, goal: -5, ans: ['-5'], placeholder: 'Nhập giá trị q', hint: 'Tích dương khi hai thừa số cùng dấu. Hãy thử q âm.', rule: '20 : (−4) = −5. Thương của hai số khác dấu là số âm.' },
+      { b: 17, t: 'Cổng ước số', icon: '🔑', story: 'Mỗi chìa khóa mang một số nguyên. Chìa mở được cổng 12 nếu 12 chia hết cho số trên chìa.', task: 'Chọn tất cả các ước của 12 trong bảng, rồi nhập số lượng chìa đúng.', kind: 'pick', pickTheme: 'keys', values: [-12, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 12], goal: [-12, -6, -4, -3, -2, -1, 1, 2, 3, 4, 6, 12], ans: ['12'], placeholder: 'Nhập số lượng ước', hint: 'Cả ước âm và dương đều được xét; 0 không là ước của 12.', rule: 'Các ước của 12 gồm 12 số: ±1, ±2, ±3, ±4, ±6, ±12.' },
+      { b: 17, t: 'Robot tuần tra', icon: '🤖', story: 'Robot chỉ dừng ở những vị trí có dạng 3 · k, với k chạy từ −3 đến 3.', task: 'Cho Robot đi qua đủ 7 mốc k từ −3 đến 3. Nhập các vị trí dừng theo thứ tự tăng dần.', kind: 'multiples', ans: ['-9,-6,-3,0,3,6,9'], placeholder: 'Ví dụ: -9, -6, -3, 0, 3, 6, 9', hint: 'Nhân từng giá trị k với 3.', rule: 'Bội của 3 có dạng 3 · k với k là số nguyên.' },
+      { b: 17, t: 'Máy hoàn tác khoản nợ', icon: '🔧', story: 'Cân thăng bằng cần tìm thương q sao cho (−6) · q = −24.', task: 'Điều chỉnh q để hai đĩa cân thăng bằng rồi nhập thương q.', kind: 'quotient', factor: -6, total: -24, goal: 4, ans: ['4'], placeholder: 'Nhập giá trị q', hint: 'Hai số cùng dấu có thương dương.', rule: '(−24) : (−6) = 4. Thương của hai số cùng dấu là số dương.' },
+      { b: 17, t: 'Kho không phát sinh chi phí', icon: '🎁', story: 'Ba nhóm chia đều một khoản chi bằng 0 nghìn đồng.', task: 'Chia đủ ba nhóm rồi nhập phần chi của mỗi nhóm.', kind: 'divide', total: 0, groups: 3, ans: ['0'], placeholder: 'Nhập phần mỗi nhóm', hint: 'Tìm q sao cho 3 · q = 0.', rule: '0 chia hết cho mọi số nguyên khác 0; không được chia cho 0.' }
+    ];
+
+    /* =========================================================================
+     * 2. TRẠNG THÁI, LƯU TRỮ & ÂM THANH NHẸ NHÀNG
+     * ========================================================================= */
+    const STORAGE_KEY = 'tmathChapter3PastelV1';
+    let done = [];
+    let idx = 0;
+    let soundOn = true;
+    let st = {};
+    let viewingCert = false;
+
+    const $ = id => document.getElementById(id);
+    const fmt = n => (n < 0 ? '−' + Math.abs(n) : String(n));
+    const signStr = n => (n < 0 ? '−' + Math.abs(n) : '+' + n);
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('tmathChapter3UnifiedV1');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            done = [...new Set(parsed.filter(x => Number.isInteger(x) && x >= 0 && x < STATIONS.length))].sort((a, b) => a - b);
+          }
+        }
+      } catch (e) { done = []; }
+      const firstUndone = STATIONS.findIndex((_, i) => !done.includes(i));
+      idx = firstUndone === -1 ? 0 : firstUndone;
+    }
+
+    function persist() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(done)); } catch (e) {}
+    }
+
+    let audioCtx = null;
+    function playTone(type) {
+      if (!soundOn) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        if (type === 'click') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, now);
+          gain.gain.setValueAtTime(0.04, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.055);
+          osc.start(now); osc.stop(now + 0.06);
+        } else if (type === 'ok') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(523.25, now);
+          osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.14);
+          gain.gain.setValueAtTime(0.09, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.start(now); osc.stop(now + 0.25);
+        } else if (type === 'err') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(240, now);
+          osc.frequency.exponentialRampToValueAtTime(170, now + 0.16);
+          gain.gain.setValueAtTime(0.08, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+          osc.start(now); osc.stop(now + 0.19);
+        } else if (type === 'win') {
+          [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+            const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+            o.type = 'sine';
+            o.frequency.setValueAtTime(f, now + i * 0.09);
+            g.gain.setValueAtTime(0.09, now + i * 0.09);
+            g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.09 + 0.24);
+            o.connect(g); g.connect(audioCtx.destination);
+            o.start(now + i * 0.09); o.stop(now + i * 0.09 + 0.25);
+          });
+        }
+      } catch (e) {}
+    }
+
+    function toggleSound() {
+      soundOn = !soundOn;
+      $('btn-sound').textContent = soundOn ? '🔊' : '🔇';
+      showToast(soundOn ? 'Đã bật âm thanh hiệu ứng' : 'Đã tắt âm thanh hiệu ứng', 'info');
+    }
+
+    function showToast(msg, type = 'info') {
+      const box = $('toast-box');
+      const el = document.createElement('div');
+      const cls = type === 'ok'
+        ? 'bg-[#D8F5E8] text-[#14533C] border-[#86DFB7]'
+        : type === 'err'
+          ? 'bg-[#FFE4EA] text-[#881337] border-[#FDA4AF]'
+          : 'bg-[#E6F2FF] text-[#1E3A5F] border-[#93C5FD]';
+      el.className = `${cls} border px-4 py-2.5 rounded-2xl shadow-md text-sm font-bold anim-pop pointer-events-auto`;
+      el.textContent = msg;
+      box.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.25s';
+        setTimeout(() => el.remove(), 260);
+      }, 2200);
+    }
+
+    // Pháo hoa màu pastel dịu mắt
+    function burstConfetti() {
+      const colors = ['#7DD3FC', '#6EE7B7', '#FDE047', '#FDA4AF', '#C4B5FD', '#FDBA74'];
+      const wrap = document.createElement('div');
+      wrap.className = 'fixed inset-x-0 top-16 pointer-events-none z-50 flex justify-center overflow-hidden h-44 no-print';
+      for (let i = 0; i < 24; i++) {
+        const p = document.createElement('span');
+        const left = (Math.random() - 0.5) * 340;
+        const delay = Math.random() * 0.25;
+        p.style.cssText = `
+          position:absolute; left:calc(50% + ${left}px); top:0;
+          width:${8 + Math.random() * 5}px; height:${8 + Math.random() * 5}px;
+          background:${colors[i % colors.length]}; border-radius:${i % 2 ? '50%' : '3px'};
+          animation: confettiFall ${0.95 + Math.random() * 0.45}s ease-out ${delay}s forwards;
+        `;
+        wrap.appendChild(p);
+      }
+      document.body.appendChild(wrap);
+      setTimeout(() => wrap.remove(), 1700);
+    }
+
+    /* =========================================================================
+     * 3. MODAL XÁC NHẬN ĐẶT LẠI TIẾN ĐỘ
+     * ========================================================================= */
+    function openResetModal() {
+      const m = $('reset-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeResetModal() {
+      const m = $('reset-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function confirmResetAll() {
+      closeResetModal();
+      done = [];
+      idx = 0;
+      viewingCert = false;
+      persist();
+      showToast('Đã đặt lại hành trình về Trạm 1!', 'info');
+      openStation(0);
+    }
+
+    /* =========================================================================
+     * 4. ĐIỀU HƯỚNG BÀI HỌC & TRẠM
+     * ========================================================================= */
+    function isStationUnlocked(i) {
+      if (i < 0 || i >= STATIONS.length) return false;
+      const lessonStart = STATIONS.findIndex(s => s.b === STATIONS[i].b);
+      return i === lessonStart || done.includes(i - 1);
+    }
+
+    function openStation(i) {
+      if (!isStationUnlocked(i)) return;
+      viewingCert = false;
+      idx = i;
+      const s = STATIONS[i];
+      st = {
+        x: s.start ?? 0,
+        y: 0,
+        picks: [],
+        n: 0,
+        signs: s.terms ? s.terms.map(() => 0) : [],
+        visited: s.kind === 'multiples' ? [0] : [],
+        moves: 0,
+        passed: done.includes(i)
+      };
+      renderNavigation();
+      renderStation();
+    }
+
+    function isModelReady(s, z) {
+      switch (s.kind) {
+        case 'lift':
+        case 'sub':
+        case 'temp':
+        case 'debt':
+        case 'quotient':
+          return z.x === s.goal && z.moves > 0;
+        case 'axis2':
+          return z.x === s.goal[0] && z.y === s.goal[1];
+        case 'pick':
+          return [...z.picks].sort((a, b) => a - b).join(',') === s.goal.join(',');
+        case 'tokens':
+          return z.n === Math.min(s.p, s.n);
+        case 'sum':
+          return z.picks.length === s.values.length;
+        case 'signs':
+          return z.signs.join(',') === s.goal.join(',');
+        case 'repeat':
+          return z.n === s.count;
+        case 'pattern':
+          return z.n === 4;
+        case 'product':
+          return z.n === s.values.length;
+        case 'divide':
+          return z.n === s.groups;
+        case 'multiples':
+          return z.visited.length === 7;
+        default:
+          return false;
+      }
+    }
+
+    function renderNavigation() {
+      const pct = Math.round((done.length / STATIONS.length) * 100);
+      $('progress-text').textContent = `${done.length}/${STATIONS.length} trạm`;
+      $('progress-pct').textContent = `${pct}%`;
+      $('progress-fill').style.width = `${pct}%`;
+
+      const curLesson = STATIONS[idx].b;
+
+      // 5 thẻ bài học màu pastel (mở tự do cho học sinh chọn)
+      $('lesson-map').innerHTML = [13, 14, 15, 16, 17].map(b => {
+        const meta = LESSON_META[b];
+        const lessonIndices = STATIONS.map((s, i) => (s.b === b ? i : -1)).filter(i => i !== -1);
+        const count = lessonIndices.length;
+        const completed = lessonIndices.filter(i => done.includes(i)).length;
+        const active = !viewingCert && curLesson === b;
+        const firstUndone = lessonIndices.find(i => !done.includes(i));
+        const targetIdx = firstUndone !== undefined ? firstUndone : lessonIndices[0];
+
+        return `
+          <button onclick="playTone('click'); openStation(${targetIdx})"
+            class="text-left rounded-2xl p-3 border-2 transition flex flex-col justify-between gap-2 ${
+              active
+                ? `${meta.activeBg} text-white border-white shadow-md scale-[1.01]`
+                : `${meta.bg} ${meta.text} ${meta.border} hover:brightness-97`
+            }">
+            <div class="flex items-center justify-between gap-1">
+              <span class="font-extrabold text-xs sm:text-sm">${completed === count ? '✅' : meta.emoji} Bài ${b}</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${active ? 'bg-white/25 text-white' : 'bg-white/75'}">${completed}/${count}</span>
+            </div>
+            <div class="text-[11px] sm:text-xs font-semibold leading-snug line-clamp-2 ${active ? 'text-white/95' : 'opacity-85'}">${meta.title}</div>
+            <div class="w-full h-1.5 rounded-full overflow-hidden ${active ? 'bg-white/30' : 'bg-white/80'}">
+              <div class="h-full rounded-full transition-all duration-300 ${active ? 'bg-white' : meta.bar}" style="width:${(100 * completed) / count}%"></div>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      // Dãy trạm thuộc bài đang mở (chỉ mở khóa lần lượt từng trạm trong bài)
+      const metaCur = LESSON_META[curLesson];
+      $('station-map').innerHTML = STATIONS.map((s, i) => {
+        if (s.b !== curLesson) return '';
+        const isCurrent = !viewingCert && i === idx;
+        const isDone = done.includes(i);
+        const isLocked = !isStationUnlocked(i);
+        let cls = 'bg-white text-ink-600 border-slate-200 hover:border-teal-300';
+        if (isCurrent) cls = `${metaCur.activeBg} text-white border-transparent shadow-sm`;
+        else if (isDone) cls = 'bg-[#E3F8EF] text-[#1B5E43] border-[#99E2C4] hover:bg-[#D2F4E5]';
+        else if (isLocked) cls = 'bg-slate-50 text-slate-400 border-slate-200 opacity-60 cursor-not-allowed';
+
+        return `
+          <button ${isLocked ? 'disabled' : ''} onclick="playTone('click'); openStation(${i})"
+            title="Trạm ${i + 1}: ${s.t}"
+            class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-bold transition ${cls}">
+            <span>${isDone ? '✓' : isLocked ? '🔒' : s.icon}</span>
+            <span>Trạm ${i + 1}</span>
+          </button>
+        `;
+      }).join('') + (done.length === STATIONS.length ? `
+        <button onclick="showCertificate()"
+          class="shrink-0 inline-flex items-center gap-1 px-3.5 py-1.5 rounded-xl border text-xs font-extrabold transition ${
+            viewingCert ? 'bg-amber-400 text-white border-amber-400 shadow-sm' : 'bg-[#FEF3C7] text-[#92400E] border-[#FDE68A] hover:bg-[#FDE68A]'
+          }">🏆 Chứng nhận</button>
+      ` : '');
+    }
+
+    /* =========================================================================
+     * 5. KHUNG TRẠM CHÍNH (2 CỘT: MÔ HÌNH PASTEL THỰC TẾ + GHI KẾT QUẢ)
+     * ========================================================================= */
+    function renderStation() {
+      const s = STATIONS[idx];
+      const meta = LESSON_META[s.b];
+      const nextLabel = getNextButtonLabel(idx);
+
+      $('root').innerHTML = `
+        <section class="bg-white/95 border border-slate-200/80 rounded-3xl shadow-sm p-4 sm:p-6 anim-pop">
+          <!-- Tiêu đề trạm -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 border-b border-slate-100 pb-4">
+            <div>
+              <div class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full border ${meta.bg} ${meta.text} ${meta.border}">
+                <span>Bài ${s.b}</span><span>·</span><span>Trạm ${idx + 1}/${STATIONS.length}</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-ink-800 mt-1.5 flex items-center gap-2">
+                <span>${s.icon}</span><span>${s.t}</span>
+              </h2>
+            </div>
+            <div id="step1-badge"></div>
+          </div>
+
+          <!-- Tình huống thực tế -->
+          <div class="mt-4 ${meta.bg} border-l-4 ${meta.border} rounded-r-2xl p-3.5 text-sm text-ink-800 leading-relaxed">
+            <strong>📖 Tình huống:</strong> ${s.story}
+          </div>
+
+          <!-- Bố cục 2 cột -->
+          <div class="mt-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+            <!-- Cột 1: Sân khấu minh họa pastel sống động -->
+            <div class="lg:col-span-7 bg-gradient-to-b from-[#F4FAFF] via-[#F9FCFF] to-[#F5F8FC] border-2 border-[#DCEAF6] rounded-3xl p-4 sm:p-5 shadow-inner flex flex-col justify-between min-h-[300px]">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-extrabold tracking-wider uppercase text-sky-700 bg-white/90 border border-sky-200/80 px-3 py-1 rounded-full">
+                  01 / Thực nghiệm mô hình
+                </span>
+                <button onclick="playTone('click'); openStation(${idx})"
+                  class="text-xs font-bold text-ink-600 bg-white hover:bg-slate-50 border border-slate-200 px-3 py-1.5 rounded-xl transition shadow-2xs">
+                  ↻ Làm lại trạm
+                </button>
+              </div>
+              <div id="sim" class="my-auto"></div>
+            </div>
+
+            <!-- Cột 2: Nhập và kiểm tra kết quả -->
+            <div class="lg:col-span-5 bg-[#FCFDFE] border border-slate-200/90 rounded-3xl p-4 sm:p-5 space-y-3.5 shadow-2xs">
+              <div class="inline-block text-xs font-extrabold tracking-wider uppercase text-teal-700 bg-[#E3F8EF] border border-[#A7E8CC] px-3 py-1 rounded-full">
+                02 / Ghi kết quả
+              </div>
+              <p class="text-sm text-ink-800 font-medium leading-relaxed">${s.task}</p>
+
+              ${s.quickBtns ? `
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-bold text-ink-400">Chọn nhanh:</span>
+                  ${s.quickBtns.map(q => `
+                    <button type="button" onclick="setQuickAnswer('${q}')"
+                      class="w-11 h-10 rounded-xl bg-[#E4F3FE] border border-[#9DD3FB] hover:bg-[#4DA3E8] hover:text-white font-extrabold text-lg text-[#1A4E7A] transition active:scale-95">
+                      ${q}
+                    </button>
+                  `).join('')}
+                </div>
+              ` : ''}
+
+              <div>
+                <label for="result" class="block text-xs font-bold text-ink-600 mb-1.5">Kết quả của em</label>
+                <div class="flex items-center gap-2">
+                  <input id="result" type="text" autocomplete="off" placeholder="${s.placeholder || 'Nhập kết quả...'}"
+                    class="flex-1 px-4 py-3 rounded-2xl bg-white border-2 border-slate-200 focus:outline-none focus:border-teal-400 text-base font-bold text-ink-800 transition" />
+                  <button type="button" onclick="insertMinus()" title="Chèn dấu âm (−)"
+                    class="w-12 h-12 shrink-0 rounded-2xl bg-[#FFEAF0] border-2 border-[#F9B4C8] hover:bg-[#F472B6] hover:text-white text-[#9D174D] font-extrabold text-xl transition active:scale-95">
+                    −
+                  </button>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button onclick="check()"
+                  class="flex-1 py-3 px-4 rounded-2xl bg-gradient-to-r from-[#52B788] to-[#38A3A5] hover:brightness-105 text-white font-extrabold text-sm shadow-sm transition active:scale-95">
+                  ✓ Kiểm tra kết quả
+                </button>
+                <button type="button" onclick="toggleHint()"
+                  class="py-3 px-3.5 rounded-2xl bg-[#FEF3C7] hover:bg-[#FDE68A] border border-[#FCD34D] text-[#92400E] font-bold text-sm transition">
+                  💡 Gợi ý
+                </button>
+              </div>
+
+              <div id="hint" class="hidden bg-[#FFFBEB] border border-[#FDE68A] text-[#78350F] rounded-2xl p-3 text-xs sm:text-sm leading-relaxed">
+                <strong>💡 Gợi ý:</strong> ${s.hint}
+              </div>
+
+              <div id="feedback" role="status" aria-live="polite"></div>
+
+              <button id="btn-next" onclick="advance()"
+                class="${st.passed ? '' : 'hidden'} w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-[#4DA3E8] to-[#52B788] hover:brightness-105 text-white font-extrabold text-sm shadow-md transition active:scale-95">
+                ${nextLabel}
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <p class="text-center text-xs text-ink-400 mt-3.5">
+          Mỗi trạm yêu cầu hoàn thành thao tác ở Bước 1 và nhập kết quả đúng ở Bước 2. Em có thể thử lại không giới hạn.
+        </p>
+      `;
+
+      $('result').addEventListener('keydown', e => {
+        if (e.key === 'Enter') check();
+      });
+
+      drawSim();
+    }
+
+    function toggleHint() {
+      playTone('click');
+      $('hint').classList.toggle('hidden');
+    }
+
+    function insertMinus() {
+      playTone('click');
+      const inp = $('result');
+      if (!inp) return;
+      const start = inp.selectionStart ?? inp.value.length;
+      const end = inp.selectionEnd ?? inp.value.length;
+      inp.value = inp.value.slice(0, start) + '-' + inp.value.slice(end);
+      inp.focus();
+      inp.setSelectionRange(start + 1, start + 1);
+    }
+
+    function setQuickAnswer(val) {
+      playTone('click');
+      const inp = $('result');
+      if (inp) { inp.value = val; inp.focus(); }
+    }
+
+    /* =========================================================================
+     * 6. TƯƠNG TÁC MÔ HÌNH & ĐỒ HỌA SVG PASTEL THỰC TẾ CHO TỪNG TRẠM
+     * ========================================================================= */
+    function act(k, v) {
+      const s = STATIONS[idx];
+      playTone('click');
+
+      if (k === 'x') {
+        const minX = s.kind === 'lift' ? -4 : s.kind === 'temp' ? -6 : s.kind === 'debt' ? -6 : -10;
+        const maxX = s.kind === 'lift' ? 4 : s.kind === 'sub' ? 0 : s.kind === 'temp' ? 6 : s.kind === 'debt' ? 6 : 10;
+        st.x = Math.max(minX, Math.min(maxX, st.x + v));
+        st.moves++;
+      } else if (k === 'y') {
+        st.y = Math.max(-10, Math.min(10, st.y + v));
+        st.moves++;
+      } else if (k === 'pick') {
+        st.picks = st.picks.includes(v) ? st.picks.filter(item => item !== v) : [...st.picks, v];
+      } else if (k === 'n') {
+        st.n = Math.min(v, st.n + 1);
+      } else if (k === 'sign') {
+        const j = Math.floor(v / 2);
+        st.signs[j] = v % 2 === 0 ? 1 : -1;
+      } else if (k === 'q') {
+        st.x = Math.max(-10, Math.min(10, st.x + v));
+        st.moves++;
+      } else if (k === 'setk') {
+        st.x = v;
+        if (!st.visited.includes(v)) st.visited.push(v);
+      }
+
+      drawSim();
+    }
+
+    // Trục số khí tượng pastel (núi tuyết trái - nắng ấm phải, tách 2 tầng chống chồng chữ)
+    function renderAxis2SVG(a, b) {
+      const x = n => 32 + ((n + 10) / 20) * 536;
+      return `
+        <svg viewBox="0 0 600 185" class="w-full h-auto" role="img" aria-label="Trục số hai cảm biến khí tượng">
+          <defs>
+            <linearGradient id="pastelWeather" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#E0F2FE" />
+              <stop offset="50%" stop-color="#ECFDF5" />
+              <stop offset="100%" stop-color="#FFE4E6" />
+            </linearGradient>
+            <linearGradient id="axisLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#60A5FA" />
+              <stop offset="50%" stop-color="#34D399" />
+              <stop offset="100%" stop-color="#FB7185" />
+            </linearGradient>
+          </defs>
+          <!-- Nền cảnh quan thời tiết pastel -->
+          <rect x="6" y="6" width="588" height="173" rx="18" fill="url(#pastelWeather)" stroke="#CBD5E1" stroke-width="1.5" />
+          <text x="20" y="28" fill="#0369A1" font-size="11.5" font-weight="800">❄️ Vùng lạnh (Âm)</text>
+          <text x="580" y="28" fill="#BE123C" font-size="11.5" font-weight="800" text-anchor="end">Vùng ấm (Dương) ☀️</text>
+
+          <!-- Trục số -->
+          <line x1="18" y1="96" x2="582" y2="96" stroke="url(#axisLine)" stroke-width="4.5" stroke-linecap="round" />
+          <polygon points="586,96 575,90 575,102" fill="#FB7185" />
+
+          ${Array.from({ length: 21 }, (_, i) => {
+            const n = i - 10;
+            const px = x(n);
+            const isZ = n === 0;
+            return `
+              <line x1="${px}" y1="${isZ ? 83 : 89}" x2="${px}" y2="${isZ ? 109 : 103}" stroke="${isZ ? '#059669' : '#64748B'}" stroke-width="${isZ ? 2.5 : 1.5}" />
+              ${n % 2 === 0 || n === a || n === b ? `<text x="${px}" y="124" fill="${isZ ? '#059669' : '#334155'}" font-size="11" font-weight="${isZ ? '800' : '600'}" text-anchor="middle">${fmt(n)}°</text>` : ''}
+            `;
+          }).join('')}
+
+          <!-- Cảm biến A (tầng trên) -->
+          <g class="svg-smooth" style="transform: translateX(${x(a)}px)">
+            <line x1="0" y1="58" x2="0" y2="87" stroke="#F59E0B" stroke-width="2" stroke-dasharray="3 3" />
+            <rect x="-40" y="34" width="80" height="25" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" />
+            <text x="0" y="50.5" fill="#92400E" font-size="12" font-weight="800" text-anchor="middle">📡 A: ${fmt(a)}°</text>
+            <circle cx="0" cy="96" r="8" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2.5" />
+          </g>
+
+          <!-- Cảm biến B (tầng dưới) -->
+          <g class="svg-smooth" style="transform: translateX(${x(b)}px)">
+            <circle cx="0" cy="96" r="7.5" fill="#10B981" stroke="#FFFFFF" stroke-width="2.5" />
+            <line x1="0" y1="104" x2="0" y2="138" stroke="#10B981" stroke-width="2" stroke-dasharray="3 3" />
+            <rect x="-40" y="138" width="80" height="25" rx="12" fill="#D1FAE5" stroke="#10B981" stroke-width="2" />
+            <text x="0" y="154.5" fill="#065F46" font-size="12" font-weight="800" text-anchor="middle">📡 B: ${fmt(b)}°</text>
+          </g>
+        </svg>
+      `;
+    }
+
+    function drawSim() {
+      const s = STATIONS[idx];
+      const z = st;
+      const readyNow = isModelReady(s, z);
+
+      $('step1-badge').innerHTML = readyNow
+        ? '<span class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#166534] bg-[#DCFCE7] border border-[#86EFAC] px-3 py-1.5 rounded-full anim-pop">✅ Đã hoàn thành mô hình</span>'
+        : '<span class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#92400E] bg-[#FEF3C7] border border-[#FDE68A] px-3 py-1.5 rounded-full">⏳ Đang chờ thao tác Bước 1</span>';
+
+      let h = '';
+
+      switch (s.kind) {
+        case 'lift': {
+          const cabinY = (4 - z.x) * 26 + 18;
+          const groundY = 4 * 26 + 42;
+          h = `
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+              <svg viewBox="0 0 380 278" class="w-full max-w-[360px] h-auto" role="img" aria-label="Tòa nhà thang máy pastel">
+                <defs>
+                  <linearGradient id="pastelSky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#BAE6FD" />
+                    <stop offset="100%" stop-color="#F0F9FF" />
+                  </linearGradient>
+                  <linearGradient id="pastelSoil" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#E7D8C9" />
+                    <stop offset="100%" stop-color="#D4BFA9" />
+                  </linearGradient>
+                </defs>
+                <!-- Bầu trời pastel & Lòng đất ấm -->
+                <rect x="6" y="6" width="368" height="${groundY - 6}" rx="16" fill="url(#pastelSky)" />
+                <rect x="6" y="${groundY}" width="368" height="${270 - groundY}" rx="16" fill="url(#pastelSoil)" />
+                <!-- Mây, mặt trời, cây xanh & thảm cỏ -->
+                <circle cx="48" cy="36" r="14" fill="#FDE047" />
+                <text x="310" y="42" font-size="22">☁️</text>
+                <text x="288" y="${groundY - 6}" font-size="26">🌳</text>
+                <text x="328" y="${groundY - 6}" font-size="20">🌷</text>
+                <rect x="6" y="${groundY - 4}" width="368" height="8" rx="4" fill="#86EFAC" />
+                <text x="278" y="${groundY + 18}" fill="#166534" font-size="10.5" font-weight="800">Mặt đất (Tầng 0)</text>
+                <text x="278" y="${groundY + 36}" fill="#9A3412" font-size="10" font-weight="700">⬇ Khu tầng hầm</text>
+
+                <!-- Thân tòa nhà kem pastel -->
+                <rect x="98" y="10" width="160" height="254" rx="14" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" />
+                <!-- Cáp thép treo thang máy -->
+                <line x1="178" y1="12" x2="178" y2="${cabinY + 2}" stroke="#94A3B8" stroke-width="2.5" class="svg-smooth" />
+
+                ${Array.from({ length: 9 }, (_, i) => {
+                  const f = 4 - i;
+                  const isGoal = f === s.goal;
+                  const fillRow = f === 0 ? '#D1FAE5' : f < 0 ? '#FCE7F3' : '#E0F2FE';
+                  return `
+                    <rect x="114" y="${18 + i * 26}" width="128" height="22" rx="6" fill="${fillRow}" stroke="${isGoal ? '#F43F5E' : '#E2E8F0'}" stroke-dasharray="${isGoal ? '4 2' : ''}" stroke-width="${isGoal ? 2 : 1}" />
+                    <text x="88" y="${33 + i * 26}" text-anchor="end" fill="${z.x === f ? '#0F766E' : isGoal ? '#BE123C' : '#475569'}" font-size="11.5" font-weight="${z.x === f || isGoal ? '800' : '600'}">${f < 0 ? 'Hầm B' + (-f) : f === 0 ? 'Trệt (0)' : 'Tầng ' + f}</text>
+                    ${isGoal && z.x !== f ? `<text x="178" y="${32 + i * 26}" text-anchor="middle" fill="#BE123C" font-size="10" font-weight="800">🎯 Giao hàng ở đây</text>` : ''}
+                  `;
+                }).join('')}
+
+                <!-- Cabin thang máy pastel di chuyển mượt -->
+                <g class="svg-smooth" style="transform: translateY(${cabinY}px)">
+                  <rect x="114" y="0" width="128" height="22" rx="7" fill="#FDE047" stroke="#D97706" stroke-width="1.8" />
+                  <text x="178" y="15" text-anchor="middle" fill="#78350F" font-size="11" font-weight="800">👷📦 ${z.x < 0 ? 'B' + (-z.x) : z.x === 0 ? 'Tầng 0' : 'Tầng ' + z.x}</text>
+                </g>
+              </svg>
+              <div class="flex sm:flex-col gap-2.5 w-full sm:w-auto">
+                <button onclick="act('x', 1)" class="flex-1 sm:w-32 py-3 px-4 rounded-2xl bg-[#A7F3D0] hover:bg-[#6EE7B7] text-[#065F46] font-extrabold shadow-xs transition active:scale-95">↑ Lên tầng</button>
+                <button onclick="act('x', -1)" class="flex-1 sm:w-32 py-3 px-4 rounded-2xl bg-[#FDE68A] hover:bg-[#FCD34D] text-[#78350F] font-extrabold shadow-xs transition active:scale-95">↓ Xuống tầng</button>
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'axis2': {
+          h = `
+            <div class="space-y-3.5">
+              ${renderAxis2SVG(z.x, z.y)}
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="bg-[#FEF9C3] border border-[#FDE047] rounded-2xl p-3 flex items-center justify-between">
+                  <span class="font-extrabold text-[#854D0E] text-sm">📡 A (${fmt(z.x)}°C)</span>
+                  <div class="flex gap-1.5">
+                    <button onclick="act('x', -1)" class="w-10 h-9 rounded-xl bg-white hover:bg-[#FDE047] text-[#854D0E] font-extrabold border border-[#FACC15] transition">←</button>
+                    <button onclick="act('x', 1)" class="w-10 h-9 rounded-xl bg-white hover:bg-[#FDE047] text-[#854D0E] font-extrabold border border-[#FACC15] transition">→</button>
+                  </div>
+                </div>
+                <div class="bg-[#D1FAE5] border border-[#6EE7B7] rounded-2xl p-3 flex items-center justify-between">
+                  <span class="font-extrabold text-[#065F46] text-sm">📡 B (${fmt(z.y)}°C)</span>
+                  <div class="flex gap-1.5">
+                    <button onclick="act('y', -1)" class="w-10 h-9 rounded-xl bg-white hover:bg-[#6EE7B7] text-[#065F46] font-extrabold border border-[#34D399] transition">←</button>
+                    <button onclick="act('y', 1)" class="w-10 h-9 rounded-xl bg-white hover:bg-[#6EE7B7] text-[#065F46] font-extrabold border border-[#34D399] transition">→</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'sub': {
+          const depthY = n => 48 + (-n) * 20;
+          h = `
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+              <svg viewBox="0 0 385 270" class="w-full max-w-[360px] h-auto" role="img" aria-label="Tàu ngầm thám hiểm đại dương pastel">
+                <defs>
+                  <linearGradient id="pastelOcean" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#BAE6FD" />
+                    <stop offset="55%" stop-color="#7DD3FC" />
+                    <stop offset="100%" stop-color="#38BDF8" />
+                  </linearGradient>
+                  <linearGradient id="subLight" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.7" />
+                    <stop offset="100%" stop-color="#FEF08A" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <!-- Bầu trời & Thuyền buồm mặt nước -->
+                <rect x="8" y="6" width="369" height="42" rx="14" fill="#FFFBEB" />
+                <text x="24" y="34" fill="#0369A1" font-size="11.5" font-weight="800">⛵ Mực nước biển (0 m)</text>
+                <text x="250" y="34" font-size="22">🌤️</text>
+                <!-- Biển xanh pastel -->
+                <rect x="8" y="48" width="369" height="214" rx="16" fill="url(#pastelOcean)" />
+                <path d="M8,48 Q38,40 68,48 T128,48 T188,48 T248,48 T308,48 T377,48" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+
+                <!-- Sinh vật biển & Đáy cát -->
+                <rect x="8" y="242" width="369" height="20" rx="10" fill="#FDE68A" fill-opacity="0.75" />
+                <text x="32" y="132" font-size="18">🐠</text>
+                <text x="234" y="206" font-size="18">🐡</text>
+                <text x="48" y="250" font-size="20">🪸</text>
+                <text x="150" y="250" font-size="18">🐚</text>
+
+                <!-- Thước đo độ sâu -->
+                ${[0, -2, -4, -6, -8, -10].map(n => `
+                  <line x1="308" y1="${depthY(n)}" x2="322" y2="${depthY(n)}" stroke="${n === s.goal ? '#065F46' : '#0369A1'}" stroke-width="2" />
+                  <text x="328" y="${depthY(n) + 4}" fill="${n === z.x ? '#9A3412' : n === s.goal ? '#065F46' : '#0C4A6E'}" font-size="11" font-weight="${n === z.x || n === s.goal ? '800' : '600'}">${fmt(n)} m</text>
+                `).join('')}
+
+                <!-- Mốc xuất phát -->
+                <line x1="20" y1="${depthY(s.start)}" x2="300" y2="${depthY(s.start)}" stroke="#D97706" stroke-dasharray="4 4" stroke-width="1.5" />
+                <text x="22" y="${depthY(s.start) - 5}" fill="#92400E" font-size="10.5" font-weight="800">🚩 Xuất phát: ${fmt(s.start)} m</text>
+
+                <!-- Tàu ngầm màu vàng bơ pastel -->
+                <g class="svg-smooth" style="transform: translateY(${depthY(z.x)}px)">
+                  <polygon points="186,-6 254,-22 254,14 186,6" fill="url(#subLight)" />
+                  <circle cx="100" cy="-12" r="3.5" fill="#FFFFFF" opacity="0.85" />
+                  <circle cx="92" cy="-21" r="2.2" fill="#FFFFFF" opacity="0.7" />
+                  <rect x="106" y="-8" width="10" height="16" rx="4" fill="#F97316" />
+                  <rect x="114" y="-15" width="74" height="30" rx="15" fill="#FDE047" stroke="#D97706" stroke-width="2" />
+                  <rect x="138" y="-26" width="22" height="13" rx="5" fill="#FBBF24" stroke="#D97706" stroke-width="1.8" />
+                  <path d="M149,-26 v-7 h8" fill="none" stroke="#0369A1" stroke-width="2.2" stroke-linecap="round" />
+                  <circle cx="136" cy="0" r="5.5" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" />
+                  <circle cx="158" cy="0" r="5.5" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" />
+                  <rect x="196" y="-11" width="52" height="22" rx="11" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" />
+                  <text x="222" y="4" fill="#0369A1" font-size="11.5" font-weight="800" text-anchor="middle">${fmt(z.x)} m</text>
+                </g>
+              </svg>
+              <div class="flex sm:flex-col gap-2.5 w-full sm:w-auto">
+                <button onclick="act('x', 1)" class="flex-1 sm:w-36 py-3 px-3 rounded-2xl bg-[#BAE6FD] hover:bg-[#7DD3FC] text-[#0C4A6E] font-extrabold text-sm transition active:scale-95">↑ Nổi lên 1 m</button>
+                <button onclick="act('x', -1)" class="flex-1 sm:w-36 py-3 px-3 rounded-2xl bg-[#FDE68A] hover:bg-[#FCD34D] text-[#78350F] font-extrabold text-sm transition active:scale-95">↓ Lặn xuống 1 m</button>
+                <div class="text-xs text-ink-600 text-center bg-white border border-sky-200 rounded-2xl p-2 font-semibold">
+                  Thay đổi: <strong class="text-sky-700">${signStr(z.x - s.start)} m</strong>
+                </div>
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'temp': {
+          const yOf = n => 132 - n * 15;
+          const barH = Math.max(12, 224 - yOf(z.x));
+          const col = z.x > 0 ? '#FB7185' : z.x < 0 ? '#60A5FA' : '#34D399';
+          const bgFill = z.x < 0 ? '#E0F2FE' : z.x > 0 ? '#FFF1F2' : '#ECFDF5';
+          h = `
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+              <svg viewBox="0 0 385 268" class="w-full max-w-[350px] h-auto" role="img" aria-label="Nhiệt kế thời tiết pastel">
+                <rect x="8" y="8" width="369" height="252" rx="18" fill="${bgFill}" stroke="#CBD5E1" stroke-width="1.5" class="svg-smooth" />
+                <text x="34" y="58" font-size="36" class="anim-float">${z.x < 0 ? '❄️' : z.x === 0 ? '⛅' : '☀️'}</text>
+                <text x="24" y="84" fill="#475569" font-size="11.5" font-weight="800">${z.x < 0 ? 'Lạnh dưới 0°C' : z.x === 0 ? 'Mốc 0°C' : 'Ấm áp'}</text>
+
+                <!-- Ống thủy tinh -->
+                <rect x="134" y="18" width="36" height="208" rx="18" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5" />
+                <rect x="143" y="${yOf(z.x)}" width="18" height="${barH}" rx="9" fill="${col}" class="svg-smooth" />
+                <circle cx="152" cy="232" r="24" fill="${col}" stroke="#FFFFFF" stroke-width="3" class="svg-smooth" />
+                <text x="152" y="237" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">${fmt(z.x)}°</text>
+
+                <!-- Thang chia độ -->
+                ${[-6, -3, 0, 3, 4, 6].map(n => `
+                  <line x1="174" y1="${yOf(n)}" x2="188" y2="${yOf(n)}" stroke="${n === 0 ? '#059669' : '#64748B'}" stroke-width="${n === 0 ? 2.5 : 1.5}" />
+                  <text x="196" y="${yOf(n) + 4}" fill="${n === z.x ? '#BE123C' : n === 0 ? '#059669' : '#334155'}" font-size="12" font-weight="${n === z.x || n === 0 ? '800' : '600'}">${fmt(n)}°C ${n === s.start ? '🌅 Sáng' : n === s.goal ? '☀️ Trưa' : ''}</text>
+                `).join('')}
+
+                ${z.x !== s.start ? `
+                  <line x1="112" y1="${yOf(s.start)}" x2="112" y2="${yOf(z.x)}" stroke="#F59E0B" stroke-width="3" stroke-dasharray="4 3" />
+                  <text x="104" y="${(yOf(s.start) + yOf(z.x)) / 2 + 4}" fill="#B45309" font-size="12.5" font-weight="800" text-anchor="end">${signStr(z.x - s.start)}°</text>
+                ` : ''}
+              </svg>
+              <div class="flex sm:flex-col gap-2.5 w-full sm:w-auto">
+                <button onclick="act('x', 1)" class="flex-1 sm:w-36 py-3 px-3 rounded-2xl bg-[#FECDD3] hover:bg-[#FDA4AF] text-[#881337] font-extrabold text-sm transition active:scale-95">🔥 Tăng +1°C</button>
+                <button onclick="act('x', -1)" class="flex-1 sm:w-36 py-3 px-3 rounded-2xl bg-[#BAE6FD] hover:bg-[#7DD3FC] text-[#0C4A6E] font-extrabold text-sm transition active:scale-95">❄️ Giảm −1°C</button>
+                <div class="text-xs text-ink-600 text-center bg-white border border-slate-200 rounded-2xl p-2 font-semibold">
+                  Mức tăng: <strong class="text-rose-600">${signStr(z.x - s.start)}°C</strong>
+                </div>
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'debt': {
+          // Thanh sổ tiết kiệm / công nợ từ -6 đến +6
+          const px = n => 36 + ((n + 6) / 12) * 388;
+          const jump = z.x - s.start;
+          h = `
+            <div class="space-y-4">
+              <svg viewBox="0 0 460 156" class="w-full h-auto" role="img" aria-label="Sổ số dư ngân hàng">
+                <rect x="8" y="8" width="444" height="140" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="1.5" />
+                <!-- Vùng nợ (hồng pastel) & Vùng dư (xanh mint pastel) -->
+                <rect x="24" y="66" width="${px(0) - 24}" height="24" rx="12" fill="#FFE4E6" />
+                <rect x="${px(0)}" y="66" width="${436 - px(0)}" height="24" rx="12" fill="#DCFCE7" />
+                <text x="34" y="54" fill="#BE123C" font-size="11" font-weight="800">💳 Vùng nợ (Âm)</text>
+                <text x="426" y="54" fill="#15803D" font-size="11" font-weight="800" text-anchor="end">Vùng có dư (Dương) 💰</text>
+
+                <!-- Các mốc số -->
+                ${[-6, -4, -2, 0, 2, 3, 4, 6].map(n => `
+                  <line x1="${px(n)}" y1="68" x2="${px(n)}" y2="88" stroke="${n === 0 ? '#0F766E' : '#64748B'}" stroke-width="${n === 0 ? 2.5 : 1.5}" />
+                  <text x="${px(n)}" y="110" fill="${n === z.x ? '#0F766E' : n === s.goal ? '#15803D' : '#475569'}" font-size="11" font-weight="${n === z.x || n === s.goal ? '800' : '600'}" text-anchor="middle">${fmt(n)}</text>
+                `).join('')}
+
+                <!-- Cung nhảy từ mốc đầu đến mốc hiện tại -->
+                ${jump !== 0 ? `
+                  <path d="M ${px(s.start)} 64 Q ${(px(s.start) + px(z.x)) / 2} 18 ${px(z.x)} 64" fill="none" stroke="#0EA5E9" stroke-width="3" stroke-dasharray="5 3" />
+                  <text x="${(px(s.start) + px(z.x)) / 2}" y="30" fill="#0369A1" font-size="12" font-weight="800" text-anchor="middle">Giao dịch: ${signStr(jump)} nghìn</text>
+                ` : ''}
+
+                <!-- Điểm xuất phát & Điểm hiện tại -->
+                <circle cx="${px(s.start)}" cy="78" r="6" fill="#F43F5E" />
+                <g class="svg-smooth" style="transform: translateX(${px(z.x)}px)">
+                  <circle cx="0" cy="78" r="9.5" fill="#10B981" stroke="#FFFFFF" stroke-width="2.5" />
+                  <text x="0" y="135" fill="#065F46" font-size="11.5" font-weight="800" text-anchor="middle">Số dư: ${fmt(z.x)} nghìn</text>
+                </g>
+              </svg>
+              <div class="flex items-center justify-center gap-3">
+                <button onclick="act('x', -1)" class="px-5 py-2.5 rounded-2xl bg-[#FFE4E6] hover:bg-[#FECDD3] text-[#9F1239] font-extrabold text-sm transition active:scale-95">← Giảm 1 nghìn</button>
+                <button onclick="act('x', 1)" class="px-5 py-2.5 rounded-2xl bg-[#DCFCE7] hover:bg-[#BBF7D0] text-[#166534] font-extrabold text-sm transition active:scale-95">Nạp thêm 1 nghìn →</button>
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'pick': {
+          const isKeys = s.pickTheme === 'keys';
+          const angle = readyNow ? -40 : 0;
+          h = `
+            <div class="space-y-4">
+              <svg viewBox="0 0 460 116" class="w-full h-auto max-h-[116px]" role="img" aria-label="Cổng kiểm soát pastel">
+                <rect x="6" y="6" width="448" height="104" rx="18" fill="${readyNow ? '#ECFDF5' : '#FFF7ED'}" stroke="${readyNow ? '#6EE7B7' : '#FDBA74'}" stroke-width="2" class="svg-smooth" />
+                ${isKeys ? `
+                  <rect x="176" y="38" width="108" height="56" rx="14" fill="${readyNow ? '#A7F3D0' : '#FDE68A'}" stroke="${readyNow ? '#059669' : '#D97706'}" stroke-width="2.5" class="svg-smooth" />
+                  <path d="M200,38 v-14 a30,30 0 0,1 60,0 v${readyNow ? '2' : '14'}" fill="none" stroke="${readyNow ? '#059669' : '#D97706'}" stroke-width="5.5" stroke-linecap="round" class="svg-smooth" />
+                  <text x="230" y="72" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle">${readyNow ? '🔓 ĐÃ MỞ 12' : '🔒 CỔNG 12'}</text>
+                ` : `
+                  <rect x="34" y="42" width="44" height="52" rx="10" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2" />
+                  <circle cx="56" cy="58" r="8" fill="${readyNow ? '#34D399' : '#FB7185'}" />
+                  <g class="svg-smooth" style="transform-origin: 74px 68px; transform: rotate(${angle}deg)">
+                    <rect x="74" y="62" width="206" height="12" rx="6" fill="#FDE047" stroke="#D97706" stroke-width="1.5" />
+                    <path d="M100,62 l10,12 M140,62 l10,12 M180,62 l10,12 M220,62 l10,12 M258,62 l10,12" stroke="#FB7185" stroke-width="5" />
+                  </g>
+                  <text x="366" y="54" fill="${readyNow ? '#047857' : '#C2410C'}" font-size="13" font-weight="800" text-anchor="middle">${readyNow ? '✅ CỔNG MỞ!' : '🚦 −3 < x < 2'}</text>
+                  <text x="366" y="74" fill="#64748B" font-size="11" font-weight="600" text-anchor="middle">Đã chọn: ${z.picks.length} số</text>
+                `}
+              </svg>
+
+              <div class="flex flex-wrap gap-2 justify-center">
+                ${s.values.map(v => {
+                  const active = z.picks.includes(v);
+                  return `
+                    <button onclick="act('pick', ${v})" aria-pressed="${active}"
+                      class="min-w-[54px] h-12 px-3 rounded-2xl font-extrabold text-sm sm:text-base border-2 transition active:scale-95 ${
+                        active
+                          ? 'bg-[#6EE7B7] text-[#064E3B] border-[#10B981] shadow-sm scale-105'
+                          : 'bg-white text-ink-800 border-slate-200 hover:border-teal-300'
+                      }">${isKeys ? '🔑 ' : ''}${fmt(v)}</button>
+                  `;
+                }).join('')}
+              </div>
+              <div class="text-xs text-ink-600 bg-white border border-slate-200 rounded-2xl px-3 py-2 text-center font-medium">
+                Đã chọn (${z.picks.length} số): <strong class="text-teal-700">${z.picks.length ? [...z.picks].sort((a, b) => a - b).map(fmt).join(', ') : 'Chưa chọn số nào'}</strong>
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'tokens': {
+          const maxPairs = Math.min(s.p, s.n);
+          const rem = s.p - s.n;
+          const isWare = s.tokenTheme === 'warehouse';
+          h = `
+            <div class="space-y-4">
+              <svg viewBox="0 0 460 88" class="w-full h-auto max-h-[88px]" role="img" aria-label="Thanh trạng thái ghép cặp">
+                <rect x="6" y="6" width="448" height="76" rx="18" fill="${isWare ? '#FFF7ED' : '#EFF6FF'}" stroke="${isWare ? '#FDBA74' : '#93C5FD'}" stroke-width="1.5" />
+                <text x="38" y="54" font-size="34">${isWare ? '📦' : '🤖'}</text>
+                <text x="86" y="34" fill="#475569" font-size="11" font-weight="800">${isWare ? 'CÂN BẰNG NHẬP – XUẤT KHO' : 'NĂNG LƯỢNG ROBOT T'}</text>
+                <rect x="86" y="42" width="210" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+                <rect x="89" y="45" width="${Math.max(0, ((s.p - z.n) / s.p) * 204)}" height="16" rx="8" fill="#6EE7B7" class="svg-smooth" />
+                <text x="312" y="58" fill="#0F766E" font-size="12.5" font-weight="800">${z.n >= maxPairs ? `Còn dư: ${rem > 0 ? '+' + rem : '0'}` : `Đã ghép ${z.n}/${maxPairs}`}</text>
+              </svg>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="bg-[#ECFDF5] border border-[#A7F3D0] rounded-2xl p-3">
+                  <div class="text-xs font-extrabold uppercase text-[#047857] mb-2">${isWare ? '📥 Kiện nhập (+1)' : '⚡ Thẻ dương (+1)'}</div>
+                  <div class="flex flex-wrap gap-2">
+                    ${Array.from({ length: s.p }, (_, i) => `
+                      <span class="w-10 h-10 rounded-xl bg-white border-2 border-[#34D399] text-[#047857] font-extrabold flex items-center justify-center transition-all duration-300 ${i < z.n ? 'token-dim' : 'anim-pop'}">+1</span>
+                    `).join('')}
+                  </div>
+                </div>
+                <div class="bg-[#FFF1F2] border border-[#FECDD3] rounded-2xl p-3">
+                  <div class="text-xs font-extrabold uppercase text-[#BE123C] mb-2">${isWare ? '📤 Kiện xuất (−1)' : '🔻 Thẻ âm (−1)'}</div>
+                  <div class="flex flex-wrap gap-2">
+                    ${Array.from({ length: s.n }, (_, i) => `
+                      <span class="w-10 h-10 rounded-xl bg-white border-2 border-[#FB7185] text-[#BE123C] font-extrabold flex items-center justify-center transition-all duration-300 ${i < z.n ? 'token-dim' : 'anim-pop'}">−1</span>
+                    `).join('')}
+                  </div>
+                </div>
+              </div>
+              <div class="text-center">
+                <button onclick="act('n', ${maxPairs})" ${z.n >= maxPairs ? 'disabled' : ''}
+                  class="px-5 py-2.5 rounded-2xl font-extrabold text-sm transition ${
+                    z.n >= maxPairs ? 'bg-[#DCFCE7] text-[#166534] cursor-default' : 'bg-[#FDE68A] hover:bg-[#FCD34D] text-[#78350F] shadow-xs active:scale-95'
+                  }">
+                  ${z.n >= maxPairs ? '✅ Đã ghép hết các cặp đối nhau!' : '✨ Ghép 1 cặp (+1 và −1 → 0)'}
+                </button>
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'sum': {
+          const curBal = s.start + z.picks.reduce((acc, i) => acc + s.values[i], 0);
+          const theme = s.sumTheme || 'wallet';
+          let topSVG = '';
+
+          if (theme === 'solar') {
+            const pctSolar = Math.min(100, (curBal / 7) * 100);
+            topSVG = `
+              <svg viewBox="0 0 460 132" class="w-full h-auto max-h-[132px]" role="img" aria-label="Trạm sạc năng lượng mặt trời">
+                <rect x="6" y="6" width="448" height="120" rx="18" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.5" />
+                <text x="38" y="54" font-size="34" class="anim-float">☀️</text>
+                <!-- Hai tấm pin mặt trời -->
+                ${s.values.map((v, i) => {
+                  const on = z.picks.includes(i);
+                  const px = 110 + i * 110;
+                  return `
+                    <rect x="${px}" y="34" width="84" height="52" rx="10" fill="${on ? '#BAE6FD' : '#E2E8F0'}" stroke="${on ? '#0284C7' : '#94A3B8'}" stroke-width="2" class="svg-smooth" />
+                    <line x1="${px + 28}" y1="34" x2="${px + 28}" y2="86" stroke="#FFFFFF" stroke-width="1.5" />
+                    <line x1="${px + 56}" y1="34" x2="${px + 56}" y2="86" stroke="#FFFFFF" stroke-width="1.5" />
+                    <text x="${px + 42}" y="106" fill="${on ? '#0369A1' : '#64748B'}" font-size="11" font-weight="800" text-anchor="middle">Pin ${i + 1}: +${v}</text>
+                  `;
+                }).join('')}
+                <!-- Cục pin tích trữ -->
+                <rect x="348" y="28" width="86" height="68" rx="12" fill="#FFFFFF" stroke="#10B981" stroke-width="2" />
+                <rect x="353" y="${91 - pctSolar * 0.58}" width="76" height="${pctSolar * 0.58}" rx="8" fill="#6EE7B7" class="svg-smooth" />
+                <text x="391" y="68" fill="#065F46" font-size="18" font-weight="800" text-anchor="middle">${curBal} ⚡</text>
+              </svg>
+            `;
+          } else if (theme === 'invoice') {
+            topSVG = `
+              <svg viewBox="0 0 460 126" class="w-full h-auto max-h-[126px]" role="img" aria-label="Hóa đơn tính nhanh">
+                <rect x="46" y="8" width="368" height="110" rx="16" fill="#FFFDF9" stroke="#FDBA74" stroke-width="2" stroke-dasharray="6 3" />
+                <text x="72" y="36" fill="#9A3412" font-size="12" font-weight="800">🧾 HÓA ĐƠN ĐIỀU CHỈNH (Gốc: ${s.start})</text>
+                <text x="72" y="68" fill="#64748B" font-size="12" font-weight="600">Đã áp dụng: ${z.picks.length ? z.picks.map(i => signStr(s.values[i])).join(' , ') : 'Chưa chọn khoản nào'}</text>
+                <text x="72" y="102" fill="#0F766E" font-size="22" font-weight="800">Tổng hiện tại: ${fmt(curBal)}</text>
+              </svg>
+            `;
+          } else {
+            topSVG = `
+              <svg viewBox="0 0 460 132" class="w-full h-auto max-h-[132px]" role="img" aria-label="Ví điện tử pastel">
+                <defs>
+                  <linearGradient id="pastelCard" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#A7F3D0" />
+                    <stop offset="100%" stop-color="#BAE6FD" />
+                  </linearGradient>
+                </defs>
+                <rect x="38" y="8" width="384" height="116" rx="20" fill="url(#pastelCard)" stroke="#6EE7B7" stroke-width="2" />
+                <rect x="64" y="28" width="42" height="28" rx="7" fill="#FDE68A" stroke="#D97706" stroke-width="1.5" />
+                <text x="396" y="38" fill="#065F46" font-size="12" font-weight="800" text-anchor="end">TMATH PAY</text>
+                <text x="64" y="80" fill="#0F766E" font-size="11" font-weight="700">SỐ DƯ HIỆN TẠI</text>
+                <text x="64" y="106" fill="#1E293B" font-size="26" font-weight="800">${fmt(curBal)} 000 đ</text>
+                <text x="396" y="104" fill="#0369A1" font-size="11" font-weight="800" text-anchor="end">Đã xử lí: ${z.picks.length}/${s.values.length}</text>
+              </svg>
+            `;
+          }
+
+          h = `
+            <div class="space-y-4">
+              ${topSVG}
+              <div class="grid grid-cols-${s.values.length} gap-2.5">
+                ${s.values.map((v, i) => {
+                  const used = z.picks.includes(i);
+                  return `
+                    <button onclick="act('pick', ${i})" ${used ? 'disabled' : ''}
+                      class="py-3.5 rounded-2xl font-extrabold text-lg border-2 transition ${
+                        used
+                          ? 'bg-slate-100 border-slate-200 text-slate-400 line-through cursor-default'
+                          : v > 0
+                            ? 'bg-[#DCFCE7] border-[#86EFAC] text-[#166534] hover:bg-[#86EFAC] active:scale-95'
+                            : 'bg-[#FFE4E6] border-[#FDA4AF] text-[#9F1239] hover:bg-[#FDA4AF] active:scale-95'
+                      }">${v > 0 ? '📥 ' : '📤 '}${signStr(v)}</button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'signs': {
+          const isMinus = s.opBefore === '−';
+          h = `
+            <div class="space-y-4 text-center">
+              <div class="rounded-2xl p-4 border-2 ${isMinus ? 'bg-[#FFF1F2] border-[#FDA4AF]' : 'bg-[#ECFDF5] border-[#86EFAC]'}">
+                <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase px-3 py-1 rounded-full mb-2 ${isMinus ? 'bg-white text-[#BE123C]' : 'bg-white text-[#047857]'}">
+                  <span>${isMinus ? '🔴 Công tắc dấu (−) : ĐỔI DẤU' : '🟢 Công tắc dấu (+) : GIỮ NGUYÊN DẤU'}</span>
+                </div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-ink-800 tracking-wide">${s.expr}</div>
+              </div>
+              <div class="flex items-center justify-center gap-4 sm:gap-6 flex-wrap">
+                ${s.terms.map((v, i) => {
+                  const sg = z.signs[i];
+                  return `
+                    <div class="bg-white border-2 border-slate-200 rounded-2xl p-3.5 min-w-[126px] space-y-2.5 shadow-2xs">
+                      <div class="text-2xl font-extrabold ${sg === 0 ? 'text-amber-500' : sg > 0 ? 'text-emerald-600' : 'text-rose-600'}">
+                        ${sg === 0 ? '?' : sg > 0 ? '+' : '−'}${v}
+                      </div>
+                      <div class="grid grid-cols-2 gap-1.5">
+                        <button onclick="act('sign', ${i * 2})"
+                          class="py-2 rounded-xl font-extrabold text-base border-2 transition ${sg === 1 ? 'bg-[#6EE7B7] text-[#064E3B] border-[#10B981]' : 'bg-slate-50 text-ink-800 border-slate-200 hover:bg-[#ECFDF5]'}">+</button>
+                        <button onclick="act('sign', ${i * 2 + 1})"
+                          class="py-2 rounded-xl font-extrabold text-base border-2 transition ${sg === -1 ? 'bg-[#FDA4AF] text-[#881337] border-[#F43F5E]' : 'bg-slate-50 text-ink-800 border-slate-200 hover:bg-[#FFF1F2]'}">−</button>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'repeat': {
+          const isCold = s.repeatTheme === 'cold';
+          h = `
+            <div class="space-y-4 text-center">
+              <svg viewBox="0 0 460 118" class="w-full h-auto max-h-[118px]" role="img" aria-label="${isCold ? 'Kho lạnh' : 'Xưởng đóng kiện'}">
+                <rect x="6" y="6" width="448" height="106" rx="18" fill="${isCold ? '#E0F2FE' : '#ECFDF5'}" stroke="${isCold ? '#7DD3FC' : '#6EE7B7'}" stroke-width="2" />
+                ${isCold ? `
+                  <text x="42" y="68" font-size="36">🧊</text>
+                  <text x="96" y="42" fill="#0369A1" font-size="12" font-weight="800">KHO LẠNH (Mỗi giờ giảm 3°C)</text>
+                  <text x="96" y="76" fill="#0C4A6E" font-size="24" font-weight="800">Biến đổi: ${fmt(z.n * s.step)}°C</text>
+                  <text x="432" y="68" font-size="24" text-anchor="end">${'❄️'.repeat(z.n) || '💨'}</text>
+                ` : `
+                  <text x="40" y="68" font-size="36">🏭</text>
+                  <text x="94" y="42" fill="#047857" font-size="12" font-weight="800">XƯỞNG ĐÓNG KIỆN (Mỗi tổ: +5 − 2 = +3)</text>
+                  <text x="94" y="76" fill="#064E3B" font-size="24" font-weight="800">Tổng thay đổi: +${z.n * s.step} kiện</text>
+                  <text x="432" y="68" font-size="22" text-anchor="end">${'📦'.repeat(z.n) || '⏳'}</text>
+                `}
+              </svg>
+
+              <div class="flex items-center justify-center gap-2.5 flex-wrap">
+                ${Array.from({ length: s.count }, (_, i) => {
+                  const on = i < z.n;
+                  return `
+                    <div class="min-w-[78px] px-3 py-2.5 rounded-2xl border-2 font-extrabold text-sm sm:text-base transition-all ${
+                      on
+                        ? isCold
+                          ? 'bg-[#BAE6FD] border-[#38BDF8] text-[#0C4A6E] anim-pop'
+                          : 'bg-[#A7F3D0] border-[#34D399] text-[#064E3B] anim-pop'
+                        : 'bg-white border-slate-200 text-slate-400'
+                    }">
+                      <div class="text-[10px] uppercase opacity-75">${isCold ? 'Giờ' : 'Tổ'} ${i + 1}</div>
+                      <div>${on ? (s.detailLabel || signStr(s.step) + '°C') : '○'}</div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+              <button onclick="act('n', ${s.count})" ${z.n >= s.count ? 'disabled' : ''}
+                class="px-5 py-2.5 rounded-2xl font-extrabold text-sm transition ${
+                  z.n >= s.count ? 'bg-[#DCFCE7] text-[#166534] cursor-default' : 'bg-[#FDE68A] hover:bg-[#FCD34D] text-[#78350F] shadow-xs active:scale-95'
+                }">
+                ${z.n >= s.count ? '✅ Đã kích hoạt đủ số lượt' : `▶ Kích hoạt ${isCold ? 'giờ làm lạnh' : 'tổ'} #${z.n + 1}`}
+              </button>
+            </div>
+          `;
+          break;
+        }
+
+        case 'pattern': {
+          const vals = [2, 1, 0, -1, -2];
+          h = `
+            <div class="space-y-3">
+              <svg viewBox="0 0 460 132" class="w-full h-auto max-h-[132px]" role="img" aria-label="Biểu đồ bậc thang quy luật nhân">
+                <rect x="6" y="6" width="448" height="120" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+                <line x1="28" y1="70" x2="432" y2="70" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" />
+                <text x="16" y="74" fill="#64748B" font-size="10" font-weight="700">0</text>
+                ${vals.map((v, i) => {
+                  const shown = i <= z.n;
+                  const val = -3 * v;
+                  const cx = 72 + i * 80;
+                  const cy = 70 - val * 6.5;
+                  return shown ? `
+                    <rect x="${cx - 22}" y="${val >= 0 ? cy : 70}" width="44" height="${Math.max(5, Math.abs(val) * 6.5)}" rx="8" fill="${i === 4 ? '#FDE047' : val < 0 ? '#FDA4AF' : '#6EE7B7'}" stroke="${i === 4 ? '#D97706' : val < 0 ? '#E11D48' : '#059669'}" stroke-width="1.5" class="anim-pop" />
+                    <text x="${cx}" y="${val >= 0 ? cy - 6 : 70 + Math.abs(val) * 6.5 + 14}" fill="#1E293B" font-size="12" font-weight="800" text-anchor="middle">${i === 4 ? '?' : fmt(val)}</text>
+                    <text x="${cx}" y="118" fill="#475569" font-size="10.5" font-weight="700" text-anchor="middle">b=${fmt(v)}</text>
+                  ` : `<text x="${cx}" y="118" fill="#94A3B8" font-size="10.5" text-anchor="middle">b=${fmt(v)}</text>`;
+                }).join('')}
+              </svg>
+              <div class="text-center">
+                <button onclick="act('n', 4)" ${z.n >= 4 ? 'disabled' : ''}
+                  class="px-5 py-2.5 rounded-2xl font-extrabold text-sm transition ${
+                    z.n >= 4 ? 'bg-[#DCFCE7] text-[#166534] cursor-default' : 'bg-[#DDD6FE] hover:bg-[#C4B5FD] text-[#4C1D95] shadow-xs active:scale-95'
+                  }">
+                  ${z.n >= 4 ? '✅ Đã mở hết quy luật (+3 mỗi bước)' : `⬇ Mở hàng tiếp theo (${z.n}/4)`}
+                </button>
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'product': {
+          const activeVals = s.values.slice(0, z.n);
+          const hasZero = activeVals.includes(0);
+          const negCount = activeVals.filter(v => v < 0).length;
+          const isNeg = !hasZero && negCount % 2 === 1;
+          h = `
+            <div class="space-y-4 text-center">
+              <svg viewBox="0 0 460 132" class="w-full h-auto max-h-[132px]" role="img" aria-label="Dây chuyền đảo chiều pastel">
+                <rect x="6" y="6" width="448" height="120" rx="18" fill="${hasZero ? '#FFF1F2' : '#F5F3FF'}" stroke="${hasZero ? '#FDA4AF' : '#C4B5FD'}" stroke-width="2" />
+                <rect x="22" y="50" width="416" height="28" rx="14" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+                ${s.values.map((v, i) => {
+                  const on = i < z.n;
+                  const cx = 105 + i * 125;
+                  const fillC = !on ? '#FFFFFF' : v === 0 ? '#FDA4AF' : v < 0 ? '#FDBA74' : '#A7F3D0';
+                  const strokeC = !on ? '#94A3B8' : v === 0 ? '#E11D48' : v < 0 ? '#EA580C' : '#059669';
+                  return `
+                    <circle cx="${cx}" cy="64" r="24" fill="${fillC}" stroke="${strokeC}" stroke-width="3" class="svg-smooth" />
+                    <text x="${cx}" y="69" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle">${fmt(v)}</text>
+                    <text x="${cx}" y="27" fill="${on ? strokeC : '#64748B'}" font-size="11" font-weight="800" text-anchor="middle">${!on ? `Bộ ${i + 1}` : v === 0 ? '🛑 Dừng!' : v < 0 ? '🔄 Đảo chiều' : '➡ Giữ chiều'}</text>
+                  `;
+                }).join('')}
+                <text x="230" y="114" fill="${hasZero ? '#BE123C' : isNeg ? '#C2410C' : '#047857'}" font-size="14.5" font-weight="800" text-anchor="middle">
+                  ${hasZero ? '🛑 DÂY CHUYỀN NGỪNG HOẠT ĐỘNG (= 0)' : isNeg ? '⬅⬅ CHIỀU HIỆN TẠI: ÂM (−)' : 'CHIỀU HIỆN TẠI: DƯƠNG (+) ➡➡'}
+                </text>
+              </svg>
+              <button onclick="act('n', ${s.values.length})" ${z.n >= s.values.length ? 'disabled' : ''}
+                class="px-5 py-2.5 rounded-2xl font-extrabold text-sm transition ${
+                  z.n >= s.values.length ? 'bg-[#DCFCE7] text-[#166534] cursor-default' : 'bg-[#DDD6FE] hover:bg-[#C4B5FD] text-[#4C1D95] shadow-xs active:scale-95'
+                }">
+                ${z.n >= s.values.length ? '✅ Đã bật đủ 3 bộ điều khiển' : `⚡ Bật bộ điều khiển #${z.n + 1}`}
+              </button>
+            </div>
+          `;
+          break;
+        }
+
+        case 'divide': {
+          const each = s.total / s.groups;
+          const stepX = 360 / s.groups;
+          const startX = 230 - ((s.groups - 1) * stepX) / 2;
+          h = `
+            <div class="space-y-4 text-center">
+              <svg viewBox="0 0 460 162" class="w-full h-auto max-h-[162px]" role="img" aria-label="Sơ đồ chia đều chi phí">
+                <rect x="135" y="6" width="190" height="40" rx="14" fill="${s.total < 0 ? '#FFE4E6' : '#ECFDF5'}" stroke="${s.total < 0 ? '#FB7185' : '#34D399'}" stroke-width="2" />
+                <text x="230" y="31" fill="${s.total < 0 ? '#9F1239' : '#065F46'}" font-size="15.5" font-weight="800" text-anchor="middle">Quỹ chung: ${fmt(s.total)} nghìn</text>
+                ${Array.from({ length: s.groups }, (_, i) => {
+                  const filled = i < z.n;
+                  const bx = startX + i * stepX;
+                  return `
+                    <path d="M230,46 C230,74 ${bx},66 ${bx},98" fill="none" stroke="${filled ? '#34D399' : '#CBD5E1'}" stroke-width="${filled ? 3 : 2}" stroke-dasharray="${filled ? '' : '4 4'}" class="svg-smooth" />
+                    <rect x="${bx - 42}" y="98" width="84" height="54" rx="14" fill="${filled ? '#D1FAE5' : '#FFFFFF'}" stroke="${filled ? '#10B981' : '#CBD5E1'}" stroke-width="2" />
+                    <text x="${bx}" y="117" fill="#475569" font-size="10" font-weight="800" text-anchor="middle">NHÓM ${i + 1}</text>
+                    <text x="${bx}" y="140" fill="${filled ? '#065F46' : '#94A3B8'}" font-size="17" font-weight="800" text-anchor="middle">${filled ? fmt(each) : '?'}</text>
+                  `;
+                }).join('')}
+              </svg>
+              <button onclick="act('n', ${s.groups})" ${z.n >= s.groups ? 'disabled' : ''}
+                class="px-5 py-2.5 rounded-2xl font-extrabold text-sm transition ${
+                  z.n >= s.groups ? 'bg-[#DCFCE7] text-[#166534] cursor-default' : 'bg-[#FBCFE8] hover:bg-[#F9A8D4] text-[#831843] shadow-xs active:scale-95'
+                }">
+                ${z.n >= s.groups ? `✅ Đã chia đều cho cả ${s.groups} nhóm` : `🤝 Chia phần cho Nhóm ${z.n + 1}`}
+              </button>
+            </div>
+          `;
+          break;
+        }
+
+        case 'quotient': {
+          const lhs = s.factor * z.x;
+          const eq = lhs === s.total;
+          const tilt = Math.max(-15, Math.min(15, (s.total - lhs) * 0.4));
+          h = `
+            <div class="space-y-4 text-center">
+              <svg viewBox="0 0 460 162" class="w-full h-auto max-h-[162px]" role="img" aria-label="Cân đĩa thăng bằng pastel">
+                <rect x="6" y="6" width="448" height="150" rx="18" fill="${eq ? '#ECFDF5' : '#FFF7ED'}" stroke="${eq ? '#6EE7B7' : '#FDBA74'}" stroke-width="1.5" class="svg-smooth" />
+                <!-- Trụ cân gỗ pastel -->
+                <polygon points="208,144 252,144 236,80 224,80" fill="#CBD5E1" stroke="#64748B" stroke-width="1.5" />
+                <circle cx="230" cy="78" r="7" fill="${eq ? '#10B981' : '#F59E0B'}" />
+                <!-- Đòn cân nghiêng mượt -->
+                <g class="svg-smooth" style="transform-origin: 230px 78px; transform: rotate(${tilt}deg)">
+                  <rect x="70" y="74" width="320" height="8" rx="4" fill="${eq ? '#34D399' : '#94A3B8'}" />
+                  <rect x="44" y="34" width="134" height="38" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" />
+                  <text x="111" y="58" fill="#92400E" font-size="13.5" font-weight="800" text-anchor="middle">(${fmt(s.factor)})·(${fmt(z.x)}) = ${fmt(lhs)}</text>
+                  <rect x="306" y="34" width="96" height="38" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" />
+                  <text x="354" y="58" fill="#0369A1" font-size="16" font-weight="800" text-anchor="middle">${fmt(s.total)}</text>
+                </g>
+                <text x="230" y="132" fill="${eq ? '#047857' : '#C2410C'}" font-size="12.5" font-weight="800" text-anchor="middle">
+                  ${eq ? '⚖️ HAI ĐĨA ĐÃ CÂN BẰNG!' : '⚖️ Cân chưa thăng bằng — Hãy điều chỉnh q'}
+                </text>
+              </svg>
+              <div class="flex items-center justify-center gap-3">
+                <button onclick="act('q', -1)" class="px-5 py-2.5 rounded-2xl bg-[#FFE4E6] hover:bg-[#FECDD3] text-[#9F1239] font-extrabold transition active:scale-95">q − 1</button>
+                <span class="px-4 py-2 rounded-2xl bg-white border-2 border-amber-300 font-extrabold text-lg text-[#92400E]">q = ${fmt(z.x)}</span>
+                <button onclick="act('q', 1)" class="px-5 py-2.5 rounded-2xl bg-[#DCFCE7] hover:bg-[#BBF7D0] text-[#166534] font-extrabold transition active:scale-95">q + 1</button>
+              </div>
+            </div>
+          `;
+          break;
+        }
+
+        case 'multiples': {
+          const ks = [-3, -2, -1, 0, 1, 2, 3];
+          const rx = k => 44 + ((k + 3) / 6) * 372;
+          h = `
+            <div class="space-y-4 text-center">
+              <svg viewBox="0 0 460 120" class="w-full h-auto max-h-[120px]" role="img" aria-label="Đường ray tuần tra Robot pastel">
+                <rect x="6" y="6" width="448" height="108" rx="18" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5" />
+                <line x1="26" y1="78" x2="434" y2="78" stroke="#94A3B8" stroke-width="5" stroke-linecap="round" />
+                ${ks.map(k => {
+                  const vis = z.visited.includes(k);
+                  const px = rx(k);
+                  return `
+                    <circle cx="${px}" cy="78" r="7.5" fill="${vis ? '#34D399' : '#FFFFFF'}" stroke="${vis ? '#059669' : '#94A3B8'}" stroke-width="2.5" />
+                    <text x="${px}" y="102" fill="${vis ? '#047857' : '#64748B'}" font-size="11.5" font-weight="800" text-anchor="middle">${vis ? fmt(3 * k) : '?'}</text>
+                  `;
+                }).join('')}
+                <g class="svg-smooth" style="transform: translateX(${rx(z.x)}px)">
+                  <text x="0" y="58" font-size="30" text-anchor="middle">🤖</text>
+                  <rect x="-36" y="10" width="72" height="22" rx="11" fill="#FEF08A" stroke="#D97706" stroke-width="1.5" />
+                  <text x="0" y="25" fill="#78350F" font-size="11" font-weight="800" text-anchor="middle">3·(${fmt(z.x)})=${fmt(3 * z.x)}</text>
+                </g>
+              </svg>
+
+              <div class="text-xs text-ink-600 font-semibold">Chạm từng mốc k để điều khiển Robot đi qua đủ 7 điểm (${z.visited.length}/7):</div>
+              <div class="grid grid-cols-7 gap-1.5">
+                ${ks.map(k => {
+                  const vis = z.visited.includes(k);
+                  const cur = z.x === k;
+                  return `
+                    <button onclick="act('setk', ${k})"
+                      class="py-2 rounded-2xl border-2 font-bold text-xs sm:text-sm transition ${
+                        cur
+                          ? 'bg-[#FDE047] text-[#78350F] border-[#D97706] scale-105 shadow-xs'
+                          : vis
+                            ? 'bg-[#D1FAE5] text-[#065F46] border-[#34D399]'
+                            : 'bg-white text-ink-600 border-slate-200 hover:border-teal-300'
+                      }">
+                      <div>k=${fmt(k)}</div>
+                      <div class="text-[11px] font-extrabold mt-0.5">${vis ? fmt(3 * k) : '?'}</div>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          `;
+          break;
+        }
+      }
+
+      $('sim').innerHTML = h;
+    }
+
+    /* =========================================================================
+     * 7. KIỂM TRA KẾT QUẢ, CHUYỂN TRẠM & CHỨNG NHẬN HOÀN THÀNH PASTEL
+     * ========================================================================= */
+    function normalize(v) {
+      return String(v)
+        .trim()
+        .replace(/[−–—]/g, '-')
+        .replace(/[{}\[\]()]/g, '')
+        .replace(/[;,\s]+/g, ',')
+        .replace(/^,|,$/g, '')
+        .replace(/^\+/, '')
+        .replace(/,\+/g, ',');
+    }
+
+    function check() {
+      const s = STATIONS[idx];
+      const fb = $('feedback');
+      const inp = $('result');
+
+      if (!isModelReady(s, st)) {
+        playTone('err');
+        fb.className = 'bg-[#FFF1F2] border border-[#FECDD3] text-[#9F1239] rounded-2xl p-3 text-sm font-semibold anim-shake';
+        fb.textContent = '⚠️ Em chưa hoàn thành thao tác ở Bước 1. Hãy thao tác trên mô hình trước khi nộp nhé!';
+        return;
+      }
+
+      const userAns = normalize(inp.value);
+      if (!s.ans.includes(userAns)) {
+        playTone('err');
+        fb.className = 'bg-[#FFF1F2] border border-[#FECDD3] text-[#9F1239] rounded-2xl p-3 text-sm font-semibold anim-shake';
+        fb.textContent = '❌ Kết quả chưa chính xác. Em hãy quan sát lại mô hình hoặc bấm "💡 Gợi ý" rồi thử lại!';
+        inp.focus();
+        return;
+      }
+
+      if (!done.includes(idx)) {
+        done.push(idx);
+        done.sort((a, b) => a - b);
+        persist();
+      }
+      playTone(done.length === STATIONS.length ? 'win' : 'ok');
+      burstConfetti();
+      fb.className = 'bg-[#ECFDF5] border border-[#86EFAC] text-[#14532D] rounded-2xl p-3.5 text-sm leading-relaxed anim-pop';
+      fb.innerHTML = `<strong class="text-[#15803D]">🎉 Tuyệt vời! Hoàn thành Trạm ${idx + 1}!</strong><br><span class="text-xs sm:text-sm">📘 Ghi nhớ: ${s.rule}</span>`;
+      const nextBtn = $('btn-next');
+      nextBtn.textContent = getNextButtonLabel(idx);
+      nextBtn.classList.remove('hidden');
+      renderNavigation();
+    }
+
+    function getNextButtonLabel(i) {
+      if (done.length === STATIONS.length) return '🏆 Nhận chứng nhận hoàn thành';
+      if (i === STATIONS.length - 1) return '🗺️ Sang trạm chưa hoàn thành →';
+      if (STATIONS[i + 1].b !== STATIONS[i].b) return `Sang Bài ${STATIONS[i + 1].b} →`;
+      return 'Mở trạm tiếp theo →';
+    }
+
+    function advance() {
+      if (!done.includes(idx)) return;
+      playTone('click');
+      if (done.length === STATIONS.length) {
+        showCertificate();
+      } else if (idx < STATIONS.length - 1) {
+        openStation(idx + 1);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        const firstUndone = STATIONS.findIndex((_, i) => !done.includes(i));
+        openStation(firstUndone === -1 ? 0 : firstUndone);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function showCertificate() {
+      viewingCert = true;
+      playTone('win');
+      renderNavigation();
+      const today = new Date().toLocaleDateString('vi-VN');
+      $('root').innerHTML = `
+        <section class="bg-gradient-to-br from-[#FFFDF7] via-[#F2FBF7] to-[#F5F0FF] border-4 border-double border-[#6EE7B7] rounded-3xl shadow-lg p-6 sm:p-10 max-w-2xl mx-auto text-center print-cert anim-pop">
+          <div class="text-6xl mb-3">🏆</div>
+          <div class="inline-block text-xs font-extrabold tracking-widest uppercase text-teal-700 bg-white px-3 py-1 rounded-full border border-teal-200">
+            TMATH STUDIO · THCS TÂN AN HỘI
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-ink-800 mt-3">Nhà khám phá Số nguyên</h2>
+          <p class="text-ink-600 text-sm sm:text-base mt-3">Chứng nhận em học sinh:</p>
+          <div class="my-4 max-w-md mx-auto">
+            <input id="cert-name" type="text" placeholder="Nhập họ tên và lớp của em..."
+              class="w-full text-center text-xl sm:text-2xl font-extrabold text-teal-700 border-b-2 border-teal-300 focus:border-teal-500 focus:outline-none py-1.5 bg-transparent" />
+          </div>
+          <p class="text-ink-800 text-sm sm:text-base leading-relaxed">
+            Đã hoàn thành xuất sắc cả <strong>${STATIONS.length}/${STATIONS.length} trạm trải nghiệm</strong> của Chương III – Số nguyên (Toán 6 – Kết nối tri thức).
+          </p>
+          <div class="mt-6 flex items-center justify-between text-xs sm:text-sm text-ink-600 border-t border-slate-200/70 pt-4">
+            <span>Ngày hoàn thành: <strong>${today}</strong></span>
+            <span>GV hướng dẫn: <strong>Nguyễn Thị Huyền Trang</strong></span>
+          </div>
+          <div class="mt-6 flex items-center justify-center gap-3 flex-wrap no-print">
+            <button onclick="window.print()" class="px-6 py-3 rounded-2xl bg-gradient-to-r from-[#52B788] to-[#38A3A5] hover:brightness-105 text-white font-bold shadow-sm transition">
+              🖨️ In chứng nhận
+            </button>
+            <button onclick="openStation(0)" class="px-6 py-3 rounded-2xl bg-white hover:bg-slate-50 border border-slate-200 text-ink-800 font-bold transition">
+              🗺️ Xem lại hành trình
+            </button>
+          </div>
+        </section>
+      `;
+    }
+
+    /* =========================================================================
+     * 8. KHỞI CHẠY ỨNG DỤNG
+     * ========================================================================= */
+    loadProgress();
+    openStation(idx);
+  </script>
+<script data-tmath-tutor-entry>(()=>{const p=new URLSearchParams(location.search);const b=Number(p.get('bai')),t=Number(p.get('tram')||1)-1;const start=STATIONS.findIndex(s=>s.b===b);if(start>=0&&Number.isInteger(t)&&t>=0&&STATIONS[start+t]?.b===b)openStation(isStationUnlocked(start+t)?start+t:start);})();</script>
+
+</body>
+</html>

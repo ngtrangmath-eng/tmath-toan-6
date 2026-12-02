@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TMath – website tự học Toán 6: tự học, luyện tập, kiểm tra, trò chơi và hồ sơ tự học." />
+    <meta name="theme-color" content="#4338ca" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234338ca'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E" />
+    <title>TMath – Tự học Toán 6</title>
+    <!-- Công thức: MathJax 3 (học liệu soạn bằng LaTeX). Hình TikZ: TikZJax. Cùng cài đặt với tmath-admin/preview. -->
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']], processEscapes: true,
+               packages: { '[+]': ['ams', 'textmacros'] } },
+        loader: { load: ['[tex]/textmacros'] },
+        // Chữ tiếng Việt trong \text{...} dùng phông của trang (phông MathJax không có dấu tiếng Việt).
+        chtml: { mtextInheritFont: true },
+        options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code', 'input'] },
+        startup: {
+          typeset: false,
+          ready: function () { MathJax.startup.defaultReady(); window.dispatchEvent(new Event('tmath-mathjax')); },
+        },
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml-full.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@drgrice1/tikzjax@1.0.0-beta24/dist/fonts.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/@drgrice1/tikzjax@1.0.0-beta24/dist/tikzjax.js"></script>
+    <script type="module" crossorigin src="/tmath-toan-6/assets/index-Bt0fl99d.js"></script>
+    <link rel="stylesheet" crossorigin href="/tmath-toan-6/assets/index-BM7S5-JH.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Báo lỗi dễ hiểu nếu trang không khởi động được (trình duyệt quá cũ, bị chặn JavaScript…).
+      (function () {
+        var shown = false;
+        function show(msg) {
+          if (shown) return;
+          var root = document.getElementById('root');
+          if (root && root.childElementCount > 0 && !msg) return;
+          shown = true;
+          var box = document.createElement('div');
+          box.setAttribute('role', 'alert');
+          box.style.cssText = 'max-width:560px;margin:40px auto;padding:20px;border:2px solid #b91c1c;border-radius:14px;font:16px/1.5 system-ui,sans-serif;color:#1e1b4b;background:#fff';
+          box.innerHTML = '<h2 style="margin:0 0 8px">TMath chưa mở được trên trình duyệt này</h2>' +
+            '<p>Hãy mở tệp bằng <b>Google Chrome</b>, <b>Microsoft Edge</b> hoặc <b>Safari bản mới</b> (bấm chuột phải vào tệp → Mở bằng). ' +
+            'Không xem bằng chế độ xem nhanh của Finder/Tệp hoặc khung xem trước trong ứng dụng khác.</p>' +
+            (msg ? '<p style="font-size:13px;color:#4b4f72">Chi tiết lỗi (gửi cho người hỗ trợ): <code></code></p>' : '');
+          if (msg) box.querySelector('code').textContent = msg;
+          document.body.insertBefore(box, document.body.firstChild);
+        }
+        window.addEventListener('error', function (e) { if (!document.getElementById('root').childElementCount) show(String(e.message || e)); });
+        window.addEventListener('unhandledrejection', function (e) { if (!document.getElementById('root').childElementCount) show(String(e.reason && e.reason.message || e.reason)); });
+        (function wait() {
+          // Mở từ địa chỉ Web App: trang nạp còn đang tải mã website thì đợi thêm.
+          setTimeout(function () { if (window.TMATH_SITE_LOADING) return wait(); if (!document.getElementById('root').childElementCount) show(''); }, 8000);
+        })();
+      })();
+    </script>
+    <noscript>TMath cần bật JavaScript để hoạt động.</noscript>
+    <script>
+      // Bản một tệp (file:// hoặc mở từ địa chỉ Web App của Google): bộ soạn công thức MathLive không đoán được đường dẫn tệp của chính nó và ghi
+      // lỗi vào console (vô hại – TMath không tải phông/âm thanh theo đường dẫn). Chỉ ẩn đúng thông báo đó.
+      if (location.protocol === 'file:' || /\.googleusercontent\.com$/.test(location.hostname)) (function () {
+        var orig = console.error;
+        console.error = function (a) {
+          if (Object.prototype.toString.call(a) === '[object Array]' && String(a).indexOf('index.html') !== -1) return;
+          if (typeof a === 'string' && a.indexOf("Can't use relative paths") !== -1) return;
+          return orig.apply(console, arguments);
+        };
+      })();
+    </script>
+  </body>
+</html>
