@@ -63,7 +63,7 @@ export function Profile() {
       ) : undefined} />
       {data.data.d.user.role === 'student' && <ProfileRobot d={data.data.d} total={data.data.cur.lessons.filter((l) => l.status === 'published').length} />}
       <ProfileView {...data.data} onChange={data.reload} readOnly={false} />
-      <StudentAssignments notices={data.data.notices} assessments={data.data.assessments} data={data.data.d} cur={data.data.cur} />
+      {data.data.d.user.role === 'student' && <StudentAssignments notices={data.data.notices} assessments={data.data.assessments} data={data.data.d} cur={data.data.cur} />}
     </div>
   );
 }
