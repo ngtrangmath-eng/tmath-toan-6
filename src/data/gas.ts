@@ -627,7 +627,8 @@ export class GasApi implements TMathApi {
   }
   async removeStudentFromClass(userId: string) { await this.call('removeFromClass', { userId }); }
   async setUserStatus(userId: string, status: User['status']) { await this.call('setUserStatus', { userId, status }); }
-  createNotice(n: Pick<Notice, 'classId' | 'title' | 'body'>) { return this.call<Notice>('createNotice', n); }
+  createNotice(n: Pick<Notice, 'classId' | 'title' | 'body' | 'assignment'>) { if (n.assignment) return this.teacherApp(); return this.call<Notice>('createNotice', n); }
+  archiveAssignment(_id: string): Promise<void> { return this.teacherApp(); }
   listTeacherMessages() { return this.call<(TeacherMessage & { studentName: string })[]>('listMessages'); }
   async markMessageRead(id: string) { await this.call('markMessageRead', { id }); }
   listQuickQuizResults(filter: { classId?: string; lessonId?: string } = {}) {

@@ -222,7 +222,8 @@ export interface TMathApi {
   createLesson(input: { chapterId: string; title: string; number: number | null; core: string; examples: string; summary: string }): Promise<Lesson>;
   saveQuestion(q: Omit<Question, 'version'> & { version?: number }): Promise<Question>;
   saveAssessment(a: Assessment): Promise<Assessment>;
-  createNotice(n: Pick<Notice, 'classId' | 'title' | 'body'>): Promise<Notice>;
+  createNotice(n: Pick<Notice, 'classId' | 'title' | 'body' | 'assignment'>): Promise<Notice>;
+  archiveAssignment(id: string): Promise<void>;
   listTeacherMessages(): Promise<(TeacherMessage & { studentName: string })[]>;
   markMessageRead(id: string): Promise<void>;
   classReport(classId: string): Promise<ClassReport>;

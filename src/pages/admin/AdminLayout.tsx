@@ -6,6 +6,9 @@ export function AdminLayout() {
   const links: [string, string, boolean?][] = [
     ['/quan-tri', 'Tổng quan', true],
     ['/quan-tri/lop-hoc', 'Lớp học'],
+    ['/quan-tri/hoc-sinh', 'Học sinh'],
+    ['/quan-tri/nhiem-vu', 'Giao bài'],
+    ['/quan-tri/ket-qua', 'Kết quả'],
     ['/quan-tri/bai-hoc', 'Bài học'],
     ['/quan-tri/cau-hoi', 'Ngân hàng câu hỏi'],
     ['/quan-tri/de-kiem-tra', 'Đề kiểm tra'],
@@ -17,8 +20,9 @@ export function AdminLayout() {
   return (
     <div className="page admin">
       <div className="admin-head">
-        <h1>Khu vực giáo viên</h1>
+        <div><p className="kicker">TMath dành cho giáo viên</p><h1>Quản lý dạy và học</h1><p className="muted">Xin chào {user?.displayName}. Theo dõi lớp, giao bài và đồng hành cùng từng học sinh.</p></div>
       </div>
+      <p className="alert alert-info small">Dữ liệu quản lý được lưu trên trình duyệt đang dùng. Học sinh trên thiết bị khác chưa tự đồng bộ vào bảng này. Tài khoản học sinh không được mở khu quản lý.</p>
       <nav className="tabs admin-tabs" aria-label="Quản trị">
         {links.map(([to, label, end]) => <NavLink key={to} to={to} end={end}>{label}</NavLink>)}
       </nav>

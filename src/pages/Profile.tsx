@@ -14,6 +14,7 @@ import { RecoveryBox } from './Auth';
 import { IconLock, IconStar } from '../components/Icons';
 import { RobotTAssistant } from '../components/RobotT';
 import { LearningPathCard, StudyStreakCard } from '../components/LearningJourney';
+import { StudentAssignments } from '../components/StudentAssignments';
 import { gameInfo } from '../games/catalog';
 import { accuracy } from '../games/engine/rules';
 import { GAME_LEVEL_LABELS, OUTCOME_LABELS, type GameRun } from '../games/engine/types';
@@ -47,8 +48,8 @@ export function Profile() {
   useTitle('Hồ sơ cá nhân');
   const { user } = useAuth();
   const data = useAsync(async () => {
-    const [d, cur, qs] = await Promise.all([api.getStudentData(), api.getCurriculum(), api.listQuestions()]);
-    return { d, cur, qs };
+    const [d, cur, qs, notices, assessments] = await Promise.all([api.getStudentData(), api.getCurriculum(), api.listQuestions(), api.listMyNotices(), api.listAssessments()]);
+    return { d, cur, qs, notices, assessments };
   }, [user?.id]);
   if (data.loading) return <Loading label="Đang mở hồ sơ…" />;
   if (data.error || !data.data) return <ErrorState error={data.error} onRetry={data.reload} />;
@@ -62,6 +63,7 @@ export function Profile() {
       ) : undefined} />
       {data.data.d.user.role === 'student' && <ProfileRobot d={data.data.d} total={data.data.cur.lessons.filter((l) => l.status === 'published').length} />}
       <ProfileView {...data.data} onChange={data.reload} readOnly={false} />
+      <StudentAssignments notices={data.data.notices} assessments={data.data.assessments} data={data.data.d} cur={data.data.cur} />
     </div>
   );
 }

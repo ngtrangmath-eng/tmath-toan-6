@@ -4,21 +4,22 @@ import { api } from '../../data';
 import { ErrorState, Loading } from '../../components/States';
 import { ConfirmButton } from '../../components/ConfirmButton';
 import { errorText, useAsync, useAuth, useTitle, useToast } from '../../lib/hooks';
+import { loadTeacherWorkspace } from '../../data/teacher-workspace';
 
 export function AdminDashboard() {
   useTitle('Khu vực giáo viên');
   const { user } = useAuth();
   const toast = useToast();
   const data = useAsync(async () => {
-    const [classes, msgs, cur, qs, notices] = await Promise.all([api.listClasses(), api.listTeacherMessages(), api.getCurriculum(), api.listQuestions({ includeUnpublished: true }), api.listMyNotices()]);
-    const counts = await Promise.all(classes.map((c) => api.listStudents(c.id).then((s) => s.length)));
-    return { classes, counts, msgs, cur, qs, notices };
+    const [workspace, msgs, qs] = await Promise.all([loadTeacherWorkspace(), api.listTeacherMessages(), api.listQuestions({ includeUnpublished: true })]);
+    const counts = workspace.classes.map(c => workspace.students.filter(s => s.classRoom.id === c.id).length);
+    return { ...workspace, counts, msgs, qs };
   }, [user?.id]);
   const [notice, setNotice] = useState({ classId: '', title: '', body: '' });
   const [demo, setDemo] = useState<{ username: string; password: string }[] | null>(null);
   if (data.loading) return <Loading />;
   if (data.error || !data.data) return <ErrorState error={data.error} onRetry={data.reload} />;
-  const { classes, counts, msgs, cur, qs, notices } = data.data;
+  const { classes, counts, msgs, cur, qs, notices, students } = data.data;
   const unread = msgs.filter((m) => m.status === 'moi');
   const lessons = cur.lessons;
   const noObjectives = lessons.filter((l) => !l.objectives.trim()).length;
@@ -26,6 +27,10 @@ export function AdminDashboard() {
 
   return (
     <div className="stack">
+      <div className="teacher-kpis" aria-label="Tổng quan lớp học">
+        {[['Lớp phụ trách', classes.length], ['Học sinh', students.length], ['Cần hỗ trợ', students.filter(s => s.data.progress.some(p => p.selfRating === 'can-ho-tro')).length], ['Lượt có tự luận chờ tự chấm', students.flatMap(s => s.data.attempts).filter(a => a.status === 'submitted' && a.pendingSelfGrade > 0).length]].map(([label, value]) => <div className="panel" key={label}><span>{label}</span><strong>{value}</strong></div>)}
+      </div>
+      <div className="teacher-shortcuts"><Link className="btn" to="/quan-tri/nhiem-vu">Giao nhiệm vụ</Link><Link className="btn btn-secondary" to="/quan-tri/hoc-sinh">Theo dõi học sinh</Link><Link className="btn btn-secondary" to="/quan-tri/ket-qua">Xem kết quả thi thử</Link><Link className="btn btn-secondary" to="/quan-tri/bao-cao">Báo cáo lớp</Link></div>
       <div className="cols">
         <div className="panel">
           <h3>Lớp học</h3>
@@ -40,7 +45,7 @@ export function AdminDashboard() {
             <li>{lessons.length} bài học · {qs.length} câu hỏi</li>
             <li>{noObjectives} bài chưa có <strong>mục tiêu bài học</strong></li>
             <li>{noExpansion} bài chưa có <strong>mở rộng kiến thức</strong></li>
-            <li>Chưa có học liệu Chương III và Học kì II</li>
+            <li>{cur.chapters.filter(c => c.lessonIds.length > 0).length} chương đã có học liệu · {cur.lessons.filter(l => l.status === 'published').length} bài đã xuất bản</li>
           </ul>
           <Link to="/quan-tri/bai-hoc">Mở danh sách bài học</Link>
         </div>

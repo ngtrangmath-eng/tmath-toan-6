@@ -26,6 +26,8 @@ import { AdminLayout } from './pages/admin/AdminLayout';
 import { AdminDashboard } from './pages/admin/Dashboard';
 import { AdminClasses } from './pages/admin/Classes';
 import { AdminStudent } from './pages/admin/Student';
+import { AdminStudents } from './pages/admin/Students';
+import { AdminAssignments } from './pages/admin/Assignments';
 import { AdminLessons, AdminLessonEdit, AdminLessonNew } from './pages/admin/Lessons';
 import { AdminQuestions, AdminQuestionEdit } from './pages/admin/Questions';
 import { AdminAssessments } from './pages/admin/Assessments';
@@ -77,6 +79,9 @@ export function App() {
                 {WEB_ADMIN && <Route path="quan-tri" element={<RequireStaff><AdminLayout /></RequireStaff>}>
                   <Route index element={<AdminDashboard />} />
                   <Route path="lop-hoc" element={<AdminClasses />} />
+                  <Route path="hoc-sinh" element={<AdminStudents />} />
+                  <Route path="nhiem-vu" element={<AdminAssignments />} />
+                  <Route path="ket-qua" element={<AdminStudents results />} />
                   <Route path="hoc-sinh/:userId" element={<AdminStudent />} />
                   <Route path="bai-hoc" element={<AdminLessons />} />
                   <Route path="bai-hoc/moi" element={<AdminLessonNew />} />

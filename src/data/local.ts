@@ -1146,7 +1146,7 @@ export class LocalApi implements TMathApi {
     const u = this.currentUserSync();
     if (!u) return [];
     return this.db.notices
-      .filter((n) => n.classId === null || n.classId === u.classId || (this.isStaff(u) && n.authorId === u.id))
+      .filter((n) => u.role === 'admin' || (this.isStaff(u) ? n.authorId === u.id || this.db.classes.some(c => c.id === n.classId && c.teacherId === u.id) : (n.classId === null || n.classId === u.classId) && !n.assignment?.archivedAt))
       .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
   }
 
@@ -1293,15 +1293,35 @@ export class LocalApi implements TMathApi {
     return saved;
   }
 
-  async createNotice(n: Pick<Notice, 'classId' | 'title' | 'body'>) {
+  async createNotice(n: Pick<Notice, 'classId' | 'title' | 'body' | 'assignment'>) {
     const u = this.requireRole('teacher', 'admin');
     if (n.classId) this.assertOwnsClass(u, n.classId);
     else if (u.role !== 'admin') throw new ApiError('Chỉ quản trị viên gửi thông báo toàn trường.', 'forbidden');
     if (!n.title.trim() || !n.body.trim()) throw new ApiError('Thông báo cần có tiêu đề và nội dung.');
-    const notice: Notice = { ...n, id: newId('n-'), authorId: u.id, createdAt: now() };
+    let assignment: Notice['assignment'];
+    if (n.assignment) {
+      if (!n.classId) throw new ApiError('Nhiệm vụ phải được giao cho một lớp cụ thể.');
+      const lessonIds = [...new Set(n.assignment.lessonIds)], assessmentIds = [...new Set(n.assignment.assessmentIds)];
+      if (lessonIds.length + assessmentIds.length === 0 || lessonIds.length + assessmentIds.length > 30) throw new ApiError('Chọn từ 1 đến 30 bài học hoặc đề kiểm tra.');
+      const assessments = await this.listAssessments();
+      if (lessonIds.some(id => !this.mergedLessons().some(l => l.id === id && l.status === 'published')) || assessmentIds.some(id => !assessments.some(a => a.id === id && a.status === 'published'))) throw new ApiError('Chỉ giao học liệu đã xuất bản.');
+      const dueAt = n.assignment.dueAt;
+      if (dueAt && (!Number.isFinite(Date.parse(dueAt)) || Date.parse(dueAt) <= Date.now())) throw new ApiError('Hạn hoàn thành phải là thời điểm trong tương lai.');
+      assignment = { lessonIds, assessmentIds, dueAt: dueAt ? new Date(dueAt).toISOString() : null, archivedAt: null };
+    }
+    const notice: Notice = { classId: n.classId, title: n.title.trim().slice(0, 120), body: n.body.trim().slice(0, 2000), ...(assignment ? { assignment } : {}), id: newId('n-'), authorId: u.id, createdAt: now() };
     this.db.notices.push(notice);
     this.persist();
     return notice;
+  }
+
+  async archiveAssignment(id: string) {
+    const u = this.requireRole('teacher', 'admin');
+    const notice = this.db.notices.find(n => n.id === id && n.assignment);
+    if (!notice?.classId) throw new ApiError('Không tìm thấy nhiệm vụ.', 'not_found');
+    this.assertOwnsClass(u, notice.classId);
+    notice.assignment!.archivedAt = now();
+    this.persist();
   }
 
   async listTeacherMessages() {

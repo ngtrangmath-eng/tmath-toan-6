@@ -380,6 +380,7 @@ export interface TeacherMessage {
 }
 
 export interface Notice {
+  assignment?: { lessonIds: string[]; assessmentIds: string[]; dueAt: string | null; archivedAt?: string | null };
   id: string;
   classId: string | null; // null: toàn trường
   title: string;

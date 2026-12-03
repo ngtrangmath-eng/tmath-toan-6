@@ -98,6 +98,7 @@ export function Layout() {
             <Link to="/dang-ky?co-ma-lop=1">Tham gia bằng mã lớp</Link>
             <Link to="/gioi-thieu">Giới thiệu</Link>
             <Link to="/gioi-thieu#thu-nghiem">Quyền riêng tư</Link>
+            {api.mode === 'local' && <Link to="/quan-tri">Dành cho giáo viên</Link>}
           </nav>
         </div>
         <p className="footer-note">GV Nguyễn Thị Huyền Trang · THCS Tân An Hội</p>

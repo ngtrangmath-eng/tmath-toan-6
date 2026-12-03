@@ -13,6 +13,7 @@ import { StudioSpotlight } from '../components/StudioSpotlight';
 import { ClassroomGallery } from '../components/ClassroomGallery';
 import { LearningPathCard, StudyStreakCard } from '../components/LearningJourney';
 import { learningPath } from '../domain/learning-journey';
+import { StudentAssignments } from '../components/StudentAssignments';
 import heroScene from '../assets/home/hero-scene-932.webp';
 import icTuHoc from '../assets/home/icon-tu-hoc.webp';
 import icLuyenTap from '../assets/home/icon-luyen-tap.webp';
@@ -38,7 +39,7 @@ export function Home() {
   const { user, ready } = useAuth();
   const stats = useAsync(async () => {
     const [cur, qs, as, kws] = await Promise.all([api.getCurriculum(), api.listQuestions(), api.listAssessments(), api.listKeywords()]);
-    return { cur, lessons: cur.lessons.filter((l) => l.kind === 'lesson').length, questions: qs.length, tests: as.filter((a) => a.type !== 'kiem-tra-ngan').length, keywords: kws.length };
+    return { cur, assessments: as, lessons: cur.lessons.filter((l) => l.kind === 'lesson').length, questions: qs.length, tests: as.filter((a) => a.type !== 'kiem-tra-ngan').length, keywords: kws.length };
   }, [user?.id]);
   const student = useAsync(async () => {
     if (!user || user.role !== 'student') return null;
@@ -116,8 +117,9 @@ export function Home() {
         {stats.error && <ErrorState error={stats.error} onRetry={stats.reload} />}
         {user?.role === 'student' && student.loading && <Loading label="Đang tải tiến độ học tập của em…" />}
         {student.error && <ErrorState error={student.error} onRetry={student.reload} />}
+        {sd && s && <StudentAssignments notices={sd.notices} data={sd.d} cur={s.cur} assessments={s.assessments} />}
         {sd && s && <div className="learning-dashboard"><LearningPathCard cur={s.cur} progress={sd.d.progress} /><StudyStreakCard data={sd.d} /></div>}
-        {sd && s && <StudentPanel cur={s.cur} recs={recs} notices={sd.notices} done={done} total={total} noClass={sd.d.user.role === 'student' && !sd.d.user.classId} doneIds={new Set(sd.d.progress.filter((p) => p.status === 'completed' || p.status === 'needs_review').map((p) => p.lessonId))} />}
+        {sd && s && <StudentPanel cur={s.cur} recs={recs} notices={sd.notices.filter(n => !n.assignment)} done={done} total={total} noClass={sd.d.user.role === 'student' && !sd.d.user.classId} doneIds={new Set(sd.d.progress.filter((p) => p.status === 'completed' || p.status === 'needs_review').map((p) => p.lessonId))} />}
 
         {/* ---------- Học thử ---------- */}
         {!user && <TrialBand />}
