@@ -233,6 +233,34 @@
       z-index: 60;
     }
 
+    /* Hoạt ảnh cho 6 thí nghiệm mở rộng */
+    .wheel-rotor {
+      transition: transform 2.2s cubic-bezier(0.12, 0.82, 0.18, 1);
+      transform-origin: center;
+    }
+    .wheel-rotor.fast {
+      transition: transform 0.25s ease-out;
+    }
+    @keyframes rpsShake {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-12px) rotate(-10deg); }
+      50% { transform: translateY(4px) rotate(8deg); }
+      75% { transform: translateY(-10px) rotate(-8deg); }
+    }
+    .rps-shaking { animation: rpsShake 0.42s ease-in-out; }
+    @keyframes ballDraw {
+      0% { transform: translateY(34px) scale(0.4); opacity: 0; }
+      65% { transform: translateY(-10px) scale(1.12); opacity: 1; }
+      100% { transform: translateY(0) scale(1); opacity: 1; }
+    }
+    .ball-drawn { animation: ballDraw 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .door-frame { perspective: 700px; }
+    .door-leaf {
+      transform-origin: left center;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .door-leaf.open { transform: rotateY(-108deg); }
+
     /* Chế độ in giấy chứng nhận */
     @media print {
       body { background: white !important; }
@@ -246,7 +274,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .animate-float, .animate-pop, .pulse-glow, .coin-3d, .dice-cube {
+      .animate-float, .animate-pop, .pulse-glow, .coin-3d, .dice-cube, .wheel-rotor, .rps-shaking, .ball-drawn, .door-leaf {
         animation: none !important;
         transition: none !important;
       }
@@ -315,6 +343,24 @@
 
   <main class="max-w-6xl mx-auto px-3 sm:px-6 py-5 sm:py-7 space-y-5">
 
+    <!-- Thanh chuyển đổi 2 chế độ: Hành trình 12 trạm & Phòng thí nghiệm 6 mô hình -->
+    <div id="modeTabs" class="no-print flex flex-wrap gap-2 bg-white p-2 rounded-2xl shadow-sm border border-sky-100">
+      <button id="tabJourney" onclick="switchMode('journey')"
+        class="flex-1 min-w-[200px] inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-extrabold text-sm sm:text-base transition-all bg-gradient-to-r from-teal-600 to-emerald-600 text-white shadow-md">
+        <span>🗺️</span>
+        <span>Hành trình 12 Trạm (Bài 38–43)</span>
+      </button>
+      <button id="tabLab" onclick="switchMode('lab')"
+        class="flex-1 min-w-[200px] inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-extrabold text-sm sm:text-base transition-all bg-slate-50 text-slate-700 hover:bg-sky-50 border border-slate-200">
+        <span>🧪</span>
+        <span>Phòng Thí Nghiệm Xác Suất (6 Mô hình)</span>
+        <span class="px-2 py-0.5 rounded-full text-[11px] bg-amber-400 text-navy-900 font-black">Mới</span>
+      </button>
+    </div>
+
+    <!-- CHẾ ĐỘ 1: HÀNH TRÌNH 12 TRẠM -->
+    <div id="journeyView" class="space-y-5">
+
     <!-- Thanh tiến độ tổng quan -->
     <section id="topControls" class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-sky-100">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
@@ -342,6 +388,11 @@
 
     <!-- Khu vực nội dung trạm chính -->
     <div id="root"></div>
+
+    </div> <!-- Hết journeyView -->
+
+    <!-- CHẾ ĐỘ 2: PHÒNG THÍ NGHIỆM XÁC SUẤT TỰ DO (6 THÍ NGHIỆM) -->
+    <div id="labView" class="hidden space-y-5"></div>
 
   </main>
 
@@ -403,65 +454,70 @@
         rule: 'Dữ liệu về môn thể thao yêu thích là dữ liệu không phải số. Từ bảng dữ liệu gốc, ta phân loại và đếm số lần xuất hiện của từng giá trị để lập bảng thống kê.'
       },
       {
-        b: 38, t: 'Trạm kiểm định dữ liệu', ans: '120', icon: '🔍',
+        b: 38, t: 'Trạm kiểm định dữ liệu', icon: '🔍',
         story: 'Bảng dữ liệu tuổi của 6 học sinh đã được cung cấp bên dưới. Giáo viên xác nhận tuổi hợp lệ trong nhóm này từ 10 đến 13 tuổi. Em hãy chọn thẻ chứa dữ liệu bất hợp lí.',
         kind: 'pick',
         subKind: 'age',
         items: ['11', '12', '11', '120', '12', '11'],
         goal: [3],
+        ans: '120',
         q: 'Nhập giá trị bất hợp lí vừa phát hiện.',
         hint: 'So sánh từng số tuổi với khoảng hợp lệ từ 10 đến 13 tuổi trên thước đo.',
         rule: 'Cần kiểm tra tính hợp lí của dữ liệu trước khi phân tích để loại bỏ sai sót.'
       },
       {
-        b: 39, t: 'Kho thư viện', ans: '12', icon: '📚',
+        b: 39, t: 'Kho thư viện', icon: '📚',
         story: 'Thư viện có 6 truyện, 4 sách khoa học và 2 sách lịch sử. Mỗi biểu tượng sách đại diện cho 2 quyển. Hãy xếp đúng số biểu tượng lên giá sách để dựng biểu đồ tranh.',
         kind: 'picture',
         labels: ['Truyện', 'Khoa học', 'Lịch sử'],
         labelIcons: ['📖', '🔬', '🏛️'],
         unit: 2,
         goal: [3, 2, 1],
+        ans: '12',
         q: 'Tổng số sách trong kho thư viện là bao nhiêu quyển?',
         hint: 'Mỗi biểu tượng 📚 ứng với 2 quyển sách. Lấy tổng số biểu tượng nhân với 2 (hoặc cộng 6 + 4 + 2).',
         rule: 'Biểu đồ tranh dùng biểu tượng và chú giải để biểu diễn số liệu một cách trực quan, sinh động.'
       },
       {
-        b: 39, t: 'Bảng kiểm kê cây xanh', ans: '7', icon: '🌳',
+        b: 39, t: 'Bảng kiểm kê cây xanh', icon: '🌳',
         story: 'Đội môi trường đếm được 5 cây xoài, 3 cây bàng và 4 cây phượng trong sân trường. Hãy điều chỉnh số lượng để trồng đủ cây và hoàn thiện bảng thống kê.',
         kind: 'table',
         labels: ['Xoài', 'Bàng', 'Phượng'],
         labelIcons: ['🥭', '🌳', '🌺'],
         goal: [5, 3, 4],
+        ans: '7',
         q: 'Có tất cả bao nhiêu cây bàng và cây phượng?',
         hint: 'Cộng số cây bàng (3) và số cây phượng (4) trong bảng thống kê.',
         rule: 'Bảng thống kê trình bày dữ liệu gọn gàng theo từng đối tượng và số lượng tương ứng.'
       },
       {
-        b: 40, t: 'Xưởng biểu đồ cột', ans: '3', icon: '📊',
+        b: 40, t: 'Xưởng biểu đồ cột', icon: '📊',
         story: 'Số sách đọc trong tuần của An, Bình, Chi lần lượt là 2, 5, 3 quyển. Em hãy kéo thanh trượt hoặc nhấn nút +/− để điều chỉnh chiều cao từng cột cho chính xác.',
         kind: 'bar',
         unitText: 'quyển',
         labels: ['An', 'Bình', 'Chi'],
         labelIcons: ['👦', '🧑', '👧'],
         goal: [2, 5, 3],
+        ans: '3',
         q: 'Bình đọc nhiều hơn An bao nhiêu quyển sách?',
         hint: 'Quan sát chiều cao cột của Bình (5) và An (2), lấy số lớn trừ số nhỏ.',
         rule: 'Trong biểu đồ cột, chiều cao mỗi cột biểu diễn giá trị của dữ liệu theo cùng một thang đo.'
       },
       {
-        b: 40, t: 'Trạm điện xanh', ans: '13', icon: '⚡',
+        b: 40, t: 'Trạm điện xanh', icon: '⚡',
         story: 'Trong chiến dịch Tiết kiệm điện, trường em tiết kiệm được 4, 6 và 3 kWh điện trong ba ngày đầu tuần. Hãy dựng biểu đồ cột để báo cáo kết quả.',
         kind: 'bar',
         unitText: 'kWh',
         labels: ['Thứ 2', 'Thứ 3', 'Thứ 4'],
         labelIcons: ['🔋', '⚡', '🌱'],
         goal: [4, 6, 3],
+        ans: '13',
         q: 'Tổng lượng điện tiết kiệm được trong cả ba ngày là bao nhiêu kWh?',
         hint: 'Cộng chiều cao của cả ba cột: Thứ 2 + Thứ 3 + Thứ 4.',
         rule: 'Biểu đồ cột giúp dễ dàng so sánh giữa các thời điểm và tính tổng hợp dữ liệu.'
       },
       {
-        b: 41, t: 'Hội thao hai lớp', ans: '11', icon: '🏆',
+        b: 41, t: 'Hội thao hai lớp', icon: '🏆',
         story: 'Lớp 6A có 4 bạn đá bóng, 6 bạn cầu lông; lớp 6B có 7 bạn đá bóng, 3 bạn cầu lông. Hãy dựng biểu đồ cột kép để so sánh số vận động viên hai lớp.',
         kind: 'double',
         seriesNames: ['Lớp 6A', 'Lớp 6B'],
@@ -469,12 +525,13 @@
         labels: ['Bóng đá', 'Cầu lông'],
         labelIcons: ['⚽', '🏸'],
         goal: [4, 7, 6, 3],
+        ans: '11',
         q: 'Tổng số bạn tham gia đá bóng của cả hai lớp là bao nhiêu?',
         hint: 'Cộng chiều cao hai cột của nhóm Bóng đá (Lớp 6A và Lớp 6B).',
         rule: 'Biểu đồ cột kép đặt hai cột cạnh nhau để dễ dàng so sánh hai bộ dữ liệu theo cùng nhóm.'
       },
       {
-        b: 41, t: 'Trạm so sánh tái chế', ans: '3', icon: '♻️',
+        b: 41, t: 'Trạm so sánh tái chế', icon: '♻️',
         story: 'Chiến dịch Kế hoạch nhỏ thu gom giấy tuần 1 được 5 kg, tuần 2 được 8 kg; nhựa tuần 1 được 4 kg, tuần 2 được 2 kg. Hãy dựng biểu đồ cột kép.',
         kind: 'double',
         seriesNames: ['Tuần 1', 'Tuần 2'],
@@ -482,23 +539,25 @@
         labels: ['Giấy', 'Nhựa'],
         labelIcons: ['📄', '🧴'],
         goal: [5, 8, 4, 2],
+        ans: '3',
         q: 'Lượng giấy thu gom ở Tuần 2 tăng bao nhiêu kg so với Tuần 1?',
         hint: 'So sánh hai cột trong nhóm Giấy: lấy giá trị Tuần 2 trừ Tuần 1.',
         rule: 'So sánh hai cột trong cùng một nhóm giúp nhận biết nhanh sự tăng giảm theo thời gian.'
       },
       {
-        b: 42, t: 'Phòng xúc xắc', ans: '3', icon: '🎲',
+        b: 42, t: 'Phòng xúc xắc', icon: '🎲',
         story: 'Gieo một con xúc xắc 6 mặt cân đối. Hãy chạm chọn TẤT CẢ các mặt xúc xắc có thể làm cho sự kiện “số chấm xuất hiện là số chẵn” xảy ra.',
         kind: 'pick',
         subKind: 'dice',
         items: ['1', '2', '3', '4', '5', '6'],
         goal: [1, 3, 5],
+        ans: '3',
         q: 'Có bao nhiêu kết quả thuận lợi cho sự kiện trên?',
         hint: 'Số chẵn là các số chia hết cho 2: mặt 2 chấm, 4 chấm và 6 chấm.',
         rule: 'Một sự kiện xảy ra khi kết quả của phép thử thuộc tập hợp các kết quả thuận lợi của sự kiện đó.'
       },
       {
-        b: 42, t: 'Túi bi bí mật', ans: '3', icon: '🔮',
+        b: 42, t: 'Túi bi bí mật', icon: '🔮',
         story: 'Trong chiếc túi bí mật chỉ chứa bi đỏ, bi xanh và bi vàng. Em hãy chọn tất cả các màu bi CÓ THỂ lấy ra được từ túi.',
         kind: 'pick',
         subKind: 'marble',
@@ -509,6 +568,7 @@
           { name: 'Bi Tím', hex: '#a855f7', ring: '#d8b4fe' }
         ],
         goal: [0, 1, 2],
+        ans: '3',
         q: 'Có bao nhiêu màu bi có thể xuất hiện khi lấy ngẫu nhiên 1 viên?',
         hint: 'Kiểm tra kỹ mô tả: trong túi KHÔNG có bi màu tím!',
         rule: 'Tập hợp các kết quả có thể phụ thuộc chặt chẽ vào điều kiện thực tế của phép thử.'
@@ -1424,7 +1484,7 @@
         const pctText = st.n > 0 ? `${Math.round((eventCount / st.n) * 100)}%` : '0%';
 
         html += `
-          <!-- Sân khấu thí nghiệm 3D -->
+          <!-- Sân khấu thí nghiệm 3D (giữ cố định, không vẽ lại khi đang tung/gieo) -->
           <div class="exp-arena mb-3">
             ${isCoin ? `
               <div id="coin3d" class="coin-3d ${face === 1 ? 'show-tails' : ''}" aria-label="Đồng xu 3D">
@@ -1439,56 +1499,38 @@
               </div>
             ` : render3DDiceHTML(face)}
 
-            <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/40 backdrop-blur-xs text-xs font-bold text-teal-200 border border-white/10">
+            <div id="randomProgressBadge" class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/40 backdrop-blur-xs text-xs font-bold text-teal-200 border border-white/10">
               Tiến độ: ${st.n}/${s.n} lần
             </div>
-            <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/40 backdrop-blur-xs text-xs font-bold text-amber-200 border border-white/10">
+            <div id="randomEventBadge" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/40 backdrop-blur-xs text-xs font-bold text-amber-200 border border-white/10">
               ${isCoin ? 'Ngửa' : 'Mặt > 4'}: ${eventCount} (${pctText})
             </div>
           </div>
 
           <!-- Thông báo kết quả gần nhất + Nút thí nghiệm -->
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <p class="text-sm font-bold text-sky-100" aria-live="polite">
+            <p id="randomLastResult" class="text-sm font-bold text-sky-100" aria-live="polite">
               ${st.n === 0 ? '✨ Sẵn sàng bấm nút để bắt đầu thí nghiệm!' : `Kết quả vừa ra: <span class="text-amber-300 text-base">${isCoin ? (face === 0 ? '★ Mặt Ngửa' : '₫ Mặt Sấp') : `Mặt ${s.labels[face]} chấm`}</span>`}
             </p>
           </div>
 
-          <div class="flex flex-wrap gap-2 mb-3">
+          <div id="randomControls" class="flex flex-wrap gap-2 mb-3">
             <button onclick="runExperiment(1)" ${st.busy || !remaining || completed ? 'disabled' : ''}
               class="px-3.5 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 disabled:opacity-40 disabled:cursor-not-allowed text-navy-900 font-extrabold text-sm shadow transition active:scale-95">
               ${isCoin ? '🪙' : '🎲'} ${verb} 1 lần
             </button>
-            <button onclick="runExperiment(${Math.min(batchStep, remaining)})" ${st.busy || !remaining || completed ? 'disabled' : ''}
+            <button id="randomBatchBtn" onclick="runExperiment(${Math.min(batchStep, remaining)})" ${st.busy || !remaining || completed ? 'disabled' : ''}
               class="px-3.5 py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 disabled:opacity-40 disabled:cursor-not-allowed text-navy-900 font-extrabold text-sm shadow transition active:scale-95">
               ⚡ ${verb} nhanh ${Math.min(batchStep, remaining)} lần
             </button>
-            <button onclick="runExperiment(${remaining}, true)" ${st.busy || !remaining || completed ? 'disabled' : ''}
+            <button id="randomAllBtn" onclick="runExperiment(${remaining}, true)" ${st.busy || !remaining || completed ? 'disabled' : ''}
               class="px-3.5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 disabled:opacity-40 disabled:cursor-not-allowed text-navy-900 font-extrabold text-sm shadow transition active:scale-95">
               🚀 ${verb} hết ${remaining} lần còn lại
             </button>
           </div>
 
-          ${renderTableHTML(s.labels, st.counts)}
-          ${renderChartHTML(s.labels, st.counts, {
-            maxScale: isCoin ? 12 : 15,
-            highlightIndices: s.event
-          })}
-
-          <!-- Nhật ký thí nghiệm dạng huy hiệu màu -->
-          <div class="mt-3">
-            <div class="text-xs font-bold text-sky-200 mb-1.5">📜 Nhật ký thực nghiệm (${st.history.length} lượt):</div>
-            <div class="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto p-2 rounded-xl bg-navy-900/50 border border-white/10">
-              ${st.history.length > 0
-                ? st.history.map((v, i) => {
-                    const isEv = s.event.includes(v);
-                    return `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold ${
-                      isEv ? 'bg-amber-300 text-navy-900' : 'bg-white/15 text-sky-100'
-                    }">${i + 1}. ${s.labels[v]}</span>`;
-                  }).join('')
-                : '<span class="text-xs text-sky-300/60 italic">Chưa có dữ liệu thực nghiệm...</span>'
-              }
-            </div>
+          <div id="randomStatsArea">
+            ${renderRandomStatsHTML(s)}
           </div>
         `;
       }
@@ -1496,8 +1538,75 @@
       $('stage').innerHTML = html;
     }
 
+    // Tạo phần bảng, biểu đồ và nhật ký cho Trạm 11 & 12 để cập nhật cục bộ không chớp màn hình
+    function renderRandomStatsHTML(s) {
+      const isCoin = s.labels.length === 2;
+      return `
+        ${renderTableHTML(s.labels, st.counts)}
+        ${renderChartHTML(s.labels, st.counts, {
+          maxScale: isCoin ? 12 : 15,
+          highlightIndices: s.event
+        })}
+
+        <!-- Nhật ký thí nghiệm dạng huy hiệu màu -->
+        <div class="mt-3">
+          <div class="text-xs font-bold text-sky-200 mb-1.5">📜 Nhật ký thực nghiệm (${st.history.length} lượt):</div>
+          <div class="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto p-2 rounded-xl bg-navy-900/50 border border-white/10">
+            ${st.history.length > 0
+              ? st.history.map((v, i) => {
+                  const isEv = s.event.includes(v);
+                  return `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold ${
+                    isEv ? 'bg-amber-300 text-navy-900' : 'bg-white/15 text-sky-100'
+                  }">${i + 1}. ${s.labels[v]}</span>`;
+                }).join('')
+              : '<span class="text-xs text-sky-300/60 italic">Chưa có dữ liệu thực nghiệm...</span>'
+            }
+          </div>
+        </div>
+      `;
+    }
+
+    // Cập nhật cục bộ số liệu & nút bấm cho Trạm 11 & 12 (không phá hủy đồng xu/xúc xắc 3D)
+    function updateRandomUI() {
+      const s = STATIONS[idx];
+      if (!s || s.kind !== 'random') return;
+      const isCoin = s.labels.length === 2;
+      const face = st.last === undefined ? 0 : st.last;
+      const remaining = s.n - st.n;
+      const verb = isCoin ? 'Tung' : 'Gieo';
+      const batchStep = isCoin ? 5 : 10;
+      const eventCount = s.event.reduce((acc, idxEv) => acc + st.counts[idxEv], 0);
+      const pctText = st.n > 0 ? `${Math.round((eventCount / st.n) * 100)}%` : '0%';
+
+      if ($('randomProgressBadge')) $('randomProgressBadge').textContent = `Tiến độ: ${st.n}/${s.n} lần`;
+      if ($('randomEventBadge')) $('randomEventBadge').textContent = `${isCoin ? 'Ngửa' : 'Mặt > 4'}: ${eventCount} (${pctText})`;
+      if ($('randomLastResult')) {
+        $('randomLastResult').innerHTML = st.n === 0
+          ? '✨ Sẵn sàng bấm nút để bắt đầu thí nghiệm!'
+          : `Kết quả vừa ra: <span class="text-amber-300 text-base">${isCoin ? (face === 0 ? '★ Mặt Ngửa' : '₫ Mặt Sấp') : `Mặt ${s.labels[face]} chấm`}</span>`;
+      }
+      if ($('randomStatsArea')) $('randomStatsArea').innerHTML = renderRandomStatsHTML(s);
+
+      const controls = $('randomControls');
+      if (controls) {
+        const disabled = st.busy || !remaining || completed;
+        controls.querySelectorAll('button').forEach(btn => { btn.disabled = disabled; });
+        const batchBtn = $('randomBatchBtn');
+        const allBtn = $('randomAllBtn');
+        if (batchBtn) {
+          const nextBatch = Math.min(batchStep, remaining);
+          batchBtn.textContent = `⚡ ${verb} nhanh ${nextBatch} lần`;
+          batchBtn.setAttribute('onclick', `runExperiment(${nextBatch})`);
+        }
+        if (allBtn) {
+          allBtn.textContent = `🚀 ${verb} hết ${remaining} lần còn lại`;
+          allBtn.setAttribute('onclick', `runExperiment(${remaining}, true)`);
+        }
+      }
+    }
+
     /* =========================================================================
-       11. CHẠY THÍ NGHIỆM 3D ĐỒNG XU & XÚC XẮC
+       11. CHẠY THÍ NGHIỆM 3D ĐỒNG XU & XÚC XẮC (CẬP NHẬT MƯỢT, KHÔNG CHỚP)
        ========================================================================= */
     async function runExperiment(times, turbo = false) {
       const s = STATIONS[idx];
@@ -1505,28 +1614,31 @@
       if (completed || runRef.busy || runRef.n >= s.n || times <= 0) return;
 
       runRef.busy = true;
-      drawStage();
+      updateRandomUI();
 
       const isCoin = s.labels.length === 2;
-      const delay = turbo ? 35 : (times === 1 ? 560 : 120);
+      const delay = turbo ? 32 : (times === 1 ? 560 : 140);
 
       for (let k = 0; k < times && runRef.n < s.n; k++) {
         if (st !== runRef) return;
         const result = Math.floor(Math.random() * s.labels.length);
 
         if (isCoin) {
-          playTone('coin');
+          if (!turbo || k % 4 === 0) playTone('coin');
           const coinEl = $('coin3d');
-          if (coinEl && !turbo) {
+          if (coinEl) {
             coinEl.classList.remove('flipping-heads', 'flipping-tails', 'show-tails');
-            void coinEl.offsetWidth;
-            coinEl.classList.add(result === 0 ? 'flipping-heads' : 'flipping-tails');
+            if (!turbo) {
+              void coinEl.offsetWidth;
+              coinEl.classList.add(result === 0 ? 'flipping-heads' : 'flipping-tails');
+            } else if (result === 1) {
+              coinEl.classList.add('show-tails');
+            }
           }
         } else {
-          playTone('dice');
+          if (!turbo || k % 4 === 0) playTone('dice');
           const cube = $('diceCube');
           const target = FACE_TARGET_ROT[result];
-          // Xoay thêm nhiều vòng tạo cảm giác tung xúc xắc chân thực
           const spinsX = (turbo ? 1 : 2) * 360;
           const spinsY = (turbo ? 1 : 2) * 360;
           diceRot = {
@@ -1547,15 +1659,14 @@
         runRef.history.push(result);
         runRef.n++;
 
-        // Cập nhật mượt mà giao diện
-        if (!turbo || k === times - 1 || k % 4 === 0) {
-          drawStage();
+        if (!turbo || k === times - 1 || k % 5 === 0) {
+          updateRandomUI();
         }
       }
 
       if (st === runRef) {
         runRef.busy = false;
-        drawStage();
+        updateRandomUI();
       }
     }
 
@@ -1713,8 +1824,1180 @@
     }
 
     /* =========================================================================
-       14. KHỞI CHẠY ỨNG DỤNG
+       14. KHỞI CHẠY ỨNG DỤNG & PHÒNG THÍ NGHIỆM 6 MÔ HÌNH MỞ RỘNG
        ========================================================================= */
+    let appMode = 'journey'; // 'journey' | 'lab'
+    let activeLab = null;    // null (hiện lưới 6 thẻ) | 'dice' | 'coin' | 'spinner' | 'bag' | 'rps' | 'doors'
+
+    // Trạng thái riêng cho 6 thí nghiệm tự do
+    const labState = {
+      busy: false,
+      dice: { counts: [0,0,0,0,0,0], n: 0, last: 0, history: [], rot: { x: -20, y: 25 } },
+      coin: { counts: [0,0], n: 0, last: 0, history: [] },
+      spinner: {
+        sectors: 6,
+        labels: ['Xanh đậm', 'Xanh nhạt', 'Cam', 'Vàng', 'Tím', 'Xanh lá'],
+        colors: ['#3b82f6', '#93c5fd', '#f59e0b', '#fde047', '#a855f7', '#10b981'],
+        counts: [0,0,0,0,0,0],
+        n: 0,
+        last: null,
+        angle: 0,
+        history: []
+      },
+      bag: {
+        items: [
+          { name: 'Đỏ', hex: '#ef4444', qty: 3 },
+          { name: 'Xanh', hex: '#3b82f6', qty: 3 },
+          { name: 'Vàng', hex: '#f59e0b', qty: 2 },
+          { name: 'Tím', hex: '#a855f7', qty: 2 }
+        ],
+        counts: [0,0,0,0],
+        n: 0,
+        last: null,
+        history: []
+      },
+      rps: {
+        choices: [
+          { name: 'Búa', emoji: '✊' },
+          { name: 'Bao', emoji: '✋' },
+          { name: 'Kéo', emoji: '✌️' }
+        ],
+        stats: [0, 0, 0], // [Thắng, Hòa, Thua]
+        n: 0,
+        player: null,
+        bot: null,
+        outcome: null, // 0: Thắng, 1: Hòa, 2: Thua
+        history: []
+      },
+      doors: {
+        phase: 'pick', // 'pick' | 'decide' | 'result'
+        prize: Math.floor(Math.random() * 3),
+        picked: null,
+        revealed: null,
+        finalPick: null,
+        won: null,
+        switchWin: 0, switchTotal: 0,
+        stayWin: 0, stayTotal: 0
+      }
+    };
+
+    const LAB_CARDS = [
+      {
+        id: 'dice',
+        title: 'Xúc xắc',
+        desc: 'Gieo xúc xắc 3D 6 mặt & theo dõi phân bố số chấm',
+        bg: 'bg-[#eef4fc]',
+        svg: `
+          <svg viewBox="0 0 140 120" class="w-32 h-28 drop-shadow-sm">
+            <ellipse cx="70" cy="106" rx="38" ry="6" fill="#cbdcf0"/>
+            <g transform="translate(26,12)">
+              <polygon points="44,4 84,26 44,48 4,26" fill="#dbeafe" stroke="#2d5a9e" stroke-width="3" stroke-linejoin="round"/>
+              <polygon points="4,26 44,48 44,92 4,70" fill="#bfdbfe" stroke="#2d5a9e" stroke-width="3" stroke-linejoin="round"/>
+              <polygon points="84,26 44,48 44,92 84,70" fill="#6096dc" stroke="#2d5a9e" stroke-width="3" stroke-linejoin="round"/>
+              <ellipse cx="44" cy="26" rx="6" ry="3.5" fill="#1e3a5f"/>
+              <circle cx="16" cy="48" r="4.5" fill="#1e3a5f"/>
+              <circle cx="32" cy="70" r="4.5" fill="#1e3a5f"/>
+              <circle cx="56" cy="54" r="4.2" fill="#1e3a5f"/>
+              <circle cx="72" cy="45" r="4.2" fill="#1e3a5f"/>
+              <circle cx="56" cy="73" r="4.2" fill="#1e3a5f"/>
+              <circle cx="72" cy="64" r="4.2" fill="#1e3a5f"/>
+            </g>
+          </svg>`
+      },
+      {
+        id: 'coin',
+        title: 'Đồng xu',
+        desc: 'Tung đồng xu 3D ánh kim & kiểm chứng tỉ lệ Ngửa/Sấp',
+        bg: 'bg-[#fdf7ec]',
+        svg: `
+          <svg viewBox="0 0 140 120" class="w-32 h-28 drop-shadow-sm">
+            <ellipse cx="70" cy="105" rx="38" ry="6" fill="#ece0c8"/>
+            <ellipse cx="86" cy="78" rx="18" ry="20" transform="rotate(-18 86 78)" fill="#e3a83b" stroke="#8c5812" stroke-width="2.5"/>
+            <ellipse cx="64" cy="54" rx="32" ry="38" transform="rotate(-18 64 54)" fill="#d89626" stroke="#8c5812" stroke-width="3"/>
+            <ellipse cx="59" cy="54" rx="30" ry="36" transform="rotate(-18 59 54)" fill="#f8cc66" stroke="#8c5812" stroke-width="3"/>
+            <ellipse cx="59" cy="54" rx="22" ry="27" transform="rotate(-18 59 54)" fill="none" stroke="#c7831c" stroke-width="2.2"/>
+            <path d="M58 37 L63 49 L75 51 L65 59 L68 72 L58 64 L48 70 L51 58 L42 50 L53 49 Z" fill="#fff3c4" stroke="#996114" stroke-width="2" stroke-linejoin="round"/>
+          </svg>`
+      },
+      {
+        id: 'spinner',
+        title: 'Vòng quay',
+        desc: 'Quay bánh xe sắc màu & tùy chỉnh số ô theo ý muốn',
+        bg: 'bg-[#eff5fd]',
+        svg: `
+          <svg viewBox="0 0 140 120" class="w-32 h-28 drop-shadow-sm">
+            <path d="M52 108 L88 108 L78 92 L62 92 Z" fill="#dbeafe" stroke="#2d5a9e" stroke-width="3" stroke-linejoin="round"/>
+            <circle cx="70" cy="54" r="41" fill="#ffffff" stroke="#2d5a9e" stroke-width="3.2"/>
+            <path d="M70 54 L70 18 A36 36 0 0 1 104 43 Z" fill="#3b82f6"/>
+            <path d="M70 54 L104 43 A36 36 0 0 1 91 83 Z" fill="#93c5fd"/>
+            <path d="M70 54 L91 83 A36 36 0 0 1 49 83 Z" fill="#f5b459"/>
+            <path d="M70 54 L49 83 A36 36 0 0 1 36 43 Z" fill="#fde09b"/>
+            <path d="M70 54 L36 43 A36 36 0 0 1 70 18 Z" fill="#bfdbfe"/>
+            <circle cx="70" cy="54" r="7" fill="#ffffff" stroke="#2d5a9e" stroke-width="2.8"/>
+            <polygon points="70,22 63,8 77,8" fill="#1e3a5f"/>
+          </svg>`
+      },
+      {
+        id: 'bag',
+        title: 'Túi bóng',
+        desc: 'Bốc bóng ngẫu nhiên từ túi & so sánh xác suất lí thuyết',
+        bg: 'bg-[#effaf3]',
+        svg: `
+          <svg viewBox="0 0 140 120" class="w-32 h-28 drop-shadow-sm">
+            <ellipse cx="70" cy="107" rx="34" ry="5" fill="#d3e9dc"/>
+            <path d="M52 24 C48 12, 65 14, 70 22 C75 14, 92 12, 88 24 L82 34 L58 34 Z" fill="#dbeafe" stroke="#3662a3" stroke-width="2.8" stroke-linejoin="round"/>
+            <path d="M56 34 C32 48, 30 98, 70 102 C110 98, 108 48, 84 34 Z" fill="#e0effc" stroke="#3662a3" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="54" y="31" width="32" height="6" rx="3" fill="#6096dc" stroke="#2d5a9e" stroke-width="2"/>
+            <circle cx="70" cy="60" r="12" fill="#4f8df5" stroke="#234c8a" stroke-width="2.2"/>
+            <circle cx="53" cy="77" r="11" fill="#f5b041" stroke="#8a5a10" stroke-width="2.2"/>
+            <circle cx="73" cy="80" r="12" fill="#f06553" stroke="#8c2519" stroke-width="2.2"/>
+            <circle cx="88" cy="74" r="11" fill="#89b8fa" stroke="#234c8a" stroke-width="2.2"/>
+          </svg>`
+      },
+      {
+        id: 'rps',
+        title: 'Oẳn tù tì',
+        desc: 'Đấu Búa – Bao – Kéo với máy & phân tích tỉ lệ thắng',
+        bg: 'bg-[#f4f1fc]',
+        svg: `
+          <svg viewBox="0 0 140 120" class="w-32 h-28 drop-shadow-sm">
+            <ellipse cx="70" cy="104" rx="38" ry="6" fill="#dfd9f2"/>
+            <!-- Nắm đấm xanh bên trái -->
+            <g transform="translate(22,36) rotate(-14)">
+              <rect x="6" y="14" width="36" height="34" rx="14" fill="#cde0fb" stroke="#2d5a9e" stroke-width="2.8"/>
+              <path d="M12 18 V10 A4 4 0 0 1 20 10 V18 M20 16 V8 A4 4 0 0 1 28 8 V16 M28 18 V10 A4 4 0 0 1 36 10 V18" fill="#dbeafe" stroke="#2d5a9e" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+            <!-- Bàn tay xòe vàng bên phải -->
+            <g transform="translate(72,18) rotate(12)">
+              <path d="M16 42 L10 22 A4 4 0 0 1 18 19 L22 36 L22 12 A4 4 0 0 1 30 12 L30 34 L34 14 A4 4 0 0 1 42 16 L37 38 L44 26 A4 4 0 0 1 51 30 L42 54 C38 66, 20 68, 12 58 L4 44 A4 4 0 0 1 11 39 Z" fill="#fef0b8" stroke="#2d5a9e" stroke-width="2.8" stroke-linejoin="round"/>
+            </g>
+          </svg>`
+      },
+      {
+        id: 'doors',
+        title: 'Ô cửa bí mật',
+        desc: 'Khám phá nghịch lí Monty Hall: Nên đổi cửa hay giữ nguyên?',
+        bg: 'bg-[#fdf7ec]',
+        svg: `
+          <svg viewBox="0 0 140 120" class="w-32 h-28 drop-shadow-sm">
+            <!-- Cửa trái -->
+            <rect x="18" y="34" width="30" height="62" rx="3" fill="#ffffff" stroke="#2d5a9e" stroke-width="2.5"/>
+            <rect x="22" y="38" width="22" height="54" fill="#93c0f7" stroke="#2d5a9e" stroke-width="1.8"/>
+            <text x="33" y="64" text-anchor="middle" font-size="16" font-weight="900" fill="#ffffff">1</text>
+            <!-- Cửa giữa mở hé -->
+            <rect x="52" y="20" width="36" height="76" rx="3" fill="#e2eeff" stroke="#2d5a9e" stroke-width="2.8"/>
+            <polygon points="56,24 76,16 76,88 56,92" fill="#3b76f6" stroke="#1e3a5f" stroke-width="2.2" stroke-linejoin="round"/>
+            <text x="65" y="54" text-anchor="middle" font-size="15" font-weight="900" fill="#ffffff">2</text>
+            <!-- Cửa phải -->
+            <rect x="92" y="34" width="30" height="62" rx="3" fill="#ffffff" stroke="#2d5a9e" stroke-width="2.5"/>
+            <rect x="96" y="38" width="22" height="54" fill="#93c0f7" stroke="#2d5a9e" stroke-width="1.8"/>
+            <text x="107" y="64" text-anchor="middle" font-size="16" font-weight="900" fill="#ffffff">3</text>
+          </svg>`
+      }
+    ];
+
+    function switchMode(mode) {
+      appMode = mode;
+      playTone('click');
+      const isJourney = mode === 'journey';
+      $('journeyView').classList.toggle('hidden', !isJourney);
+      $('labView').classList.toggle('hidden', isJourney);
+
+      const activeClasses = ['bg-gradient-to-r', 'from-teal-600', 'to-emerald-600', 'text-white', 'shadow-md'];
+      const inactiveClasses = ['bg-slate-50', 'text-slate-700', 'hover:bg-sky-50', 'border', 'border-slate-200'];
+      const tabJ = $('tabJourney');
+      const tabL = $('tabLab');
+      if (tabJ && tabL) {
+        activeClasses.forEach(c => {
+          tabJ.classList.toggle(c, isJourney);
+          tabL.classList.toggle(c, !isJourney);
+        });
+        inactiveClasses.forEach(c => {
+          tabJ.classList.toggle(c, !isJourney);
+          tabL.classList.toggle(c, isJourney);
+        });
+      }
+
+      if (!isJourney) renderLabView(true);
+    }
+
+    function openLabExperiment(id) {
+      activeLab = id;
+      labState.busy = false;
+      playTone('click');
+      renderLabView(true);
+    }
+
+    // Đặt trạng thái disable/enable cho các nút trong phòng thí nghiệm mà không vẽ lại toàn trang
+    function setLabButtonsBusy(busy) {
+      document.querySelectorAll('#labView .lab-action-btn').forEach(btn => {
+        btn.disabled = busy;
+      });
+    }
+
+    function renderLabView(withAnim = false) {
+      const container = $('labView');
+      const animCls = withAnim ? 'animate-pop' : '';
+      if (!activeLab) {
+        container.innerHTML = `
+          <section class="bg-white rounded-3xl p-5 sm:p-7 shadow-md border border-sky-100 ${animCls}">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+              <div>
+                <div class="text-xs font-extrabold tracking-wider uppercase text-sky-600">PHÒNG THÍ NGHIỆM MỞ • XÁC SUẤT TRỰC QUAN</div>
+                <h2 class="text-xl sm:text-2xl font-black text-navy-900 mt-0.5">Chọn một mô hình thí nghiệm để khám phá</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-xs font-bold">
+                ✨ Thao tác tự do • Biểu đồ cập nhật tức thì
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+              ${LAB_CARDS.map(card => `
+                <button onclick="openLabExperiment('${card.id}')"
+                  class="group text-left bg-white rounded-2xl border border-slate-200/90 hover:border-sky-400 shadow-xs hover:shadow-xl transition-all duration-200 overflow-hidden flex flex-col hover:-translate-y-1">
+                  <div class="${card.bg} w-full h-40 flex items-center justify-center p-4 group-hover:scale-[1.03] transition-transform duration-300">
+                    ${card.svg}
+                  </div>
+                  <div class="p-4 flex items-center justify-between gap-3 bg-white flex-1">
+                    <div>
+                      <h3 class="text-base sm:text-lg font-extrabold text-navy-900 group-hover:text-sky-700 transition">${card.title}</h3>
+                      <p class="text-xs text-slate-500 mt-0.5 leading-snug">${card.desc}</p>
+                    </div>
+                    <span class="w-9 h-9 rounded-full border border-slate-200 group-hover:border-sky-500 group-hover:bg-sky-600 group-hover:text-white text-slate-500 flex items-center justify-center shrink-0 transition font-bold text-sm">
+                      ↗
+                    </span>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          </section>
+        `;
+        return;
+      }
+
+      const cardInfo = LAB_CARDS.find(c => c.id === activeLab);
+      let bodyHTML = '';
+
+      if (activeLab === 'dice') bodyHTML = renderLabDice();
+      else if (activeLab === 'coin') bodyHTML = renderLabCoin();
+      else if (activeLab === 'spinner') bodyHTML = renderLabSpinner();
+      else if (activeLab === 'bag') bodyHTML = renderLabBag();
+      else if (activeLab === 'rps') bodyHTML = renderLabRPS();
+      else if (activeLab === 'doors') bodyHTML = renderLabDoors();
+
+      container.innerHTML = `
+        <section class="bg-white rounded-3xl p-4 sm:p-6 shadow-md border border-sky-100 ${animCls}">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-100">
+            <div class="flex items-center gap-3">
+              <button onclick="openLabExperiment(null)"
+                class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition active:scale-95">
+                ← Danh sách 6 thí nghiệm
+              </button>
+              <div>
+                <div class="text-xs font-extrabold uppercase tracking-wider text-sky-600">THÍ NGHIỆM TRỰC QUAN</div>
+                <h2 class="text-xl sm:text-2xl font-black text-navy-900">${cardInfo.title}</h2>
+              </div>
+            </div>
+            <button onclick="resetActiveLab()"
+              class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 font-bold text-sm transition active:scale-95">
+              ↺ Đặt lại số liệu
+            </button>
+          </div>
+          ${bodyHTML}
+        </section>
+      `;
+    }
+
+    function resetActiveLab() {
+      if (labState.busy) return;
+      playTone('click');
+      if (activeLab === 'dice') {
+        labState.dice = { counts: [0,0,0,0,0,0], n: 0, last: 0, history: [], rot: { x: -20, y: 25 } };
+      } else if (activeLab === 'coin') {
+        labState.coin = { counts: [0,0], n: 0, last: 0, history: [] };
+      } else if (activeLab === 'spinner') {
+        labState.spinner.counts = Array(labState.spinner.sectors).fill(0);
+        labState.spinner.n = 0;
+        labState.spinner.last = null;
+        labState.spinner.history = [];
+      } else if (activeLab === 'bag') {
+        labState.bag.counts = [0,0,0,0];
+        labState.bag.n = 0;
+        labState.bag.last = null;
+        labState.bag.history = [];
+      } else if (activeLab === 'rps') {
+        labState.rps.stats = [0,0,0];
+        labState.rps.n = 0;
+        labState.rps.player = null;
+        labState.rps.bot = null;
+        labState.rps.outcome = null;
+        labState.rps.history = [];
+      } else if (activeLab === 'doors') {
+        labState.doors = {
+          phase: 'pick', prize: Math.floor(Math.random() * 3),
+          picked: null, revealed: null, finalPick: null, won: null,
+          switchWin: 0, switchTotal: 0, stayWin: 0, stayTotal: 0
+        };
+      }
+      renderLabView();
+    }
+
+    /* --- 1. THÍ NGHIỆM XÚC XẮC --- */
+    function renderLabDiceStatsHTML() {
+      const d = labState.dice;
+      const labels = ['1', '2', '3', '4', '5', '6'];
+      const pcts = d.counts.map(c => d.n ? `${((c * 100) / d.n).toFixed(1)}%` : '0%');
+      return `
+        <h3 class="font-extrabold text-navy-900 mb-2">📊 Bảng &amp; Biểu đồ tần suất xuất hiện</h3>
+        <div class="lab-stage rounded-2xl p-3 text-white">
+          ${renderChartHTML(labels, d.counts, { maxScale: Math.max(10, ...d.counts) })}
+        </div>
+        <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 mt-3">
+          ${labels.map((l, i) => `
+            <div class="bg-white rounded-xl p-2 text-center border border-slate-200">
+              <div class="text-xs font-bold text-slate-500">Mặt ${l}</div>
+              <div class="text-lg font-black text-navy-900">${d.counts[i]}</div>
+              <div class="text-[11px] font-bold text-teal-700">${pcts[i]}</div>
+            </div>
+          `).join('')}
+        </div>
+        <p class="text-xs text-slate-500 mt-3">💡 <strong>Ghi chú:</strong> Khi gieo càng nhiều lần, tỉ lệ xuất hiện của mỗi mặt sẽ tiến gần đến <strong>1/6 ≈ 16.7%</strong>.</p>
+      `;
+    }
+
+    function updateLabDiceUI() {
+      const d = labState.dice;
+      if ($('labDiceCount')) $('labDiceCount').textContent = `Tổng lượt gieo: ${d.n}`;
+      if ($('labDiceLast')) {
+        $('labDiceLast').innerHTML = d.n === 0
+          ? 'Bấm nút bên dưới để bắt đầu gieo xúc xắc 3D!'
+          : `Mặt vừa xuất hiện: <span class="text-amber-300 text-base">${d.last + 1} chấm</span>`;
+      }
+      if ($('labDiceStats')) $('labDiceStats').innerHTML = renderLabDiceStatsHTML();
+    }
+
+    function renderLabDice() {
+      const d = labState.dice;
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-6 lab-stage rounded-2xl p-5 text-white">
+            <div class="exp-arena mb-4">
+              <div class="dice-scene">
+                <div id="labDiceCube" class="dice-cube" style="transform: rotateX(${d.rot.x}deg) rotateY(${d.rot.y}deg);">
+                  ${[1,2,3,4,5,6].map(num => {
+                    const gp = {1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]}[num];
+                    let cells = '';
+                    for (let c = 0; c < 9; c++) cells += gp.includes(c) ? `<span class="pip ${num===1||num===4?'red':''}"></span>` : '<span></span>';
+                    return `<div class="dice-face face-${num}">${cells}</div>`;
+                  }).join('')}
+                </div>
+              </div>
+              <div id="labDiceCount" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/40 text-xs font-bold text-teal-200">
+                Tổng lượt gieo: ${d.n}
+              </div>
+            </div>
+            <p id="labDiceLast" class="text-sm font-bold text-sky-100 mb-3">
+              ${d.n === 0 ? 'Bấm nút bên dưới để bắt đầu gieo xúc xắc 3D!' : `Mặt vừa xuất hiện: <span class="text-amber-300 text-base">${d.last + 1} chấm</span>`}
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="runLabDice(1)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">🎲 Gieo 1 lần</button>
+              <button onclick="runLabDice(10)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">⚡ Gieo 10 lần</button>
+              <button onclick="runLabDice(50, true)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">🚀 Gieo nhanh 50 lần</button>
+            </div>
+          </div>
+
+          <div id="labDiceStats" class="lg:col-span-6 bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200">
+            ${renderLabDiceStatsHTML()}
+          </div>
+        </div>
+      `;
+    }
+
+    async function runLabDice(times, turbo = false) {
+      if (labState.busy) return;
+      labState.busy = true;
+      setLabButtonsBusy(true);
+      const d = labState.dice;
+      const delay = turbo ? 26 : (times === 1 ? 520 : 120);
+      for (let k = 0; k < times; k++) {
+        if (activeLab !== 'dice') { labState.busy = false; return; }
+        const res = Math.floor(Math.random() * 6);
+        const target = FACE_TARGET_ROT[res];
+        d.rot = {
+          x: Math.round(d.rot.x / 360) * 360 + (turbo ? 360 : 720) + target.x,
+          y: Math.round(d.rot.y / 360) * 360 + (turbo ? 360 : 720) + target.y
+        };
+        if (!turbo || k % 5 === 0) playTone('dice');
+        const cube = $('labDiceCube');
+        if (cube) cube.style.transform = `rotateX(${d.rot.x}deg) rotateY(${d.rot.y}deg)`;
+        await new Promise(r => setTimeout(r, delay));
+        d.last = res;
+        d.counts[res]++;
+        d.n++;
+        d.history.unshift(res + 1);
+        if (d.history.length > 60) d.history.pop();
+        if (!turbo || k === times - 1 || k % 6 === 0) updateLabDiceUI();
+      }
+      labState.busy = false;
+      setLabButtonsBusy(false);
+      updateLabDiceUI();
+    }
+
+    /* --- 2. THÍ NGHIỆM ĐỒNG XU --- */
+    function renderLabCoinStatsHTML() {
+      const c = labState.coin;
+      const hPct = c.n ? ((c.counts[0] * 100) / c.n).toFixed(1) : '0.0';
+      const tPct = c.n ? ((c.counts[1] * 100) / c.n).toFixed(1) : '0.0';
+      return `
+        <h3 class="font-extrabold text-navy-900 mb-2">📊 Tỉ lệ Mặt Ngửa &amp; Mặt Sấp</h3>
+        <div class="lab-stage rounded-2xl p-3 text-white">
+          ${renderChartHTML(['Ngửa (★)', 'Sấp (₫)'], c.counts, { maxScale: Math.max(10, ...c.counts), highlightIndices: [0] })}
+        </div>
+        <div class="grid grid-cols-2 gap-3 mt-3">
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-center">
+            <div class="text-xs font-bold text-amber-800">★ Mặt Ngửa</div>
+            <div class="text-2xl font-black text-navy-900">${c.counts[0]} <span class="text-sm font-bold text-amber-700">(${hPct}%)</span></div>
+            <div class="text-xs text-slate-500 mt-0.5">Phân số: ${c.counts[0]}/${c.n || 1}</div>
+          </div>
+          <div class="bg-sky-50 border border-sky-200 rounded-xl p-3 text-center">
+            <div class="text-xs font-bold text-sky-800">₫ Mặt Sấp</div>
+            <div class="text-2xl font-black text-navy-900">${c.counts[1]} <span class="text-sm font-bold text-sky-700">(${tPct}%)</span></div>
+            <div class="text-xs text-slate-500 mt-0.5">Phân số: ${c.counts[1]}/${c.n || 1}</div>
+          </div>
+        </div>
+        <p class="text-xs text-slate-500 mt-3">💡 <strong>Ghi chú:</strong> Khi số lần tung càng lớn, xác suất thực nghiệm của mỗi mặt tiến gần đến <strong>1/2 = 50%</strong>.</p>
+      `;
+    }
+
+    function updateLabCoinUI() {
+      const c = labState.coin;
+      if ($('labCoinCount')) $('labCoinCount').textContent = `Tổng lượt tung: ${c.n}`;
+      if ($('labCoinLast')) {
+        $('labCoinLast').innerHTML = c.n === 0
+          ? 'Bấm nút để tung đồng xu 3D!'
+          : `Kết quả gần nhất: <span class="text-amber-300 text-base">${c.last === 0 ? '★ Mặt Ngửa' : '₫ Mặt Sấp'}</span>`;
+      }
+      if ($('labCoinStats')) $('labCoinStats').innerHTML = renderLabCoinStatsHTML();
+    }
+
+    function renderLabCoin() {
+      const c = labState.coin;
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-6 lab-stage rounded-2xl p-5 text-white">
+            <div class="exp-arena mb-4">
+              <div id="labCoin3d" class="coin-3d ${c.last === 1 ? 'show-tails' : ''}">
+                <div class="coin-face coin-heads">
+                  <span class="text-4xl leading-none">★</span>
+                  <span class="text-[11px] tracking-wider mt-1">MẶT NGỬA</span>
+                </div>
+                <div class="coin-face coin-tails">
+                  <span class="text-4xl leading-none">₫</span>
+                  <span class="text-[11px] tracking-wider mt-1">MẶT SẤP</span>
+                </div>
+              </div>
+              <div id="labCoinCount" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/40 text-xs font-bold text-teal-200">
+                Tổng lượt tung: ${c.n}
+              </div>
+            </div>
+            <p id="labCoinLast" class="text-sm font-bold text-sky-100 mb-3">
+              ${c.n === 0 ? 'Bấm nút để tung đồng xu 3D!' : `Kết quả gần nhất: <span class="text-amber-300 text-base">${c.last === 0 ? '★ Mặt Ngửa' : '₫ Mặt Sấp'}</span>`}
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="runLabCoin(1)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">🪙 Tung 1 lần</button>
+              <button onclick="runLabCoin(10)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">⚡ Tung 10 lần</button>
+              <button onclick="runLabCoin(50, true)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">🚀 Tung nhanh 50 lần</button>
+            </div>
+          </div>
+
+          <div id="labCoinStats" class="lg:col-span-6 bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200">
+            ${renderLabCoinStatsHTML()}
+          </div>
+        </div>
+      `;
+    }
+
+    async function runLabCoin(times, turbo = false) {
+      if (labState.busy) return;
+      labState.busy = true;
+      setLabButtonsBusy(true);
+      const c = labState.coin;
+      const delay = turbo ? 26 : (times === 1 ? 560 : 140);
+      for (let k = 0; k < times; k++) {
+        if (activeLab !== 'coin') { labState.busy = false; return; }
+        const res = Math.floor(Math.random() * 2);
+        if (!turbo || k % 5 === 0) playTone('coin');
+        const el = $('labCoin3d');
+        if (el) {
+          el.classList.remove('flipping-heads', 'flipping-tails', 'show-tails');
+          if (!turbo) {
+            void el.offsetWidth;
+            el.classList.add(res === 0 ? 'flipping-heads' : 'flipping-tails');
+          } else if (res === 1) {
+            el.classList.add('show-tails');
+          }
+        }
+        await new Promise(r => setTimeout(r, delay));
+        c.last = res;
+        c.counts[res]++;
+        c.n++;
+        if (!turbo || k === times - 1 || k % 6 === 0) updateLabCoinUI();
+      }
+      labState.busy = false;
+      setLabButtonsBusy(false);
+      updateLabCoinUI();
+    }
+
+    /* --- 3. THÍ NGHIỆM VÒNG QUAY (SPINNER) --- */
+    function setSpinnerSectors(num) {
+      if (labState.busy) return;
+      playTone('click');
+      labState.spinner.sectors = num;
+      labState.spinner.counts = Array(num).fill(0);
+      labState.spinner.n = 0;
+      labState.spinner.last = null;
+      labState.spinner.angle = 0;
+      renderLabView();
+    }
+
+    function buildWheelSVG(sectors, colors, angle) {
+      const cx = 110, cy = 110, r = 92;
+      const step = 360 / sectors;
+      let slices = '';
+      for (let i = 0; i < sectors; i++) {
+        const a1 = ((i * step - 90) * Math.PI) / 180;
+        const a2 = (((i + 1) * step - 90) * Math.PI) / 180;
+        const x1 = cx + r * Math.cos(a1);
+        const y1 = cy + r * Math.sin(a1);
+        const x2 = cx + r * Math.cos(a2);
+        const y2 = cy + r * Math.sin(a2);
+        const largeArc = step > 180 ? 1 : 0;
+        const midA = (((i + 0.5) * step - 90) * Math.PI) / 180;
+        const tx = cx + (r * 0.65) * Math.cos(midA);
+        const ty = cy + (r * 0.65) * Math.sin(midA);
+        const fill = colors[i % colors.length];
+        slices += `
+          <path d="M ${cx} ${cy} L ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${largeArc} 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z"
+                fill="${fill}" stroke="#ffffff" stroke-width="2.5" />
+          <text x="${tx.toFixed(2)}" y="${ty.toFixed(2)}" text-anchor="middle" dominant-baseline="central"
+                fill="#0b1f33" font-size="16" font-weight="900">${i + 1}</text>
+        `;
+      }
+      return `
+        <svg viewBox="0 0 220 225" class="w-52 h-52 sm:w-56 sm:h-56 drop-shadow-xl relative z-10">
+          <!-- Chân đế vòng quay -->
+          <path d="M84 218 L136 218 L124 196 L96 196 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+          <!-- Vành ngoài -->
+          <circle cx="${cx}" cy="${cy}" r="${r + 7}" fill="#0f2942" stroke="#7dd3fc" stroke-width="3"/>
+          <!-- Bánh xe xoay -->
+          <g id="wheelRotor" class="wheel-rotor" style="transform: rotate(${angle}deg);">
+            ${slices}
+            <circle cx="${cx}" cy="${cy}" r="14" fill="#ffffff" stroke="#0f2942" stroke-width="4"/>
+          </g>
+          <!-- Kim chỉ cố định ở đỉnh 12 giờ -->
+          <polygon points="110,28 100,6 120,6" fill="#f43f5e" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+      `;
+    }
+
+    function renderLabSpinnerStatsHTML() {
+      const sp = labState.spinner;
+      const activeLabels = Array.from({ length: sp.sectors }, (_, i) => `Ô ${i + 1}`);
+      return `
+        <h3 class="font-extrabold text-navy-900 mb-2">📊 Tần suất dừng của các ô (${sp.sectors} ô bằng nhau)</h3>
+        <div class="lab-stage rounded-2xl p-3 text-white">
+          ${renderChartHTML(activeLabels, sp.counts, { maxScale: Math.max(10, ...sp.counts) })}
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3">
+          ${activeLabels.map((l, i) => `
+            <div class="bg-white rounded-xl p-2 text-center border border-slate-200">
+              <div class="inline-flex items-center gap-1 text-xs font-bold text-slate-600">
+                <span class="w-2.5 h-2.5 rounded-full inline-block" style="background:${sp.colors[i % sp.colors.length]}"></span> ${l}
+              </div>
+              <div class="text-lg font-black text-navy-900">${sp.counts[i]}</div>
+              <div class="text-[11px] font-bold text-teal-700">${sp.n ? ((sp.counts[i] * 100) / sp.n).toFixed(1) : '0.0'}%</div>
+            </div>
+          `).join('')}
+        </div>
+        <p class="text-xs text-slate-500 mt-3">💡 <strong>Ghi chú:</strong> Do ${sp.sectors} ô có diện tích bằng nhau, xác suất lí thuyết của mỗi ô là <strong>1/${sp.sectors} ≈ ${(100 / sp.sectors).toFixed(1)}%</strong>.</p>
+      `;
+    }
+
+    function updateLabSpinnerUI() {
+      const sp = labState.spinner;
+      if ($('labSpinnerCount')) $('labSpinnerCount').textContent = `Tổng lượt quay: ${sp.n}`;
+      if ($('labSpinnerLast')) {
+        $('labSpinnerLast').innerHTML = sp.last === null
+          ? 'Bấm nút để quay vòng quay may mắn!'
+          : `Kim dừng tại: <span class="text-amber-300 text-base">Ô số ${sp.last + 1}</span>`;
+      }
+      if ($('labSpinnerStats')) $('labSpinnerStats').innerHTML = renderLabSpinnerStatsHTML();
+    }
+
+    function renderLabSpinner() {
+      const sp = labState.spinner;
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-6 lab-stage rounded-2xl p-5 text-white">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-bold text-teal-200">Số ô trên vòng quay:</span>
+              <div class="flex gap-1.5">
+                ${[4, 5, 6, 8].map(n => `
+                  <button onclick="setSpinnerSectors(${n})"
+                    class="lab-action-btn px-2.5 py-1 rounded-lg text-xs font-extrabold transition ${sp.sectors === n ? 'bg-teal-400 text-navy-900' : 'bg-white/15 hover:bg-white/25 text-white'}">
+                    ${n} ô
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="exp-arena py-4 mb-4">
+              ${buildWheelSVG(sp.sectors, sp.colors, sp.angle)}
+              <div id="labSpinnerCount" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/40 text-xs font-bold text-teal-200">
+                Tổng lượt quay: ${sp.n}
+              </div>
+            </div>
+
+            <p id="labSpinnerLast" class="text-sm font-bold text-sky-100 mb-3">
+              ${sp.last === null ? 'Bấm nút để quay vòng quay may mắn!' : `Kim dừng tại: <span class="text-amber-300 text-base">Ô số ${sp.last + 1}</span>`}
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="runLabSpinner(1)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">🎡 Quay 1 lần</button>
+              <button onclick="runLabSpinner(10)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">⚡ Quay 10 lần</button>
+              <button onclick="runLabSpinner(50, true)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">🚀 Quay nhanh 50 lần</button>
+            </div>
+          </div>
+
+          <div id="labSpinnerStats" class="lg:col-span-6 bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200">
+            ${renderLabSpinnerStatsHTML()}
+          </div>
+        </div>
+      `;
+    }
+
+    async function runLabSpinner(times, turbo = false) {
+      if (labState.busy) return;
+      labState.busy = true;
+      setLabButtonsBusy(true);
+      const sp = labState.spinner;
+      const step = 360 / sp.sectors;
+
+      for (let k = 0; k < times; k++) {
+        if (activeLab !== 'spinner') { labState.busy = false; return; }
+        const res = Math.floor(Math.random() * sp.sectors);
+        const targetMod = (360 - (res + 0.5) * step + 360) % 360;
+        const curMod = ((sp.angle % 360) + 360) % 360;
+        const delta = (targetMod - curMod + 360) % 360;
+        const extraSpins = turbo ? 360 : (times === 1 ? 1440 : 720);
+        sp.angle += extraSpins + delta;
+
+        if (!turbo || k % 5 === 0) playTone('click');
+        const rotor = $('wheelRotor');
+        if (rotor) {
+          rotor.classList.toggle('fast', turbo || times > 1);
+          rotor.style.transform = `rotate(${sp.angle}deg)`;
+        }
+        await new Promise(r => setTimeout(r, turbo ? 28 : (times === 1 ? 2250 : 280)));
+        sp.last = res;
+        sp.counts[res]++;
+        sp.n++;
+        if (!turbo || k === times - 1 || k % 6 === 0) updateLabSpinnerUI();
+      }
+      labState.busy = false;
+      setLabButtonsBusy(false);
+      updateLabSpinnerUI();
+    }
+
+    /* --- 4. THÍ NGHIỆM TÚI BÓNG (BALL BAG) --- */
+    function changeBagQty(i, delta) {
+      if (labState.busy) return;
+      const b = labState.bag;
+      const total = b.items.reduce((a, it) => a + it.qty, 0);
+      if (delta < 0 && (b.items[i].qty <= 0 || total <= 1)) return;
+      if (delta > 0 && b.items[i].qty >= 10) return;
+      b.items[i].qty += delta;
+      b.counts = [0,0,0,0];
+      b.n = 0;
+      b.last = null;
+      playTone('click');
+      renderLabView();
+    }
+
+    function renderLabBagStatsHTML() {
+      const b = labState.bag;
+      const totalBalls = b.items.reduce((a, it) => a + it.qty, 0);
+      return `
+        <h3 class="font-extrabold text-navy-900 mb-2">📊 So sánh Thực nghiệm vs Lí thuyết</h3>
+        <div class="lab-stage rounded-2xl p-3 text-white">
+          ${renderChartHTML(b.items.map(it => it.name), b.counts, { maxScale: Math.max(10, ...b.counts) })}
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3">
+          ${b.items.map((it, i) => {
+            const expPct = b.n ? ((b.counts[i] * 100) / b.n).toFixed(1) : '0.0';
+            const theoPct = ((it.qty * 100) / totalBalls).toFixed(1);
+            return `
+              <div class="bg-white rounded-xl p-2.5 text-center border border-slate-200">
+                <div class="inline-flex items-center gap-1 text-xs font-bold text-slate-600">
+                  <span class="w-2.5 h-2.5 rounded-full" style="background:${it.hex}"></span> ${it.name}
+                </div>
+                <div class="text-lg font-black text-navy-900">${b.counts[i]} lần</div>
+                <div class="text-[11px] font-bold text-teal-700">TN: ${expPct}%</div>
+                <div class="text-[10px] text-slate-400">LT: ${theoPct}%</div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function updateLabBagUI(animateBall = true) {
+      const b = labState.bag;
+      const lastItem = b.last !== null ? b.items[b.last] : null;
+      if ($('labBagCount')) $('labBagCount').textContent = `Đã bốc: ${b.n} lần`;
+      if ($('labBagLastBall')) {
+        $('labBagLastBall').innerHTML = lastItem
+          ? `
+            <div class="${animateBall ? 'ball-drawn' : ''} flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/15 border border-white/25">
+              <span class="w-9 h-9 rounded-full shadow-lg border-2 border-white/80"
+                    style="background: radial-gradient(circle at 30% 28%, #ffffff, ${lastItem.hex} 55%, #0f172a 125%);"></span>
+              <span class="font-extrabold text-sm text-amber-200">Vừa bốc: Bóng ${lastItem.name}</span>
+            </div>
+          `
+          : `<span class="text-xs text-sky-200/70 italic">Chạm nút để bốc bóng ngẫu nhiên (có hoàn lại)</span>`;
+      }
+      if ($('labBagStats')) $('labBagStats').innerHTML = renderLabBagStatsHTML();
+    }
+
+    function renderLabBag() {
+      const b = labState.bag;
+      const totalBalls = b.items.reduce((a, it) => a + it.qty, 0);
+      const lastItem = b.last !== null ? b.items[b.last] : null;
+      const visualBalls = [];
+      b.items.forEach(it => {
+        for (let q = 0; q < it.qty; q++) visualBalls.push(it.hex);
+      });
+
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-6 lab-stage rounded-2xl p-5 text-white">
+            <div class="text-xs font-bold text-teal-200 mb-2">🎒 Tùy chỉnh số bóng trong túi (Tổng: ${totalBalls} bóng):</div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4">
+              ${b.items.map((it, i) => `
+                <div class="bg-white/10 rounded-xl p-2 text-center border border-white/10">
+                  <div class="flex items-center justify-center gap-1.5 text-xs font-bold mb-1.5">
+                    <span class="w-3.5 h-3.5 rounded-full inline-block border border-white/60" style="background:${it.hex}"></span>
+                    <span>${it.name}</span>
+                  </div>
+                  <div class="flex items-center justify-center gap-1.5">
+                    <button onclick="changeBagQty(${i}, -1)" class="lab-action-btn w-6 h-6 rounded bg-white/15 hover:bg-white/25 font-black">−</button>
+                    <span class="w-5 font-black text-teal-200">${it.qty}</span>
+                    <button onclick="changeBagQty(${i}, 1)" class="lab-action-btn w-6 h-6 rounded bg-teal-400 text-navy-900 font-black">+</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="exp-arena py-4 mb-4 flex flex-col items-center justify-center gap-3">
+              <!-- Quả bóng vừa bốc bay lên -->
+              <div id="labBagLastBall" class="h-14 flex items-center justify-center">
+                ${lastItem ? `
+                  <div class="flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/15 border border-white/25">
+                    <span class="w-9 h-9 rounded-full shadow-lg border-2 border-white/80"
+                          style="background: radial-gradient(circle at 30% 28%, #ffffff, ${lastItem.hex} 55%, #0f172a 125%);"></span>
+                    <span class="font-extrabold text-sm text-amber-200">Vừa bốc: Bóng ${lastItem.name}</span>
+                  </div>
+                ` : `<span class="text-xs text-sky-200/70 italic">Chạm nút để bốc bóng ngẫu nhiên (có hoàn lại)</span>`}
+              </div>
+
+              <!-- Túi bóng trực quan -->
+              <div class="relative w-44 min-h-[100px] rounded-b-[42px] rounded-t-2xl bg-sky-200/15 border-2 border-sky-200/40 p-3 flex flex-wrap gap-1.5 items-end justify-center">
+                ${visualBalls.map(hex => `
+                  <span class="w-6 h-6 rounded-full border border-white/50 shadow"
+                        style="background: radial-gradient(circle at 32% 30%, #ffffff, ${hex} 58%, #0f172a 130%);"></span>
+                `).join('')}
+              </div>
+              <div id="labBagCount" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/40 text-xs font-bold text-teal-200">
+                Đã bốc: ${b.n} lần
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <button onclick="runLabBag(1)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-teal-400 hover:bg-teal-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">✋ Bốc 1 lần</button>
+              <button onclick="runLabBag(10)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">⚡ Bốc 10 lần</button>
+              <button onclick="runLabBag(50, true)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 disabled:opacity-50 text-navy-900 font-extrabold text-sm transition active:scale-95">🚀 Bốc nhanh 50 lần</button>
+            </div>
+          </div>
+
+          <div id="labBagStats" class="lg:col-span-6 bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200">
+            ${renderLabBagStatsHTML()}
+          </div>
+        </div>
+      `;
+    }
+
+    async function runLabBag(times, turbo = false) {
+      if (labState.busy) return;
+      labState.busy = true;
+      setLabButtonsBusy(true);
+      const b = labState.bag;
+      const pool = [];
+      b.items.forEach((it, idxColor) => {
+        for (let q = 0; q < it.qty; q++) pool.push(idxColor);
+      });
+      if (pool.length === 0) { labState.busy = false; setLabButtonsBusy(false); return; }
+
+      const delay = turbo ? 26 : (times === 1 ? 300 : 110);
+      for (let k = 0; k < times; k++) {
+        if (activeLab !== 'bag') { labState.busy = false; return; }
+        const pickColor = pool[Math.floor(Math.random() * pool.length)];
+        if (!turbo || k % 5 === 0) playTone('click');
+        b.last = pickColor;
+        b.counts[pickColor]++;
+        b.n++;
+        if (!turbo || k === times - 1 || k % 6 === 0) updateLabBagUI(times === 1);
+        await new Promise(r => setTimeout(r, delay));
+      }
+      labState.busy = false;
+      setLabButtonsBusy(false);
+      updateLabBagUI(false);
+    }
+
+    /* --- 5. THÍ NGHIỆM OẲN TÙ TÌ (ROCK-PAPER-SCISSORS) --- */
+    function renderLabRPSStatsHTML() {
+      const r = labState.rps;
+      return `
+        <h3 class="font-extrabold text-navy-900 mb-2">📊 Thống kê kết quả Thắng – Hòa – Thua</h3>
+        <div class="lab-stage rounded-2xl p-3 text-white">
+          ${renderChartHTML(['Thắng', 'Hòa', 'Thua'], r.stats, { maxScale: Math.max(10, ...r.stats), highlightIndices: [0] })}
+        </div>
+        <div class="grid grid-cols-3 gap-2.5 mt-3">
+          ${['Thắng', 'Hòa', 'Thua'].map((lbl, i) => `
+            <div class="bg-white rounded-xl p-3 text-center border border-slate-200">
+              <div class="text-xs font-bold text-slate-500">${lbl}</div>
+              <div class="text-xl font-black text-navy-900">${r.stats[i]}</div>
+              <div class="text-xs font-bold text-teal-700">${r.n ? ((r.stats[i] * 100) / r.n).toFixed(1) : '0.0'}%</div>
+            </div>
+          `).join('')}
+        </div>
+        <p class="text-xs text-slate-500 mt-3">💡 <strong>Ghi chú:</strong> Khi cả hai bên chọn ngẫu nhiên, xác suất Thắng, Hòa và Thua đều bằng nhau là <strong>1/3 ≈ 33.3%</strong>.</p>
+      `;
+    }
+
+    function updateLabRPSUI() {
+      const r = labState.rps;
+      if ($('labRpsCount')) $('labRpsCount').textContent = `Tổng số ván: ${r.n}`;
+      if ($('rpsPlayerHand')) $('rpsPlayerHand').textContent = r.player !== null ? r.choices[r.player].emoji : '❓';
+      if ($('rpsBotHand')) $('rpsBotHand').textContent = r.bot !== null ? r.choices[r.bot].emoji : '🤖';
+      if ($('labRpsOutcome')) {
+        $('labRpsOutcome').innerHTML = r.outcome === 0
+          ? '<span class="text-emerald-300">🎉 Em THẮNG!</span>'
+          : r.outcome === 1
+            ? '<span class="text-amber-300">🤝 HÒA nhau!</span>'
+            : r.outcome === 2
+              ? '<span class="text-rose-300">🤖 Máy THẮNG!</span>'
+              : '<span class="text-sky-200">Chọn Búa, Bao hoặc Kéo để đấu với máy!</span>';
+      }
+      if ($('labRpsStats')) $('labRpsStats').innerHTML = renderLabRPSStatsHTML();
+    }
+
+    function renderLabRPS() {
+      const r = labState.rps;
+      const outcomeText = r.outcome === 0
+        ? '<span class="text-emerald-300">🎉 Em THẮNG!</span>'
+        : r.outcome === 1
+          ? '<span class="text-amber-300">🤝 HÒA nhau!</span>'
+          : r.outcome === 2
+            ? '<span class="text-rose-300">🤖 Máy THẮNG!</span>'
+            : '<span class="text-sky-200">Chọn Búa, Bao hoặc Kéo để đấu với máy!</span>';
+
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-6 lab-stage rounded-2xl p-5 text-white">
+            <div class="exp-arena py-5 mb-4">
+              <div class="flex items-center justify-center gap-8 sm:gap-12 relative z-10">
+                <div class="text-center">
+                  <div class="text-xs font-bold text-teal-200 mb-2">BẠN</div>
+                  <div id="rpsPlayerHand" class="w-24 h-24 rounded-2xl bg-white/15 border-2 border-teal-300/40 flex items-center justify-center text-5xl shadow-lg">
+                    ${r.player !== null ? r.choices[r.player].emoji : '❓'}
+                  </div>
+                </div>
+                <div class="text-2xl font-black text-amber-300">VS</div>
+                <div class="text-center">
+                  <div class="text-xs font-bold text-rose-200 mb-2">MÁY AI</div>
+                  <div id="rpsBotHand" class="w-24 h-24 rounded-2xl bg-white/15 border-2 border-rose-300/40 flex items-center justify-center text-5xl shadow-lg">
+                    ${r.bot !== null ? r.choices[r.bot].emoji : '🤖'}
+                  </div>
+                </div>
+              </div>
+              <div id="labRpsCount" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/40 text-xs font-bold text-teal-200">
+                Tổng số ván: ${r.n}
+              </div>
+            </div>
+
+            <div id="labRpsOutcome" class="text-center text-base font-extrabold mb-4">${outcomeText}</div>
+
+            <div class="grid grid-cols-3 gap-2.5 mb-3">
+              ${r.choices.map((ch, i) => `
+                <button onclick="playRPS(${i})" ${labState.busy ? 'disabled' : ''}
+                  class="lab-action-btn py-3 rounded-xl bg-white/15 hover:bg-teal-400 hover:text-navy-900 disabled:opacity-50 border border-white/20 font-extrabold text-sm flex flex-col items-center gap-1 transition active:scale-95">
+                  <span class="text-3xl">${ch.emoji}</span>
+                  <span>${ch.name}</span>
+                </button>
+              `).join('')}
+            </div>
+
+            <div class="flex flex-wrap gap-2 pt-2 border-t border-white/10">
+              <button onclick="autoPlayRPS(10)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn flex-1 py-2.5 px-3 rounded-xl bg-sky-400 hover:bg-sky-300 disabled:opacity-50 text-navy-900 font-extrabold text-xs sm:text-sm transition active:scale-95">⚡ Đấu ngẫu nhiên 10 ván</button>
+              <button onclick="autoPlayRPS(50)" ${labState.busy ? 'disabled' : ''} class="lab-action-btn flex-1 py-2.5 px-3 rounded-xl bg-amber-400 hover:bg-amber-300 disabled:opacity-50 text-navy-900 font-extrabold text-xs sm:text-sm transition active:scale-95">🚀 Đấu ngẫu nhiên 50 ván</button>
+            </div>
+          </div>
+
+          <div id="labRpsStats" class="lg:col-span-6 bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200">
+            ${renderLabRPSStatsHTML()}
+          </div>
+        </div>
+      `;
+    }
+
+    function evalRPS(p, b) {
+      if (p === b) return 1; // Hòa
+      if ((p === 0 && b === 2) || (p === 1 && b === 0) || (p === 2 && b === 1)) return 0; // Thắng
+      return 2; // Thua
+    }
+
+    async function playRPS(playerChoice) {
+      if (labState.busy) return;
+      labState.busy = true;
+      setLabButtonsBusy(true);
+      playTone('click');
+      const pEl = $('rpsPlayerHand');
+      const bEl = $('rpsBotHand');
+      if (pEl) { pEl.classList.remove('rps-shaking'); void pEl.offsetWidth; pEl.classList.add('rps-shaking'); }
+      if (bEl) { bEl.classList.remove('rps-shaking'); void bEl.offsetWidth; bEl.classList.add('rps-shaking'); }
+      await new Promise(r => setTimeout(r, 420));
+
+      const botChoice = Math.floor(Math.random() * 3);
+      const outcome = evalRPS(playerChoice, botChoice);
+      labState.rps.player = playerChoice;
+      labState.rps.bot = botChoice;
+      labState.rps.outcome = outcome;
+      labState.rps.stats[outcome]++;
+      labState.rps.n++;
+      if (outcome === 0) playTone('success');
+      else if (outcome === 2) playTone('error');
+      else playTone('coin');
+
+      labState.busy = false;
+      setLabButtonsBusy(false);
+      updateLabRPSUI();
+    }
+
+    async function autoPlayRPS(times) {
+      if (labState.busy) return;
+      labState.busy = true;
+      setLabButtonsBusy(true);
+      for (let k = 0; k < times; k++) {
+        if (activeLab !== 'rps') { labState.busy = false; return; }
+        const p = Math.floor(Math.random() * 3);
+        const b = Math.floor(Math.random() * 3);
+        const out = evalRPS(p, b);
+        labState.rps.player = p;
+        labState.rps.bot = b;
+        labState.rps.outcome = out;
+        labState.rps.stats[out]++;
+        labState.rps.n++;
+        if (k % 6 === 0) playTone('click');
+        if (k === times - 1 || k % 5 === 0) updateLabRPSUI();
+        await new Promise(r => setTimeout(r, 28));
+      }
+      labState.busy = false;
+      setLabButtonsBusy(false);
+      updateLabRPSUI();
+    }
+
+    /* --- 6. THÍ NGHIỆM Ô CỬA BÍ MẬT (MONTY HALL) --- */
+    function renderLabDoorsStatsHTML() {
+      const m = labState.doors;
+      const switchRate = m.switchTotal ? ((m.switchWin * 100) / m.switchTotal).toFixed(1) : '0.0';
+      const stayRate = m.stayTotal ? ((m.stayWin * 100) / m.stayTotal).toFixed(1) : '0.0';
+      return `
+        <h3 class="font-extrabold text-navy-900">📊 So sánh 2 chiến thuật</h3>
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4">
+          <div class="flex items-center justify-between">
+            <span class="font-extrabold text-amber-900 text-sm">🔄 Chiến thuật ĐỔI CỬA</span>
+            <span class="text-xl font-black text-amber-700">${switchRate}%</span>
+          </div>
+          <div class="h-2.5 bg-amber-200/60 rounded-full overflow-hidden my-2">
+            <div class="h-full bg-amber-500 rounded-full transition-all duration-300" style="width:${switchRate}%"></div>
+          </div>
+          <div class="text-xs text-amber-800 font-semibold">Thắng ${m.switchWin} / ${m.switchTotal} ván</div>
+        </div>
+
+        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-4">
+          <div class="flex items-center justify-between">
+            <span class="font-extrabold text-sky-900 text-sm">🛡️ Chiến thuật GIỮ NGUYÊN</span>
+            <span class="text-xl font-black text-sky-700">${stayRate}%</span>
+          </div>
+          <div class="h-2.5 bg-sky-200/60 rounded-full overflow-hidden my-2">
+            <div class="h-full bg-sky-500 rounded-full transition-all duration-300" style="width:${stayRate}%"></div>
+          </div>
+          <div class="text-xs text-sky-800 font-semibold">Thắng ${m.stayWin} / ${m.stayTotal} ván</div>
+        </div>
+
+        <p class="text-xs text-slate-600 leading-relaxed bg-white p-3 rounded-xl border border-slate-200">
+          💡 <strong>Bí mật Toán học:</strong> Khi thử nhiều lần, em sẽ thấy chiến thuật <strong>Đổi cửa</strong> có tỉ lệ thắng lên tới khoảng <strong>2/3 (≈ 66.7%)</strong>, gấp đôi so với giữ nguyên (<strong>1/3 ≈ 33.3%</strong>)!
+        </p>
+      `;
+    }
+
+    function renderLabDoors() {
+      const m = labState.doors;
+      let promptMsg = '';
+      if (m.phase === 'pick') {
+        promptMsg = '👉 Bước 1: Chọn 1 trong 3 cánh cửa bí mật. Sau 1 cánh cửa có kho báu 🏆!';
+      } else if (m.phase === 'decide') {
+        promptMsg = `😮 Bước 2: Người dẫn chương trình vừa mở <strong>Cửa ${m.revealed + 1}</strong> (không có giải thưởng). Em muốn <strong>Giữ nguyên Cửa ${m.picked + 1}</strong> hay <strong>Đổi sang cửa còn lại</strong>?`;
+      } else {
+        promptMsg = m.won
+          ? `🎉 CHÚC MỪNG! Em đã mở trúng kho báu ở <strong>Cửa ${m.prize + 1}</strong>!`
+          : `😅 Tiếc quá! Kho báu nằm sau <strong>Cửa ${m.prize + 1}</strong>.`;
+      }
+
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-7 lab-stage rounded-2xl p-5 text-white">
+            <div class="p-3 rounded-xl bg-white/10 border border-teal-300/25 text-sm font-semibold text-sky-100 mb-4 leading-relaxed">
+              ${promptMsg}
+            </div>
+
+            <!-- 3 Cánh cửa 3D -->
+            <div class="grid grid-cols-3 gap-3 sm:gap-5 my-4">
+              ${[0, 1, 2].map(i => {
+                const isOpen = (m.phase === 'decide' && i === m.revealed) || m.phase === 'result';
+                const isPicked = (m.phase === 'decide' && i === m.picked) || (m.phase === 'result' && i === m.finalPick);
+                const hasPrize = i === m.prize;
+                return `
+                  <div class="flex flex-col items-center">
+                    <button onclick="clickDoor(${i})" ${m.phase === 'result' || (m.phase === 'decide' && i === m.revealed) ? 'disabled' : ''}
+                      class="door-frame relative w-full max-w-[130px] h-40 sm:h-44 rounded-t-2xl bg-navy-900 border-4 ${isPicked ? 'border-amber-400 shadow-lg shadow-amber-500/20' : 'border-sky-300/40'} overflow-hidden cursor-pointer disabled:cursor-default">
+                      <!-- Nội dung bên trong cửa -->
+                      <div class="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-b from-slate-800 to-slate-900">
+                        <span class="text-4xl sm:text-5xl">${hasPrize ? '🏆' : '🐐'}</span>
+                        <span class="text-[11px] font-bold mt-1 ${hasPrize ? 'text-amber-300' : 'text-slate-400'}">${hasPrize ? 'KHO BÁU' : 'Trống'}</span>
+                      </div>
+                      <!-- Cánh cửa mở xoay 3D -->
+                      <div class="door-leaf ${isOpen ? 'open' : ''} absolute inset-0 bg-gradient-to-br from-sky-500 to-blue-700 flex flex-col items-center justify-center border-r-2 border-blue-900">
+                        <span class="text-3xl sm:text-4xl font-black text-white drop-shadow">${i + 1}</span>
+                        <span class="w-3 h-3 rounded-full bg-amber-300 absolute right-2.5 top-1/2 -translate-y-1/2 shadow"></span>
+                      </div>
+                    </button>
+                    <span class="mt-2 text-xs font-extrabold ${isPicked ? 'text-amber-300' : 'text-sky-200/80'}">
+                      ${isPicked ? '⭐ Em đang chọn' : `Cửa số ${i + 1}`}
+                    </span>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            ${m.phase === 'decide' ? `
+              <div class="flex flex-wrap gap-2.5 mt-4">
+                <button onclick="decideDoor(false)" class="flex-1 py-3 px-4 rounded-xl bg-sky-400 hover:bg-sky-300 text-navy-900 font-extrabold text-sm transition active:scale-95">
+                  🛡️ Giữ nguyên Cửa ${m.picked + 1}
+                </button>
+                <button onclick="decideDoor(true)" class="flex-1 py-3 px-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-navy-900 font-extrabold text-sm transition active:scale-95">
+                  🔄 Đổi sang cửa còn lại
+                </button>
+              </div>
+            ` : m.phase === 'result' ? `
+              <button onclick="nextDoorRound()" class="w-full py-3 px-4 rounded-xl bg-teal-400 hover:bg-teal-300 text-navy-900 font-extrabold text-sm transition active:scale-95">
+                ▶ Chơi ván mới
+              </button>
+            ` : ''}
+
+            <div class="flex flex-wrap gap-2 mt-4 pt-3 border-t border-white/10">
+              <button onclick="simMonty(25, true)" class="flex-1 py-2 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-amber-200 font-bold text-xs transition">
+                🚀 Mô phỏng 25 lần: LUÔN ĐỔI CỬA
+              </button>
+              <button onclick="simMonty(25, false)" class="flex-1 py-2 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-sky-200 font-bold text-xs transition">
+                🛡️ Mô phỏng 25 lần: LUÔN GIỮ NGUYÊN
+              </button>
+            </div>
+          </div>
+
+          <div id="labDoorsStats" class="lg:col-span-5 bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200 space-y-3">
+            ${renderLabDoorsStatsHTML()}
+          </div>
+        </div>
+      `;
+    }
+
+    function clickDoor(i) {
+      const m = labState.doors;
+      if (m.phase === 'pick') {
+        m.picked = i;
+        // MC mở 1 cửa trống không phải cửa người chơi chọn và không có kho báu
+        const candidates = [0, 1, 2].filter(c => c !== m.picked && c !== m.prize);
+        m.revealed = candidates[Math.floor(Math.random() * candidates.length)];
+        m.phase = 'decide';
+        playTone('click');
+        renderLabView();
+      } else if (m.phase === 'decide' && i !== m.revealed) {
+        decideDoor(i !== m.picked);
+      }
+    }
+
+    function decideDoor(doSwitch) {
+      const m = labState.doors;
+      if (m.phase !== 'decide') return;
+      m.finalPick = doSwitch ? [0, 1, 2].find(c => c !== m.picked && c !== m.revealed) : m.picked;
+      m.won = m.finalPick === m.prize;
+      m.phase = 'result';
+      if (doSwitch) {
+        m.switchTotal++;
+        if (m.won) m.switchWin++;
+      } else {
+        m.stayTotal++;
+        if (m.won) m.stayWin++;
+      }
+      if (m.won) {
+        playTone('success');
+        launchConfetti(45);
+      } else {
+        playTone('error');
+      }
+      renderLabView();
+    }
+
+    function nextDoorRound() {
+      const m = labState.doors;
+      m.phase = 'pick';
+      m.prize = Math.floor(Math.random() * 3);
+      m.picked = null;
+      m.revealed = null;
+      m.finalPick = null;
+      m.won = null;
+      playTone('click');
+      renderLabView();
+    }
+
+    function simMonty(count, doSwitch) {
+      const m = labState.doors;
+      for (let k = 0; k < count; k++) {
+        const prize = Math.floor(Math.random() * 3);
+        const pick = Math.floor(Math.random() * 3);
+        const won = doSwitch ? (pick !== prize) : (pick === prize);
+        if (doSwitch) {
+          m.switchTotal++;
+          if (won) m.switchWin++;
+        } else {
+          m.stayTotal++;
+          if (won) m.stayWin++;
+        }
+      }
+      playTone('coin');
+      if ($('labDoorsStats')) $('labDoorsStats').innerHTML = renderLabDoorsStatsHTML();
+    }
+
     window.onload = function () {
       openStation(0);
     };
