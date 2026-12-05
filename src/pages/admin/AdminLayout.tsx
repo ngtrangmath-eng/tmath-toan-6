@@ -1,5 +1,6 @@
 import { NavLink, Outlet } from 'react-router-dom';
 import { useAuth } from '../../lib/hooks';
+import { api } from '../../data';
 
 export function AdminLayout() {
   const { user } = useAuth();
@@ -22,7 +23,7 @@ export function AdminLayout() {
       <div className="admin-head">
         <div><p className="kicker">TMath dành cho giáo viên</p><h1>Quản lý dạy và học</h1><p className="muted">Xin chào {user?.displayName}. Theo dõi lớp, giao bài và đồng hành cùng từng học sinh.</p></div>
       </div>
-      <p className="alert alert-info small">Dữ liệu quản lý được lưu trên trình duyệt đang dùng. Học sinh trên thiết bị khác chưa tự đồng bộ vào bảng này. Tài khoản học sinh không được mở khu quản lý.</p>
+      <p className="alert alert-info small">{api.mode === 'remote' ? 'Tài khoản, lớp và kết quả học tập dùng chung trên máy chủ. Chọn “Làm mới dữ liệu” để xem hoạt động mới của học sinh.' : 'Dữ liệu quản lý được lưu trên trình duyệt đang dùng, chưa đồng bộ với thiết bị khác.'} Tài khoản học sinh không được mở khu quản lý.</p>
       <nav className="tabs admin-tabs" aria-label="Quản trị">
         {links.map(([to, label, end]) => <NavLink key={to} to={to} end={end}>{label}</NavLink>)}
       </nav>

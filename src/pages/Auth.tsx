@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom';
 import { api } from '../data';
 import { Loading } from '../components/States';
@@ -9,6 +9,7 @@ import { IconCheck, IconClipboard } from '../components/Icons';
 import { copyText } from '../lib/clipboard';
 import { GRADES } from '../domain/types';
 import { readLoginMemory, saveLoginMemory } from '../lib/login-memory';
+import { WEB_ADMIN, SHARED_SCHOOL } from '../lib/runtime';
 
 /** Cột minh họa bên cạnh biểu mẫu đăng nhập/đăng ký (ẩn trên điện thoại). */
 function AuthAside({ title, points }: { title: string; points: string[] }) {
@@ -36,7 +37,11 @@ export function Login() {
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
   const setup = useAsync(() => api.needsSetup(), []);
-  if (user) return <Navigate to={safeNext(params.get('tiep'), isStaff(user) && api.mode === 'local' ? '/quan-tri' : '/')} replace />;
+  const [legacyConflicts, setLegacyConflicts] = useState<string[]>([]);
+  useEffect(() => {
+    if (SHARED_SCHOOL) void import('../data/shared').then(async module => { await module.syncLegacyStudents(); setLegacyConflicts(module.legacyTransferConflicts()); }).catch(() => {});
+  }, []);
+  if (user) return <Navigate to={user.mustChangePassword ? '/doi-mat-khau' : safeNext(params.get('tiep'), isStaff(user) && WEB_ADMIN ? '/quan-tri' : '/')} replace />;
 
   return (
     <div className="page auth-page">
@@ -52,7 +57,7 @@ export function Login() {
             const me = await api.login(u, p);
             saveLoginMemory(me.username, remember);
             await refresh();
-            nav(safeNext(params.get('tiep'), isStaff(me) && api.mode === 'local' ? '/quan-tri' : '/'), { replace: true });
+            nav(me.mustChangePassword ? '/doi-mat-khau' : safeNext(params.get('tiep'), isStaff(me) && WEB_ADMIN ? '/quan-tri' : '/'), { replace: true });
           } catch (x) {
             setErr(errorText(x));
           } finally {
@@ -61,6 +66,8 @@ export function Login() {
         }}
       >
         <h1>Đăng nhập</h1>
+        {SHARED_SCHOOL && <p className="small muted">Tài khoản dùng chung trên các thiết bị. Tài khoản học sinh cũ trên trình duyệt này được tự động chuyển lên; em đăng nhập bằng tên và mật khẩu đang dùng. Nếu tên bị trùng, hãy liên hệ Cô Trang.</p>}
+        {legacyConflicts.length > 0 && <p className="alert alert-info" role="status">Chưa chuyển được {legacyConflicts.length} tài khoản cũ do trùng tên đăng nhập. Dữ liệu cũ vẫn được giữ trên máy; liên hệ Cô Trang để xử lý, không cần đăng ký lại.</p>}
         {err && <div className="alert alert-error" role="alert">{err}</div>}
         <div className="field"><label htmlFor="l-user">Tên đăng nhập</label><input id="l-user" name="username" type="text" autoComplete="username" autoCapitalize="none" value={u} onChange={(e) => setU(e.target.value)} required /></div>
         <div className="field"><label htmlFor="l-pass">Mật khẩu</label><input id="l-pass" name="password" type="password" autoComplete="current-password" value={p} onChange={(e) => setP(e.target.value)} required /></div>

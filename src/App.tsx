@@ -19,6 +19,7 @@ import { GamePage } from './pages/GamePage';
 import { SecretChestPage } from './pages/SecretChest';
 import { Profile } from './pages/Profile';
 import { Login, Register, Forgot, Setup } from './pages/Auth';
+import { ChangePassword } from './pages/ChangePassword';
 import { JoinClass, Welcome } from './pages/Onboarding';
 import { QuickQuizResult, QuickQuizTake } from './pages/QuickQuiz';
 import { AdminQuickQuiz } from './pages/admin/QuickQuizAdmin';
@@ -70,6 +71,7 @@ export function App() {
                 <Route path="tro-choi/kho-bau" element={<SecretChestPage />} />
                 <Route path="tro-choi/:gameId" element={<GamePage />} />
                 <Route path="ho-so" element={<RequireAuth><Profile /></RequireAuth>} />
+                <Route path="doi-mat-khau" element={<RequireAuth><ChangePassword /></RequireAuth>} />
                 <Route path="dang-nhap" element={<Login />} />
                 <Route path="dang-ky" element={<Register />} />
                 <Route path="quen-mat-khau" element={<Forgot />} />

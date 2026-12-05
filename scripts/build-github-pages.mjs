@@ -9,7 +9,7 @@ for (const args of [
   ['node_modules/typescript/bin/tsc', '-p', 'tsconfig.json'],
   ['node_modules/vite/bin/vite.js', 'build', '--outDir', 'dist-github', '--base', base],
 ]) {
-  const result = spawnSync(process.execPath, args, { stdio: 'inherit', env: { ...process.env, VITE_TMATH_STATIC_HOST: 'github-pages' } });
+  const result = spawnSync(process.execPath, args, { stdio: 'inherit', env: { ...process.env, VITE_TMATH_STATIC_HOST: 'github-pages', VITE_TMATH_BACKEND: 'shared', VITE_TMATH_API_ORIGIN: 'https://tmath-toan-6-trang-25112026.trangtrang131104.chatgpt.site' } });
   if (result.status !== 0) process.exit(result.status || 1);
 }
 await writeFile('dist-github/.nojekyll', '');

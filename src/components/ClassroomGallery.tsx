@@ -7,7 +7,7 @@ const PHOTOS = [
   { src: studio, title: 'Khám phá TMath Studio', text: 'Giáo viên giới thiệu các xưởng thực nghiệm và hoạt động tương tác Toán 6.', alt: 'Giáo viên giới thiệu trang TMath Studio trên màn hình lớp học.' },
   { src: interaction, title: 'Cùng tham gia, cùng tìm lời giải', text: 'Học sinh giơ tay tham gia hoạt động giải mật mã cùng giáo viên.', alt: 'Học sinh giơ tay trong hoạt động giải mật mã trên TMath.' },
   { src: summary, title: 'Hệ thống kiến thức sau mỗi bài', text: 'Phần tổng kết giúp giáo viên cùng học sinh nhắc lại kiến thức về tâm đối xứng.', alt: 'Màn hình tổng kết bài học về hình có tâm đối xứng trong giờ Toán.' },
-  { src: registration, title: 'Bắt đầu hành trình tự học', text: 'Hướng dẫn tạo tài khoản để học sinh lưu tiến độ và kết quả trên trình duyệt đang dùng.', alt: 'Giáo viên hướng dẫn màn hình tạo tài khoản học sinh TMath.' },
+  { src: registration, title: 'Bắt đầu hành trình tự học', text: 'Hướng dẫn tạo tài khoản để học sinh lưu tiến độ và kết quả theo hồ sơ của mình.', alt: 'Giáo viên hướng dẫn màn hình tạo tài khoản học sinh TMath.' },
 ];
 
 export function ClassroomGallery() {

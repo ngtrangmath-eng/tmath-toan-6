@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { api } from '../data';
+import { WEB_ADMIN } from '../lib/runtime';
 import { ROLE_LABELS } from '../domain/types';
 import { isStaff, useAuth } from '../lib/hooks';
 import { TutorLauncher } from './Tutor';
@@ -67,7 +68,7 @@ export function Layout() {
                     <div className="who"><strong>{user.displayName}</strong>{user.studentCode ?? ROLE_LABELS[user.role]} · @{user.username}</div>
                     <Link to="/ho-so?tab=thong-tin">Thông tin tài khoản</Link>
                     {user.role === 'student' && <Link to="/tham-gia-lop">{user.classId ? 'Chuyển lớp' : 'Tham gia lớp học'}</Link>}
-                    {isStaff(user) && api.mode === 'local' && <Link to="/quan-tri">Khu vực giáo viên</Link>}
+                    {isStaff(user) && WEB_ADMIN && <Link to="/quan-tri">Khu vực giáo viên</Link>}
                     <button onClick={async () => { await logout(); nav('/'); }}>Đăng xuất</button>
                   </div>
                 )}
@@ -98,7 +99,7 @@ export function Layout() {
             <Link to="/dang-ky?co-ma-lop=1">Tham gia bằng mã lớp</Link>
             <Link to="/gioi-thieu">Giới thiệu</Link>
             <Link to="/gioi-thieu#thu-nghiem">Quyền riêng tư</Link>
-            {api.mode === 'local' && <Link to="/quan-tri">Dành cho giáo viên</Link>}
+            {WEB_ADMIN && <Link to="/quan-tri">Dành cho giáo viên</Link>}
           </nav>
         </div>
         <p className="footer-note">GV Nguyễn Thị Huyền Trang · THCS Tân An Hội</p>

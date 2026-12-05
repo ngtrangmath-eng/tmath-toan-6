@@ -1,58 +1,31 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { api } from '../../data';
-import { ROLE_LABELS } from '../../domain/types';
 import { Empty, ErrorState, Loading } from '../../components/States';
 import { ConfirmButton } from '../../components/ConfirmButton';
+import { AccountManager } from './AccountManager';
+import { LegacyImport } from './LegacyImport';
 import { errorText, useAsync, useAuth, useTitle, useToast } from '../../lib/hooks';
 
 export function AdminUsers() {
   useTitle('Người dùng');
   const { user } = useAuth();
   const toast = useToast();
-  const data = useAsync(async () => (user?.role === 'admin' ? { users: await api.listUsers(), audit: await api.listAudit(), info: await api.getSystemInfo() } : null), [user?.id]);
+  const data = useAsync(async () => (user?.role === 'admin' ? { users: await api.listUsers(), classes: await api.listClasses(), audit: await api.listAudit(), info: await api.getSystemInfo() } : null), [user?.id]);
   const [restoreText, setRestoreText] = useState('');
-  const [f, setF] = useState({ displayName: '', username: '', password: '' });
+  useEffect(() => {
+    if (user?.role !== 'admin' || api.mode !== 'remote') return;
+    const timer = window.setInterval(() => { if (document.visibilityState === 'visible') data.reload(); }, 30_000);
+    return () => window.clearInterval(timer);
+  }, [user?.role, data.reload]);
   if (user?.role !== 'admin') return <Empty title="Chỉ quản trị viên xem được trang này" />;
-  if (data.loading) return <Loading />;
+  if (data.loading && !data.data) return <Loading />;
   if (data.error || !data.data) return <ErrorState error={data.error} onRetry={data.reload} />;
   const name = (id: string) => data.data!.users.find((u) => u.id === id)?.username ?? id;
   return (
     <div className="stack">
-      <form className="panel" onSubmit={async (e) => {
-        e.preventDefault();
-        try { await api.createTeacher(f); toast('Đã tạo tài khoản giáo viên'); setF({ displayName: '', username: '', password: '' }); data.reload(); }
-        catch (x) { toast(errorText(x), 'error'); }
-      }}>
-        <h2>Cấp tài khoản giáo viên</h2>
-        <p className="small muted">Học sinh tự đăng ký và chỉ nhận vai trò Học sinh. Quyền giáo viên KHÔNG cấp qua mã công khai: quản trị viên xác minh giáo viên (qua nhà trường) rồi tạo tài khoản, gửi mật khẩu tạm; giáo viên đổi mật khẩu sau khi đăng nhập.</p>
-        <div className="inline-fields">
-          <div className="field"><label htmlFor="t-name">Tên hiển thị</label><input id="t-name" type="text" value={f.displayName} onChange={(e) => setF({ ...f, displayName: e.target.value })} required /></div>
-          <div className="field"><label htmlFor="t-user">Tên đăng nhập</label><input id="t-user" type="text" value={f.username} onChange={(e) => setF({ ...f, username: e.target.value })} required /></div>
-          <div className="field"><label htmlFor="t-pass">Mật khẩu tạm</label><input id="t-pass" type="text" minLength={6} value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} required /></div>
-        </div>
-        <button className="btn">Tạo tài khoản</button>
-      </form>
-      <div className="panel">
-        <h2>Tất cả tài khoản</h2>
-        <div className="table-wrap">
-          <table className="data">
-            <thead><tr><th>Mã HS</th><th>Tên</th><th>Đăng nhập</th><th>Vai trò</th><th>Trạng thái</th><th>Ngày tạo</th><th></th></tr></thead>
-            <tbody>
-              {data.data.users.map((u) => (
-                <tr key={u.id}>
-                  <td><code>{u.studentCode ?? '—'}</code></td>
-                  <td>{u.displayName}{u.isDemo && <span className="tag tag-warn" style={{ marginLeft: 4 }}>Minh họa</span>}</td>
-                  <td><code>{u.username}</code></td>
-                  <td>{ROLE_LABELS[u.role]}</td>
-                  <td>{u.status === 'active' ? 'Hoạt động' : 'Đang khóa'}</td>
-                  <td className="small">{new Date(u.createdAt).toLocaleDateString('vi-VN')}</td>
-                  <td>{u.id !== user.id && <button className="btn btn-ghost btn-sm" onClick={async () => { try { await api.setUserStatus(u.id, u.status === 'active' ? 'locked' : 'active'); data.reload(); } catch (x) { toast(errorText(x), 'error'); } }}>{u.status === 'active' ? 'Khóa' : 'Mở khóa'}</button>}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </div>
+      <div className="teacher-heading"><p className="small muted">Tất cả tài khoản đã đăng ký, kể cả học sinh chưa tham gia lớp. Danh sách tự cập nhật mỗi 30 giây khi mở trang.</p><button className="btn btn-secondary btn-sm" disabled={data.loading} onClick={data.reload}>Làm mới danh sách</button></div>
+      <AccountManager users={data.data.users} classes={data.data.classes} reload={data.reload} />
+      {api.mode === 'remote' && <LegacyImport reload={data.reload} />}
       <div className="panel">
         <h2>Dữ liệu hệ thống, sao lưu và phục hồi</h2>
         <p className="small">Bộ lưu: <strong>{data.data.info.storage === 'local' ? 'trình duyệt của thiết bị này (bản thử nghiệm, chưa có máy chủ)' : 'máy chủ'}</strong> · Cấu trúc dữ liệu phiên bản {data.data.info.schema} · {data.data.info.students} học sinh{data.data.info.demoStudents ? ` (+${data.data.info.demoStudents} minh họa)` : ''} · Mã gần nhất đã cấp: <code>{data.data.info.lastStudentCode ?? 'chưa có'}</code></p>
@@ -86,7 +59,7 @@ export function AdminUsers() {
             }}>Phục hồi từ tệp đã chọn</ConfirmButton>
           )}
         </div>
-        <p className="small muted">Chính sách: sao lưu thủ công ít nhất mỗi tuần và trước khi cập nhật website; phục hồi luôn giữ lại bản hiện tại; mã học sinh không bao giờ được cấp lại. Khi có máy chủ, sao lưu hằng ngày do máy chủ thực hiện.</p>
+        <p className="small muted">Chính sách: sao lưu thủ công ít nhất mỗi tuần và trước khi cập nhật website; phục hồi luôn giữ lại bản hiện tại; mã học sinh không bao giờ được cấp lại. Bản sao lưu phục hồi thuộc quyền quản trị viên và không được đưa vào kho mã nguồn công khai.</p>
       </div>
       <div className="panel">
         <h2>Nhật ký thao tác quản trị</h2>

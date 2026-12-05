@@ -199,6 +199,7 @@ export interface ClassMembership {
 }
 
 export interface User {
+  mustChangePassword?: boolean;
   /** Khóa chính nội bộ (UUID, không đoán được). Dùng cho mọi liên kết dữ liệu và phân quyền. */
   id: string;
   username: string;

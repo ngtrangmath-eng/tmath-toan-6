@@ -30,7 +30,9 @@ function storageWorks(): boolean {
   }
 }
 
-export const api: TMathApi = BACKEND === 'gas'
+export const api: TMathApi = BACKEND === 'shared'
+  ? lazy(async () => (await import('./shared')).createSharedApi(), { mode: 'remote', storageAvailable: true })
+  : BACKEND === 'gas'
   ? lazy(async () => {
     const { GasApi } = await import('./gas');
     const gs = googleScript();

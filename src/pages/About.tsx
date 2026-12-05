@@ -1,4 +1,5 @@
 import { api } from '../data';
+import { SHARED_SCHOOL } from '../lib/runtime';
 import { useTitle } from '../lib/hooks';
 import { IntroVideo } from '../components/IntroVideo';
 
@@ -33,6 +34,8 @@ export function About() {
           </p>
           <p>Chế độ này dùng để thầy cô và học sinh dùng thử, góp ý giao diện và nội dung. Chưa dùng để lưu dữ liệu học sinh thật cho đến khi website được nối với máy chủ có bảo mật.</p>
         </>
+      ) : SHARED_SCHOOL ? (
+        <p>Tài khoản, lớp học và tiến độ được lưu trên máy chủ dùng chung của TMath. Đăng nhập cùng tài khoản trên thiết bị khác để học tiếp. Học sinh xem hồ sơ của mình; giáo viên xem lớp được giao; quản trị viên quản lý toàn hệ thống. Cần kết nối mạng để tải và lưu kết quả; theo dõi trạng thái lưu trước khi đóng bài đang làm.</p>
       ) : (
         <p>
           Tài khoản và dữ liệu học tập lưu trên máy chủ TMath (Google Drive do nhà trường quản lý, không chia sẻ với ai). Em đăng nhập trên máy nào cũng

@@ -70,7 +70,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     refreshQuietly();
     // Đồng bộ khi đăng nhập/đăng xuất ở tab khác.
     const onStorage = (e: StorageEvent) => {
-      const sessionChanged = import.meta.env.VITE_TMATH_BACKEND === 'gas'
+      const sessionChanged = import.meta.env.VITE_TMATH_BACKEND === 'shared' ? e.key === 'tmath.shared.session' : import.meta.env.VITE_TMATH_BACKEND === 'gas'
         ? e.key === 'tmath.gas.session'
         : e.key === 'tmath.v1.db' || e.key === 'tmath.v1.session';
       if (e.key === null || sessionChanged) refreshQuietly();

@@ -36,6 +36,7 @@ export function RequireAuth({ children }: { children: ReactNode }) {
   const loc = useLocation();
   if (!ready) return <Loading />;
   if (!user) return <Navigate to={`/dang-nhap?tiep=${encodeURIComponent(loc.pathname + loc.search)}`} replace />;
+  if (user.mustChangePassword && loc.pathname !== '/doi-mat-khau') return <Navigate to="/doi-mat-khau" replace />;
   return <>{children}</>;
 }
 
@@ -44,6 +45,7 @@ export function RequireStaff({ children }: { children: ReactNode }) {
   const loc = useLocation();
   if (!ready) return <Loading />;
   if (!user) return <Navigate to={`/dang-nhap?tiep=${encodeURIComponent(loc.pathname)}`} replace />;
+  if (user.mustChangePassword) return <Navigate to="/doi-mat-khau" replace />;
   if (!isStaff(user))
     return (
       <div className="page page-narrow">

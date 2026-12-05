@@ -62,7 +62,7 @@ function Intro({ a, resuming, onStart, busy }: { a: Assessment; resuming: boolea
         <h3>Hướng dẫn</h3>
         <ul>
           <li>Trong khi làm bài, em không xem được đáp án và Gia sư tạm nghỉ.</li>
-          <li>Bài làm được lưu tự động. Nếu mất mạng hay lỡ đóng trang, em mở lại đề để làm tiếp.</li>
+          <li>Bài làm được lưu tự động. Theo dõi trạng thái lưu trên thanh bài làm; khi mở lại đề, em tiếp tục từ phần đã lưu thành công.</li>
           <li>Câu tự luận: em trình bày bài làm ngay trong ô trả lời. Bảng kí hiệu Toán (giống MathType) giúp em viết phân số, lũy thừa, căn, kí hiệu tập hợp, hình học… Sau khi nộp, em tự chấm theo lời giải.</li>
           {mock && <li>Giữ nguyên thứ tự như đề của giáo viên. Mỗi ý a), b), c) có ô làm bài riêng. Sau khi nộp, trắc nghiệm được chấm tự động; tự luận có đáp án và hướng dẫn chấm từng ý để em đối chiếu.</li>}
         </ul>
@@ -135,7 +135,7 @@ function Working({ a, attempt, questions }: { a: Assessment; attempt: Attempt; q
       <div className="test-bar" role="region" aria-label="Trạng thái bài làm">
         <strong className="test-title">{a.title}</strong>
         <span className="small">{questions.length - unanswered}/{questions.length} câu đã làm</span>
-        <span className="small muted" aria-live="polite">{saveState === 'saving' ? 'Đang lưu…' : saveState === 'saved' ? 'Đã lưu bài làm' : 'Chưa lưu được – kiểm tra bộ nhớ trình duyệt'}</span>
+        <span className="small muted" aria-live="polite">{saveState === 'saving' ? 'Đang lưu…' : saveState === 'saved' ? 'Đã lưu bài làm' : api.mode === 'remote' ? 'Chưa lưu được – kiểm tra kết nối mạng' : 'Chưa lưu được – kiểm tra bộ nhớ trình duyệt'}</span>
         {left !== null && <span className={`timer ${left < 60 ? 'urgent' : ''}`} aria-label={`Còn ${fmt(left)}`}>{fmt(left)}</span>}
       </div>
       <nav className="progress-dots" aria-label="Đi tới câu">

@@ -31,6 +31,29 @@ export interface RegisterInput {
   website?: string;
 }
 
+export interface ManagedUserInput {
+  username: string;
+  password: string;
+  displayName: string;
+  role: User['role'];
+  classId?: string | null;
+  grade?: number | null;
+  guardianConsent?: boolean;
+}
+export interface ManagedUserPatch {
+  displayName: string;
+  role: User['role'];
+  classId: string | null;
+  grade: number | null;
+}
+export interface LegacyImportPreview { users: number; students: number; teachers: number; classes: number; recoded: number; conflicts: string[] }
+export interface LegacyStudentAccount {
+  id: string; username: string; displayName: string; role: 'student';
+  salt: string; passwordHash: string; recoverySalt?: string | null; recoveryHash?: string | null;
+  grade?: number | null; consentAt: string; createdAt?: string; status?: string;
+}
+export interface LegacyStudentResult { imported: number; already: number; conflicts: string[] }
+
 export interface ClassPreview {
   name: string;
   schoolYear: string;
@@ -273,7 +296,13 @@ export interface TMathApi {
 
   /* Quản trị */
   listUsers(): Promise<User[]>;
+  importLegacyStudents(accounts: LegacyStudentAccount[]): Promise<LegacyStudentResult>;
   createTeacher(input: { username: string; password: string; displayName: string }): Promise<User>;
+  createManagedUser(input: ManagedUserInput): Promise<User>;
+  updateManagedUser(id: string, patch: ManagedUserPatch): Promise<User>;
+  updateClass(id: string, patch: { name: string; schoolYear: string; teacherId: string }): Promise<ClassRoom>;
+  previewLegacyImport(json: string): Promise<LegacyImportPreview>;
+  importLegacyData(json: string): Promise<LegacyImportPreview>;
   createDemoData(): Promise<{ classRoom: ClassRoom; students: { username: string; password: string }[] }>;
   clearDemoData(): Promise<number>;
   listAudit(): Promise<AuditLog[]>;

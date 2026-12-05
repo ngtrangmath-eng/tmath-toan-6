@@ -14,6 +14,7 @@ import { ClassroomGallery } from '../components/ClassroomGallery';
 import { LearningPathCard, StudyStreakCard } from '../components/LearningJourney';
 import { learningPath } from '../domain/learning-journey';
 import { StudentAssignments } from '../components/StudentAssignments';
+import { WEB_ADMIN } from '../lib/runtime';
 import heroScene from '../assets/home/hero-scene-932.webp';
 import icTuHoc from '../assets/home/icon-tu-hoc.webp';
 import icLuyenTap from '../assets/home/icon-luyen-tap.webp';
@@ -82,7 +83,7 @@ export function Home() {
             <p className="hero3-lead hp-lead">Cùng TMath khám phá kiến thức, rèn luyện kỹ năng,<br className="hp-br" /> kiểm tra đánh giá và chinh phục môn Toán mỗi ngày!</p>
             <div className="hero2-actions">
               {/* Khu vực giáo viên chỉ có ở bản chạy trên máy; bản máy chủ Google: giáo viên dùng ứng dụng TMath Giáo viên. */}
-              <Link className="btn btn-cta btn-lg" to={isStaff(user) ? (api.mode === 'local' ? '/quan-tri' : '/tu-hoc') : user ? journey?.nextTo ?? '/tu-hoc' : '/hoc-thu'}><IconPlay size={26} /> {isStaff(user) ? (api.mode === 'local' ? 'Khu vực giáo viên' : 'Xem học liệu') : user ? 'Tiếp tục lộ trình' : 'Bắt đầu học ngay'}</Link>
+              <Link className="btn btn-cta btn-lg" to={isStaff(user) ? (WEB_ADMIN ? '/quan-tri' : '/tu-hoc') : user ? journey?.nextTo ?? '/tu-hoc' : '/hoc-thu'}><IconPlay size={26} /> {isStaff(user) ? (WEB_ADMIN ? 'Khu vực giáo viên' : 'Xem học liệu') : user ? 'Tiếp tục lộ trình' : 'Bắt đầu học ngay'}</Link>
               <Link className="btn btn-outline btn-lg" to="/gioi-thieu"><IconBook size={24} /> Xem hướng dẫn</Link>
             </div>
           </div>

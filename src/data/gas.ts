@@ -645,6 +645,12 @@ export class GasApi implements TMathApi {
   listAudit() { return this.call<AuditLog[]>('listAudit'); }
 
   private teacherApp(): never { throw new ApiError(TEACHER_APP, 'unavailable'); }
+  async createManagedUser(): Promise<User> { return this.teacherApp(); }
+  async importLegacyStudents(): Promise<import('./api').LegacyStudentResult> { return this.teacherApp(); }
+  async updateManagedUser(): Promise<User> { return this.teacherApp(); }
+  async updateClass(): Promise<ClassRoom> { return this.teacherApp(); }
+  async previewLegacyImport(): Promise<import('./api').LegacyImportPreview> { return this.teacherApp(); }
+  async importLegacyData(): Promise<import('./api').LegacyImportPreview> { return this.teacherApp(); }
   async gradeEssay(): Promise<Attempt> { return this.teacherApp(); }
   async saveQuickQuiz(): Promise<QuickQuiz> { return this.teacherApp(); }
   async saveLessonOverride(_o: Omit<LessonOverride, 'updatedAt' | 'updatedBy'>): Promise<Lesson> { return this.teacherApp(); }

@@ -30,7 +30,7 @@ import type {
 } from '../domain/types';
 import { DEMO_CODE_PREFIX, formatStudentCode, GRADES, STUDENT_CODE_PREFIX } from '../domain/types';
 import { sha256, toHex } from '../lib/sha256';
-import { ApiError, type ClassPreview, type ClassReport, type GameReportRow, type GameRunRow, type GameSettings, type QuestionFilter, type RegisterInput, type StartGameInput, type SystemInfo, type TMathApi } from './api';
+import { ApiError, type ClassPreview, type ClassReport, type GameReportRow, type GameRunRow, type GameSettings, type QuestionFilter, type RegisterInput, type StartGameInput, type SystemInfo, type TMathApi, type ManagedUserInput, type ManagedUserPatch, type LegacyStudentAccount, type LegacyStudentResult } from './api';
 
 export interface KeyValueStore {
   get(key: string): string | null;
@@ -80,6 +80,7 @@ export const DB_SCHEMA = 2;
 
 interface DB {
   schema: number;
+  legacyStudentImports: Record<string, string>;
   /** Bộ đếm cấp mã: chỉ tăng, không giảm, không tái sử dụng (kể cả khi xóa tài khoản). */
   counters: { studentCode: number; demoCode: number };
   /** Mốc thời gian đăng ký trên thiết bị này (chống đăng ký hàng loạt). */
@@ -125,7 +126,7 @@ const SESSION_KEY = 'tmath.v1.session';
 
 function emptyDb(): DB {
   return {
-    schema: DB_SCHEMA, counters: { studentCode: 0, demoCode: 0 }, registrations: [], failures: {}, migrations: [], users: [], sessions: [], classes: [], progress: [], attempts: [], goals: [], journals: [], games: [], tutor: [],
+    schema: DB_SCHEMA, legacyStudentImports: {}, counters: { studentCode: 0, demoCode: 0 }, registrations: [], failures: {}, migrations: [], users: [], sessions: [], classes: [], progress: [], attempts: [], goals: [], journals: [], games: [], tutor: [],
     messages: [], notices: [], audit: [], lessonOverrides: {}, customLessons: [], questionEdits: {}, questionHistory: [], assessmentEdits: {},
     keywordEdits: {}, gameSets: [], gameDrafts: [], quickQuizEdits: {},
     gameChecks: [], gameRuns: [], gameMissions: [], lessonGames: {}, disabledGenerators: [], pairEdits: {}, wordEdits: {},
@@ -300,8 +301,9 @@ export class LocalApi implements TMathApi {
   readonly mode = 'local' as const;
   private db: DB;
 
-  constructor(private store: KeyValueStore, readonly storageAvailable = true) {
+  constructor(private store: KeyValueStore, readonly storageAvailable = true, private options: { registrationLimit?: number; guestRuns?: Map<string, GameRun>; multipleSessions?: boolean } = {}) {
     this.db = this.load();
+    if (options.guestRuns) this.guestRuns = options.guestRuns;
     registerLocalFigures();
   }
 
@@ -403,7 +405,8 @@ export class LocalApi implements TMathApi {
 
   private startSession(u: StoredUser) {
     const token = newId('s-');
-    this.db.sessions = this.db.sessions.filter((s) => s.userId !== u.id).concat({ token, userId: u.id, createdAt: now() });
+    const own = this.options.multipleSessions ? this.db.sessions.filter(s => s.userId === u.id).slice(-4) : [];
+    this.db.sessions = this.db.sessions.filter((s) => s.userId !== u.id).concat(own, { token, userId: u.id, createdAt: now() });
     this.persist();
     this.store.set(SESSION_KEY, token);
   }
@@ -484,7 +487,7 @@ export class LocalApi implements TMathApi {
       this.reload();
       const since = Date.now() - REG_LIMIT.windowMs;
       const recent = this.db.registrations.filter((t) => new Date(t).getTime() > since);
-      if (recent.length >= REG_LIMIT.count) throw new ApiError('Thiết bị này vừa tạo nhiều tài khoản. Em đợi ít phút rồi thử lại.', 'forbidden');
+      if (recent.length >= (this.options.registrationLimit ?? REG_LIMIT.count)) throw new ApiError('Thiết bị này vừa tạo nhiều tài khoản. Em đợi ít phút rồi thử lại.', 'forbidden');
       const cls = input.joinCode?.trim() ? this.findClassByCode(input.joinCode) : null;
       const recoveryCode = makeRecoveryCode();
       const u = await this.createUser(input, 'student', cls?.id ?? null, cls?.isDemo ?? false, { grade, consentAt: now(), recoveryCode, fresh: true });
@@ -596,8 +599,12 @@ export class LocalApi implements TMathApi {
     const u = this.requireUser();
     if (!(await passwordMatches(oldPassword, u))) throw new ApiError('Mật khẩu hiện tại chưa đúng.');
     if (newPassword.length < 6) throw new ApiError('Mật khẩu mới cần ít nhất 6 kí tự.');
+    if (newPassword === oldPassword) throw new ApiError('Mật khẩu mới phải khác mật khẩu hiện tại.');
     u.salt = newId();
     u.passwordHash = await hashPassword(newPassword, u.salt);
+    u.mustChangePassword = false;
+    const currentToken = this.store.get(SESSION_KEY);
+    this.db.sessions = this.db.sessions.filter(s => s.userId !== u.id || s.token === currentToken);
     this.persist();
   }
 
@@ -723,6 +730,15 @@ export class LocalApi implements TMathApi {
 
   async saveMyProgress(lessonId: string, patch: Partial<Omit<LessonProgress, 'userId' | 'lessonId'>>) {
     const u = this.requireUser();
+    const sections: LessonProgress['viewedSections'] = ['muc-tieu', 'trong-tam', 'vi-du', 'mo-rong', 'tong-ket', 'tu-danh-gia', 'kiem-tra-nhanh'];
+    patch = {
+      ...(patch.viewedSections ? { viewedSections: patch.viewedSections.filter(s => sections.includes(s)) } : {}),
+      ...(patch.lastSection && sections.includes(patch.lastSection) ? { lastSection: patch.lastSection } : {}),
+      ...(patch.personalGoal !== undefined ? { personalGoal: String(patch.personalGoal).slice(0, 1000) } : {}),
+      ...(patch.note !== undefined ? { note: String(patch.note).slice(0, 1000) } : {}),
+      ...(patch.selfRating && ['da-hieu', 'can-luyen', 'can-ho-tro'].includes(patch.selfRating) ? { selfRating: patch.selfRating } : {}),
+      ...(patch.reviewCount !== undefined ? { reviewCount: Math.max(0, Math.min(100000, Math.floor(Number(patch.reviewCount) || 0))) } : {}),
+    };
     let p = this.db.progress.find((x) => x.userId === u.id && x.lessonId === lessonId);
     if (!p) {
       p = { userId: u.id, lessonId, status: 'in_progress', viewedSections: [], lastSection: 'muc-tieu', personalGoal: '', selfRating: null, note: '', reviewCount: 0, lastOpenedAt: now(), completedAt: null, updatedAt: now() };
@@ -1210,6 +1226,7 @@ export class LocalApi implements TMathApi {
     if (newPassword.length < 6) throw new ApiError('Mật khẩu mới cần ít nhất 6 kí tự.');
     st.salt = newId();
     st.passwordHash = await hashPassword(newPassword, st.salt);
+    st.mustChangePassword = true;
     this.db.sessions = this.db.sessions.filter((s) => s.userId !== userId);
     this.audit(actor.id, 'dat-lai-mat-khau', st.username);
     this.persist();
@@ -1217,6 +1234,7 @@ export class LocalApi implements TMathApi {
 
   async setUserStatus(userId: string, status: User['status']) {
     const actor = this.requireRole('teacher', 'admin');
+    if (!['active', 'locked'].includes(status)) throw new ApiError('Trạng thái không hợp lệ.');
     const st = this.db.users.find((x) => x.id === userId);
     if (!st) throw new ApiError('Không tìm thấy tài khoản.', 'not_found');
     if (st.id === actor.id) throw new ApiError('Không thể tự khóa tài khoản của mình.');
@@ -1405,6 +1423,40 @@ export class LocalApi implements TMathApi {
     return this.db.users.map(publicUser);
   }
 
+  /** Browser registrations become students only; cloud accounts are never overwritten. */
+  async importLegacyStudents(accounts: LegacyStudentAccount[]): Promise<LegacyStudentResult> {
+    if (!Array.isArray(accounts) || accounts.length > 20) throw new ApiError('Mỗi lần chuyển tối đa 20 tài khoản.');
+    const validHash = (v: unknown) => typeof v === 'string' && /^(?:js:)?[a-f0-9]{64}$/.test(v);
+    for (const a of accounts) {
+      if (!a || a.role !== 'student' || typeof a.id !== 'string' || a.id.length > 100 || typeof a.username !== 'string' || !USERNAME_RE.test(a.username) || typeof a.displayName !== 'string' || !a.displayName.trim() || a.displayName.length > 40 || typeof a.salt !== 'string' || a.salt.length < 8 || a.salt.length > 128 || !validHash(a.passwordHash) || typeof a.consentAt !== 'string' || !Number.isFinite(Date.parse(a.consentAt)) || a.grade != null && !(GRADES as readonly number[]).includes(a.grade)) throw new ApiError('Tài khoản học sinh cũ không hợp lệ.');
+      if (a.recoveryHash != null && (!validHash(a.recoveryHash) || typeof a.recoverySalt !== 'string' || a.recoverySalt.length < 8 || a.recoverySalt.length > 128)) throw new ApiError('Mã khôi phục cũ không hợp lệ.');
+    }
+    return withWriteLock(this.store, async () => {
+      this.reload();
+      const result: LegacyStudentResult = { imported: 0, already: 0, conflicts: [] };
+      for (const a of accounts) {
+        const fingerprint = toHex(sha256(new TextEncoder().encode(JSON.stringify([a.username, a.salt, a.passwordHash]))));
+        if (this.db.legacyStudentImports[fingerprint]) { result.already++; continue; }
+        if (this.db.users.some(u => u.username === a.username)) { result.conflicts.push(a.username); continue; }
+        let studentCode: string;
+        do { studentCode = formatStudentCode(++this.db.counters.studentCode); } while (this.db.users.some(u => u.studentCode === studentCode));
+        const user: StoredUser = {
+          id: newId('u-'), username: a.username, displayName: a.displayName.trim(), role: 'student',
+          status: a.status === 'locked' ? 'locked' : 'active', classId: null, classHistory: [], isDemo: false,
+          studentCode, grade: a.grade ?? 6, avatar: null, consentAt: a.consentAt,
+          createdAt: a.createdAt && Number.isFinite(Date.parse(a.createdAt)) ? a.createdAt : now(),
+          salt: a.salt, passwordHash: a.passwordHash, recoverySalt: a.recoveryHash ? a.recoverySalt! : null, recoveryHash: a.recoveryHash ?? null,
+        };
+        this.db.users.push(user);
+        this.db.legacyStudentImports[fingerprint] = user.id;
+        this.audit(user.id, 'chuyen-tai-khoan-cu', studentCode);
+        result.imported++;
+      }
+      this.persist();
+      return result;
+    });
+  }
+
   async getSystemInfo(): Promise<SystemInfo> {
     this.requireRole('admin');
     const students = this.db.users.filter((u) => u.role === 'student');
@@ -1434,7 +1486,7 @@ export class LocalApi implements TMathApi {
     try { parsed = JSON.parse(json); } catch { throw new ApiError('Tệp sao lưu không đọc được.'); }
     if (parsed.app !== 'tmath' || !parsed.data || !Array.isArray(parsed.data.users)) throw new ApiError('Đây không phải tệp sao lưu TMath.');
     const { db } = migrateDb(parsed.data);
-    if (!db.users.some((x) => x.id === u.id && x.role === 'admin')) throw new ApiError('Bản sao lưu không có tài khoản quản trị đang dùng – dừng để tránh mất quyền truy cập.', 'conflict');
+    if (!db.users.some((x) => x.id === u.id && x.role === 'admin' && x.status === 'active')) throw new ApiError('Bản sao lưu không có tài khoản quản trị đang dùng và đang hoạt động – dừng để tránh mất quyền truy cập.', 'conflict');
     const currentKey = DB_KEY + '.backup-truoc-phuc-hoi-' + Date.now();
     this.store.set(currentKey, JSON.stringify(this.db));
     db.counters.studentCode = Math.max(db.counters.studentCode, this.db.counters.studentCode);
@@ -1452,6 +1504,146 @@ export class LocalApi implements TMathApi {
     this.audit(u.id, 'tao-giao-vien', t.username);
     this.persist();
     return publicUser(t);
+  }
+
+  async createManagedUser(input: ManagedUserInput) {
+    this.requireRole('admin');
+    if (!['student', 'teacher', 'admin'].includes(input.role)) throw new ApiError('Vai trò không hợp lệ.');
+    if (input.role === 'student' && !input.guardianConsent) throw new ApiError('Cần xác nhận đã có sự đồng ý của phụ huynh hoặc người giám hộ.');
+    if (input.grade != null && !(GRADES as readonly number[]).includes(input.grade)) throw new ApiError('Khối lớp chỉ từ 6 đến 9.');
+    const classId = input.role === 'student' ? input.classId || null : null;
+    if (classId && !this.db.classes.some(c => c.id === classId)) throw new ApiError('Không tìm thấy lớp.', 'not_found');
+    return withWriteLock(this.store, async () => {
+      this.reload();
+      const actor = this.requireRole('admin');
+      const created = await this.createUser(input, input.role, classId, false, { fresh: true, grade: input.role === 'student' ? input.grade ?? null : null, consentAt: input.role === 'student' ? now() : null });
+      created.mustChangePassword = true;
+      this.audit(actor.id, 'tao-tai-khoan', `${created.username} (${created.role})`);
+      this.persist();
+      return publicUser(created);
+    });
+  }
+
+  private legacyExisting(user: StoredUser) {
+    const fingerprint = toHex(sha256(new TextEncoder().encode(JSON.stringify([user.username, user.salt, user.passwordHash]))));
+    return this.db.users.find(u => u.role === 'student' && user.role === 'student' && u.username === user.username && ((u.salt === user.salt && u.passwordHash === user.passwordHash) || this.db.legacyStudentImports[fingerprint] === u.id));
+  }
+
+  private legacyImport(json: string) {
+    this.requireRole('admin');
+    let raw: { app?: string; data?: Record<string, unknown> };
+    try { raw = JSON.parse(json); } catch { throw new ApiError('Tệp dữ liệu không đọc được.'); }
+    if (raw.app !== 'tmath' || !raw.data || !Array.isArray(raw.data.users) || raw.data.users.length > 5000) throw new ApiError('Chọn bản sao lưu TMath hợp lệ (tối đa 5000 tài khoản).');
+    const { db: incoming } = migrateDb(raw.data);
+    const conflicts: string[] = [], usernames = new Set<string>(), ids = new Set<string>(), codes = new Set(this.db.users.map(u => u.studentCode).filter(Boolean));
+    let recoded = 0;
+    for (const user of incoming.users) {
+      if (typeof user.id !== 'string' || !USERNAME_RE.test(user.username) || !user.displayName?.trim() || !['student', 'teacher', 'admin'].includes(user.role) || typeof user.salt !== 'string' || user.salt.length < 8 || !/^(?:js:)?[a-f0-9]{64}$/.test(user.passwordHash)) throw new ApiError('Bản sao lưu có tài khoản không hợp lệ.');
+      const existing = this.legacyExisting(user);
+      if (usernames.has(user.username) || ids.has(user.id) || !existing && this.db.users.some(u => u.id === user.id || u.username === user.username)) conflicts.push(`Tài khoản trùng: ${user.username}`);
+      if (existing?.classId && user.classId && existing.classId !== user.classId) conflicts.push(`Học sinh đã được phân lớp khác: ${user.username}`);
+      usernames.add(user.username); ids.add(user.id);
+      if (!existing && user.studentCode && codes.has(user.studentCode)) recoded++; else if (user.studentCode) codes.add(user.studentCode);
+    }
+    for (const cls of incoming.classes) {
+      if (this.db.classes.some(c => c.id === cls.id)) conflicts.push(`Mã lớp trùng: ${cls.name}`);
+      if (!incoming.users.some(u => u.id === cls.teacherId && u.role !== 'student') && !this.db.users.some(u => u.id === cls.teacherId && u.role !== 'student')) conflicts.push(`Lớp thiếu giáo viên: ${cls.name}`);
+    }
+    return { incoming, preview: { users: incoming.users.length, students: incoming.users.filter(u => u.role === 'student').length, teachers: incoming.users.filter(u => u.role !== 'student').length, classes: incoming.classes.length, recoded, conflicts } };
+  }
+
+  async previewLegacyImport(json: string) { return this.legacyImport(json).preview; }
+
+  async importLegacyData(json: string) {
+    const actor = this.requireRole('admin'), { incoming, preview } = this.legacyImport(json);
+    if (preview.conflicts.length) throw new ApiError('Dữ liệu bị trùng. Không nhập để tránh ghi đè tài khoản hiện có.', 'conflict');
+    const next = JSON.parse(JSON.stringify(this.db)) as DB;
+    const idMap = new Map<string, string>();
+    next.counters.studentCode = Math.max(next.counters.studentCode, incoming.counters.studentCode);
+    next.counters.demoCode = Math.max(next.counters.demoCode, incoming.counters.demoCode);
+    const codes = new Set(next.users.map(u => u.studentCode).filter(Boolean));
+    for (const user of incoming.users) {
+      const existing = this.legacyExisting(user);
+      if (existing) {
+        idMap.set(user.id, existing.id);
+        const target = next.users.find(u => u.id === existing.id)!;
+        if (!target.classId && user.classId) { target.classId = user.classId; target.classHistory = user.classHistory; }
+        continue;
+      }
+      if (user.role === 'admin') user.role = 'teacher';
+      if (user.studentCode && codes.has(user.studentCode)) {
+        do { user.studentCode = user.isDemo ? formatStudentCode(++next.counters.demoCode, DEMO_CODE_PREFIX) : formatStudentCode(++next.counters.studentCode); } while (codes.has(user.studentCode));
+      }
+      if (user.studentCode) codes.add(user.studentCode);
+      next.users.push(user);
+    }
+    next.classes.push(...incoming.classes);
+    for (const question of [...incoming.questionHistory, ...Object.values(incoming.questionEdits)]) if (!next.questionHistory.some(q => q.id === question.id && q.version === question.version)) next.questionHistory.push(question);
+    const userIds = new Set(incoming.users.map(u => u.id));
+    const fields = ['progress', 'attempts', 'goals', 'journals', 'games', 'tutor', 'messages', 'gameDrafts', 'gameRuns'] as const;
+    for (const field of fields) {
+      const target = next[field] as { userId: string | null; id?: string }[];
+      const added = incoming[field] as { userId: string | null; id?: string }[];
+      for (const item of added) if (item.userId && userIds.has(item.userId)) {
+        item.userId = idMap.get(item.userId) ?? item.userId;
+        if (field === 'progress') {
+          const p = item as LessonProgress;
+          const current = next.progress.find(row => row.userId === p.userId && row.lessonId === p.lessonId);
+          if (current) { const dates = [...new Set([...(current.studyDates ?? []), ...(p.studyDates ?? [])])]; if (p.updatedAt > current.updatedAt) Object.assign(current, p); current.studyDates = dates; continue; }
+        }
+        if (item.id && target.some(existing => existing.id === item.id)) throw new ApiError('Có bản ghi học tập trùng. Chưa nhập dữ liệu.', 'conflict');
+        target.push(item);
+      }
+    }
+    for (const notice of incoming.notices) if (userIds.has(notice.authorId) && !next.notices.some(n => n.id === notice.id)) next.notices.push(notice);
+    for (const lesson of incoming.customLessons) if (!next.customLessons.some(l => l.id === lesson.id) && !baseCurriculum.lessons.some(l => l.id === lesson.id)) next.customLessons.push(lesson);
+    for (const [id, question] of Object.entries(incoming.questionEdits)) if (!next.questionEdits[id]) next.questionEdits[id] = question;
+    for (const [id, override] of Object.entries(incoming.lessonOverrides)) if (!next.lessonOverrides[id]) next.lessonOverrides[id] = override;
+    for (const [id, assessment] of Object.entries(incoming.assessmentEdits)) if (!next.assessmentEdits[id]) next.assessmentEdits[id] = assessment;
+    this.db = next;
+    this.audit(actor.id, 'nhap-du-lieu-cu', `${preview.users} tài khoản, ${preview.classes} lớp; quản trị cũ được chuyển thành giáo viên`);
+    this.persist();
+    return preview;
+  }
+
+  async updateManagedUser(id: string, patch: ManagedUserPatch) {
+    const actor = this.requireRole('admin');
+    const target = this.db.users.find(u => u.id === id);
+    if (!target) throw new ApiError('Không tìm thấy tài khoản.', 'not_found');
+    if (!['student', 'teacher', 'admin'].includes(patch.role)) throw new ApiError('Vai trò không hợp lệ.');
+    if (!patch.displayName.trim() || patch.displayName.trim().length > 40) throw new ApiError('Tên hiển thị cần từ 1 đến 40 kí tự.');
+    if (patch.grade != null && !(GRADES as readonly number[]).includes(patch.grade)) throw new ApiError('Khối lớp chỉ từ 6 đến 9.');
+    if (id === actor.id && patch.role !== 'admin') throw new ApiError('Không thể tự hạ quyền quản trị.');
+    if (target.role !== 'student' && patch.role === 'student') throw new ApiError('Không chuyển tài khoản quản trị/giáo viên thành học sinh. Hãy tạo tài khoản học sinh riêng.');
+    const classId = patch.role === 'student' ? patch.classId || null : null;
+    const cls = classId ? this.db.classes.find(c => c.id === classId) : null;
+    if (classId && !cls) throw new ApiError('Không tìm thấy lớp.', 'not_found');
+    const changedAccess = target.role !== patch.role || target.classId !== classId;
+    if (target.classId !== classId) {
+      for (const entry of target.classHistory) if (!entry.leftAt) entry.leftAt = now();
+      if (cls) target.classHistory.push({ classId: cls.id, className: cls.name, joinedAt: now(), leftAt: null });
+    }
+    target.displayName = patch.displayName.trim();
+    target.role = patch.role;
+    target.grade = patch.role === 'student' ? patch.grade : null;
+    target.classId = classId;
+    if (changedAccess) this.db.sessions = this.db.sessions.filter(s => s.userId !== id);
+    this.audit(actor.id, 'cap-nhat-tai-khoan', `${target.username} (${target.role}${cls ? ', ' + cls.name : ''})`);
+    this.persist();
+    return publicUser(target);
+  }
+
+  async updateClass(id: string, patch: { name: string; schoolYear: string; teacherId: string }) {
+    const actor = this.requireRole('teacher', 'admin');
+    const cls = this.assertOwnsClass(actor, id);
+    if (actor.role !== 'admin' && patch.teacherId !== actor.id) throw new ApiError('Chỉ quản trị viên được bàn giao lớp.', 'forbidden');
+    const teacher = this.db.users.find(u => u.id === patch.teacherId && (u.role === 'teacher' || u.role === 'admin') && u.status === 'active');
+    if (!teacher) throw new ApiError('Chọn một giáo viên hoặc quản trị viên đang hoạt động.');
+    if (!patch.name.trim() || patch.name.trim().length > 40 || !patch.schoolYear.trim() || patch.schoolYear.trim().length > 20) throw new ApiError('Tên lớp hoặc năm học không hợp lệ.');
+    Object.assign(cls, { name: patch.name.trim(), schoolYear: patch.schoolYear.trim(), teacherId: teacher.id });
+    this.audit(actor.id, 'cap-nhat-lop', `${cls.name} → ${teacher.username}`);
+    this.persist();
+    return { ...cls };
   }
 
   async createDemoData() {

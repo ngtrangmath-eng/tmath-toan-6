@@ -9,7 +9,7 @@ import { AdminStudents } from '../../src/pages/admin/Students';
 import { StudentAssignments } from '../../src/components/StudentAssignments';
 import { AdminDashboard } from '../../src/pages/admin/Dashboard';
 
-const api = vi.hoisted(() => ({ listClasses: vi.fn(), getCurriculum: vi.fn(), listAssessments: vi.fn(), listMyNotices: vi.fn(), listStudents: vi.fn(), getStudentData: vi.fn(), createNotice: vi.fn(), archiveAssignment: vi.fn(), listTeacherMessages: vi.fn(), listQuestions: vi.fn() }));
+const api = vi.hoisted(() => ({ getSession: vi.fn(), listUsers: vi.fn(), listClasses: vi.fn(), getCurriculum: vi.fn(), listAssessments: vi.fn(), listMyNotices: vi.fn(), listStudents: vi.fn(), getStudentData: vi.fn(), createNotice: vi.fn(), archiveAssignment: vi.fn(), listTeacherMessages: vi.fn(), listQuestions: vi.fn() }));
 vi.mock('../../src/data', () => ({ api }));
 let local: LocalApi, root: Root, host: HTMLDivElement;
 beforeEach(async () => {
@@ -35,6 +35,14 @@ async function input(selector: string, value: string) {
   await act(async () => { Object.getOwnPropertyDescriptor(node.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype, 'value')!.set!.call(node, value); node.dispatchEvent(new Event('input', { bubbles: true })); });
 }
 describe('Giáo viên quản lý lớp từ giao diện thật', () => {
+  it('quản trị thấy học sinh mọi lớp và học sinh chưa phân lớp', async () => {
+    await local.register({ username: 'hs.tudo', displayName: 'Chưa phân lớp', password: 'matkhau1', guardianConsent: true });
+    await local.login('admin', 'matkhau1');
+    await mount(h(AdminStudents));
+    expect(host.querySelectorAll('tbody tr')).toHaveLength(3);
+    expect(host.textContent).toContain('hs.tudo'); expect(host.textContent).toContain('Bình');
+    expect(host.querySelector('[role=status]')?.textContent).toContain('3/3');
+  });
   it('tạo nhiệm vụ, học sinh mở đúng bài và giáo viên theo dõi hoàn thành rồi lưu trữ', async () => {
     await mount(h(AdminAssignments));
     expect(host.querySelectorAll('#task-class option')).toHaveLength(1);
