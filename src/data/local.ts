@@ -156,10 +156,10 @@ async function hashPassword(password: string, salt: string, scheme: 'auto' | 'js
   return toHex(new Uint8Array(bits));
 }
 
-async function passwordMatches(password: string, u: { salt: string; passwordHash: string }): Promise<boolean> {
+async function passwordMatches(password: string, u: { salt: string; passwordHash: string }, derive: (p: string, s: string) => Promise<string> = hashPassword): Promise<boolean> {
   if (u.passwordHash.startsWith('js:')) return (await hashPassword(password, u.salt, 'js')) === u.passwordHash;
   if (!globalThis.crypto?.subtle) throw new ApiError('Tài khoản này được tạo trên trình duyệt khác. Hãy mở bằng Chrome, Edge hoặc Safari bản mới.', 'unavailable');
-  return (await hashPassword(password, u.salt)) === u.passwordHash;
+  return (await derive(password, u.salt)) === u.passwordHash;
 }
 
 const USERNAME_RE = /^[a-z0-9._-]{3,30}$/;
@@ -301,11 +301,13 @@ export class LocalApi implements TMathApi {
   readonly mode = 'local' as const;
   private db: DB;
 
-  constructor(private store: KeyValueStore, readonly storageAvailable = true, private options: { registrationLimit?: number; guestRuns?: Map<string, GameRun>; multipleSessions?: boolean } = {}) {
+  constructor(private store: KeyValueStore, readonly storageAvailable = true, private options: { registrationLimit?: number; guestRuns?: Map<string, GameRun>; multipleSessions?: boolean; passwordHasher?: (password: string, salt: string) => Promise<string> } = {}) {
     this.db = this.load();
     if (options.guestRuns) this.guestRuns = options.guestRuns;
     registerLocalFigures();
   }
+
+  private derivePassword(password: string, salt: string) { return (this.options.passwordHasher ?? hashPassword)(password, salt); }
 
   /** Đọc dữ liệu từ bộ lưu, nâng cấp cấu trúc nếu cần (có sao lưu bản cũ trước khi ghi đè). */
   private load(): DB {
@@ -433,9 +435,9 @@ export class LocalApi implements TMathApi {
     validateCredentials(username, input.password, input.displayName);
     if (this.db.users.some((u) => u.username === username)) throw new ApiError('Tên đăng nhập đã có người dùng. Em chọn tên khác nhé.', 'conflict');
     const salt = newId();
-    const passwordHash = await hashPassword(input.password, salt);
+    const passwordHash = await this.derivePassword(input.password, salt);
     const recoverySalt = extra.recoveryCode ? newId() : null;
-    const recoveryHash = extra.recoveryCode ? await hashPassword(normRecovery(extra.recoveryCode), recoverySalt!) : null;
+    const recoveryHash = extra.recoveryCode ? await this.derivePassword(normRecovery(extra.recoveryCode), recoverySalt!) : null;
     // ---- đoạn đồng bộ: đọc lại (khi đăng ký) → kiểm tra → cấp mã → ghi ----
     if (extra.fresh) this.reload();
     if (this.db.users.some((u) => u.username === username)) throw new ApiError('Tên đăng nhập đã có người dùng. Em chọn tên khác nhé.', 'conflict');
@@ -546,7 +548,7 @@ export class LocalApi implements TMathApi {
     this.assertNotThrottled(key, 'Đã thử sai quá nhiều lần. Em đợi 15 phút hoặc nhờ giáo viên đặt lại mật khẩu.');
     if (input.newPassword.length < 6) throw new ApiError('Mật khẩu mới cần ít nhất 6 kí tự.');
     const u = this.db.users.find((x) => x.username === username);
-    const ok = !!u?.recoveryHash && !!u.recoverySalt && (await hashPassword(normRecovery(input.recoveryCode), u.recoverySalt)) === u.recoveryHash;
+    const ok = !!u?.recoveryHash && !!u.recoverySalt && (await this.derivePassword(normRecovery(input.recoveryCode), u.recoverySalt)) === u.recoveryHash;
     if (!u || !ok) {
       this.noteFailure(key);
       throw new ApiError('Tên đăng nhập hoặc mã khôi phục chưa đúng.', 'unauthenticated');
@@ -554,9 +556,9 @@ export class LocalApi implements TMathApi {
     if (u.status !== 'active') throw new ApiError('Tài khoản đang bị khóa. Em liên hệ giáo viên.', 'forbidden');
     const recoveryCode = makeRecoveryCode();
     u.salt = newId();
-    u.passwordHash = await hashPassword(input.newPassword, u.salt);
+    u.passwordHash = await this.derivePassword(input.newPassword, u.salt);
     u.recoverySalt = newId();
-    u.recoveryHash = await hashPassword(normRecovery(recoveryCode), u.recoverySalt);
+    u.recoveryHash = await this.derivePassword(normRecovery(recoveryCode), u.recoverySalt);
     this.db.sessions = this.db.sessions.filter((x) => x.userId !== u.id); // đăng xuất mọi phiên cũ
     delete this.db.failures[key];
     this.audit(u.id, 'khoi-phuc-tai-khoan', u.studentCode ?? u.username);
@@ -566,10 +568,10 @@ export class LocalApi implements TMathApi {
 
   async regenerateRecoveryCode(password: string) {
     const u = this.requireUser();
-    if (!(await passwordMatches(password, u))) throw new ApiError('Mật khẩu chưa đúng.');
+    if (!(await passwordMatches(password, u, this.options.passwordHasher))) throw new ApiError('Mật khẩu chưa đúng.');
     const recoveryCode = makeRecoveryCode();
     u.recoverySalt = newId();
-    u.recoveryHash = await hashPassword(normRecovery(recoveryCode), u.recoverySalt);
+    u.recoveryHash = await this.derivePassword(normRecovery(recoveryCode), u.recoverySalt);
     this.audit(u.id, 'tao-ma-khoi-phuc', u.studentCode ?? u.username);
     this.persist();
     return { recoveryCode };
@@ -582,7 +584,7 @@ export class LocalApi implements TMathApi {
 
   async login(username: string, password: string) {
     const u = this.db.users.find((x) => x.username === username.trim().toLowerCase());
-    if (!u || !(await passwordMatches(password, u))) throw new ApiError('Tên đăng nhập hoặc mật khẩu chưa đúng.', 'unauthenticated');
+    if (!u || !(await passwordMatches(password, u, this.options.passwordHasher))) throw new ApiError('Tên đăng nhập hoặc mật khẩu chưa đúng.', 'unauthenticated');
     if (u.status !== 'active') throw new ApiError('Tài khoản đang bị khóa. Em liên hệ giáo viên.', 'forbidden');
     this.startSession(u);
     return publicUser(u);
@@ -597,11 +599,11 @@ export class LocalApi implements TMathApi {
 
   async changePassword(oldPassword: string, newPassword: string) {
     const u = this.requireUser();
-    if (!(await passwordMatches(oldPassword, u))) throw new ApiError('Mật khẩu hiện tại chưa đúng.');
+    if (!(await passwordMatches(oldPassword, u, this.options.passwordHasher))) throw new ApiError('Mật khẩu hiện tại chưa đúng.');
     if (newPassword.length < 6) throw new ApiError('Mật khẩu mới cần ít nhất 6 kí tự.');
     if (newPassword === oldPassword) throw new ApiError('Mật khẩu mới phải khác mật khẩu hiện tại.');
     u.salt = newId();
-    u.passwordHash = await hashPassword(newPassword, u.salt);
+    u.passwordHash = await this.derivePassword(newPassword, u.salt);
     u.mustChangePassword = false;
     const currentToken = this.store.get(SESSION_KEY);
     this.db.sessions = this.db.sessions.filter(s => s.userId !== u.id || s.token === currentToken);
@@ -1225,7 +1227,7 @@ export class LocalApi implements TMathApi {
     if (st.role === 'student') this.assertCanView(actor, userId);
     if (newPassword.length < 6) throw new ApiError('Mật khẩu mới cần ít nhất 6 kí tự.');
     st.salt = newId();
-    st.passwordHash = await hashPassword(newPassword, st.salt);
+    st.passwordHash = await this.derivePassword(newPassword, st.salt);
     st.mustChangePassword = true;
     this.db.sessions = this.db.sessions.filter((s) => s.userId !== userId);
     this.audit(actor.id, 'dat-lai-mat-khau', st.username);

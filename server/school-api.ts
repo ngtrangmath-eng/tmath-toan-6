@@ -3,6 +3,7 @@ import { ApiError } from '../src/data/api';
 import type { GameRun } from '../src/games/engine/types';
 import { loadSchoolState, saveSchoolState, type SchoolDatabase } from './school-store';
 import methodNames from './school-methods.json';
+import { deriveSchoolPassword } from './password-kdf';
 
 export interface SchoolEnvironment {
   TMATH_AI_DB?: SchoolDatabase;
@@ -74,7 +75,7 @@ export async function handleSchoolRequest(request: Request, env: SchoolEnvironme
       const guestRuns = new Map<string, GameRun>(guestRow ? JSON.parse(guestRow.payload) : []);
       const readExtra = (key: string) => extra[key] ?? (Object.keys(extra).filter(k => k.startsWith(key + '::')).sort().map(k => extra[k]).join('') || null);
       const store: KeyValueStore = { get: key => values.get(key) ?? readExtra(key), set: (key, value) => { values.set(key, value); }, remove: key => { values.delete(key); delete extra[key]; for (const k of Object.keys(extra)) if (k.startsWith(key + '::')) delete extra[k]; } };
-      const api = new LocalApi(store, true, { multipleSessions: true, registrationLimit: 1000, guestRuns });
+      const api = new LocalApi(store, true, { multipleSessions: true, registrationLimit: 1000, guestRuns, passwordHasher: deriveSchoolPassword });
       const current = await api.getSession();
       if (current?.mustChangePassword && !['getSession', 'changePassword', 'logout'].includes(method)) return reply({ error: 'Cần đổi mật khẩu tạm trước khi sử dụng hệ thống.', code: 'forbidden' }, 403);
       let result: unknown, failure: unknown;

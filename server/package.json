@@ -1,0 +1,1 @@
+{"name":"tmath-school-server-crypto","private":true,"type":"module","dependencies":{"@noble/hashes":"1.8.0"}}
