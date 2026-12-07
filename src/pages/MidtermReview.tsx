@@ -18,7 +18,7 @@ export function MidtermReview() {
   }, [topic.id]);
   return <div className="page page-narrow">
     <Link className="small" to="/kiem-tra">Về mục Kiểm tra</Link>
-    <PageHero kicker="Toán Cô Trang · Toán 6" title="Ôn tập kiểm tra giữa kì I" tone="mint" lead="5 chủ đề, 90 bài và ý luyện tập. Đọc kiến thức cần nhớ, tự làm bài rồi mở lời giải tham khảo để đối chiếu. Chọn Luyện từng câu để kiểm tra đáp án và lưu kết quả khi đã đăng nhập." />
+    <PageHero kicker="Toán Cô Trang · Toán 6" title="Ôn tập kiểm tra giữa kì I" tone="mint" lead="5 chủ đề, 90 bài và ý luyện tập. Đọc kiến thức cần nhớ và đề bài, rồi chọn Luyện từng câu để làm bài. Đáp án tham khảo chỉ hiện sau khi em nhập bài làm và bấm kiểm tra hoặc đối chiếu." />
     <nav className="btn-row" aria-label="Chọn chủ đề ôn tập">
       {MIDTERM_TOPICS.map(t => <Link key={t.id} className={`btn btn-sm ${t.id === topic.id ? '' : 'btn-secondary'}`} aria-current={t.id === topic.id ? 'page' : undefined} to={`${MIDTERM_REVIEW_PATH}?chu-de=${t.number}`}>Chủ đề {t.number}: {t.title}</Link>)}
     </nav>
@@ -27,11 +27,10 @@ export function MidtermReview() {
       <div className="content"><h3>Kiến thức cần nhớ</h3><Blocks blocks={topic.notes} /></div>
       <div className="btn-row"><Link className="btn" to={`/luyen-tap/lam?bo=${topic.id}`}>Luyện từng câu</Link><a className="btn btn-ghost" href={`${import.meta.env.BASE_URL}on-tap-giua-ki-1/Toan_co_Trang_5_chu_de_TEX.zip`} download>Tải tài liệu TEX gốc</a></div>
     </section>
-    <p className="small muted">Bài tính và tìm x được kiểm tra đáp số tự động. Bài toán thực tế, hình học và chứng minh được tự chấm theo lời giải tham khảo. Bộ tài liệu có cả số nguyên và nội dung nâng cao; em chọn phần theo hướng dẫn ôn tập của thầy cô.</p>
+    <p className="small muted">Em cần nhập đáp số hoặc bài làm trong “Luyện từng câu” để mở lời giải của câu đó. Đăng nhập để lưu kết quả. Bộ tài liệu có cả số nguyên và nội dung nâng cao; em chọn phần theo hướng dẫn ôn tập của thầy cô.</p>
     {data.loading ? <Loading /> : data.error ? <ErrorState error={data.error} onRetry={data.reload} /> : <div className="stack">
       {data.data?.map((q, i) => <article className="panel" key={q.id}>
         <h3>{topic.number <= 2 ? `Câu ${i+1}` : `Bài ${i+1}`}</h3><div className="content"><Blocks blocks={q.stem} /></div>
-        <details className="solution"><summary>Lời giải tham khảo</summary><div className="content"><Blocks blocks={q.solution} /></div></details>
       </article>)}
     </div>}
   </div>;

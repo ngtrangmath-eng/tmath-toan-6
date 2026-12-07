@@ -34,7 +34,7 @@ export function TestsIndex() {
       <section className="test-group" aria-labelledby="on-tap-giua-ki-1">
         <p className="kicker">Toán Cô Trang · 5 chủ đề · 90 bài và ý</p>
         <h2 id="on-tap-giua-ki-1">Ôn tập kiểm tra giữa kì I</h2>
-        <p>Ôn theo từng dạng với kiến thức cần nhớ, hình minh họa và lời giải tham khảo. Có thể đọc tài liệu hoặc luyện từng câu; đăng nhập để lưu kết quả.</p>
+        <p>Ôn theo từng dạng với kiến thức cần nhớ và hình minh họa. Chọn Luyện từng câu, nhập bài làm rồi kiểm tra hoặc đối chiếu để xem đáp án tham khảo; đăng nhập để lưu kết quả.</p>
         <div className="cols">{MIDTERM_TOPICS.map(t => <div className="panel practice-card" key={t.id}>
           <span className="tag">Chủ đề {t.number} · {t.count} bài và ý</span><h3>{t.title}</h3><p className="small muted">{t.description}</p>
           <div className="btn-row"><Link className="btn btn-secondary btn-sm" to={`${MIDTERM_REVIEW_PATH}?chu-de=${t.number}`}>Xem chủ đề</Link><Link className="btn btn-ghost btn-sm" to={`/luyen-tap/lam?bo=${t.id}`}>Luyện từng câu</Link></div>

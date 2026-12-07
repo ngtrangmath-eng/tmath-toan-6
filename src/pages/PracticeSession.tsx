@@ -78,6 +78,8 @@ function Session({ src }: { src: Source }) {
   const [saving, setSaving] = useState(false);
   const q = questions[i];
   const st = state[q.id] ?? { response: null, checked: false, hints: 0 };
+  const midterm = !!midtermTopicForSet(src.id);
+  const canCheck = (!midterm && q.type === 'essay') || isAnswered(q, st.response);
   const set = (patch: Partial<QState>) => setState((s) => ({ ...s, [q.id]: { ...st, ...patch } }));
   useTutorContext(finished ? null : { question: q, answered: st.checked, studentWork: typeof st.response === 'string' || typeof st.response === 'number' ? String(st.response) : undefined });
 
@@ -179,12 +181,13 @@ function Session({ src }: { src: Source }) {
 
       {!st.checked && (
         <div className="btn-row" style={{ marginTop: 12 }}>
-          <button className="btn" disabled={q.type !== 'essay' && !isAnswered(q, st.response)} onClick={() => set({ checked: true })}>
-            {q.type === 'essay' ? 'Xem lời giải và tự chấm' : 'Kiểm tra'}
+          <button className="btn" disabled={!canCheck} onClick={() => { if (canCheck) set({ checked: true }); }}>
+            {q.type === 'essay' ? midterm ? 'Đối chiếu bài làm' : 'Xem lời giải và tự chấm' : 'Kiểm tra'}
           </button>
           <button className="btn btn-ghost" onClick={() => set({ hints: st.hints + 1 })} disabled={st.hints >= 2}>Gợi ý {Math.min(st.hints + 1, 2)}</button>
         </div>
       )}
+      {midterm && !st.checked && <p className="small muted">Nhập {q.type === 'essay' ? 'bài làm' : 'đáp số'} rồi bấm {q.type === 'essay' ? '“Đối chiếu bài làm”' : '“Kiểm tra”'} để xem đáp án tham khảo của câu này.</p>}
       {!st.checked && st.hints > 0 && (
         <div className="feedback neutral">
           <h4>Gợi ý</h4>
