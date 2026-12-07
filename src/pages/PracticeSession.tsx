@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { api } from '../data';
+import { MIDTERM_REVIEW_PATH, midtermTopicForSet } from '../domain/midterm-review';
 import { applySelfGrade, gradeAnswer } from '../domain/grading';
 import { outstandingWrong } from '../domain/insights';
 import type { Attempt, AttemptAnswer, Question } from '../domain/types';
@@ -43,7 +44,8 @@ export function PracticeSession() {
     if (bo) {
       const set = sets.find((s) => s.id === bo);
       if (!set) return null;
-      return { id: set.id, title: set.title, lessonId: null, chapterId: set.chapterId ?? null, questions: byDiff(set.questionIds.map((id) => all.find((q) => q.id === id)).filter((q): q is Question => !!q)), backTo: '/luyen-tap' };
+      const topic = midtermTopicForSet(set.id);
+      return { id: set.id, title: set.title, lessonId: null, chapterId: set.chapterId ?? null, questions: byDiff(set.questionIds.map((id) => all.find((q) => q.id === id)).filter((q): q is Question => !!q)), backTo: topic ? `${MIDTERM_REVIEW_PATH}?chu-de=${topic.number}` : '/luyen-tap' };
     }
     return null;
   }, [bai, bo, wrongOnly, diff, user?.id]);

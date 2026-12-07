@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "practice-sets",
- "updatedAt": "2026-11-02T21:46:09+07:00",
+ "updatedAt": "2026-12-07T06:01:40+00:00",
  "updatedBy": "tmath-admin",
  "data": [
   {
@@ -78,6 +78,131 @@
     "t6-c5-on-tap-c10",
     "t6-c5-on-tap-c11",
     "t6-c5-on-tap-c12"
+   ]
+  },
+  {
+   "id": "on-gk1-2026-cd1",
+   "title": "Ôn tập giữa kì I – Chủ đề 1. Thực hiện phép tính",
+   "chapterId": "chuong-3",
+   "questionIds": [
+    "on-gk1-2026-cd1-c1",
+    "on-gk1-2026-cd1-c2",
+    "on-gk1-2026-cd1-c3",
+    "on-gk1-2026-cd1-c4",
+    "on-gk1-2026-cd1-c5",
+    "on-gk1-2026-cd1-c6",
+    "on-gk1-2026-cd1-c7",
+    "on-gk1-2026-cd1-c8",
+    "on-gk1-2026-cd1-c9",
+    "on-gk1-2026-cd1-c10",
+    "on-gk1-2026-cd1-c11",
+    "on-gk1-2026-cd1-c12",
+    "on-gk1-2026-cd1-c13",
+    "on-gk1-2026-cd1-c14",
+    "on-gk1-2026-cd1-c15",
+    "on-gk1-2026-cd1-c16",
+    "on-gk1-2026-cd1-c17",
+    "on-gk1-2026-cd1-c18",
+    "on-gk1-2026-cd1-c19",
+    "on-gk1-2026-cd1-c20",
+    "on-gk1-2026-cd1-c21",
+    "on-gk1-2026-cd1-c22",
+    "on-gk1-2026-cd1-c23",
+    "on-gk1-2026-cd1-c24",
+    "on-gk1-2026-cd1-c25",
+    "on-gk1-2026-cd1-c26"
+   ]
+  },
+  {
+   "id": "on-gk1-2026-cd2",
+   "title": "Ôn tập giữa kì I – Chủ đề 2. Tìm x",
+   "chapterId": "chuong-3",
+   "questionIds": [
+    "on-gk1-2026-cd2-c1",
+    "on-gk1-2026-cd2-c2",
+    "on-gk1-2026-cd2-c3",
+    "on-gk1-2026-cd2-c4",
+    "on-gk1-2026-cd2-c5",
+    "on-gk1-2026-cd2-c6",
+    "on-gk1-2026-cd2-c7",
+    "on-gk1-2026-cd2-c8",
+    "on-gk1-2026-cd2-c9",
+    "on-gk1-2026-cd2-c10",
+    "on-gk1-2026-cd2-c11",
+    "on-gk1-2026-cd2-c12",
+    "on-gk1-2026-cd2-c13",
+    "on-gk1-2026-cd2-c14",
+    "on-gk1-2026-cd2-c15",
+    "on-gk1-2026-cd2-c16",
+    "on-gk1-2026-cd2-c17",
+    "on-gk1-2026-cd2-c18",
+    "on-gk1-2026-cd2-c19",
+    "on-gk1-2026-cd2-c20",
+    "on-gk1-2026-cd2-c21",
+    "on-gk1-2026-cd2-c22",
+    "on-gk1-2026-cd2-c23",
+    "on-gk1-2026-cd2-c24",
+    "on-gk1-2026-cd2-c25",
+    "on-gk1-2026-cd2-c26",
+    "on-gk1-2026-cd2-c27",
+    "on-gk1-2026-cd2-c28"
+   ]
+  },
+  {
+   "id": "on-gk1-2026-cd3",
+   "title": "Ôn tập giữa kì I – Chủ đề 3. Toán thực tế về ước và bội",
+   "chapterId": "chuong-2",
+   "questionIds": [
+    "on-gk1-2026-cd3-c1",
+    "on-gk1-2026-cd3-c2",
+    "on-gk1-2026-cd3-c3",
+    "on-gk1-2026-cd3-c4",
+    "on-gk1-2026-cd3-c5",
+    "on-gk1-2026-cd3-c6",
+    "on-gk1-2026-cd3-c7",
+    "on-gk1-2026-cd3-c8",
+    "on-gk1-2026-cd3-c9",
+    "on-gk1-2026-cd3-c10",
+    "on-gk1-2026-cd3-c11",
+    "on-gk1-2026-cd3-c12"
+   ]
+  },
+  {
+   "id": "on-gk1-2026-cd4",
+   "title": "Ôn tập giữa kì I – Chủ đề 4. Hình học thực tiễn",
+   "chapterId": "chuong-4",
+   "questionIds": [
+    "on-gk1-2026-cd4-c1",
+    "on-gk1-2026-cd4-c2",
+    "on-gk1-2026-cd4-c3",
+    "on-gk1-2026-cd4-c4",
+    "on-gk1-2026-cd4-c5",
+    "on-gk1-2026-cd4-c6"
+   ]
+  },
+  {
+   "id": "on-gk1-2026-cd5",
+   "title": "Ôn tập giữa kì I – Chủ đề 5. Nâng cao – Tính chia hết",
+   "chapterId": "chuong-2",
+   "questionIds": [
+    "on-gk1-2026-cd5-c1",
+    "on-gk1-2026-cd5-c2",
+    "on-gk1-2026-cd5-c3",
+    "on-gk1-2026-cd5-c4",
+    "on-gk1-2026-cd5-c5",
+    "on-gk1-2026-cd5-c6",
+    "on-gk1-2026-cd5-c7",
+    "on-gk1-2026-cd5-c8",
+    "on-gk1-2026-cd5-c9",
+    "on-gk1-2026-cd5-c10",
+    "on-gk1-2026-cd5-c11",
+    "on-gk1-2026-cd5-c12",
+    "on-gk1-2026-cd5-c13",
+    "on-gk1-2026-cd5-c14",
+    "on-gk1-2026-cd5-c15",
+    "on-gk1-2026-cd5-c16",
+    "on-gk1-2026-cd5-c17",
+    "on-gk1-2026-cd5-c18"
    ]
   }
  ]

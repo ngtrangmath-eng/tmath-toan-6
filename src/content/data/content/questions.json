@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "questions",
- "updatedAt": "2026-12-02T08:42:36+00:00",
+ "updatedAt": "2026-12-07T06:01:40+00:00",
  "updatedBy": "tmath-admin",
  "data": [
   {
@@ -6837,6 +6837,2544 @@
    "origin": "tex",
    "hints": [],
    "texHash": "3e1961adf35bee0b0a71a76c21b4411169c7822d"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c1",
+   "source": "chu_de_01.tex",
+   "position": 1,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu a. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-125)+78"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c2",
+   "source": "chu_de_01.tex",
+   "position": 2,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu b. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "235+(-178)"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c3",
+   "source": "chu_de_01.tex",
+   "position": 3,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu c. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-327)+189"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c4",
+   "source": "chu_de_01.tex",
+   "position": 4,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu d. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "456+(-678)"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c5",
+   "source": "chu_de_01.tex",
+   "position": 5,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu e. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-2026)+2027"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c6",
+   "source": "chu_de_01.tex",
+   "position": 6,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu f. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "1250+(-1520)"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c7",
+   "source": "chu_de_01.tex",
+   "position": 7,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu g. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-315)+425"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c8",
+   "source": "chu_de_01.tex",
+   "position": 8,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu h. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "729+(-927)"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c9",
+   "source": "chu_de_01.tex",
+   "position": 9,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu i. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-1234)+2345"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c10",
+   "source": "chu_de_01.tex",
+   "position": 10,
+   "part": "Dạng 1. Cộng hai số nguyên khác dấu",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Cộng hai số nguyên khác dấu · câu j. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "2025+(-2026)"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c11",
+   "source": "chu_de_01.tex",
+   "position": 11,
+   "part": "Dạng 2. Tính nhanh – Bài 1",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 1 · câu a. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "25\\cdot37+25\\cdot63"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c12",
+   "source": "chu_de_01.tex",
+   "position": 12,
+   "part": "Dạng 2. Tính nhanh – Bài 1",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 1 · câu b. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-18)\\cdot47+(-18)\\cdot53"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c13",
+   "source": "chu_de_01.tex",
+   "position": 13,
+   "part": "Dạng 2. Tính nhanh – Bài 1",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 1 · câu c. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "35\\cdot72-35\\cdot62"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c14",
+   "source": "chu_de_01.tex",
+   "position": 14,
+   "part": "Dạng 2. Tính nhanh – Bài 1",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 1 · câu d. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-24)\\cdot125-(-24)\\cdot25"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c15",
+   "source": "chu_de_01.tex",
+   "position": 15,
+   "part": "Dạng 2. Tính nhanh – Bài 1",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 1 · câu e. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "17\\cdot(-35)+17\\cdot(-65)"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c16",
+   "source": "chu_de_01.tex",
+   "position": 16,
+   "part": "Dạng 2. Tính nhanh – Bài 1",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 1 · câu f. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "125\\cdot48-125\\cdot38"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c17",
+   "source": "chu_de_01.tex",
+   "position": 17,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu a. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-15)\\cdot2^3+(-15)\\cdot92"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c18",
+   "source": "chu_de_01.tex",
+   "position": 18,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu b. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "27\\cdot3^2+27\\cdot91"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c19",
+   "source": "chu_de_01.tex",
+   "position": 19,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu c. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-32)\\cdot5^2+(-32)\\cdot75"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c20",
+   "source": "chu_de_01.tex",
+   "position": 20,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu d. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "45\\cdot2^4-45\\cdot116"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c21",
+   "source": "chu_de_01.tex",
+   "position": 21,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu e. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-12)\\cdot3^3+(-12)\\cdot73"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c22",
+   "source": "chu_de_01.tex",
+   "position": 22,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu f. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "36\\cdot5^2-36\\cdot125"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c23",
+   "source": "chu_de_01.tex",
+   "position": 23,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu g. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-25)\\cdot4^2+(-25)\\cdot84"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c24",
+   "source": "chu_de_01.tex",
+   "position": 24,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu h. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "48\\cdot2^5+48\\cdot68"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c25",
+   "source": "chu_de_01.tex",
+   "position": 25,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu i. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "(-19)\\cdot10^2+(-19)\\cdot900"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd1-c26",
+   "source": "chu_de_01.tex",
+   "position": 26,
+   "part": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa)",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tính nhanh – Bài 2 (lũy thừa) · câu j. Tính giá trị biểu thức:"
+    },
+    {
+     "t": "math",
+     "tex": "125\\cdot3^2-125\\cdot17"
+    }
+   ],
+   "hints": [
+    "Cộng khác dấu: so sánh giá trị tuyệt đối. Với tích và tổng, tìm thừa số chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c1",
+   "source": "chu_de_02.tex",
+   "position": 1,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu a. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "x+(-25)=37"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c2",
+   "source": "chu_de_02.tex",
+   "position": 2,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu b. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "x-(-18)=42"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c3",
+   "source": "chu_de_02.tex",
+   "position": 3,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu c. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "x+45=-27"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c4",
+   "source": "chu_de_02.tex",
+   "position": 4,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu d. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "x-36=-48"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c5",
+   "source": "chu_de_02.tex",
+   "position": 5,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu e. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "25-x=-15"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c6",
+   "source": "chu_de_02.tex",
+   "position": 6,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu f. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "(-7)x=56"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c7",
+   "source": "chu_de_02.tex",
+   "position": 7,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu g. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "x:(-6)=12"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c8",
+   "source": "chu_de_02.tex",
+   "position": 8,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu h. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "(-72):x=8"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c9",
+   "source": "chu_de_02.tex",
+   "position": 9,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu i. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "x+(-125)=-48"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c10",
+   "source": "chu_de_02.tex",
+   "position": 10,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu j. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "(-36)-x=24"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c11",
+   "source": "chu_de_02.tex",
+   "position": 11,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu k. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "x:(-9)=-7"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c12",
+   "source": "chu_de_02.tex",
+   "position": 12,
+   "part": "Dạng 1. Tìm x có một phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 1. Tìm x có một phép tính · câu l. Tìm số nguyên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "12x=-144"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c13",
+   "source": "chu_de_02.tex",
+   "position": 13,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu a. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "3x+15=75"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c14",
+   "source": "chu_de_02.tex",
+   "position": 14,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu b. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "5x-24=76"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c15",
+   "source": "chu_de_02.tex",
+   "position": 15,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu c. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "120-4x=32"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c16",
+   "source": "chu_de_02.tex",
+   "position": 16,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu d. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "7x+18=123"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c17",
+   "source": "chu_de_02.tex",
+   "position": 17,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu e. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "6x-35=91"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c18",
+   "source": "chu_de_02.tex",
+   "position": 18,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu f. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "150-8x=54"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c19",
+   "source": "chu_de_02.tex",
+   "position": 19,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu g. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "x:5+18=32"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c20",
+   "source": "chu_de_02.tex",
+   "position": 20,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu h. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "x:7-12=8"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c21",
+   "source": "chu_de_02.tex",
+   "position": 21,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu i. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "4(x+12)=100"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c22",
+   "source": "chu_de_02.tex",
+   "position": 22,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu j. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "5(x-8)=60"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c23",
+   "source": "chu_de_02.tex",
+   "position": 23,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu k. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "3x+2^4=76"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c24",
+   "source": "chu_de_02.tex",
+   "position": 24,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu l. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "8x-5^2=95"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c25",
+   "source": "chu_de_02.tex",
+   "position": 25,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu m. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "3(x+15)=120"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c26",
+   "source": "chu_de_02.tex",
+   "position": 26,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu n. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "(x-12):4=8"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c27",
+   "source": "chu_de_02.tex",
+   "position": 27,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu o. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "2^5+6x=104"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd2-c28",
+   "source": "chu_de_02.tex",
+   "position": 28,
+   "part": "Dạng 2. Tìm x có hai phép tính",
+   "tag": null,
+   "chapter": 3,
+   "lessonId": null,
+   "difficulty": "co-ban",
+   "type": "short",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Dạng 2. Tìm x có hai phép tính · câu p. Tìm số tự nhiên $x$, biết:"
+    },
+    {
+     "t": "math",
+     "tex": "180-5x=30"
+    }
+   ],
+   "hints": [
+    "Xác định x là số hạng, số bị trừ, số trừ, thừa số, số bị chia hay số chia."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c1",
+   "source": "chu_de_03.tex",
+   "position": 1,
+   "part": "Dạng 1. ƯC – ƯCLN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 1. Một lớp có 24 học sinh nam và 18 học sinh nữ. Chia lớp thành nhiều nhóm nhất sao cho số nam và số nữ ở mỗi nhóm đều bằng nhau. Hỏi có bao nhiêu nhóm và mỗi nhóm có bao nhiêu nam, nữ?"
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c2",
+   "source": "chu_de_03.tex",
+   "position": 2,
+   "part": "Dạng 1. ƯC – ƯCLN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 2. Liên đội chuẩn bị 120 quyển vở, 90 cây bút và 60 chiếc thước để chia hết thành các phần quà giống nhau. Hỏi chia được nhiều nhất bao nhiêu phần quà? Mỗi phần có bao nhiêu đồ dùng mỗi loại?"
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c3",
+   "source": "chu_de_03.tex",
+   "position": 3,
+   "part": "Dạng 1. ƯC – ƯCLN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 3. Ba thanh gỗ dài 96 cm, 120 cm và 144 cm được cắt thành các đoạn bằng nhau, dài nhất có thể và không thừa. Tính chiều dài mỗi đoạn và tổng số đoạn."
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c4",
+   "source": "chu_de_03.tex",
+   "position": 4,
+   "part": "Dạng 1. ƯC – ƯCLN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 4. Học sinh thu gom 108 chai nhựa, 144 lon nhôm và 180 vỏ hộp giấy để chia hết thành các bộ nguyên liệu STEM giống nhau. Hỏi chia được nhiều nhất bao nhiêu bộ?"
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c5",
+   "source": "chu_de_03.tex",
+   "position": 5,
+   "part": "Dạng 1. ƯC – ƯCLN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 5. Nền nhà hình chữ nhật dài 480 cm, rộng 360 cm. Lát nền bằng gạch hình vuông có cạnh lớn nhất có thể, không phải cắt gạch. Tính cạnh viên gạch và số viên cần dùng."
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c6",
+   "source": "chu_de_03.tex",
+   "position": 6,
+   "part": "Dạng 1. ƯC – ƯCLN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 6. Cửa hàng có 84 quả cam, 126 quả táo và 168 quả quýt. Chia hết thành nhiều giỏ quà giống nhau nhất. Tính số giỏ và số quả mỗi loại trong một giỏ."
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c7",
+   "source": "chu_de_03.tex",
+   "position": 7,
+   "part": "Dạng 2. BC – BCNN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 7. An và Bình đến thư viện lần lượt cứ 6 ngày và 9 ngày một lần. Hôm nay cả hai cùng đến. Hỏi sau ít nhất bao nhiêu ngày hai bạn lại cùng đến?"
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c8",
+   "source": "chu_de_03.tex",
+   "position": 8,
+   "part": "Dạng 2. BC – BCNN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 8. Ba đèn nhấp nháy lần lượt sau mỗi 8 giây, 12 giây và 18 giây. Ban đầu cả ba cùng sáng. Hỏi sau ít nhất bao nhiêu giây cả ba lại cùng sáng?"
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c9",
+   "source": "chu_de_03.tex",
+   "position": 9,
+   "part": "Dạng 2. BC – BCNN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 9. Số học sinh khối 6 khi xếp hàng 12, 15 hoặc 18 đều vừa đủ. Biết số học sinh từ 300 đến 400 em. Tính số học sinh."
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c10",
+   "source": "chu_de_03.tex",
+   "position": 10,
+   "part": "Dạng 2. BC – BCNN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 10. Một đội tình nguyện có từ 100 đến 140 người. Chia thành nhóm 6, 8 hoặc 12 người đều không dư. Tính số thành viên."
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c11",
+   "source": "chu_de_03.tex",
+   "position": 11,
+   "part": "Dạng 2. BC – BCNN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 11. Ba tuyến xe buýt xuất phát cùng bến, lần lượt cứ 15, 20 và 30 phút có một chuyến. Lúc 7 giờ sáng, ba xe cùng xuất phát. Hỏi lần tiếp theo cả ba cùng xuất phát vào lúc mấy giờ?"
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd3-c12",
+   "source": "chu_de_03.tex",
+   "position": 12,
+   "part": "Dạng 2. BC – BCNN",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 12. Số học sinh tham gia ngày hội STEM khi chia nhóm 8, 10 hoặc 12 em đều vừa đủ. Biết số học sinh lớn hơn 200 và nhỏ hơn 300. Tính số học sinh."
+    }
+   ],
+   "hints": [
+    "Chia đều nhiều nhóm nhất: dùng ƯCLN. Tìm số hoặc thời điểm trùng nhau: dùng bội chung và BCNN."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd4-c1",
+   "source": "chu_de_04.tex",
+   "position": 1,
+   "part": "Vận dụng chu vi và diện tích",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 1. Một khu vườn gồm hình chữ nhật và hình vuông như hình vẽ."
+    },
+    {
+     "t": "figure",
+     "id": "on-gk1-2026-h1"
+    },
+    {
+     "t": "p",
+     "text": "a) Tính diện tích khu vườn."
+    },
+    {
+     "t": "p",
+     "text": "b) Trồng cỏ toàn bộ khu vườn với giá 55 000 đồng/$\\mathrm{m}^2$. Tính số tiền."
+    }
+   ],
+   "hints": [
+    "Tách hình thành các hình quen thuộc. Đổi đơn vị trước khi tính diện tích gạch, rồi tính chi phí."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd4-c2",
+   "source": "chu_de_04.tex",
+   "position": 2,
+   "part": "Vận dụng chu vi và diện tích",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 2. Một khu đất gồm hình chữ nhật và hình thang cân."
+    },
+    {
+     "t": "figure",
+     "id": "on-gk1-2026-h2"
+    },
+    {
+     "t": "p",
+     "text": "a) Tính diện tích khu đất."
+    },
+    {
+     "t": "p",
+     "text": "b) Dành 25 $\\mathrm{m}^2$ làm lối đi, phần còn lại trồng rau, thu hoạch 3 kg/$\\mathrm{m}^2$. Tính khối lượng rau."
+    }
+   ],
+   "hints": [
+    "Tách hình thành các hình quen thuộc. Đổi đơn vị trước khi tính diện tích gạch, rồi tính chi phí."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd4-c3",
+   "source": "chu_de_04.tex",
+   "position": 3,
+   "part": "Vận dụng chu vi và diện tích",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 3. Một khu đất gồm hình chữ nhật và hình bình hành."
+    },
+    {
+     "t": "figure",
+     "id": "on-gk1-2026-h3"
+    },
+    {
+     "t": "p",
+     "text": "a) Tính diện tích khu đất."
+    },
+    {
+     "t": "p",
+     "text": "b) Dùng 40 $\\mathrm{m}^2$ trồng hoa, còn lại trồng cỏ. Giá trồng hoa 100 000 đồng/$\\mathrm{m}^2$, trồng cỏ 45 000 đồng/$\\mathrm{m}^2$. Tính tổng chi phí."
+    }
+   ],
+   "hints": [
+    "Tách hình thành các hình quen thuộc. Đổi đơn vị trước khi tính diện tích gạch, rồi tính chi phí."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd4-c4",
+   "source": "chu_de_04.tex",
+   "position": 4,
+   "part": "Vận dụng chu vi và diện tích",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 4. Một sân nhà hình chữ L có kích thước như hình vẽ."
+    },
+    {
+     "t": "figure",
+     "id": "on-gk1-2026-h4"
+    },
+    {
+     "t": "p",
+     "text": "a) Tính diện tích sân."
+    },
+    {
+     "t": "p",
+     "text": "b) Lát toàn bộ sân bằng gạch vuông cạnh 50 cm, giá 22 000 đồng/viên. Tính tiền mua gạch, bỏ qua hao hụt."
+    }
+   ],
+   "hints": [
+    "Tách hình thành các hình quen thuộc. Đổi đơn vị trước khi tính diện tích gạch, rồi tính chi phí."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd4-c5",
+   "source": "chu_de_04.tex",
+   "position": 5,
+   "part": "Vận dụng chu vi và diện tích",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 5. Một khu vườn hình chữ L có kích thước như hình vẽ."
+    },
+    {
+     "t": "figure",
+     "id": "on-gk1-2026-h5"
+    },
+    {
+     "t": "p",
+     "text": "a) Tính diện tích và chu vi khu vườn."
+    },
+    {
+     "t": "p",
+     "text": "b) Làm hàng rào bao quanh, chừa cổng rộng 3 m. Giá 125 000 đồng/m. Tính chi phí."
+    }
+   ],
+   "hints": [
+    "Tách hình thành các hình quen thuộc. Đổi đơn vị trước khi tính diện tích gạch, rồi tính chi phí."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd4-c6",
+   "source": "chu_de_04.tex",
+   "position": 6,
+   "part": "Vận dụng chu vi và diện tích",
+   "tag": null,
+   "chapter": 4,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 6. Một khu vườn hình chữ nhật dài 20 m, rộng 14 m, ở giữa có bồn hoa hình thoi với hai đường chéo dài 12 m và 8 m."
+    },
+    {
+     "t": "figure",
+     "id": "on-gk1-2026-h6"
+    },
+    {
+     "t": "p",
+     "text": "a) Tính diện tích bồn hoa và phần đất còn lại."
+    },
+    {
+     "t": "p",
+     "text": "b) Giá trồng hoa 150 000 đồng/$\\mathrm{m}^2$, trồng cỏ phần còn lại 60 000 đồng/$\\mathrm{m}^2$. Tính tổng chi phí."
+    }
+   ],
+   "hints": [
+    "Tách hình thành các hình quen thuộc. Đổi đơn vị trước khi tính diện tích gạch, rồi tính chi phí."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c1",
+   "source": "chu_de_05.tex",
+   "position": 1,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 1. Cho $A=3+3^2+3^3+\\cdots+3^{2026}$. Chứng minh $A$ chia hết cho 12."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c2",
+   "source": "chu_de_05.tex",
+   "position": 2,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 2. Cho $B=5+5^2+5^3+\\cdots+5^{2026}$. Chứng minh $B$ chia hết cho 30."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c3",
+   "source": "chu_de_05.tex",
+   "position": 3,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 3. Cho $C=7+7^2+7^3+\\cdots+7^{2026}$. Chứng minh $C$ chia hết cho 56."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c4",
+   "source": "chu_de_05.tex",
+   "position": 4,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 4. Cho $D=2+2^2+2^3+\\cdots+2^{2028}$. Chứng minh $D$ chia hết cho 14."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c5",
+   "source": "chu_de_05.tex",
+   "position": 5,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 5. Cho $E=3+3^2+3^3+\\cdots+3^{2028}$. Chứng minh $E$ chia hết cho 39."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c6",
+   "source": "chu_de_05.tex",
+   "position": 6,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 6. Cho $F=5+5^2+5^3+\\cdots+5^{2028}$. Chứng minh $F$ chia hết cho 155."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c7",
+   "source": "chu_de_05.tex",
+   "position": 7,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 7. Cho $M=2+2^2+2^3+\\cdots+2^{2028}$. Chứng minh $M$ chia hết cho cả 6 và 14."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c8",
+   "source": "chu_de_05.tex",
+   "position": 8,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 8. Cho $N=1+2+2^2+\\cdots+2^{2027}$. Chứng minh $N$ chia hết cho cả 3 và 7."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c9",
+   "source": "chu_de_05.tex",
+   "position": 9,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 9. Cho $P=1+3+3^2+\\cdots+3^{2027}$. Chứng minh $P$ chia hết cho cả 4 và 13."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c10",
+   "source": "chu_de_05.tex",
+   "position": 10,
+   "part": "Dạng 1. Tổng các lũy thừa",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 10. Cho $Q=4+4^2+4^3+\\cdots+4^{2028}$. Chứng minh $Q$ chia hết cho 84."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c11",
+   "source": "chu_de_05.tex",
+   "position": 11,
+   "part": "Dạng 2. Biểu thức chia hết",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 11. Chứng minh $3^{2026}+3^{2027}$ chia hết cho 12."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c12",
+   "source": "chu_de_05.tex",
+   "position": 12,
+   "part": "Dạng 2. Biểu thức chia hết",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 12. Chứng minh $2^{2028}-2^{2025}$ chia hết cho 7."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c13",
+   "source": "chu_de_05.tex",
+   "position": 13,
+   "part": "Dạng 2. Biểu thức chia hết",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 13. Chứng minh $5^{2026}-5^{2024}$ chia hết cho 24."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c14",
+   "source": "chu_de_05.tex",
+   "position": 14,
+   "part": "Dạng 2. Biểu thức chia hết",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 14. Chứng minh $7^{2027}+7^{2026}$ chia hết cho 8."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c15",
+   "source": "chu_de_05.tex",
+   "position": 15,
+   "part": "Dạng 2. Biểu thức chia hết",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 15. Chứng minh $3^{2026}+3^{2027}+3^{2028}$ chia hết cho 13."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c16",
+   "source": "chu_de_05.tex",
+   "position": 16,
+   "part": "Dạng 2. Biểu thức chia hết",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 16. Chứng minh $10^{2026}+10^{2027}+10^{2028}$ chia hết cho 111."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c17",
+   "source": "chu_de_05.tex",
+   "position": 17,
+   "part": "Dạng 2. Biểu thức chia hết",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 17. Chứng minh $2^{2026}+2^{2027}+2^{2028}+2^{2029}$ chia hết cho 15."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
+  },
+  {
+   "id": "on-gk1-2026-cd5-c18",
+   "source": "chu_de_05.tex",
+   "position": 18,
+   "part": "Dạng 2. Biểu thức chia hết",
+   "tag": null,
+   "chapter": 2,
+   "lessonId": null,
+   "difficulty": "van-dung",
+   "type": "essay",
+   "stem": [
+    {
+     "t": "p",
+     "text": "Bài 18. Chứng minh $5^{2026}-5^{2025}+5^{2024}$ chia hết cho 21."
+    }
+   ],
+   "hints": [
+    "Chọn nhóm sao cho tổng trong mỗi nhóm có thừa số cần chứng minh chia hết, hoặc đặt nhân tử chung."
+   ],
+   "points": 1,
+   "version": 1,
+   "status": "published",
+   "gameEligible": false,
+   "origin": "tex"
   }
  ]
 }

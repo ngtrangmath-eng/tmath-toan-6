@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "answer-keys",
- "updatedAt": "2026-12-02T08:42:36+00:00",
+ "updatedAt": "2026-12-07T06:01:40+00:00",
  "updatedBy": "tmath-admin",
  "data": {
   "t6-c1-on-tap-c1": {
@@ -6043,6 +6043,1482 @@
     {
      "text": "b) Cả hai phương án trong ngân sách; A tiết kiệm hơn $129\\,000$ đồng. Chấp nhận chọn B nếu giải thích đúng yêu cầu ngân sách.",
      "points": 0.25
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c1": {
+   "version": 1,
+   "answer": "-47",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 125 trừ 78, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả âm."
+    },
+    {
+     "t": "math",
+     "tex": "(-125)+78=-47"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c2": {
+   "version": 1,
+   "answer": "57",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 235 trừ 178, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả dương."
+    },
+    {
+     "t": "math",
+     "tex": "235+(-178)=57"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c3": {
+   "version": 1,
+   "answer": "-138",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 327 trừ 189, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả âm."
+    },
+    {
+     "t": "math",
+     "tex": "(-327)+189=-138"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c4": {
+   "version": 1,
+   "answer": "-222",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 678 trừ 456, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả âm."
+    },
+    {
+     "t": "math",
+     "tex": "456+(-678)=-222"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c5": {
+   "version": 1,
+   "answer": "1",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 2027 trừ 2026, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả dương."
+    },
+    {
+     "t": "math",
+     "tex": "(-2026)+2027=1"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c6": {
+   "version": 1,
+   "answer": "-270",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 1520 trừ 1250, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả âm."
+    },
+    {
+     "t": "math",
+     "tex": "1250+(-1520)=-270"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c7": {
+   "version": 1,
+   "answer": "110",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 425 trừ 315, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả dương."
+    },
+    {
+     "t": "math",
+     "tex": "(-315)+425=110"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c8": {
+   "version": 1,
+   "answer": "-198",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 927 trừ 729, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả âm."
+    },
+    {
+     "t": "math",
+     "tex": "729+(-927)=-198"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c9": {
+   "version": 1,
+   "answer": "1111",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 2345 trừ 1234, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả dương."
+    },
+    {
+     "t": "math",
+     "tex": "(-1234)+2345=1111"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c10": {
+   "version": 1,
+   "answer": "-1",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Hai số nguyên khác dấu: lấy 2026 trừ 2025, rồi lấy dấu của số có giá trị tuyệt đối lớn hơn. Kết quả âm."
+    },
+    {
+     "t": "math",
+     "tex": "2025+(-2026)=-1"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c11": {
+   "version": 1,
+   "answer": "2500",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "25\\cdot37+25\\cdot63=25\\cdot(37+63)=25\\cdot(100)=2500"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c12": {
+   "version": 1,
+   "answer": "-1800",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "(-18)\\cdot47+(-18)\\cdot53=(-18)\\cdot(47+53)=(-18)\\cdot(100)=-1800"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c13": {
+   "version": 1,
+   "answer": "350",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "35\\cdot72-35\\cdot62=35\\cdot(72-62)=35\\cdot(10)=350"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c14": {
+   "version": 1,
+   "answer": "-2400",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "(-24)\\cdot125-(-24)\\cdot25=(-24)\\cdot(125-25)=(-24)\\cdot(100)=-2400"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c15": {
+   "version": 1,
+   "answer": "-1700",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "17\\cdot(-35)+17\\cdot(-65)=17\\cdot((-35)+(-65))=17\\cdot(-100)=-1700"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c16": {
+   "version": 1,
+   "answer": "1250",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "125\\cdot48-125\\cdot38=125\\cdot(48-38)=125\\cdot(10)=1250"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c17": {
+   "version": 1,
+   "answer": "-1500",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "(-15)\\cdot2^3+(-15)\\cdot92=(-15)\\cdot(2^3+92)=(-15)\\cdot(100)=-1500"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c18": {
+   "version": 1,
+   "answer": "2700",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "27\\cdot3^2+27\\cdot91=27\\cdot(3^2+91)=27\\cdot(100)=2700"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c19": {
+   "version": 1,
+   "answer": "-3200",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "(-32)\\cdot5^2+(-32)\\cdot75=(-32)\\cdot(5^2+75)=(-32)\\cdot(100)=-3200"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c20": {
+   "version": 1,
+   "answer": "-4500",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "45\\cdot2^4-45\\cdot116=45\\cdot(2^4-116)=45\\cdot(-100)=-4500"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c21": {
+   "version": 1,
+   "answer": "-1200",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "(-12)\\cdot3^3+(-12)\\cdot73=(-12)\\cdot(3^3+73)=(-12)\\cdot(100)=-1200"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c22": {
+   "version": 1,
+   "answer": "-3600",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "36\\cdot5^2-36\\cdot125=36\\cdot(5^2-125)=36\\cdot(-100)=-3600"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c23": {
+   "version": 1,
+   "answer": "-2500",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "(-25)\\cdot4^2+(-25)\\cdot84=(-25)\\cdot(4^2+84)=(-25)\\cdot(100)=-2500"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c24": {
+   "version": 1,
+   "answer": "4800",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "48\\cdot2^5+48\\cdot68=48\\cdot(2^5+68)=48\\cdot(100)=4800"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c25": {
+   "version": 1,
+   "answer": "-19000",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "(-19)\\cdot10^2+(-19)\\cdot900=(-19)\\cdot(10^2+900)=(-19)\\cdot(1000)=-19000"
+    }
+   ]
+  },
+  "on-gk1-2026-cd1-c26": {
+   "version": 1,
+   "answer": "-1000",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Tính lũy thừa trước (nếu có), rồi đặt thừa số chung theo tính chất phân phối."
+    },
+    {
+     "t": "math",
+     "tex": "125\\cdot3^2-125\\cdot17=125\\cdot(3^2-17)=125\\cdot(-8)=-1000"
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c1": {
+   "version": 1,
+   "answer": "62",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=37+25=62"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=62$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c2": {
+   "version": 1,
+   "answer": "24",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=42-18=24"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=24$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c3": {
+   "version": 1,
+   "answer": "-72",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=-27-45=-72"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=-72$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c4": {
+   "version": 1,
+   "answer": "-12",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=-48+36=-12"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=-12$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c5": {
+   "version": 1,
+   "answer": "40",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=25+15=40"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=40$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c6": {
+   "version": 1,
+   "answer": "-8",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=56:(-7)=-8"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=-8$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c7": {
+   "version": 1,
+   "answer": "-72",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=12\\cdot(-6)=-72"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=-72$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c8": {
+   "version": 1,
+   "answer": "-9",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(-72):8=-9"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=-9$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c9": {
+   "version": 1,
+   "answer": "77",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=-48+125=77"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=77$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c10": {
+   "version": 1,
+   "answer": "-60",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=-36-24=-60"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=-60$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c11": {
+   "version": 1,
+   "answer": "63",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(-7)\\cdot(-9)=63"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=63$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c12": {
+   "version": 1,
+   "answer": "-12",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(-144):12=-12"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=-12$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số nguyên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c13": {
+   "version": 1,
+   "answer": "20",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(75-15):3=20"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=20$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c14": {
+   "version": 1,
+   "answer": "20",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(76+24):5=20"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=20$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c15": {
+   "version": 1,
+   "answer": "22",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(120-32):4=22"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=22$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c16": {
+   "version": 1,
+   "answer": "15",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(123-18):7=15"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=15$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c17": {
+   "version": 1,
+   "answer": "21",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(91+35):6=21"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=21$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c18": {
+   "version": 1,
+   "answer": "12",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(150-54):8=12"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=12$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c19": {
+   "version": 1,
+   "answer": "70",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(32-18)\\cdot5=70"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=70$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c20": {
+   "version": 1,
+   "answer": "140",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(8+12)\\cdot7=140"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=140$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c21": {
+   "version": 1,
+   "answer": "13",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=100:4-12=13"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=13$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c22": {
+   "version": 1,
+   "answer": "20",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=60:5+8=20"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=20$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c23": {
+   "version": 1,
+   "answer": "20",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(76-2^4):3=20"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=20$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c24": {
+   "version": 1,
+   "answer": "15",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(95+5^2):8=15"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=15$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c25": {
+   "version": 1,
+   "answer": "25",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=120:3-15=25"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=25$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c26": {
+   "version": 1,
+   "answer": "44",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=8\\cdot4+12=44"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=44$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c27": {
+   "version": 1,
+   "answer": "12",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(104-2^5):6=12"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=12$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd2-c28": {
+   "version": 1,
+   "answer": "30",
+   "solution": [
+    {
+     "t": "p",
+     "text": "Dùng phép tính ngược để tìm thành phần chưa biết; thực hiện từ ngoài vào trong nếu có ngoặc."
+    },
+    {
+     "t": "math",
+     "tex": "x=(180-30):5=30"
+    },
+    {
+     "t": "p",
+     "text": "Thay $x=30$ vào phương trình ban đầu để kiểm tra. Giá trị tìm được thuộc tập số tự nhiên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c1": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Số nhóm phải là ước chung của 24 và 18. Muốn có nhiều nhóm nhất, lấy ƯCLN."
+    },
+    {
+     "t": "math",
+     "tex": "\\operatorname{ƯCLN}(24;18)=6"
+    },
+    {
+     "t": "p",
+     "text": "Chia được 6 nhóm. Mỗi nhóm có $24:6=4$ nam và $18:6=3$ nữ."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c2": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{ƯCLN}(120;90;60)=30"
+    },
+    {
+     "t": "p",
+     "text": "Chia nhiều nhất 30 phần quà. Mỗi phần: $120:30=4$ quyển vở, $90:30=3$ cây bút và $60:30=2$ chiếc thước."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c3": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{ƯCLN}(96;120;144)=24"
+    },
+    {
+     "t": "p",
+     "text": "Mỗi đoạn dài 24 cm. Tổng số đoạn là $96:24+120:24+144:24=4+5+6=15$ đoạn."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c4": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{ƯCLN}(108;144;180)=36"
+    },
+    {
+     "t": "p",
+     "text": "Chia nhiều nhất 36 bộ. Mỗi bộ có 3 chai nhựa, 4 lon nhôm và 5 vỏ hộp giấy."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c5": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{ƯCLN}(480;360)=120"
+    },
+    {
+     "t": "p",
+     "text": "Cạnh viên gạch lớn nhất là 120 cm. Số viên gạch: $(480:120)\\cdot(360:120)=4\\cdot3=12$ viên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c6": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{ƯCLN}(84;126;168)=42"
+    },
+    {
+     "t": "p",
+     "text": "Chia nhiều nhất 42 giỏ. Mỗi giỏ: $84:42=2$ cam, $126:42=3$ táo, $168:42=4$ quýt."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c7": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{BCNN}(6;9)=18"
+    },
+    {
+     "t": "p",
+     "text": "Sau ít nhất 18 ngày hai bạn lại cùng đến thư viện."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c8": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{BCNN}(8;12;18)=72"
+    },
+    {
+     "t": "p",
+     "text": "Sau ít nhất 72 giây cả ba đèn lại cùng sáng."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c9": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{BCNN}(12;15;18)=180"
+    },
+    {
+     "t": "p",
+     "text": "Số học sinh là bội của 180 trong đoạn từ 300 đến 400. Chỉ có $180\\cdot2=360$. Vậy có 360 học sinh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c10": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{BCNN}(6;8;12)=24"
+    },
+    {
+     "t": "p",
+     "text": "Bội duy nhất của 24 trong đoạn từ 100 đến 140 là $24\\cdot5=120$. Đội có 120 thành viên."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c11": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{BCNN}(15;20;30)=60"
+    },
+    {
+     "t": "p",
+     "text": "Sau 60 phút (1 giờ), ba tuyến lại cùng xuất phát. Thời điểm tiếp theo là 8 giờ sáng."
+    }
+   ]
+  },
+  "on-gk1-2026-cd3-c12": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "math",
+     "tex": "\\operatorname{BCNN}(8;10;12)=120"
+    },
+    {
+     "t": "p",
+     "text": "Bội của 120 lớn hơn 200 và nhỏ hơn 300 là $120\\cdot2=240$. Có 240 học sinh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd4-c1": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "a) Tách khu vườn thành hình chữ nhật và hình vuông."
+    },
+    {
+     "t": "math",
+     "tex": "S=18\\cdot6+6\\cdot6=144\\ (\\mathrm{m}^2)"
+    },
+    {
+     "t": "p",
+     "text": "b) Tiền trồng cỏ:"
+    },
+    {
+     "t": "math",
+     "tex": "144\\cdot55\\,000=7\\,920\\,000\\ (\\text{đồng})."
+    }
+   ]
+  },
+  "on-gk1-2026-cd4-c2": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "a) Diện tích hình chữ nhật: $20\\cdot8=160$ m². Diện tích hình thang: $(20+10)\\cdot7:2=105$ m². Diện tích khu đất: $160+105=265$ m²."
+    },
+    {
+     "t": "p",
+     "text": "b) Diện tích trồng rau: $265-25=240$ m². Khối lượng rau: $240\\cdot3=720$ kg."
+    }
+   ]
+  },
+  "on-gk1-2026-cd4-c3": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "a) Diện tích hình chữ nhật: $16\\cdot8=128$ m². Diện tích hình bình hành: $16\\cdot6=96$ m². Diện tích khu đất: $128+96=224$ m²."
+    },
+    {
+     "t": "p",
+     "text": "b) Diện tích trồng cỏ: $224-40=184$ m²."
+    },
+    {
+     "t": "math",
+     "tex": "40\\cdot100\\,000+184\\cdot45\\,000=12\\,280\\,000\\ (\\text{đồng})."
+    }
+   ]
+  },
+  "on-gk1-2026-cd4-c4": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "a) Diện tích sân: $18\\cdot8+8\\cdot6=192$ m²."
+    },
+    {
+     "t": "p",
+     "text": "b) Đổi $50$ cm $=0{,}5$ m. Diện tích một viên: $0{,}5\\cdot0{,}5=0{,}25$ m². Cần $192:0{,}25=768$ viên."
+    },
+    {
+     "t": "math",
+     "tex": "768\\cdot22\\,000=16\\,896\\,000\\ (\\text{đồng})."
+    }
+   ]
+  },
+  "on-gk1-2026-cd4-c5": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "a) Diện tích khu vườn: $18\\cdot9+12\\cdot6=234$ m²."
+    },
+    {
+     "t": "math",
+     "tex": "P=18+9+6+6+12+15=66\\ (\\mathrm{m})"
+    },
+    {
+     "t": "p",
+     "text": "b) Chiều dài hàng rào: $66-3=63$ m."
+    },
+    {
+     "t": "math",
+     "tex": "63\\cdot125\\,000=7\\,875\\,000\\ (\\text{đồng})."
+    }
+   ]
+  },
+  "on-gk1-2026-cd4-c6": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "a) Diện tích bồn hoa: $12\\cdot8:2=48$ m². Diện tích khu vườn: $20\\cdot14=280$ m². Diện tích còn lại: $280-48=232$ m²."
+    },
+    {
+     "t": "p",
+     "text": "b) Tổng chi phí:"
+    },
+    {
+     "t": "math",
+     "tex": "48\\cdot150\\,000+232\\cdot60\\,000=21\\,120\\,000\\ (\\text{đồng})."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c1": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "A=(3+3^2)+(3^3+3^4)+\\cdots+(3^{2025}+3^{2026})=12(1+3^2+\\cdots+3^{2024})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 12, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c2": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "B=(5+5^2)+(5^3+5^4)+\\cdots+(5^{2025}+5^{2026})=30(1+5^2+\\cdots+5^{2024})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 30, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c3": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "C=(7+7^2)+(7^3+7^4)+\\cdots+(7^{2025}+7^{2026})=56(1+7^2+\\cdots+7^{2024})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 56, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c4": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "D=(2+2^2+2^3)+\\cdots+(2^{2026}+2^{2027}+2^{2028})=14(1+2^3+\\cdots+2^{2025})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 14, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c5": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "E=(3+3^2+3^3)+\\cdots+(3^{2026}+3^{2027}+3^{2028})=39(1+3^3+\\cdots+3^{2025})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 39, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c6": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "F=(5+5^2+5^3)+\\cdots+(5^{2026}+5^{2027}+5^{2028})=155(1+5^3+\\cdots+5^{2025})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 155, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c7": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "M=6(1+2^2+\\cdots+2^{2026})=14(1+2^3+\\cdots+2^{2025})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của cả 6 và 14, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c8": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "N=3(1+2^2+\\cdots+2^{2026})=7(1+2^3+\\cdots+2^{2025})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của cả 3 và 7, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c9": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "P=4(1+3^2+\\cdots+3^{2026})=13(1+3^3+\\cdots+3^{2025})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của cả 4 và 13, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c10": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Nhóm từng hai hoặc ba số hạng liên tiếp rồi đặt thừa số chung; số lượng số hạng chia hết cho kích thước nhóm."
+    },
+    {
+     "t": "math",
+     "tex": "Q=(4+4^2+4^3)+\\cdots+(4^{2026}+4^{2027}+4^{2028})=84(1+4^3+\\cdots+4^{2025})"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 84, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c11": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Đặt lũy thừa có số mũ nhỏ nhất làm nhân tử chung."
+    },
+    {
+     "t": "math",
+     "tex": "3^{2026}+3^{2027}=3^{2026}(1+3)=12\\cdot3^{2025}"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 12, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c12": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Đặt lũy thừa có số mũ nhỏ nhất làm nhân tử chung."
+    },
+    {
+     "t": "math",
+     "tex": "2^{2028}-2^{2025}=2^{2025}(2^3-1)=7\\cdot2^{2025}"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 7, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c13": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Đặt lũy thừa có số mũ nhỏ nhất làm nhân tử chung."
+    },
+    {
+     "t": "math",
+     "tex": "5^{2026}-5^{2024}=5^{2024}(5^2-1)=24\\cdot5^{2024}"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 24, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c14": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Đặt lũy thừa có số mũ nhỏ nhất làm nhân tử chung."
+    },
+    {
+     "t": "math",
+     "tex": "7^{2027}+7^{2026}=7^{2026}(7+1)=8\\cdot7^{2026}"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 8, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c15": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Đặt lũy thừa có số mũ nhỏ nhất làm nhân tử chung."
+    },
+    {
+     "t": "math",
+     "tex": "3^{2026}+3^{2027}+3^{2028}=3^{2026}(1+3+9)=13\\cdot3^{2026}"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 13, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c16": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Đặt lũy thừa có số mũ nhỏ nhất làm nhân tử chung."
+    },
+    {
+     "t": "math",
+     "tex": "10^{2026}+10^{2027}+10^{2028}=10^{2026}(1+10+100)=111\\cdot10^{2026}"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 111, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c17": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Đặt lũy thừa có số mũ nhỏ nhất làm nhân tử chung."
+    },
+    {
+     "t": "math",
+     "tex": "2^{2026}+2^{2027}+2^{2028}+2^{2029}=2^{2026}(1+2+4+8)=15\\cdot2^{2026}"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 15, nên có điều phải chứng minh."
+    }
+   ]
+  },
+  "on-gk1-2026-cd5-c18": {
+   "version": 1,
+   "answer": null,
+   "solution": [
+    {
+     "t": "p",
+     "text": "Đặt lũy thừa có số mũ nhỏ nhất làm nhân tử chung."
+    },
+    {
+     "t": "math",
+     "tex": "5^{2026}-5^{2025}+5^{2024}=5^{2024}(25-5+1)=21\\cdot5^{2024}"
+    },
+    {
+     "t": "p",
+     "text": "Biểu thức được viết thành bội của 21, nên có điều phải chứng minh."
     }
    ]
   }

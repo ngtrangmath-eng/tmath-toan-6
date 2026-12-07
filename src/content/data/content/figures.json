@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "kind": "figures",
- "updatedAt": "2026-12-02T08:42:36+00:00",
+ "updatedAt": "2026-12-07T06:01:40+00:00",
  "updatedBy": "tmath-admin",
  "data": {
   "tikzjax": {
@@ -1365,6 +1365,48 @@
     "engine": "svg",
     "tikz": "\\begin{tikzpicture}[\nx=0.42cm,y=0.42cm,\nline width=0.8pt,\nevery node/.style={font=\\footnotesize}\n]\n\n\\fill[mtxcamnhat] (0,0) rectangle (14,9);\n\\fill[pattern=north east lines,pattern color=mtxmuted]\n(0,0) rectangle (14,9);\n\\draw[mtxaxis,thick] (0,0) rectangle (14,9);\n\n\n\\fill[mtxlucnhat] (1,1) rectangle (13,8);\n\\draw[mtxaxis,thick] (1,1) rectangle (13,8);\n\n\n\\foreach \\a in {2.3,4.2,6.1,8,9.9,11.8}{\n\\foreach \\b in {2.2,6.8}{\n\\draw[mtxluc,line width=0.7pt]\n(\\a,\\b-0.42)--(\\a,\\b);\n\\fill[mtxluc]\n(\\a,\\b-0.25)\nellipse[x radius=0.24cm,y radius=0.08cm];\n\\foreach \\g in {0,72,144,216,288}{\n\\fill[mtxtimnhat,draw=mtxtim]\n($(\\a,\\b)+(\\g:0.095cm)$)\ncircle[radius=0.075cm];\n}\n\\fill[mtxcam] (\\a,\\b)\ncircle[radius=0.05cm];\n}\n}\n\n\\node[\ndraw=mtxaxis,\nfill=white,\nrounded corners=3pt,\ninner sep=4pt,\nfont=\\footnotesize\\bfseries\n] at (7,4.5){BỒN HOA};\n\n\n\\draw[mtxmuted] (0,9.15)--(0,10.1);\n\\draw[mtxmuted] (14,9.15)--(14,10.1);\n\\draw[mtxaxis,<->]\n(0,9.8)--(14,9.8)\nnode[midway,above]{$14$ m};\n\n\n\\draw[mtxmuted] (-0.2,0)--(-1.2,0);\n\\draw[mtxmuted] (-0.2,9)--(-1.2,9);\n\\draw[mtxaxis,<->]\n(-0.8,0)--(-0.8,9)\nnode[midway,left]{$9$ m};\n\n\n\\draw[mtxaxis,<->]\n(0,4.5)--(1,4.5)\nnode[midway,above,fill=white,inner sep=1pt]\n{$1$ m};\n\n\n\\fill[mtxcamnhat] (1,-1.3) rectangle (2,-0.6);\n\\fill[pattern=north east lines,pattern color=mtxmuted]\n(1,-1.3) rectangle (2,-0.6);\n\\draw[mtxaxis] (1,-1.3) rectangle (2,-0.6);\n\\node[anchor=west] at (2.3,-0.95){Lối đi};\n\n\\fill[mtxlucnhat] (7,-1.3) rectangle (8,-0.6);\n\\draw[mtxaxis] (7,-1.3) rectangle (8,-0.6);\n\\node[anchor=west] at (8.3,-0.95){Bồn hoa};\n\\end{tikzpicture}",
     "asset": "thi-thu-hk1-2026-de-02-h4-svg"
+   },
+   {
+    "id": "on-gk1-2026-h1",
+    "source": "chu_de_04.tex",
+    "engine": "svg",
+    "tikz": "",
+    "asset": "on-gk1-2026-h1-svg"
+   },
+   {
+    "id": "on-gk1-2026-h2",
+    "source": "chu_de_04.tex",
+    "engine": "svg",
+    "tikz": "",
+    "asset": "on-gk1-2026-h2-svg"
+   },
+   {
+    "id": "on-gk1-2026-h3",
+    "source": "chu_de_04.tex",
+    "engine": "svg",
+    "tikz": "",
+    "asset": "on-gk1-2026-h3-svg"
+   },
+   {
+    "id": "on-gk1-2026-h4",
+    "source": "chu_de_04.tex",
+    "engine": "svg",
+    "tikz": "",
+    "asset": "on-gk1-2026-h4-svg"
+   },
+   {
+    "id": "on-gk1-2026-h5",
+    "source": "chu_de_04.tex",
+    "engine": "svg",
+    "tikz": "",
+    "asset": "on-gk1-2026-h5-svg"
+   },
+   {
+    "id": "on-gk1-2026-h6",
+    "source": "chu_de_04.tex",
+    "engine": "svg",
+    "tikz": "",
+    "asset": "on-gk1-2026-h6-svg"
    }
   ]
  }

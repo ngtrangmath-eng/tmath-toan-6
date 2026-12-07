@@ -12,6 +12,7 @@ import { LessonPage } from './pages/Lesson';
 import { PracticeIndex } from './pages/PracticeIndex';
 import { PracticeSession } from './pages/PracticeSession';
 import { TestsIndex } from './pages/TestsIndex';
+import { MidtermReview } from './pages/MidtermReview';
 import { TestTake } from './pages/TestTake';
 import { TestResult } from './pages/TestResult';
 import { GamesIndex } from './pages/GamesIndex';
@@ -62,6 +63,7 @@ export function App() {
                 <Route path="luyen-tap" element={<PracticeIndex />} />
                 <Route path="luyen-tap/lam" element={<PracticeSession />} />
                 <Route path="kiem-tra" element={<TestsIndex />} />
+                <Route path="on-tap/giua-ki-1" element={<MidtermReview />} />
                 <Route path="kiem-tra/ket-qua/:attemptId" element={<RequireAuth><TestResult /></RequireAuth>} />
                 <Route path="kiem-tra/:assessmentId" element={<RequireAuth><TestTake /></RequireAuth>} />
                 <Route path="kiem-tra-nhanh/ket-qua/:attemptId" element={<RequireAuth><QuickQuizResult /></RequireAuth>} />

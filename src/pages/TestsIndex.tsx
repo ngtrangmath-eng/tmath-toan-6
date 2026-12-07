@@ -5,6 +5,7 @@ import { ErrorState, Loading } from '../components/States';
 import { useAsync, useAuth, useTitle } from '../lib/hooks';
 import { PageHero } from '../components/PageHero';
 import { isMockExam } from '../domain/mock-exams';
+import { MIDTERM_REVIEW_PATH, MIDTERM_TOPICS } from '../domain/midterm-review';
 
 const GROUPS: { type: AssessmentType; desc: string }[] = [
   { type: 'kiem-tra-ngan', desc: 'Kiểm tra nhanh cuối mỗi bài: 4 câu (2 trắc nghiệm, 2 tự luận), 10 điểm, không tính giờ, lưu nháp được. Cũng mở được ở cuối bài trong thẻ Tự học.' },
@@ -30,6 +31,15 @@ export function TestsIndex() {
         lead={<>Các đề ở đây là đề <strong>tự luyện và ôn tập</strong>, giúp em tự đánh giá. Kết quả không phải điểm kiểm tra chính thức của nhà trường. Trong khi làm bài, đáp án và Gia sư được khóa; sau khi nộp em xem lại từng câu.</>}>
         {!user && <p className="alert alert-info small" style={{ margin: 0 }}>Em cần <Link to="/dang-nhap?tiep=/kiem-tra">đăng nhập</Link> để làm bài kiểm tra và lưu kết quả.</p>}
       </PageHero>
+      <section className="test-group" aria-labelledby="on-tap-giua-ki-1">
+        <p className="kicker">Toán Cô Trang · 5 chủ đề · 90 bài và ý</p>
+        <h2 id="on-tap-giua-ki-1">Ôn tập kiểm tra giữa kì I</h2>
+        <p>Ôn theo từng dạng với kiến thức cần nhớ, hình minh họa và lời giải tham khảo. Có thể đọc tài liệu hoặc luyện từng câu; đăng nhập để lưu kết quả.</p>
+        <div className="cols">{MIDTERM_TOPICS.map(t => <div className="panel practice-card" key={t.id}>
+          <span className="tag">Chủ đề {t.number} · {t.count} bài và ý</span><h3>{t.title}</h3><p className="small muted">{t.description}</p>
+          <div className="btn-row"><Link className="btn btn-secondary btn-sm" to={`${MIDTERM_REVIEW_PATH}?chu-de=${t.number}`}>Xem chủ đề</Link><Link className="btn btn-ghost btn-sm" to={`/luyen-tap/lam?bo=${t.id}`}>Luyện từng câu</Link></div>
+        </div>)}</div>
+      </section>
       {mockExams.length > 0 && (
         <section className="test-group mock-exams" aria-labelledby="thi-thu-hk1">
           <p className="kicker">Thi thử Toán 6</p>
