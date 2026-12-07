@@ -773,8 +773,9 @@ export class LocalApi implements TMathApi {
     const answers = input.answers.map((a) => {
       const q = qs.find((x) => x.id === a.questionId);
       if (!q) throw new ApiError('Câu hỏi không tồn tại: ' + a.questionId, 'not_found');
-      const g = gradeAnswer(q, a.response, 1);
-      const base: AttemptAnswer = { questionId: q.id, version: q.version, response: a.response, usedHints: a.usedHints, ...g };
+      const response = capResponse(a.response);
+      const g = gradeAnswer(q, response, 1);
+      const base: AttemptAnswer = { questionId: q.id, version: q.version, response, usedHints: a.usedHints, ...g };
       return q.type === 'essay' && a.selfGrade ? applySelfGrade(base, a.selfGrade) : base;
     });
     const attempt: Attempt = {

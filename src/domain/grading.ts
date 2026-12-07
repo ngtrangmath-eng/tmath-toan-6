@@ -62,7 +62,8 @@ export function gradeAnswer(q: Question, response: AttemptAnswer['response'], ma
       return { correct: right === key.length, earned: Math.round((right / key.length) * max * 100) / 100, max };
     }
     case 'short': {
-      const ok = isShortAnswerCorrect(String(q.answer ?? ''), String(response));
+      const final = response && typeof response === 'object' && !Array.isArray(response) ? response.final : response;
+      const ok = isShortAnswerCorrect(String(q.answer ?? ''), String(final));
       return { correct: ok, earned: ok ? max : 0, max };
     }
     case 'essay':

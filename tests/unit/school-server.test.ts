@@ -47,6 +47,18 @@ beforeEach(() => { database = new Database(); env = { TMATH_AI_DB: database, TMA
 const adminInput = { username: 'admin', password: 'matkhau1', displayName: 'Quản trị' };
 
 describe('Máy chủ tài khoản dùng chung với SQLite thật', () => {
+  it('chấm đáp số có kèm bài làm, lưu cả cách làm và đọc lại được trên thiết bị khác', async () => {
+    const student = new Browser();
+    await student.call('register', { username: 'inline.student', displayName: 'An', password: 'password1', guardianConsent: true });
+    const response = { work: '125 - 78 = 47, lấy dấu âm.', final: '-47' };
+    const saved = await student.call('savePracticeAttempt', { activityId: 'on-gk1-2026-cd1', title: 'Ôn tập giữa kì I', questionIds: ['on-gk1-2026-cd1-c1'], answers: [{ questionId: 'on-gk1-2026-cd1-c1', version: 1, response, usedHints: 0, correct: false, earned: 0, max: 1 }], startedAt: new Date().toISOString() });
+    expect(saved.status).toBe(200); expect(saved.data.score).toBe(1);
+    const anotherDevice = new Browser();
+    await anotherDevice.call('login', 'inline.student', 'password1');
+    const attempts = await anotherDevice.call('listMyAttempts');
+    expect(attempts.data[0].answers[0].response).toEqual(response);
+    expect(attempts.data[0].answers[0].correct).toBe(true);
+  });
   it('mã lớp cố định nhận cả chữ hoa và chữ thường; học sinh tự do và cũ đều thuộc quản lý của admin', async () => {
     const admin = new Browser(true); await admin.call('setupFirstAdmin', adminInput);
     env.TMATH_ENROLLMENT_CLASS = JSON.stringify({ id: 'c-trang-01', ownerUsername: 'admin', name: 'Lớp Toán của Cô Trang', schoolYear: '2026–2027', joinCode: 'msTrang01' });

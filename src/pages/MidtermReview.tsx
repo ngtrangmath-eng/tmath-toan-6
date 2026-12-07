@@ -3,11 +3,13 @@ import { api } from '../data';
 import { Blocks } from '../components/Blocks';
 import { ErrorState, Loading } from '../components/States';
 import { PageHero } from '../components/PageHero';
-import { useAsync, useTitle } from '../lib/hooks';
+import { useAsync, useAuth, useTitle } from '../lib/hooks';
+import { MidtermWorksheet } from '../components/MidtermWorksheet';
 import { MIDTERM_REVIEW_PATH, MIDTERM_TOPICS } from '../domain/midterm-review';
 
 export function MidtermReview() {
   useTitle('Ôn tập kiểm tra giữa kì I');
+  const { user } = useAuth();
   const [params] = useSearchParams();
   const topic = MIDTERM_TOPICS.find(t => String(t.number) === params.get('chu-de')) ?? MIDTERM_TOPICS[0];
   const data = useAsync(async () => {
@@ -18,7 +20,7 @@ export function MidtermReview() {
   }, [topic.id]);
   return <div className="page page-narrow">
     <Link className="small" to="/kiem-tra">Về mục Kiểm tra</Link>
-    <PageHero kicker="Toán Cô Trang · Toán 6" title="Ôn tập kiểm tra giữa kì I" tone="mint" lead="5 chủ đề, 90 bài và ý luyện tập. Đọc kiến thức cần nhớ và đề bài, rồi chọn Luyện từng câu để làm bài. Đáp án tham khảo chỉ hiện sau khi em nhập bài làm và bấm kiểm tra hoặc đối chiếu." />
+    <PageHero kicker="Toán Cô Trang · Toán 6" title="Ôn tập kiểm tra giữa kì I" tone="mint" lead="5 chủ đề, 90 bài và ý luyện tập. Nhập bài làm ngay dưới mỗi câu rồi bấm Kiểm tra đáp án. Đáp án tham khảo chỉ hiện cho câu em đã làm; bấm Lưu kết quả để giữ bài làm khi học xong." />
     <nav className="btn-row" aria-label="Chọn chủ đề ôn tập">
       {MIDTERM_TOPICS.map(t => <Link key={t.id} className={`btn btn-sm ${t.id === topic.id ? '' : 'btn-secondary'}`} aria-current={t.id === topic.id ? 'page' : undefined} to={`${MIDTERM_REVIEW_PATH}?chu-de=${t.number}`}>Chủ đề {t.number}: {t.title}</Link>)}
     </nav>
@@ -27,11 +29,7 @@ export function MidtermReview() {
       <div className="content"><h3>Kiến thức cần nhớ</h3><Blocks blocks={topic.notes} /></div>
       <div className="btn-row"><Link className="btn" to={`/luyen-tap/lam?bo=${topic.id}`}>Luyện từng câu</Link><a className="btn btn-ghost" href={`${import.meta.env.BASE_URL}on-tap-giua-ki-1/Toan_co_Trang_5_chu_de_TEX.zip`} download>Tải tài liệu TEX gốc</a></div>
     </section>
-    <p className="small muted">Em cần nhập đáp số hoặc bài làm trong “Luyện từng câu” để mở lời giải của câu đó. Đăng nhập để lưu kết quả. Bộ tài liệu có cả số nguyên và nội dung nâng cao; em chọn phần theo hướng dẫn ôn tập của thầy cô.</p>
-    {data.loading ? <Loading /> : data.error ? <ErrorState error={data.error} onRetry={data.reload} /> : <div className="stack">
-      {data.data?.map((q, i) => <article className="panel" key={q.id}>
-        <h3>{topic.number <= 2 ? `Câu ${i+1}` : `Bài ${i+1}`}</h3><div className="content"><Blocks blocks={q.stem} /></div>
-      </article>)}
-    </div>}
+    <p className="small muted">Câu tính và tìm x được kiểm tra đáp số tự động. Câu tự luận có lời giải để đối chiếu và tự đánh giá sau khi nhập bài làm. Đăng nhập để lưu kết quả vào hồ sơ.</p>
+    {data.loading ? <Loading /> : data.error ? <ErrorState error={data.error} onRetry={data.reload} /> : data.data && <MidtermWorksheet key={`${topic.id}:${user?.id ?? 'guest'}`} topic={topic} questions={data.data} />}
   </div>;
 }

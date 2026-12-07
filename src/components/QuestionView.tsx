@@ -101,11 +101,14 @@ export function QuestionView({ q, value, onChange, reveal, index, showMeta = tru
       )}
 
       {q.type === 'short' && (
+        <>
+        {isObj && <MathAnswer id={`${name}-work`} label="Bài làm của em" disabled={disabled} value={(value as { work: string }).work} onChange={work => onChange?.({ work, final: (value as { final: string }).final })} />}
         <div className="field" style={{ maxWidth: 320 }}>
           <label htmlFor={name}>Kết quả của em</label>
-          <input id={name} type="text" inputMode="decimal" autoComplete="off" value={typeof value === 'string' ? value : ''} disabled={disabled} onChange={(e) => onChange?.(e.target.value)} placeholder="Ví dụ: 108" />
+          <input id={name} type="text" inputMode="decimal" autoComplete="off" value={typeof value === 'string' ? value : isObj ? (value as { final: string }).final : ''} disabled={disabled} onChange={(e) => onChange?.(isObj ? { work: (value as { work: string }).work, final: e.target.value } : e.target.value)} placeholder="Ví dụ: 108" />
           {reveal && <span className="hint">Đáp án: <strong><MathText text={'$' + String(reveal.answer) + '$'} /></strong></span>}
         </div>
+        </>
       )}
 
       {q.type === 'essay' && !split && (
