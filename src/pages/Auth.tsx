@@ -95,10 +95,9 @@ export function Register() {
   const nav = useNavigate();
   const [params] = useSearchParams();
   const fromTrial = params.get('tu') === 'hoc-thu';
-  const [f, setF] = useState({ displayName: '', username: '', password: '', again: '', joinCode: '', website: '' });
+  const [f, setF] = useState({ displayName: '', username: '', password: '', again: '', joinCode: params.get('ma-lop') ?? '', website: '' });
   const [grade, setGrade] = useState<number | null>(6);
   const [consent, setConsent] = useState(false);
-  const [withCode, setWithCode] = useState(fromTrial || params.get('co-ma-lop') === '1');
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
   const toast = useToast();
@@ -123,7 +122,7 @@ export function Register() {
           try {
             const r = await api.register({
               displayName: f.displayName, username: f.username, password: f.password, grade,
-              guardianConsent: consent, joinCode: withCode ? f.joinCode : '', website: f.website,
+              guardianConsent: consent, joinCode: f.joinCode.trim(), website: f.website,
             });
             saveLoginMemory(r.user.username, readLoginMemory().remember);
             let imported = '';
@@ -146,7 +145,7 @@ export function Register() {
       >
         <h1>Tạo tài khoản học sinh</h1>
         {fromTrial && <p className="alert alert-info small">Cảm ơn em đã học thử TMath! Tạo tài khoản để lưu kết quả; có mã lớp của thầy cô thì nhập luôn bên dưới.</p>}
-        <p className="small muted">Không cần mã lớp. Sau khi đăng ký, hệ thống cấp cho em một <strong>mã học sinh</strong> và tạo hồ sơ học tập riêng.</p>
+        <p className="small muted">Nhập mã lớp nếu thầy cô đã cung cấp, hoặc để trống để tự học. Sau khi đăng ký, em có <strong>mã học sinh</strong> và hồ sơ học tập riêng.</p>
         {err && <div className="alert alert-error" role="alert">{err}</div>}
         <div className="field"><label htmlFor="r-name">Tên hiển thị</label><span className="hint">Tên thầy cô và em thấy trên website, ví dụ “Minh Anh”. Không cần họ tên đầy đủ.</span><input id="r-name" type="text" maxLength={40} value={f.displayName} onChange={set('displayName')} required /></div>
         <fieldset className="field grade-pick">
@@ -160,13 +159,7 @@ export function Register() {
         <div className="field"><label htmlFor="r-again">Nhập lại mật khẩu</label><input id="r-again" type="password" autoComplete="new-password" value={f.again} onChange={set('again')} required /></div>
         {/* Ô bẫy chống đăng ký tự động: người dùng không thấy, máy tự điền sẽ bị từ chối */}
         <div className="hp-field" aria-hidden="true"><label htmlFor="r-web">Website</label><input id="r-web" type="text" tabIndex={-1} autoComplete="off" value={f.website} onChange={set('website')} /></div>
-        <label className="check">
-          <input type="checkbox" checked={withCode} onChange={(e) => setWithCode(e.target.checked)} />
-          <span>Em có mã lớp của thầy cô (không bắt buộc)</span>
-        </label>
-        {withCode && (
-          <div className="field"><label htmlFor="r-code">Mã lớp</label><input id="r-code" type="text" autoCapitalize="characters" autoComplete="off" value={f.joinCode} onChange={set('joinCode')} placeholder="Ví dụ: K7M2QX" /></div>
-        )}
+        <div className="field"><label htmlFor="r-code">Mã lớp (không bắt buộc)</label><input id="r-code" type="text" autoCapitalize="none" autoComplete="off" spellCheck={false} maxLength={30} value={f.joinCode} onChange={set('joinCode')} placeholder="Nhập mã lớp thầy cô đã cung cấp" aria-describedby="r-code-hint" /><span id="r-code-hint" className="hint">Có mã: em được xếp vào lớp của thầy cô. Để trống: em tự học và tài khoản vẫn được quản trị viên quản lý.</span></div>
         <label className="check consent">
           <input id="r-consent" type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} />
           <span>Bố mẹ hoặc người giám hộ của em <strong>đã biết và đồng ý</strong> cho em tạo tài khoản TMath. TMath chỉ lưu tên hiển thị, khối lớp và kết quả học tập để em tự học; không công khai hồ sơ của em.</span>

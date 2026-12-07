@@ -47,6 +47,36 @@ beforeEach(() => { database = new Database(); env = { TMATH_AI_DB: database, TMA
 const adminInput = { username: 'admin', password: 'matkhau1', displayName: 'Quản trị' };
 
 describe('Máy chủ tài khoản dùng chung với SQLite thật', () => {
+  it('mã lớp cố định nhận cả chữ hoa và chữ thường; học sinh tự do và cũ đều thuộc quản lý của admin', async () => {
+    const admin = new Browser(true); await admin.call('setupFirstAdmin', adminInput);
+    env.TMATH_ENROLLMENT_CLASS = JSON.stringify({ id: 'c-trang-01', ownerUsername: 'admin', name: 'Lớp Toán của Cô Trang', schoolYear: '2026–2027', joinCode: 'msTrang01' });
+    const student = new Browser();
+    const joined = await student.call('register', { username: 'in.class', displayName: 'Trong lớp', password: 'matkhau1', guardianConsent: true, joinCode: '  MSTRANG01  ' });
+    expect(joined.status).toBe(200); expect(joined.data.user.classId).toBe('c-trang-01');
+    const free = new Browser();
+    const independent = await free.call('register', { username: 'free.student', displayName: 'Tự học', password: 'matkhau1', guardianConsent: true });
+    expect(independent.status).toBe(200); expect(independent.data.user.classId).toBeNull();
+    await free.call('saveMyProgress', 't6-c1-b1', { lastSection: 'vi-du' });
+    expect((await free.call('joinClass', 'msTrang01')).status).toBe(200);
+    expect((await free.call('getMyProgress', 't6-c1-b1')).data.lastSection).toBe('vi-du');
+    const oldStore = memoryStore(), old = new LocalApi(oldStore);
+    await old.register({ username: 'old.free', displayName: 'Học sinh cũ', password: 'old-password', guardianConsent: true });
+    const account = JSON.parse(oldStore.get('tmath.v1.db')!).users[0];
+    expect((await new Browser().call('importLegacyStudents', [account])).data.imported).toBe(1);
+    expect((await new Browser().call('login', 'old.free', 'old-password')).status).toBe(200);
+    const users = (await admin.call('listUsers')).data;
+    expect(users.filter((u: { role: string }) => u.role === 'student')).toHaveLength(3);
+    expect(users.find((u: { username: string }) => u.username === 'old.free').classId).toBeNull();
+    const classes = (await admin.call('listClasses')).data;
+    expect(classes).toHaveLength(1); expect(classes[0]).toMatchObject({ joinCode: 'msTrang01', joinCodePermanent: true });
+    expect((await admin.call('listClasses')).data).toHaveLength(1);
+    const invalid = await new Browser().call('register', { username: 'bad.code', displayName: 'Sai mã', password: 'matkhau1', guardianConsent: true, joinCode: 'wrong-code' });
+    expect(invalid.status).toBe(404); expect((await admin.call('listUsers')).data).toHaveLength(4);
+    await admin.call('regenerateJoinCode', 'c-trang-01', 14);
+    const changed = (await admin.call('listClasses')).data[0];
+    expect(changed.joinCodePermanent).toBe(false); expect(changed.joinCode).not.toBe('msTrang01');
+    expect((await admin.call('listClasses')).data[0].joinCode).toBe(changed.joinCode);
+  });
   it('không cho khách khởi tạo quản trị, gọi phương thức riêng hoặc đọc danh sách người dùng', async () => {
     const guest = new Browser();
     expect((await guest.call('setupFirstAdmin', adminInput)).status).toBe(403);

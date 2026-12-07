@@ -4,12 +4,14 @@ import type { GameRun } from '../src/games/engine/types';
 import { loadSchoolState, saveSchoolState, type SchoolDatabase } from './school-store';
 import methodNames from './school-methods.json';
 import { deriveSchoolPassword } from './password-kdf';
+import { ensureEnrollmentClass } from './enrollment-class';
 
 export interface SchoolEnvironment {
   TMATH_AI_DB?: SchoolDatabase;
   TMATH_OWNER_EMAIL?: string;
   TMATH_BOOTSTRAP_ACCOUNT?: string;
   TMATH_ALLOWED_ORIGINS?: string;
+  TMATH_ENROLLMENT_CLASS?: string;
 }
 const methods = new Set(methodNames), DB_KEY = 'tmath.v1.db', TOKEN_KEY = 'tmath.v1.session';
 const jsonHeaders = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Vary': 'Origin' };
@@ -70,6 +72,7 @@ export async function handleSchoolRequest(request: Request, env: SchoolEnvironme
         if (account.role !== 'admin' || !account.passwordHash || !account.salt || !account.id || typeof account.mustChangePassword !== 'boolean') throw new Error('Invalid bootstrap account');
         Object.assign(state, { schema: 2, users: [account] });
       }
+      ensureEnrollmentClass(state, env.TMATH_ENROLLMENT_CLASS);
       const values = new Map<string, string>(Object.keys(state).length ? [[DB_KEY, JSON.stringify(state)]] : []);
       values.set(TOKEN_KEY, token.startsWith('s-') ? token : '');
       const guestRuns = new Map<string, GameRun>(guestRow ? JSON.parse(guestRow.payload) : []);

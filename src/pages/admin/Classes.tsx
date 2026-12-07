@@ -5,6 +5,7 @@ import { ConfirmButton } from '../../components/ConfirmButton';
 import type { ClassRoom } from '../../domain/types';
 import { ErrorState, Loading } from '../../components/States';
 import { errorText, useAsync, useTitle, useToast } from '../../lib/hooks';
+import { copyText } from '../../lib/clipboard';
 
 export function AdminClasses() {
   useTitle('Lớp học');
@@ -38,7 +39,8 @@ function ClassPanel({ c, onChange }: { c: ClassRoom; onChange: () => void }) {
   const toast = useToast();
   const students = useAsync(() => api.listStudents(c.id), [c.id]);
   const [reset, setReset] = useState<{ id: string; pw: string } | null>(null);
-  const expired = new Date(c.joinCodeExpiresAt).getTime() < Date.now();
+  const expired = !c.joinCodePermanent && new Date(c.joinCodeExpiresAt).getTime() < Date.now();
+  const registrationLink = new URL(`#/dang-ky?ma-lop=${encodeURIComponent(c.joinCode)}`, window.location.href).href;
   return (
     <section className="panel">
       <div className="class-head">
@@ -49,8 +51,9 @@ function ClassPanel({ c, onChange }: { c: ClassRoom; onChange: () => void }) {
         <div className="join-code">
           <span className="small">Mã tham gia</span>
           <strong className="code-word">{c.joinCode}</strong>
-          <span className={`small ${expired ? 'tag tag-bad' : 'muted'}`}>{expired ? 'Đã hết hạn' : `Hết hạn ${new Date(c.joinCodeExpiresAt).toLocaleDateString('vi-VN')}`}</span>
-          <button className="btn btn-secondary btn-sm" onClick={async () => { try { await api.regenerateJoinCode(c.id, 14); toast('Đã cấp mã mới, mã cũ hết hiệu lực'); onChange(); } catch (e) { toast(errorText(e), 'error'); } }}>Cấp mã mới (14 ngày)</button>
+          <span className={`small ${expired ? 'tag tag-bad' : 'muted'}`}>{c.joinCodePermanent ? 'Mã cố định, không hết hạn' : expired ? 'Đã hết hạn' : `Hết hạn ${new Date(c.joinCodeExpiresAt).toLocaleDateString('vi-VN')}`}</span>
+          <button className="btn btn-secondary btn-sm" onClick={async () => { try { await copyText(registrationLink); toast('Đã sao chép link đăng ký có sẵn mã lớp'); } catch (e) { toast(errorText(e), 'error'); } }}>Sao chép link đăng ký</button>
+          <ConfirmButton className="btn btn-ghost btn-sm" confirmText="Bấm lần nữa: vô hiệu mã cũ và cấp mã mới" onConfirm={async () => { try { await api.regenerateJoinCode(c.id, 14); toast('Đã cấp mã mới, mã cũ hết hiệu lực'); onChange(); } catch (e) { toast(errorText(e), 'error'); } }}>Cấp mã mới (14 ngày)</ConfirmButton>
         </div>
       </div>
       {students.loading ? <Loading /> : !students.data?.length ? <p className="muted">Chưa có học sinh. Phát mã <strong>{c.joinCode}</strong>: học sinh đã có tài khoản vào Hồ sơ → “Tham gia lớp học”; học sinh mới nhập mã ngay khi tạo tài khoản.</p> : (

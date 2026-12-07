@@ -237,6 +237,7 @@ export interface ClassRoom {
   teacherId: string;
   joinCode: string;
   joinCodeExpiresAt: string;
+  joinCodePermanent?: boolean;
   createdAt: string;
   isDemo: boolean;
 }

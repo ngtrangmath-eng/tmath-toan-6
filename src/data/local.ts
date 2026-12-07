@@ -462,9 +462,9 @@ export class LocalApi implements TMathApi {
 
   private findClassByCode(joinCode: string): ClassRoom {
     const code = joinCode.trim().toUpperCase();
-    const cls = this.db.classes.find((c) => c.joinCode === code);
+    const cls = this.db.classes.find((c) => c.joinCode.trim().toUpperCase() === code);
     if (!cls) throw new ApiError('Mã lớp không đúng. Em kiểm tra lại mã giáo viên đã phát.', 'not_found');
-    if (new Date(cls.joinCodeExpiresAt).getTime() < Date.now()) throw new ApiError('Mã lớp đã hết hạn. Em nhờ giáo viên cấp mã mới.', 'invalid');
+    if (!cls.joinCodePermanent && new Date(cls.joinCodeExpiresAt).getTime() < Date.now()) throw new ApiError('Mã lớp đã hết hạn. Em nhờ giáo viên cấp mã mới.', 'invalid');
     return cls;
   }
 
@@ -1207,6 +1207,7 @@ export class LocalApi implements TMathApi {
     const u = this.requireRole('teacher', 'admin');
     const cls = this.assertOwnsClass(u, classId);
     cls.joinCode = makeJoinCode();
+    cls.joinCodePermanent = false;
     cls.joinCodeExpiresAt = new Date(Date.now() + Math.max(1, validDays) * 86_400_000).toISOString();
     this.audit(u.id, 'cap-ma-lop', cls.name);
     this.persist();
