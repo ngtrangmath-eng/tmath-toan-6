@@ -1,74 +1,15 @@
 <!doctype html>
-<html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="TMath – website tự học Toán 6: tự học, luyện tập, kiểm tra, trò chơi và hồ sơ tự học." />
-    <meta name="theme-color" content="#4338ca" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234338ca'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E" />
-    <title>TMath – Tự học Toán 6</title>
-    <!-- Công thức: MathJax 3 (học liệu soạn bằng LaTeX). Hình TikZ: TikZJax. Cùng cài đặt với tmath-admin/preview. -->
-    <script>
-      window.MathJax = {
-        tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']], processEscapes: true,
-               packages: { '[+]': ['ams', 'textmacros'] } },
-        loader: { load: ['[tex]/textmacros'] },
-        // Chữ tiếng Việt trong \text{...} dùng phông của trang (phông MathJax không có dấu tiếng Việt).
-        chtml: { mtextInheritFont: true },
-        options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code', 'input'] },
-        startup: {
-          typeset: false,
-          ready: function () { MathJax.startup.defaultReady(); window.dispatchEvent(new Event('tmath-mathjax')); },
-        },
-      };
-    </script>
-    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml-full.js"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@drgrice1/tikzjax@1.0.0-beta24/dist/fonts.css" />
-    <script defer src="https://cdn.jsdelivr.net/npm/@drgrice1/tikzjax@1.0.0-beta24/dist/tikzjax.js"></script>
-    <script type="module" crossorigin src="/tmath-toan-6/assets/index-Bp4w-MJm.js"></script>
-    <link rel="stylesheet" crossorigin href="/tmath-toan-6/assets/index-D7W98Lxc.css">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script>
-      // Báo lỗi dễ hiểu nếu trang không khởi động được (trình duyệt quá cũ, bị chặn JavaScript…).
-      (function () {
-        var shown = false;
-        function show(msg) {
-          if (shown) return;
-          var root = document.getElementById('root');
-          if (root && root.childElementCount > 0 && !msg) return;
-          shown = true;
-          var box = document.createElement('div');
-          box.setAttribute('role', 'alert');
-          box.style.cssText = 'max-width:560px;margin:40px auto;padding:20px;border:2px solid #b91c1c;border-radius:14px;font:16px/1.5 system-ui,sans-serif;color:#1e1b4b;background:#fff';
-          box.innerHTML = '<h2 style="margin:0 0 8px">TMath chưa mở được trên trình duyệt này</h2>' +
-            '<p>Hãy mở tệp bằng <b>Google Chrome</b>, <b>Microsoft Edge</b> hoặc <b>Safari bản mới</b> (bấm chuột phải vào tệp → Mở bằng). ' +
-            'Không xem bằng chế độ xem nhanh của Finder/Tệp hoặc khung xem trước trong ứng dụng khác.</p>' +
-            (msg ? '<p style="font-size:13px;color:#4b4f72">Chi tiết lỗi (gửi cho người hỗ trợ): <code></code></p>' : '');
-          if (msg) box.querySelector('code').textContent = msg;
-          document.body.insertBefore(box, document.body.firstChild);
-        }
-        window.addEventListener('error', function (e) { if (!document.getElementById('root').childElementCount) show(String(e.message || e)); });
-        window.addEventListener('unhandledrejection', function (e) { if (!document.getElementById('root').childElementCount) show(String(e.reason && e.reason.message || e.reason)); });
-        (function wait() {
-          // Mở từ địa chỉ Web App: trang nạp còn đang tải mã website thì đợi thêm.
-          setTimeout(function () { if (window.TMATH_SITE_LOADING) return wait(); if (!document.getElementById('root').childElementCount) show(''); }, 8000);
-        })();
-      })();
-    </script>
-    <noscript>TMath cần bật JavaScript để hoạt động.</noscript>
-    <script>
-      // Bản một tệp (file:// hoặc mở từ địa chỉ Web App của Google): bộ soạn công thức MathLive không đoán được đường dẫn tệp của chính nó và ghi
-      // lỗi vào console (vô hại – TMath không tải phông/âm thanh theo đường dẫn). Chỉ ẩn đúng thông báo đó.
-      if (location.protocol === 'file:' || /\.googleusercontent\.com$/.test(location.hostname)) (function () {
-        var orig = console.error;
-        console.error = function (a) {
-          if (Object.prototype.toString.call(a) === '[object Array]' && String(a).indexOf('index.html') !== -1) return;
-          if (typeof a === 'string' && a.indexOf("Can't use relative paths") !== -1) return;
-          return orig.apply(console, arguments);
-        };
-      })();
-    </script>
-  </body>
-</html>
+<!-- Copyright © 2026 TMath – Nguyễn Thị Huyền Trang. All Rights Reserved. | Trường THCS Tân An Hội -->
+<html lang="vi"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="application-name" content="TMath" /><meta name="description" content="TMath – website tự học Toán 6 do Thạc sĩ Toán học, Giáo viên Toán Nguyễn Thị Huyền Trang (Trường THCS Tân An Hội) xây dựng: tự học, TMath Studio, luyện tập, kiểm tra, trò chơi và hồ sơ tự học." /><meta name="author" content="Nguyễn Thị Huyền Trang – Thạc sĩ Toán học, Giáo viên Toán, Trường THCS Tân An Hội" /><meta name="creator" content="Nguyễn Thị Huyền Trang" /><meta name="publisher" content="TMath – Trường THCS Tân An Hội" /><meta name="copyright" content="Copyright © 2026 TMath – Nguyễn Thị Huyền Trang. All Rights Reserved." /><meta name="rights" content="Copyright © 2026 TMath – Nguyễn Thị Huyền Trang. All Rights Reserved." /><meta name="theme-color" content="#e8336e" /><link rel="canonical" href="https://ngtrangmath-eng.github.io/tmath-toan-6/" /><meta property="og:site_name" content="TMath" /><meta property="og:type" content="website" /><meta property="og:locale" content="vi_VN" /><meta property="og:title" content="TMath – Tự học Toán 6 | Cô Nguyễn Thị Huyền Trang" /><meta property="og:description" content="Website tự học Toán 6 do Thạc sĩ Toán học – Giáo viên Toán Nguyễn Thị Huyền Trang (Trường THCS Tân An Hội) xây dựng." /><meta property="og:url" content="https://ngtrangmath-eng.github.io/tmath-toan-6/" /><meta name="twitter:card" content="summary" /><meta name="twitter:title" content="TMath – Tự học Toán 6 | Cô Nguyễn Thị Huyền Trang" /><meta name="twitter:description" content="Website tự học Toán 6 của tác giả Nguyễn Thị Huyền Trang (Thạc sĩ Toán học – Giáo viên Toán, Trường THCS Tân An Hội)." /><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e8336e'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E" /><title>TMath – Tự học Toán 6</title>
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"EducationalOrganization","@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#organization","name":"Trường THCS Tân An Hội"},{"@type":"Person","@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#author","name":"Nguyễn Thị Huyền Trang","jobTitle":"Thạc sĩ Toán học – Giáo viên Toán","worksFor":{"@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#organization"},"url":"https://ngtrangmath-eng.github.io/tmath-toan-6/#/tac-gia"},{"@type":"WebSite","@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#website","name":"TMath","alternateName":"TMath – Tự học Toán 6","url":"https://ngtrangmath-eng.github.io/tmath-toan-6/","inLanguage":"vi","copyrightYear":2026,"copyrightNotice":"Copyright © 2026 TMath – Nguyễn Thị Huyền Trang. All Rights Reserved.","copyrightHolder":{"@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#author"},"creator":{"@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#author"},"publisher":{"@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#organization"}},{"@type":"WebApplication","@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#webapp","name":"TMath – Website tự học Toán 6","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":"vi","isAccessibleForFree":true,"url":"https://ngtrangmath-eng.github.io/tmath-toan-6/","author":{"@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#author"},"copyrightYear":2026,"copyrightHolder":{"@id":"https://ngtrangmath-eng.github.io/tmath-toan-6/#author"},"license":"https://ngtrangmath-eng.github.io/tmath-toan-6/#/ban-quyen"}]}</script>
+ 
+ <script>window.MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]],displayMath:[["$$","$$"],["\\[","\\]"]],processEscapes:!0,packages:{"[+]":["ams","textmacros"]}},loader:{load:["[tex]/textmacros"]},chtml:{mtextInheritFont:!0},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code","input"]},startup:{typeset:!1,ready:function(){MathJax.startup.defaultReady(),window.dispatchEvent(new Event("tmath-mathjax"))}}};</script>
+ <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml-full.js"></script>
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@drgrice1/tikzjax@1.0.0-beta24/dist/fonts.css" />
+ <script defer src="https://cdn.jsdelivr.net/npm/@drgrice1/tikzjax@1.0.0-beta24/dist/tikzjax.js"></script>
+ <script type="module" crossorigin src="/tmath-toan-6/assets/index-DviOLEV4.js"></script>
+ <link rel="modulepreload" crossorigin href="/tmath-toan-6/assets/vendor-react-iIxxGLhq.js"><link rel="modulepreload" crossorigin href="/tmath-toan-6/assets/vendor-katex-ZNq6Z7tX.js"><link rel="modulepreload" crossorigin href="/tmath-toan-6/assets/tmath-core-B5ulnOvk.js"><link rel="modulepreload" crossorigin href="/tmath-toan-6/assets/tmath-client-api-DDQrRKAo.js"><link rel="modulepreload" crossorigin href="/tmath-toan-6/assets/tmath-games-Dpo99rIc.js"><link rel="stylesheet" crossorigin href="/tmath-toan-6/assets/vendor-katex-BQVLNBRz.css"><link rel="stylesheet" crossorigin href="/tmath-toan-6/assets/index-Ca19Pgi4.css"></head><body><div id="root"></div>
+ <script>(function(){var shown=!1;function show(msg){if(!shown){var root=document.getElementById("root");if(!(root&&root.childElementCount>0&&!msg)){shown=!0;var box=document.createElement("div");box.setAttribute("role","alert"),box.style.cssText="max-width:560px;margin:40px auto;padding:20px;border:2px solid #b91c1c;border-radius:14px;font:16px/1.5 system-ui,sans-serif;color:#1e1b4b;background:#fff",box.innerHTML='<h2 style="margin:0 0 8px">TMath ch\u01B0a m\u1EDF \u0111\u01B0\u1EE3c tr\xEAn tr\xECnh duy\u1EC7t n\xE0y</h2><p>H\xE3y m\u1EDF t\u1EC7p b\u1EB1ng <b>Google Chrome</b>, <b>Microsoft Edge</b> ho\u1EB7c <b>Safari b\u1EA3n m\u1EDBi</b> (b\u1EA5m chu\u1ED9t ph\u1EA3i v\xE0o t\u1EC7p \u2192 M\u1EDF b\u1EB1ng). Kh\xF4ng xem b\u1EB1ng ch\u1EBF \u0111\u1ED9 xem nhanh c\u1EE7a Finder/T\u1EC7p ho\u1EB7c khung xem tr\u01B0\u1EDBc trong \u1EE9ng d\u1EE5ng kh\xE1c.</p>'+(msg?'<p style="font-size:13px;color:#4b4f72">Chi ti\u1EBFt l\u1ED7i (g\u1EEDi cho ng\u01B0\u1EDDi h\u1ED7 tr\u1EE3): __TMATH_KEEP_0__</p>':""),msg&&(box.querySelector("code").textContent=msg),document.body.insertBefore(box,document.body.firstChild)}}}window.addEventListener("error",function(e){document.getElementById("root").childElementCount||show(String(e.message||e))}),window.addEventListener("unhandledrejection",function(e){document.getElementById("root").childElementCount||show(String(e.reason&&e.reason.message||e.reason))}),function wait(){setTimeout(function(){if(window.TMATH_SITE_LOADING)return wait();document.getElementById("root").childElementCount||show("")},8e3)}()})();</script>
+ <noscript>TMath cần bật JavaScript để hoạt động.</noscript>
+ <script>(location.protocol==="file:"||/\.googleusercontent\.com$/.test(location.hostname))&&function(){var orig=console.error;console.error=function(a){if(!(Object.prototype.toString.call(a)==="[object Array]"&&String(a).indexOf("index.html")!==-1)&&!(typeof a=="string"&&a.indexOf("Can't use relative paths")!==-1))return orig.apply(console,arguments)}}();</script>
+ </body></html>
